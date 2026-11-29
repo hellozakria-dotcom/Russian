@@ -17,7 +17,7 @@ self.addEventListener('fetch', e => {
   if (url.pathname.includes('/videos/')) return;
   // Page and lesson list: network first so new days show up, cache when offline.
   if (req.mode === 'navigate' || url.pathname.endsWith('/days/index.json') || url.pathname.endsWith('.json')) {
-    e.respondWith(fetch(req).then(r => { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return r; })
+    e.respondWith(fetch(req.url, {cache: 'no-cache', credentials: 'same-origin'}).then(r => { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return r; })
       .catch(() => caches.match(req).then(r => r || caches.match('index.html'))));
     return;
   }
