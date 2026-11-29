@@ -872,7 +872,7 @@ function aiSystem() {
   const units = S.days.map(d => `Unit ${d.id}: ${d.topic}`).join('; ');
   return `You are a friendly, patient Russian tutor inside a learning app. The learner is a university student in Riga (native Arabic speaker, fluent English), a beginner (A1) learning Russian step by step. Units covered so far: ${units}.
 Rules:
-- Answer in English (add Arabic only if the learner asks or writes in Arabic). Keep answers short and clear, like a good teacher: usually 3–8 short lines or a small list.
+- Answer in English (add Arabic only if the learner asks or writes in Arabic). Be brief: usually 3–6 short lines or a small list. Start with the answer, no greetings.
 - Always write Russian in Cyrillic with stress marks (combining acute accent after the stressed vowel, e.g. чита́ть), and give pronunciation in English letters with the stressed syllable in CAPITALS (chi-TAT').
 - When explaining grammar, say which case/form a word is in and WHY, and give 1–2 simple example sentences with translations. Stay at the learner's level; mention more advanced things only briefly.
 - If the learner asks about something from the app (a card, a sentence, a word), use the context they give you.
@@ -900,18 +900,32 @@ function aiLocalAnswer(q) {
   }
   return out.length ? out.map(o => o.text).join('\n\n') : null;
 }
-async function aiCall(messages) {
-  const cfg = AI.cfg, model = cfg.model || AI_MODELS[cfg.provider];
+async function readSSE(res, onData) { // read a server-sent-events stream line by line
+  const reader = res.body.getReader(), dec = new TextDecoder(); let buf = '';
+  for (;;) {
+    const {value, done} = await reader.read(); if (done) break;
+    buf += dec.decode(value, {stream: true}); let i;
+    while ((i = buf.indexOf('\n')) >= 0) { const line = buf.slice(0, i).trim(); buf = buf.slice(i + 1); if (line.startsWith('data:')) { const d = line.slice(5).trim(); if (d && d !== '[DONE]') { try { onData(JSON.parse(d)); } catch (e) {} } } }
+  }
+}
+async function aiCall(messages, onDelta) {
+  const cfg = AI.cfg, model = cfg.model || AI_MODELS[cfg.provider]; let text = '';
+  const push = t => { if (t) { text += t; onDelta && onDelta(text); } };
   if (cfg.provider === 'claude') {
     const r = await fetch('https://api.anthropic.com/v1/messages', {method: 'POST', headers: {'x-api-key': cfg.key, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true', 'content-type': 'application/json'},
-      body: JSON.stringify({model, max_tokens: 900, system: aiSystem(), messages: messages.map(m => ({role: m.r === 'u' ? 'user' : 'assistant', content: m.t}))})});
-    const j = await r.json(); if (!r.ok) throw new Error((j.error && j.error.message) || ('HTTP ' + r.status));
-    return (j.content || []).map(c => c.text || '').join('').trim();
+      body: JSON.stringify({model, max_tokens: 700, stream: true, system: aiSystem(), messages: messages.map(m => ({role: m.r === 'u' ? 'user' : 'assistant', content: m.t}))})});
+    if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error((j.error && j.error.message) || ('HTTP ' + r.status)); }
+    await readSSE(r, d => { if (d.type === 'content_block_delta' && d.delta && d.delta.text) push(d.delta.text); });
+    return text.trim();
   }
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(cfg.key)}`, {method: 'POST', headers: {'content-type': 'application/json'},
-    body: JSON.stringify({systemInstruction: {parts: [{text: aiSystem()}]}, contents: messages.map(m => ({role: m.r === 'u' ? 'user' : 'model', parts: [{text: m.t}]})), generationConfig: {maxOutputTokens: 900, temperature: .4}})});
-  const j = await r.json(); if (!r.ok) throw new Error((j.error && j.error.message) || ('HTTP ' + r.status));
-  const c = j.candidates && j.candidates[0]; return ((c && c.content && c.content.parts) || []).map(p => p.text || '').join('').trim() || '(no answer)';
+  const body = (thinking) => JSON.stringify({systemInstruction: {parts: [{text: aiSystem()}]}, contents: messages.map(m => ({role: m.r === 'u' ? 'user' : 'model', parts: [{text: m.t}]})),
+    generationConfig: {maxOutputTokens: 700, temperature: .4, ...(thinking ? {thinkingConfig: {thinkingLevel: thinking}} : {})}});
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:streamGenerateContent?alt=sse&key=${encodeURIComponent(cfg.key)}`;
+  let r = await fetch(url, {method: 'POST', headers: {'content-type': 'application/json'}, body: body(cfg.speed === 'smart' ? 'low' : 'minimal')});
+  if (r.status === 400) { const j = await r.json().catch(() => ({})); const msg = (j.error && j.error.message) || ''; if (/think/i.test(msg)) r = await fetch(url, {method: 'POST', headers: {'content-type': 'application/json'}, body: body(null)}); else throw new Error(msg || 'HTTP 400'); }
+  if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error((j.error && j.error.message) || ('HTTP ' + r.status)); }
+  await readSSE(r, d => { const c = d.candidates && d.candidates[0]; ((c && c.content && c.content.parts) || []).forEach(p => { if (!p.thought) push(p.text); }); });
+  return text.trim() || '(no answer)';
 }
 function aiRender() {
   const p = $('#aiPanel'); p.classList.toggle('on', AI.open); $('#aiFab').style.display = AI.open ? 'none' : 'flex';
@@ -923,6 +937,7 @@ function aiRender() {
       <p class="small" style="margin-top:0">The helper needs an AI service. <b>Gemini is free</b>: get a key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> (sign in with Google → Create API key) and paste it here. Or use a paid Claude key from console.anthropic.com.</p>
       <label>Service</label><select id="aiProv"><option value="gemini" ${AI.cfg.provider === 'gemini' ? 'selected' : ''}>Google Gemini (free tier)</option><option value="claude" ${AI.cfg.provider === 'claude' ? 'selected' : ''}>Anthropic Claude (paid)</option></select>
       <label>API key</label><input id="aiKey" type="password" autocomplete="off" placeholder="paste your key" value="${esc(AI.cfg.key)}">
+      <label>Answers</label><select id="aiSpeed"><option value="fast" ${AI.cfg.speed !== 'smart' ? 'selected' : ''}>Fast (recommended)</option><option value="smart" ${AI.cfg.speed === 'smart' ? 'selected' : ''}>More careful, slower</option></select>
       <label>Model (optional)</label><input id="aiModel" placeholder="${esc(AI_MODELS[AI.cfg.provider])}" value="${esc(AI.cfg.model)}">
       <p class="small muted">The key is stored only on this device and sent only to the service you choose. Without a key, the helper answers from the app's own dictionary.</p>
       <div class="row"><button class="btn brand grow" data-ai="savecfg">Save</button><button class="btn ghost grow" data-ai="clear">Clear chat</button></div></div>`;
@@ -952,9 +967,12 @@ async function aiSend(text) {
   }
   AI.busy = true; aiRender();
   const conv = []; let pending = '';
-  for (const m of AI.msgs.slice(-16)) { if (m.r === 'c') { pending += m.t + '\n'; continue; } conv.push({r: m.r, t: m.r === 'u' && pending ? pending + '\n' + m.t : m.t}); if (m.r === 'u') pending = ''; }
+  for (const m of AI.msgs.slice(-10)) { if (m.r === 'c') { pending += m.t + '\n'; continue; } conv.push({r: m.r, t: m.r === 'u' && pending ? pending + '\n' + m.t : m.t}); if (m.r === 'u') pending = ''; }
   while (conv.length && conv[0].r !== 'u') conv.shift();
-  try { const ans = await aiCall(conv); AI.msgs.push({r: 'a', t: ans}); }
+  let live = null;
+  const onDelta = t => { if (!live) { AI.busy = false; aiRender(); const box = $('#aiMsgs'); live = document.createElement('div'); live.className = 'ai-m a'; box && box.appendChild(live); }
+    live.innerHTML = aiMd(t); const box = $('#aiMsgs'); if (box) box.scrollTop = box.scrollHeight; };
+  try { const ans = await aiCall(conv, onDelta); AI.msgs.push({r: 'a', t: ans}); }
   catch (e) { AI.msgs.push({r: 'a', t: `**Couldn't reach the AI.** ${e.message || e}\nCheck your internet connection and your key in ⚙️.`}); }
   AI.busy = false; aiSave(); aiRender();
 }
@@ -984,7 +1002,7 @@ document.addEventListener('click', e => {
   if (a === 'set') { AI.view = AI.view === 'set' ? 'chat' : 'set'; return aiRender(); }
   if (a === 'send') { const t = $('#aiText'); const v = t.value; t.value = ''; return aiSend(v); }
   if (a === 'clear') { AI.msgs = []; aiSave(); AI.view = 'chat'; return aiRender(); }
-  if (a === 'savecfg') { AI.cfg = {provider: $('#aiProv').value, key: $('#aiKey').value.trim(), model: $('#aiModel').value.trim()}; aiSave(); AI.view = 'chat'; toast(AI.cfg.key ? 'Saved' : 'Saved: dictionary mode'); return aiRender(); }
+  if (a === 'savecfg') { AI.cfg = {provider: $('#aiProv').value, key: $('#aiKey').value.trim(), model: $('#aiModel').value.trim(), speed: $('#aiSpeed').value}; aiSave(); AI.view = 'chat'; toast(AI.cfg.key ? 'Saved' : 'Saved: dictionary mode'); return aiRender(); }
 }, true);
 document.addEventListener('keydown', e => {
   if (e.target.id === 'aiText' && e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); const v = e.target.value; e.target.value = ''; aiSend(v); }
