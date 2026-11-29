@@ -162,6 +162,30 @@ details ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)} details li{margi
 .seg button{flex:1;border:0;background:none;border-radius:9px;padding:8px 4px;font-weight:700;font-size:13px;cursor:pointer;color:var(--muted)}
 .seg button.on[data-st="new"]{background:var(--new);color:var(--pr)} .seg button.on[data-st="learning"]{background:var(--learn);color:#8a6400} .seg button.on[data-st="known"]{background:var(--green-soft);color:var(--green)}
 #scrim{position:fixed;inset:0;background:rgba(20,15,10,.25);z-index:35;display:none}
+/* ---------- AI helper ---------- */
+#aiFab{position:fixed;right:18px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:45;width:58px;height:58px;border-radius:99px;border:0;cursor:pointer;background:linear-gradient(135deg,#C2412D,#7650A8);color:#fff;box-shadow:0 8px 24px rgba(118,80,168,.35);display:flex;align-items:center;justify-content:center}
+#aiFab svg{width:28px;height:28px} #aiFab:hover{transform:scale(1.05)}
+@media (min-width:900px){#aiFab{bottom:28px;right:28px}}
+#aiPanel{position:fixed;z-index:50;display:none;flex-direction:column;background:var(--surface);box-shadow:0 20px 60px rgba(30,20,10,.28),0 0 0 1px var(--line);overflow:hidden;left:0;right:0;bottom:0;height:min(82vh,680px);border-radius:24px 24px 0 0}
+@media (min-width:700px){#aiPanel{left:auto;right:24px;bottom:24px;width:400px;height:620px;border-radius:24px}}
+#aiPanel.on{display:flex}
+.ai-head{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,#FBE9E5,#EFE8F7)}
+.ai-head .av{width:36px;height:36px;border-radius:99px;background:linear-gradient(135deg,#C2412D,#7650A8);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.ai-msgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#FBFAF8}
+.ai-m{max-width:86%;padding:10px 13px;border-radius:18px;font-size:15px;line-height:1.5;word-wrap:break-word}
+.ai-m.u{align-self:flex-end;background:var(--ink);color:#fff;border-radius:18px 18px 6px 18px}
+.ai-m.a{align-self:flex-start;background:var(--surface);box-shadow:var(--sh);border-radius:18px 18px 18px 6px}
+.ai-m.a p{margin:0 0 6px} .ai-m.a p:last-child{margin:0} .ai-m.a ul{margin:4px 0;padding-left:18px}
+.ai-m.ctx{align-self:center;background:var(--line2);color:var(--muted);font-size:12px;border-radius:10px;max-width:95%}
+.ai-typing span{display:inline-block;width:7px;height:7px;border-radius:9px;background:var(--muted);margin:0 2px;animation:aib 1s infinite}
+.ai-typing span:nth-child(2){animation-delay:.15s} .ai-typing span:nth-child(3){animation-delay:.3s}
+@keyframes aib{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-4px)}}
+.ai-quick{display:flex;gap:6px;overflow-x:auto;padding:8px 12px 0;scrollbar-width:none}
+.ai-quick button{flex:none;border:0;background:var(--line2);border-radius:99px;padding:6px 11px;font-size:12.5px;font-weight:600;cursor:pointer}
+.ai-in{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.ai-in textarea{flex:1;resize:none;height:44px;max-height:120px;border-radius:14px;padding:11px 13px;line-height:1.35}
+.ai-in button{width:44px;height:44px;border-radius:14px;border:0;background:var(--brand);color:#fff;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
+.ai-set{padding:14px 16px;overflow:auto;flex:1}
 /* ---------- words ---------- */
 .counter{display:flex;gap:14px;align-items:center}
 .counter .big{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:1}
@@ -177,6 +201,8 @@ details ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)} details li{margi
 <nav class="tabbar" id="tabbar"></nav>
 <div id="scrim"></div>
 <div id="pop"></div>
+<button id="aiFab" aria-label="Ask the AI helper"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="3"/></svg></button>
+<div id="aiPanel" role="dialog" aria-label="AI helper"></div>
 <div class="toast" id="toast"></div>
 <script>
 (() => {
@@ -544,7 +570,7 @@ function reviewView() {
   <div class="card flash">
    <div class="meta"><span>${esc(cur.day ? 'Unit ' + cur.day.id + ' · ' + cur.day.topic : (cur.w.deckName || 'My words'))}</span>${isNew ? '<span class="tag t-adj">NEW</span>' : ''}</div>
    ${pics}${front}
-   ${shown ? `<div class="ans">${back}</div><div class="grades">${['Again', 'Hard', 'Good', 'Easy'].map((l, i) => `<button class="g${i + 1}" data-grade="${i + 1}">${l}<small>${labels[i]}</small></button>`).join('')}</div>`
+   ${shown ? `<div class="ans">${back}<button class="btn soft sm" data-askcard="1" style="margin-top:4px">💬 Ask about this</button></div><div class="grades">${['Again', 'Hard', 'Good', 'Easy'].map((l, i) => `<button class="g${i + 1}" data-grade="${i + 1}">${l}<small>${labels[i]}</small></button>`).join('')}</div>`
     : `<div style="margin-top:auto;align-self:stretch"><button class="btn wide" id="show">Show answer</button>${isNew && cur.type === 'word' ? '<button class="btn soft wide" style="margin-top:8px" data-knowcard="1">I already know this word</button>' : ''}</div>`}
   </div><div class="kbd">Keyboard: space = show · 1 2 3 4 = grade · P = play</div>`;
 }
@@ -679,7 +705,8 @@ function showPop(el, pin) {
    ${g.info ? `<div class="note">${stress(g.info)}</div>` : ''}
    ${exs.length ? `<div class="sec" style="margin:14px 0 2px">Used like this</div>${exs.map(c => `<div class="ex">${spk(c.audio, c.ru, 1)}<div class="grow"><div style="font-weight:600">${highlightForm(c.ru, k)}</div><div class="small muted">${esc(c.en)}</div><div class="src">${esc(c.src)}</div></div></div>`).join('')}` : ''}
    ${isName(g.lemma) ? '<p class="small muted">A name, so it isn’t counted in your words.</p>' : `<div class="seg">${['new', 'learning', 'known'].map(x => `<button data-st="${x}" class="${status === x ? 'on' : ''}">${x === 'new' ? 'New' : x === 'learning' ? 'Learning' : 'Known ✓'}</button>`).join('')}</div>
-   ${inCards ? '<p class="small muted" style="margin:8px 0 0;text-align:center">In your cards</p>' : '<button class="btn wide" style="margin-top:10px" data-addread="1">' + I.plus.replace('<svg', '<svg width="18" height="18"') + ' Add to cards</button>'}`}`;
+   ${inCards ? '<p class="small muted" style="margin:8px 0 0;text-align:center">In your cards</p>' : '<button class="btn wide" style="margin-top:10px" data-addread="1">' + I.plus.replace('<svg', '<svg width="18" height="18"') + ' Add to cards</button>'}`}
+   <button class="btn soft wide" style="margin-top:8px" data-askword="1">💬 Ask the AI helper about this word</button>`;
   pop.dataset.k = el.dataset.k; pop.dataset.si = el.dataset.si;
   const sheet = !matchMedia('(hover: hover) and (pointer: fine)').matches || innerWidth < 600;
   pop.classList.toggle('sheet', sheet); pop.style.display = 'block'; $('#scrim').style.display = sheet ? 'block' : 'none';
@@ -834,6 +861,136 @@ document.addEventListener('keydown', e => {
   else if (shown && '1234'.includes(e.key)) grade(+e.key);
   else if (e.key.toLowerCase() === 'p') { const b = document.querySelector('.flash .spk'); b && b.click(); }
 });
+
+// ================= AI helper =================
+const AI_LS = 'ru-app-ai-v1';
+const AI = {open: false, view: 'chat', busy: false, msgs: [], cfg: {provider: 'gemini', key: '', model: ''}};
+try { const s = JSON.parse(localStorage.getItem(AI_LS) || 'null'); if (s) { AI.msgs = s.msgs || []; AI.cfg = {...AI.cfg, ...(s.cfg || {})}; } } catch (e) {}
+const AI_MODELS = {gemini: 'gemini-3.6-flash', claude: 'claude-haiku-5-5'};
+function aiSave() { try { localStorage.setItem(AI_LS, JSON.stringify({msgs: AI.msgs.slice(-40), cfg: AI.cfg})); } catch (e) {} }
+function aiSystem() {
+  const units = S.days.map(d => `Unit ${d.id}: ${d.topic}`).join('; ');
+  return `You are a friendly, patient Russian tutor inside a learning app. The learner is a university student in Riga (native Arabic speaker, fluent English), a beginner (A1) learning Russian step by step. Units covered so far: ${units}.
+Rules:
+- Answer in English (add Arabic only if the learner asks or writes in Arabic). Keep answers short and clear, like a good teacher: usually 3–8 short lines or a small list.
+- Always write Russian in Cyrillic with stress marks (combining acute accent after the stressed vowel, e.g. чита́ть), and give pronunciation in English letters with the stressed syllable in CAPITALS (chi-TAT').
+- When explaining grammar, say which case/form a word is in and WHY, and give 1–2 simple example sentences with translations. Stay at the learner's level; mention more advanced things only briefly.
+- If the learner asks about something from the app (a card, a sentence, a word), use the context they give you.
+- If you are not sure about something, say so honestly.`;
+}
+function aiMd(t) {
+  const lines = esc(t).split(/\n/); let html = '', inList = false;
+  for (let l of lines) {
+    l = l.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*(?!\s)(.+?)\*/g, '$1<i>$2</i>').replace(/`([^`]+)`/g, '<b>$1</b>');
+    const li = l.match(/^\s*(?:[-*•]|\d+[.)])\s+(.*)/);
+    if (li) { if (!inList) { html += '<ul>'; inList = true; } html += `<li>${li[1]}</li>`; continue; }
+    if (inList) { html += '</ul>'; inList = false; }
+    if (l.trim()) html += `<p>${l}</p>`;
+  }
+  if (inList) html += '</ul>';
+  return html.replace(/(.́|ё)/g, '<span class="s">$1</span>');
+}
+function aiLocalAnswer(q) {
+  if (!S.lex) return null;
+  const out = [];
+  for (const t of (q.match(WORD_RE) || [])) {
+    const k = S.lex.forms[nk(t)] || (S.lex.lemmas[nk(t)] ? nk(t) : null); if (!k || out.some(o => o.k === k)) continue;
+    const e = S.lex.lemmas[k]; const exs = (e.ex || []).slice(0, 2).map(i => S.lex.corpus[i]).filter(Boolean);
+    out.push({k, text: `**${e.l}** (${trText(e.l)}): ${e.en || '?'}${nk(t) !== k ? `\nYou wrote *${t}*, a form of **${e.l}**.` : ''}\n${exs.map(x => `- ${x.ru} = ${x.en}`).join('\n')}`});
+  }
+  return out.length ? out.map(o => o.text).join('\n\n') : null;
+}
+async function aiCall(messages) {
+  const cfg = AI.cfg, model = cfg.model || AI_MODELS[cfg.provider];
+  if (cfg.provider === 'claude') {
+    const r = await fetch('https://api.anthropic.com/v1/messages', {method: 'POST', headers: {'x-api-key': cfg.key, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true', 'content-type': 'application/json'},
+      body: JSON.stringify({model, max_tokens: 900, system: aiSystem(), messages: messages.map(m => ({role: m.r === 'u' ? 'user' : 'assistant', content: m.t}))})});
+    const j = await r.json(); if (!r.ok) throw new Error((j.error && j.error.message) || ('HTTP ' + r.status));
+    return (j.content || []).map(c => c.text || '').join('').trim();
+  }
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(cfg.key)}`, {method: 'POST', headers: {'content-type': 'application/json'},
+    body: JSON.stringify({systemInstruction: {parts: [{text: aiSystem()}]}, contents: messages.map(m => ({role: m.r === 'u' ? 'user' : 'model', parts: [{text: m.t}]})), generationConfig: {maxOutputTokens: 900, temperature: .4}})});
+  const j = await r.json(); if (!r.ok) throw new Error((j.error && j.error.message) || ('HTTP ' + r.status));
+  const c = j.candidates && j.candidates[0]; return ((c && c.content && c.content.parts) || []).map(p => p.text || '').join('').trim() || '(no answer)';
+}
+function aiRender() {
+  const p = $('#aiPanel'); p.classList.toggle('on', AI.open); $('#aiFab').style.display = AI.open ? 'none' : 'flex';
+  if (!AI.open) return;
+  const head = `<div class="ai-head"><div class="av">AI</div><div class="grow"><div style="font-weight:800">Russian helper</div><div class="small muted">${AI.cfg.key ? (AI.cfg.provider === 'claude' ? 'Claude' : 'Gemini') + ' · ask anything' : 'Dictionary mode · add a key for full answers'}</div></div>
+    <button class="iconbtn" style="width:36px;height:36px" data-ai="set" aria-label="Settings">${I.gear}</button><button class="iconbtn" style="width:36px;height:36px" data-ai="close" aria-label="Close">✕</button></div>`;
+  if (AI.view === 'set') {
+    p.innerHTML = head + `<div class="ai-set">
+      <p class="small" style="margin-top:0">The helper needs an AI service. <b>Gemini is free</b>: get a key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> (sign in with Google → Create API key) and paste it here. Or use a paid Claude key from console.anthropic.com.</p>
+      <label>Service</label><select id="aiProv"><option value="gemini" ${AI.cfg.provider === 'gemini' ? 'selected' : ''}>Google Gemini (free tier)</option><option value="claude" ${AI.cfg.provider === 'claude' ? 'selected' : ''}>Anthropic Claude (paid)</option></select>
+      <label>API key</label><input id="aiKey" type="password" autocomplete="off" placeholder="paste your key" value="${esc(AI.cfg.key)}">
+      <label>Model (optional)</label><input id="aiModel" placeholder="${esc(AI_MODELS[AI.cfg.provider])}" value="${esc(AI.cfg.model)}">
+      <p class="small muted">The key is stored only on this device and sent only to the service you choose. Without a key, the helper answers from the app's own dictionary.</p>
+      <div class="row"><button class="btn brand grow" data-ai="savecfg">Save</button><button class="btn ghost grow" data-ai="clear">Clear chat</button></div></div>`;
+    return;
+  }
+  const msgs = AI.msgs.length ? AI.msgs.map(m => m.r === 'c' ? `<div class="ai-m ctx">${esc(m.t)}</div>` : `<div class="ai-m ${m.r}">${m.r === 'u' ? esc(m.t).replace(/\n/g, '<br>') : aiMd(m.t)}</div>`).join('')
+    : `<div class="ai-m a">${aiMd('Приве́т! I can help with any word, phrase or grammar point.\n- Tap a word in **Read**, or press **Ask about this** on a card, to send it to me.\n- Or just type: *Why is it во́ду and not вода́?*')}</div>`;
+  p.innerHTML = head + `<div class="ai-msgs" id="aiMsgs">${msgs}${AI.busy ? '<div class="ai-m a ai-typing"><span></span><span></span><span></span></div>' : ''}</div>
+    <div class="ai-quick">${['Explain more', 'More examples', 'How do I say…?', 'Quiz me'].map(q => `<button data-aiq="${esc(q)}">${esc(q)}</button>`).join('')}</div>
+    <div class="ai-in"><textarea id="aiText" placeholder="Ask about a word, phrase, grammar…" rows="1"></textarea><button data-ai="send" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>`;
+  const box = $('#aiMsgs'); box.scrollTop = box.scrollHeight;
+}
+function aiOpen(context, prefill) {
+  AI.open = true; AI.view = 'chat';
+  if (context) { AI.msgs.push({r: 'c', t: context}); aiSave(); }
+  hidePop(true); aiRender();
+  const t = $('#aiText'); if (t) { if (prefill) t.value = prefill; t.focus(); }
+}
+async function aiSend(text) {
+  text = (text || '').trim(); if (!text || AI.busy) return;
+  AI.msgs.push({r: 'u', t: text}); aiSave();
+  if (!AI.cfg.key) {
+    const ctx = [...AI.msgs].reverse().find(m => m.r === 'c');
+    const local = aiLocalAnswer(text) || (ctx ? aiLocalAnswer(ctx.t) : null);
+    AI.msgs.push({r: 'a', t: local ? local + '\n\n*Dictionary mode. For full explanations, add a free Gemini key in ⚙️ (top right).*' : 'Without a key I can look up Russian words from your lessons: type a Russian word. To ask anything, add a free Gemini key in ⚙️ (top right).'});
+    aiSave(); return aiRender();
+  }
+  AI.busy = true; aiRender();
+  const conv = []; let pending = '';
+  for (const m of AI.msgs.slice(-16)) { if (m.r === 'c') { pending += m.t + '\n'; continue; } conv.push({r: m.r, t: m.r === 'u' && pending ? pending + '\n' + m.t : m.t}); if (m.r === 'u') pending = ''; }
+  while (conv.length && conv[0].r !== 'u') conv.shift();
+  try { const ans = await aiCall(conv); AI.msgs.push({r: 'a', t: ans}); }
+  catch (e) { AI.msgs.push({r: 'a', t: `**Couldn't reach the AI.** ${e.message || e}\nCheck your internet connection and your key in ⚙️.`}); }
+  AI.busy = false; aiSave(); aiRender();
+}
+function aiContextCard() {
+  if (!cur) return '';
+  if (cur.type === 'sent') { const s = cur.s; return `Card (Unit ${cur.day.id}): ${s.ru} = ${s.en}${s.why ? '\nNotes in the app: ' + s.why.join(' | ') : ''}`; }
+  const w = cur.w; return `Card: ${w.ru} (${w.pr}) = ${w.en}${w.note ? '. Note: ' + w.note : ''}`;
+}
+function aiContextWord() {
+  const pop = $('#pop'), t = S.textCache[S.textOpen]; if (!t || !pop.dataset.k) return '';
+  const g = t.gloss[pop.dataset.k], s = t.sentences[+pop.dataset.si];
+  return `Word “${g.w}” (dictionary form ${g.lemma}, ${g.en}) in the sentence: ${s.ru} = ${s.en}`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('#aiFab,[data-ai],[data-aiq],[data-askcard],[data-askword]'); if (!b) return;
+  e.stopPropagation(); e.preventDefault();
+  if (b.id === 'aiFab') return aiOpen();
+  if (b.dataset.askcard) return aiOpen(aiContextCard(), 'Explain this to me');
+  if (b.dataset.askword) return aiOpen(aiContextWord(), 'Explain this word here');
+  if (b.dataset.aiq) {
+    const q = b.dataset.aiq;
+    if (q === 'How do I say…?') { const t = $('#aiText'); t.value = 'How do I say "" in Russian?'; t.focus(); t.setSelectionRange(17, 17); return; }
+    return aiSend({'Explain more': 'Explain that in more detail, please.', 'More examples': 'Give me 3 more simple example sentences with it.', 'Quiz me': 'Give me a short 3-question quiz on what we just talked about. Wait for my answers.'}[q]);
+  }
+  const a = b.dataset.ai;
+  if (a === 'close') { AI.open = false; return aiRender(); }
+  if (a === 'set') { AI.view = AI.view === 'set' ? 'chat' : 'set'; return aiRender(); }
+  if (a === 'send') { const t = $('#aiText'); const v = t.value; t.value = ''; return aiSend(v); }
+  if (a === 'clear') { AI.msgs = []; aiSave(); AI.view = 'chat'; return aiRender(); }
+  if (a === 'savecfg') { AI.cfg = {provider: $('#aiProv').value, key: $('#aiKey').value.trim(), model: $('#aiModel').value.trim()}; aiSave(); AI.view = 'chat'; toast(AI.cfg.key ? 'Saved' : 'Saved: dictionary mode'); return aiRender(); }
+}, true);
+document.addEventListener('keydown', e => {
+  if (e.target.id === 'aiText' && e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); const v = e.target.value; e.target.value = ''; aiSend(v); }
+  if (e.key === 'Escape' && AI.open) { AI.open = false; aiRender(); }
+}, true);
+document.addEventListener('change', e => { if (e.target.id === 'aiProv') { const m = $('#aiModel'); if (m) m.placeholder = AI_MODELS[e.target.value]; } });
 
 // ================= start =================
 (async () => {

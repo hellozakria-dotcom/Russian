@@ -19,6 +19,7 @@ and on desktop, and has no server or account.
 - **Read**: LingQ-style graded texts, including everyday conversations shown as chat bubbles. Usage examples in the word card come from all lessons and texts (never the sentence you're reading). Hover (desktop) or tap (phone) any word for its meaning,
   pronunciation, voice, grammar and an example; add it to your cards or mark it as known.
   Blue = new, yellow = learning. Each sentence has voice and an English translation.
+- **AI helper**: a chat bubble on every screen. Ask about any word, phrase or grammar point; “Ask about this” on cards and in the reader sends the current sentence/word along. Uses your own key (Google Gemini free tier, or Anthropic Claude), stored only on the device; without a key it answers from the app's dictionary.
 - **Add**: your own words and sets (type `'` after the stressed vowel: `соба'ка`).
 - **Backup**: progress and your words are stored on the device. *Save backup* / *Load backup*
   moves them between phone and computer (loading merges, nothing is lost).
