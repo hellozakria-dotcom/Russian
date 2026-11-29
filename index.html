@@ -186,6 +186,8 @@ details ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)} details li{margi
 .ai-in textarea{flex:1;resize:none;height:44px;max-height:120px;border-radius:14px;padding:11px 13px;line-height:1.35}
 .ai-in button{width:44px;height:44px;border-radius:14px;border:0;background:var(--brand);color:#fff;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
 .ai-set{padding:14px 16px;overflow:auto;flex:1}
+.ru-say{cursor:pointer;color:#8a2c1e;border-bottom:1.5px dotted #c2412d} .ru-say:hover,.ru-say:active{background:#FBE9E5;border-radius:3px}
+.ru-say::after{content:"🔊";font-size:10px;margin-left:2px;vertical-align:2px;opacity:.55}
 /* ---------- words ---------- */
 .counter{display:flex;gap:14px;align-items:center}
 .counter .big{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:1}
@@ -305,9 +307,11 @@ const fixStress = t => t.replace(/([аеёиоуыэюяАЕЁИОУЫЭЮЯ])['
 let audioEl = null;
 function speakRu(text) {
   if (!window.speechSynthesis) return false;
-  const v = speechSynthesis.getVoices().find(v => /^ru/i.test(v.lang)); if (!v) return false;
-  speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text.replace(/́/g, '')); u.voice = v; u.lang = v.lang; u.rate = .9; speechSynthesis.speak(u); return true;
+  speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text.replace(/\u0301/g, ''));
+  const v = speechSynthesis.getVoices().find(v => /^ru/i.test(v.lang)); if (v) u.voice = v; u.lang = v ? v.lang : 'ru-RU'; u.rate = .85;
+  speechSynthesis.speak(u); return true;
 }
+if (window.speechSynthesis) { speechSynthesis.getVoices(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => speechSynthesis.getVoices()); }
 function play(file, text) {
   if (file) { try { audioEl && audioEl.pause(); audioEl = new Audio('audio/' + file); audioEl.play().catch(() => {}); } catch (e) {} return; }
   if (text && !speakRu(text)) toast('No Russian voice on this device');
@@ -863,6 +867,33 @@ document.addEventListener('keydown', e => {
 });
 
 // ================= AI helper =================
+let audioIndex = null;
+const audioKey = t => nk(t).replace(/[^а-я0-9 -]/g, '').replace(/\s+/g, ' ').trim();
+function findAudio(text) {
+  if (!audioIndex) {
+    audioIndex = {};
+    const add = (t, a) => { if (t && a) audioIndex[audioKey(t)] ??= a; };
+    for (const d of S.days) { for (const w of d.words) { add(w.ru, w.audio); (w.lemmas || []).forEach(l => add(l, w.audio)); } for (const s of d.sentences) add(s.ru, s.audio); }
+    if (S.lex) S.lex.corpus.forEach(c => add(c.ru, c.audio));
+    for (const t of Object.values(S.textCache)) { for (const g of Object.values(t.gloss)) add(g.w, g.audio); for (const s of t.sentences) add(s.ru, s.audio); }
+  }
+  return audioIndex[audioKey(text)] || null;
+}
+function sayRussian(text) { const f = findAudio(text); if (f) return play(f); if (!speakRu(text)) toast('No Russian voice on this device'); }
+const RU_RUN = /[А-Яа-яЁё́][А-Яа-яЁё́\-]*(?:[ ,]+[А-Яа-яЁё́][А-Яа-яЁё́\-]*)*/g;
+function linkRussian(root) { // every piece of Russian in an answer: tap to hear it and see its pronunciation
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); const nodes = [];
+  while (walker.nextNode()) { const n = walker.currentNode; if (/[А-Яа-яЁё]/.test(n.nodeValue) && !n.parentElement.closest('.ru-say')) nodes.push(n); }
+  for (const n of nodes) {
+    const frag = document.createDocumentFragment(), txt = n.nodeValue; let last = 0;
+    for (const m of txt.matchAll(RU_RUN)) {
+      frag.append(document.createTextNode(txt.slice(last, m.index)));
+      const sp = document.createElement('span'); sp.className = 'ru-say'; sp.dataset.say = m[0]; sp.textContent = m[0]; frag.append(sp);
+      last = m.index + m[0].length;
+    }
+    frag.append(document.createTextNode(txt.slice(last))); n.replaceWith(frag);
+  }
+}
 const AI_LS = 'ru-app-ai-v1';
 const AI = {open: false, view: 'chat', busy: false, msgs: [], cfg: {provider: 'gemini', key: '', model: ''}};
 try { const s = JSON.parse(localStorage.getItem(AI_LS) || 'null'); if (s) { AI.msgs = s.msgs || []; AI.cfg = {...AI.cfg, ...(s.cfg || {})}; } } catch (e) {}
@@ -873,7 +904,7 @@ function aiSystem() {
   return `You are a friendly, patient Russian tutor inside a learning app. The learner is a university student in Riga (native Arabic speaker, fluent English), a beginner (A1) learning Russian step by step. Units covered so far: ${units}.
 Rules:
 - Answer in English (add Arabic only if the learner asks or writes in Arabic). Be brief: usually 3–6 short lines or a small list. Start with the answer, no greetings.
-- Always write Russian in Cyrillic with stress marks (combining acute accent after the stressed vowel, e.g. чита́ть), and give pronunciation in English letters with the stressed syllable in CAPITALS (chi-TAT').
+- Always write Russian in Cyrillic with stress marks (combining acute accent after the stressed vowel, e.g. чита́ть), and ALWAYS put the pronunciation in English letters in brackets right after each Russian word or sentence, with the stressed syllable in CAPITALS, e.g. чита́ть (chi-TAT'), Я чита́ю кни́гу (ya chi-TA-yu KNI-gu).
 - When explaining grammar, say which case/form a word is in and WHY, and give 1–2 simple example sentences with translations. Stay at the learner's level; mention more advanced things only briefly.
 - If the learner asks about something from the app (a card, a sentence, a word), use the context they give you.
 - If you are not sure about something, say so honestly.`;
@@ -888,7 +919,7 @@ function aiMd(t) {
     if (l.trim()) html += `<p>${l}</p>`;
   }
   if (inList) html += '</ul>';
-  return html.replace(/(.́|ё)/g, '<span class="s">$1</span>');
+  return html;
 }
 function aiLocalAnswer(q) {
   if (!S.lex) return null;
@@ -948,7 +979,7 @@ function aiRender() {
   p.innerHTML = head + `<div class="ai-msgs" id="aiMsgs">${msgs}${AI.busy ? '<div class="ai-m a ai-typing"><span></span><span></span><span></span></div>' : ''}</div>
     <div class="ai-quick">${['Explain more', 'More examples', 'How do I say…?', 'Quiz me'].map(q => `<button data-aiq="${esc(q)}">${esc(q)}</button>`).join('')}</div>
     <div class="ai-in"><textarea id="aiText" placeholder="Ask about a word, phrase, grammar…" rows="1"></textarea><button data-ai="send" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>`;
-  const box = $('#aiMsgs'); box.scrollTop = box.scrollHeight;
+  const box = $('#aiMsgs'); box.querySelectorAll('.ai-m.a').forEach(linkRussian); box.scrollTop = box.scrollHeight;
 }
 function aiOpen(context, prefill) {
   AI.open = true; AI.view = 'chat';
@@ -971,7 +1002,7 @@ async function aiSend(text) {
   while (conv.length && conv[0].r !== 'u') conv.shift();
   let live = null;
   const onDelta = t => { if (!live) { AI.busy = false; aiRender(); const box = $('#aiMsgs'); live = document.createElement('div'); live.className = 'ai-m a'; box && box.appendChild(live); }
-    live.innerHTML = aiMd(t); const box = $('#aiMsgs'); if (box) box.scrollTop = box.scrollHeight; };
+    live.innerHTML = aiMd(t); linkRussian(live); const box = $('#aiMsgs'); if (box) box.scrollTop = box.scrollHeight; };
   try { const ans = await aiCall(conv, onDelta); AI.msgs.push({r: 'a', t: ans}); }
   catch (e) { AI.msgs.push({r: 'a', t: `**Couldn't reach the AI.** ${e.message || e}\nCheck your internet connection and your key in ⚙️.`}); }
   AI.busy = false; aiSave(); aiRender();
@@ -987,6 +1018,8 @@ function aiContextWord() {
   return `Word “${g.w}” (dictionary form ${g.lemma}, ${g.en}) in the sentence: ${s.ru} = ${s.en}`;
 }
 document.addEventListener('click', e => {
+  const say = e.target.closest('.ru-say');
+  if (say) { e.stopPropagation(); const t = say.dataset.say.replace(/[ ,]+$/, ''); sayRussian(t); const pr = trText(t); if (pr) toast('🔊 ' + pr); return; }
   const b = e.target.closest('#aiFab,[data-ai],[data-aiq],[data-askcard],[data-askword]'); if (!b) return;
   e.stopPropagation(); e.preventDefault();
   if (b.id === 'aiFab') return aiOpen();
