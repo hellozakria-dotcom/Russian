@@ -302,6 +302,38 @@ details ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)} details li{margi
 .pill.new{background:var(--blue-soft);color:var(--blue-d)} .pill.learning{background:#FFF1C2;color:#9a6b00} .pill.known{background:var(--green-soft);color:var(--green-d)}
 .wordimg{width:70px;height:70px;flex:none;border-radius:16px} .wordimg figcaption{display:none}
 .wordtile{width:70px;height:70px;flex:none;border-radius:16px;background:var(--blue-soft);display:flex;align-items:center;justify-content:center} .wordtile img{width:50px;height:50px}
+
+.nomark{position:absolute;left:50%;top:50%;width:46%;max-width:180px;aspect-ratio:1;transform:translate(-50%,-50%);border:10px solid rgba(255,75,75,.92);border-radius:50%;box-shadow:0 0 0 3px rgba(255,255,255,.6);pointer-events:none;z-index:1}
+.nomark::after{content:"";position:absolute;left:50%;top:-5%;width:10px;height:110%;background:rgba(255,75,75,.92);transform:translateX(-50%) rotate(45deg)}
+.nomark.big{max-width:260px;top:38%}
+.texthead{min-height:200px;margin:4px 0 14px} .texthead h1{font:900 28px/1.15 var(--font);margin:6px 0 4px}
+.panels{display:flex;flex-direction:column;gap:14px}
+.panel{background:#fff;border:2px solid var(--line);border-radius:20px;overflow:hidden;position:relative}
+.pph{aspect-ratio:16/9;border-radius:0} .pph figcaption{display:none}
+.ptxt{padding:12px 16px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px} .ptxt .sent{flex:1;min-width:60%}
+.ptxt .trline{flex-basis:100%;margin:0}
+.phcap{position:relative;margin-top:-30px;margin-left:10px;display:inline-block;background:rgba(255,255,255,.95);border-radius:10px;padding:2px 9px;font-size:13px;font-weight:900;color:var(--ink);z-index:2}
+.bph{width:min(100%,260px);aspect-ratio:16/9;border-radius:14px;margin:2px 0 4px} .bph figcaption{display:none}
+.bub .b .phcap{margin-top:-30px;margin-bottom:10px}
+.wd.pw{text-decoration:underline dotted var(--blue);text-decoration-thickness:2px;text-underline-offset:4px}
+.popph{aspect-ratio:2/1;margin:-4px -6px 12px;border-radius:14px} .popph figcaption{display:none}
+.book .tile{position:relative;overflow:hidden} .book .tile .tph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.book .tile .tph+img{position:absolute;right:2px;bottom:2px;width:26px;height:26px}
+
+#lesson .spk-chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:99px;padding:4px 14px 4px 4px;font-weight:900;margin-bottom:10px}
+#lesson .spk-chip img{width:32px;height:32px;border-radius:99px;background:var(--paper);padding:3px}
+#lesson .qbg{background:linear-gradient(160deg,#CE82FF,#1CB0F6)}
+#lesson .lq{font:900 clamp(24px,6vw,36px)/1.2 var(--font);margin-bottom:10px}
+#lesson .qopts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+#lesson .qopt{border:2px solid rgba(255,255,255,.7);background:rgba(255,255,255,.95);color:var(--ink);border-radius:16px;padding:14px 16px;font:800 17px/1.3 var(--font);text-align:left;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+#lesson .qopt.ok{background:var(--green-soft);border-color:var(--green);color:var(--green-d)} #lesson .qopt.bad{background:#FFDFE0;border-color:var(--red);color:var(--red-d)}
+#lesson .qfb .qmsg{margin:14px 0 10px;font-weight:900;font-size:18px} #lesson .qfb .qmsg span{display:block;font-weight:700;font-size:16px;opacity:.95;margin-top:4px}
+#lesson .qfb .btn{margin-top:4px}
+.vquiz .qopt{display:block;width:100%;border:2px solid var(--line);background:#fff;border-radius:14px;padding:11px 14px;font:800 16px var(--font);text-align:left;cursor:pointer;margin-top:8px;box-shadow:0 3px 0 var(--line)}
+.vquiz .qopt.ok{background:var(--green-soft);border-color:var(--green);color:var(--green-d)} .vquiz .qopt.bad{background:#FFDFE0;border-color:var(--red);color:var(--red-d)}
+.wchip.heard{background:var(--green-soft);border-color:var(--green);box-shadow:0 3px 0 var(--green)}
+.scene{cursor:pointer}
+.ratebtns{display:flex;gap:8px;flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -434,9 +466,14 @@ const phUrl = (p, w = 900, h) => `https://images.unsplash.com/photo-${p.id}?auto
 const CREDIT = 'https://unsplash.com/?utm_source=russian_learning_app&utm_medium=referral';
 function photo(p, cls = '', pics = [], w = 900, h) {
   if (!p) return '';
-  return `<figure class="ph ${cls}"><img src="${phUrl(p, w, h)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('fail')"><figcaption><a href="${CREDIT}" target="_blank" rel="noopener">${esc(p.by)} · Unsplash</a></figcaption>${pics.length ? `<div class="fb">${pics.map(x => `<img src="pics/${esc(x)}" alt="">`).join('')}</div>` : ''}</figure>`;
+  return `<figure class="ph ${cls}"><img src="${phUrl(p, w, h)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('fail')"><figcaption><a href="${CREDIT}" target="_blank" rel="noopener">${esc(p.by)} · Unsplash</a></figcaption>${p.mark === 'no' ? '<i class="nomark" aria-label="not / no"></i>' : ''}${pics.length ? `<div class="fb">${pics.map(x => `<img src="pics/${esc(x)}" alt="">`).join('')}</div>` : ''}</figure>`;
 }
 const unitPhoto = d => (d.sentences.find(s => s.photo) || {}).photo || null;
+let LPH = null;
+function lemmaPhoto(k) { // the lesson photo for a dictionary word
+  if (!LPH) { LPH = {}; for (const d of S.days) for (const w of d.words) if (w.photo) for (const l of (w.lemmas || w.ru.split('/'))) LPH[nk(l.replace(/\s*\(.*?\)/g, ''))] ??= w.photo; }
+  return LPH[k] || null;
+}
 const coverImg = (p, w = 800) => p ? `<img src="${phUrl(p, w)}" alt="" loading="lazy" onerror="this.remove()">` : '';
 
 // ================= state =================
@@ -653,7 +690,7 @@ function lessonSlides(d) {
   for (const s of d.sentences.filter(s => !s.word || !d.words.some(w => w.id === s.word))) sl.push({k: 'sent', s, d});
   sl.push({k: 'done', d}); return sl;
 }
-function openLesson(id) { const d = S.days.find(x => x.id === id); if (!d) return; L.day = id; L.slides = lessonSlides(d); L.i = 0; L.playing = true; showSlide(); }
+function openLesson(id) { const d = S.days.find(x => x.id === id); if (!d) return; L.mode = 'lesson'; L.day = id; L.slides = lessonSlides(d); L.i = 0; L.playing = true; showSlide(); }
 function stopL() { clearTimeout(L.timer); cancelAnimationFrame(L.raf); if (L.audio) { L.audio.onended = null; L.audio.pause(); L.audio = null; } }
 function closeLesson() { stopL(); const el = $('#lesson'); el.classList.remove('on'); el.innerHTML = ''; render(); }
 function spanWords(ru) {
@@ -662,15 +699,16 @@ function spanWords(ru) {
   return html + stress(ru.slice(last));
 }
 function lessonBg(p, pics) {
-  if (p) return `<div class="lbg"><img src="${phUrl(p, 1600)}" alt="" onerror="this.parentNode.classList.add('tile');this.remove()"></div>`;
+  if (p) return `<div class="lbg"><img src="${phUrl(p, 1600)}" alt="" onerror="this.parentNode.classList.add('tile');this.remove()">${p.mark === 'no' ? '<i class="nomark big"></i>' : ''}</div>`;
   return `<div class="lbg tile"><div class="big">${(pics || []).slice(0, 2).map(x => `<img src="pics/${esc(x)}" alt="">`).join('')}</div></div>`;
 }
 const IC = {prev: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zM9.5 12 18 18V6z"/></svg>', next: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>', pause: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'};
 function showSlide() {
   stopL();
   const sl = L.slides[L.i], d = sl.d, el = $('#lesson'); el.classList.add('on');
-  let bg = '', body = '', audio = null, cred = '';
-  if (sl.k === 'intro') { const p = unitPhoto(d); bg = lessonBg(p, []); body = `<span class="lk">Unit ${d.id} · photo lesson</span><div class="lru">${esc(d.topic)}</div><div class="len">${d.words.length} words · ${d.sentences.length} sentences. Listen, look, repeat out loud.</div>`; if (p) cred = p.by; }
+  let bg = '', body = '', audio = null, cred = '', wait = false, once = false;
+  if (L.mode === 'scene') { const r = sceneSlideHTML(sl); bg = r.bg; body = r.body; audio = r.audio; cred = r.cred || ''; wait = !!r.wait; once = !!r.once; L.answered = false; }
+  else if (sl.k === 'intro') { const p = unitPhoto(d); bg = lessonBg(p, []); body = `<span class="lk">Unit ${d.id} · photo lesson</span><div class="lru">${esc(d.topic)}</div><div class="len">${d.words.length} words · ${d.sentences.length} sentences. Listen, look, repeat out loud.</div>`; if (p) cred = p.by; }
   else if (sl.k === 'word') { const w = sl.w; bg = lessonBg(w.photo, w.pic ? [w.pic] : []); audio = w.audio; if (w.photo) cred = w.photo.by;
     body = `<span class="lk">New word${w.g ? ' · ' + esc(GN[w.g] || w.g) : ''}</span><div class="lru">${spanWords(w.ru)}</div><div class="lpr">${esc(w.pr)}</div><div class="len">${esc(w.en)}</div>`; }
   else if (sl.k === 'sent') { const s = sl.s; bg = lessonBg(s.photo, s.pics); audio = s.audio; if (s.photo) cred = s.photo.by;
@@ -681,9 +719,10 @@ function showSlide() {
    <div class="lbody">${body}</div>${cred ? `<div class="lcred">Photo: ${esc(cred)} / Unsplash</div>` : ''}
    <div class="lctl"><button class="nav" data-lprev="1" aria-label="Previous">${IC.prev}</button><button class="pp" data-lpp="1" aria-label="Play or pause">${L.playing ? IC.pause : I.play}</button><button class="nav" data-lnext="1" aria-label="Next">${IC.next}</button></div>`;
   if (!L.playing || sl.k === 'done') return;
-  if (audio) slideAudio(audio); else L.timer = setTimeout(nextSlide, 3000);
+  if (wait) { if (audio) { const a = new Audio('audio/' + audio); L.audio = a; a.play().catch(() => {}); } return; }
+  if (audio) slideAudio(audio, L.mode === 'scene' ? 1 : 2); else L.timer = setTimeout(nextSlide, 3000);
 }
-function slideAudio(file) {
+function slideAudio(file, times = 2) {
   const ws = [...document.querySelectorAll('#lesson .lru .w')], lens = ws.map(w => +w.dataset.n + 2), total = lens.reduce((a, b) => a + b, 0);
   let plays = 0; const a = new Audio('audio/' + file); L.audio = a;
   const tick = () => {
@@ -696,7 +735,7 @@ function slideAudio(file) {
   a.onended = () => {
     cancelAnimationFrame(L.raf); ws.forEach(w => w.classList.remove('on')); plays++;
     if (!L.playing) return;
-    if (plays < 2) L.timer = setTimeout(() => { a.currentTime = 0; a.play().then(() => { L.raf = requestAnimationFrame(tick); }).catch(() => {}); }, 900);
+    if (plays < times) L.timer = setTimeout(() => { a.currentTime = 0; a.play().then(() => { L.raf = requestAnimationFrame(tick); }).catch(() => {}); }, 900);
     else L.timer = setTimeout(nextSlide, 1400);
   };
   a.play().then(() => { L.raf = requestAnimationFrame(tick); }).catch(() => { L.playing = false; const b = document.querySelector('#lesson [data-lpp]'); if (b) b.innerHTML = I.play; });
@@ -835,7 +874,7 @@ function wordsHTML(t, s, i) {
   for (const m of s.ru.matchAll(WORD_RE)) {
     html += stress(s.ru.slice(last, m.index));
     const g = t.gloss[nk(m[0])];
-    html += g ? `<span class="wd st-${isName(g.lemma) ? 'known' : lemmaStatus(glossKey(g))}" data-k="${esc(nk(m[0]))}" data-si="${i}">${stress(m[0])}</span>` : stress(m[0]);
+    html += g ? `<span class="wd st-${isName(g.lemma) ? 'known' : lemmaStatus(glossKey(g))}${s.pw && nk(s.pw) === nk(m[0]) ? ' pw' : ''}" data-k="${esc(nk(m[0]))}" data-si="${i}">${stress(m[0])}</span>` : stress(m[0]);
     last = m.index + m[0].length;
   }
   return html + stress(s.ru.slice(last));
@@ -847,17 +886,18 @@ function readView() {
     const p = textStats(t), conv = t.kind === 'conversation';
     let body;
     if (conv) {
-      body = `<div class="bubbles">${t.sentences.map((s, i) => { const sp = (t.speakers || {})[s.sp] || {}; return `<div class="bub ${sp.me ? 'me' : ''}" data-sent="${i}">
+      let last = null;
+      body = `<div class="bubbles">${t.sentences.map((s, i) => { const sp = (t.speakers || {})[s.sp] || {}; const showPh = s.photo && (!last || last !== s.photo.id); if (s.photo) last = s.photo.id; return `<div class="bub ${sp.me ? 'me' : ''}" data-sent="${i}">
         <div class="av">${sp.pic ? `<img src="pics/${esc(sp.pic)}" alt="">` : ''}</div>
-        <div class="b"><div class="who">${stress(sp.name || '')}</div><div>${wordsHTML(t, s, i)}</div><div class="tr2">${esc(s.en)}</div>
+        <div class="b">${showPh ? photo(s.photo, 'bph', [], 520, 300) + `<div class="phcap">📷 ${stress(s.pw || '')}</div>` : ''}<div class="who">${stress(sp.name || '')}</div><div>${wordsHTML(t, s, i)}</div><div class="tr2">${esc(s.en)}</div>
         <div class="ctl">${spk(s.audio, s.ru, 1)}<button class="chip" style="padding:4px 10px;font-size:12px" data-tr1="${i}">EN</button></div></div></div>`; }).join('')}</div>`;
     } else {
-      body = `<div class="card story">${t.sentences.map((s, i) => `<span class="sent" data-sent="${i}">${wordsHTML(t, s, i)}</span> <span class="trline" data-trl="${i}">${esc(s.en)}</span>`).join('')}</div>`;
+      body = `<div class="panels">${t.sentences.map((s, i) => `<div class="panel">${s.photo ? photo(s.photo, 'pph', [], 900, 520) + `<div class="phcap">📷 ${stress(s.pw || '')}</div>` : ''}<div class="ptxt"><span class="sent" data-sent="${i}">${wordsHTML(t, s, i)}</span>${spk(s.audio, s.ru, 1)}<span class="trline" data-trl="${i}">${esc(s.en)}</span></div></div>`).join('')}</div>`;
     }
     return `<div class="toolbar"><button class="iconbtn" data-closetext="1" aria-label="Back">${I.back}</button>
       <button class="chip ${S.showTr ? 'on' : ''}" data-togtr="1" style="margin:0">English</button><button class="chip ${S.prog.prefs.stress !== false ? 'on' : ''}" data-togstress="1" style="margin:0">Stress</button>
       <span class="grow"></span><button class="btn sm" data-playall="1">${I.play} Listen</button></div>
-    <div class="row" style="margin:6px 0 10px">${t.pic ? `<img src="pics/${esc(t.pic)}" alt="" style="width:62px;height:62px">` : ''}<div class="grow"><h1 class="serif" style="margin:0;font-size:30px;line-height:1.15">${stress(t.title)}</h1><div class="small muted">${esc(t.en || '')} · ${conv ? 'Conversation' : 'Story'} · ${esc(t.level || '')}</div></div></div>
+    <div class="cover texthead" style="cursor:default;background:${ucol(t.after || 1)[0]}">${coverImg(t.cover, 1200)}<div class="in"><div class="kicker">${conv ? 'Conversation' : 'Story'} · ${esc(t.level || '')} · after unit ${t.after || ''}</div><h1>${stress(t.title)}</h1><div class="small" style="color:rgba(255,255,255,.9)">${esc(t.en || '')}</div></div></div>
     <div class="legend" style="margin-bottom:12px"><span><i style="background:var(--new)"></i>new</span><span><i style="background:var(--learn)"></i>learning</span><span><i style="box-shadow:inset 0 0 0 1px var(--line)"></i>known</span><span class="grow"></span><span>${p.known} known · ${p.learning} learning · ${p.total - p.known - p.learning} new</span></div>
     <div class="reader ${S.showTr ? 'showtr' : ''} ${S.prog.prefs.stress !== false ? '' : 'nostress'}">${body}</div>
     <p class="small muted" style="text-align:center">${matchMedia('(hover: hover)').matches ? 'Hover over a word to see what it means. Click it to keep the card open.' : 'Tap a word to see what it means.'}</p>
@@ -869,7 +909,7 @@ function readView() {
   return readLib();
 }
 function bookCard(m) {
-  { const t = S.textCache[m.id], p = t ? textStats(t) : null; return `<div class="book" data-text="${m.id}"><div class="tile">${m.pic ? `<img src="pics/${esc(m.pic)}" alt="">` : ''}</div>
+  { const t = S.textCache[m.id], p = t ? textStats(t) : null; return `<div class="book" data-text="${m.id}"><div class="tile">${m.cover ? `<img class="tph" src="${phUrl(m.cover, 300, 300)}" alt="" loading="lazy" onerror="this.remove()">` : ''}${m.pic ? `<img src="pics/${esc(m.pic)}" alt="">` : ''}</div>
     <div class="grow"><div class="kicker">${m.kind === 'conversation' ? 'Conversation' : 'Story'} · ${esc(m.level)}</div><div class="t">${stress(m.title)}</div><div class="small muted">${esc(m.en)}${S.prog.read[m.id] ? ' · ✓ finished' : ''}</div>
     ${p ? `<div class="bar" style="margin-top:8px"><i style="width:${100 * p.known / p.total}%;background:#8fc6a5"></i><i style="width:${100 * p.learning / p.total}%;background:#f1d57a"></i></div><div class="small muted" style="margin-top:3px">${Math.round(100 * (p.known + p.learning) / Math.max(1, p.total))}% familiar</div>` : ''}</div></div>`; }
 }
@@ -902,7 +942,8 @@ function showPop(el, pin) {
   document.querySelectorAll('.wd.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel');
   const status = isName(g.lemma) ? 'known' : lemmaStatus(k), inCards = !!(lemmaCards()[k] || []).length, exs = usageExamples(g, s.ru);
   const pop = $('#pop');
-  pop.innerHTML = `<div class="row"><div class="grow"><div class="w">${stress(g.w)}</div><div class="pr" style="font-size:15px">${esc(g.pr || trText(g.w))}</div></div>${spk(g.audio, g.w)}</div>
+  const wp = lemmaPhoto(k);
+  pop.innerHTML = `${wp ? photo(wp, 'popph', [], 700, 360) : ''}<div class="row"><div class="grow"><div class="w">${stress(g.w)}</div><div class="pr" style="font-size:15px">${esc(g.pr || trText(g.w))}</div></div>${spk(g.audio, g.w)}</div>
    <div class="mean">${esc(g.en)}</div>
    ${nk(g.lemma) !== nk(g.w) ? `<div class="small" style="margin-top:4px">Dictionary form: <b>${stress(g.lemma)}</b>${e && e.en ? ` <span class="muted">· ${esc(e.en)}</span>` : ''}</div>` : ''}
    ${g.info ? `<div class="note">${stress(g.info)}</div>` : ''}
@@ -960,34 +1001,101 @@ function vidCard(v) {
   return `<div class="vid" data-vid="${esc(v.id)}"><div class="vth"><img src="${ytThumb(v.id)}" alt="" loading="lazy"><span class="unitb">Unit ${v.unit}</span><span class="play">${I.play}</span></div>
    <div class="t">${stress(v.title)}</div><div class="s2">${esc(v.en)}</div></div>`;
 }
-function wordChip(w) {
-  const k = (S.lex && (S.lex.forms[nk(w)] || (S.lex.lemmas[nk(w)] ? nk(w) : null))) || nk(w), e = S.lex && S.lex.lemmas[k], s = lemmaStatus(k);
-  return `<button class="wchip" data-sayw="${esc(e ? e.l : w)}"><i class="${s}"></i><div><b>${stress(e ? e.l : w)}</b><br><span>${esc(e ? e.en : '')}</span></div></button>`;
+function wordInfo(w) {
+  const k = (S.lex && (S.lex.forms[nk(w)] || (S.lex.lemmas[nk(w)] ? nk(w) : null))) || nk(w), e = S.lex && S.lex.lemmas[k];
+  return {k, l: e ? e.l : w, en: e ? e.en : ''};
+}
+function wordChip(w, vid) {
+  const x = wordInfo(w), heard = vid && ((S.prog.watch || {})[vid] || {heard: []}).heard.includes(x.k);
+  return `<button class="wchip ${heard ? 'heard' : ''}" ${vid ? `data-heard="${esc(x.k)}" data-vidw="${esc(vid)}"` : `data-sayw="${esc(x.l)}"`}><i class="${lemmaStatus(x.k)}"></i><div><b>${stress(x.l)}</b><br><span>${heard ? '✓ heard it!' : esc(x.en)}</span></div></button>`;
+}
+function vquiz(v) {
+  const infos = v.words.map(wordInfo).filter(x => x.en);
+  return infos.slice(0, 3).map((x, n) => { const wrong = shuffle(infos.filter(y => y.k !== x.k)).slice(0, 2).map(y => y.en);
+    return `<div class="card vquiz" style="margin-bottom:10px"><div class="kicker">Question ${n + 1}</div><div class="row" style="margin-top:4px"><div class="word grow">${stress(x.l)}</div>${spk(null, x.l, 1).replace('data-play=""', `data-play="${esc(findAudio(x.l) || '')}"`)}</div>
+     ${shuffle([[x.en, 1], ...wrong.map(w => [w, 0])]).map(([o, ok]) => `<button class="qopt" data-vq="1" data-ok="${ok}">${esc(o)}</button>`).join('')}</div>`; }).join('');
+}
+function sceneCard(m) {
+  return `<div class="vid scene" data-scene="${m.id}"><div class="vth">${m.cover ? `<img src="${phUrl(m.cover, 640, 360)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="unitb">Unit ${m.after}</span><span class="play" style="background:var(--green);box-shadow:0 4px 0 var(--green-d)">${I.play}</span></div>
+   <div class="t">${stress(m.title)}</div><div class="s2">${esc(m.en)} · listen + answer questions</div></div>`;
 }
 function watchView() {
   const W = S.watch;
   if (!W) return `${header('Watch')}<div class="empty">Loading…</div>`;
   if (S.vidOpen) {
     const v = W.videos.find(x => x.id === S.vidOpen); if (!v) { S.vidOpen = null; return watchView(); }
+    const st = (S.prog.watch || {})[v.id] || {heard: [], rate: null}, nWords = v.words.length, nHeard = v.words.filter(w => st.heard.includes(wordInfo(w).k)).length;
     const more = W.videos.filter(x => x.id !== v.id && (x.unit === v.unit || x.group === v.group)).slice(0, 4);
     return `<div class="toolbar"><button class="iconbtn" data-closevid="1" aria-label="Back">${I.back}</button><div class="grow kicker">${esc(v.ch)}</div></div>
+    <div class="banner" style="background:var(--purple);margin-bottom:12px"><div class="grow"><div class="kicker">Step 1 · before you watch</div><h2>Know these words</h2></div></div>
+    <div class="wchips">${v.words.map(w => wordChip(w)).join('')}</div>
+    <div class="banner" style="background:var(--red);margin:22px 0 12px"><div class="grow"><div class="kicker">Step 2 · watch and catch</div><h2>Tap a word when you hear it · ${nHeard}/${nWords}</h2></div></div>
     <div class="player">${navigator.onLine === false ? `<div class="empty" style="color:#fff">You're offline. Videos play from YouTube, so they need internet.</div>`
       : `<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}?rel=0&modestbranding=1&cc_lang_pref=ru&hl=en" title="${esc(v.en)}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>`}</div>
-    <div class="hdr" style="margin-top:18px"><div class="grow"><div class="kicker">Unit ${v.unit} · ${esc(v.level)}</div><h1>${stress(v.title)}</h1><div class="sub">${esc(v.en)}</div></div></div>
-    <div class="card flat"><div class="kicker" style="margin-bottom:6px">How to watch</div><div style="color:var(--ink2)">${stress(v.note)}</div>
-     <div class="small muted" style="margin-top:10px">Tip: in the player, turn on subtitles (CC) in Russian if they exist. Watch once for the story, then again for the words.</div></div>
-    <div class="sec">Words from your units <small>listen for them</small></div>
-    <div class="wchips">${v.words.map(wordChip).join('')}</div>
-    <div class="legend" style="margin-top:12px"><span><i style="background:#7FA8DC"></i>new</span><span><i style="background:#E2B847"></i>learning</span><span><i style="background:var(--green)"></i>known</span><span>· tap a word to hear it</span></div>
+    <div class="wchips" style="margin-top:12px">${v.words.map(w => wordChip(w, v.id)).join('')}</div>
+    <p class="small muted">${stress(v.note)} Turn on Russian subtitles (CC) if they exist.</p>
+    <div class="banner" style="background:var(--green);margin:22px 0 12px"><div class="grow"><div class="kicker">Step 3 · after watching</div><h2>Check yourself</h2></div></div>
+    ${vquiz(v)}
+    <div class="card"><div style="font-weight:900;margin-bottom:8px">How much did you understand?</div><div class="ratebtns">${[['little', '😕 A little'], ['half', '🙂 About half'], ['most', '😃 Most of it']].map(([k, l]) => `<button class="chip ${st.rate === k ? 'on' : ''}" data-rate="${k}" data-vidw="${esc(v.id)}">${l}</button>`).join('')}</div></div>
     ${more.length ? `<div class="sec">Up next</div><div class="grid2">${more.map(vidCard).join('')}</div>` : ''}`;
   }
-  const curUnit = (S.days.find(d => unitProgress(d).seen < unitProgress(d).total) || S.days[S.days.length - 1] || {}).id;
-  const forYou = W.videos.filter(v => v.unit <= curUnit).sort((a, b) => b.unit - a.unit)[0];
-  return `${header('Watch', 'Real Russian videos that use what you are learning. They play from YouTube.')}
-  ${forYou ? `<div class="cover today" data-vid="${esc(forYou.id)}"><img src="https://i.ytimg.com/vi/${esc(forYou.id)}/hqdefault.jpg" alt=""><div class="in"><div class="kicker">Picked for Unit ${curUnit}</div><h2>${stress(forYou.title)}</h2><div class="meta">${esc(forYou.en)}</div>
-   <div class="row" style="margin-top:16px"><button class="btn light" data-vid="${esc(forYou.id)}">${I.play} Watch now</button></div></div></div>` : ''}
-  ${W.groups.map(g => { const vs = W.videos.filter(v => v.group === g.key); return vs.length ? `<div class="sec">${esc(g.title)}</div><p class="small muted" style="margin:-8px 0 14px">${stress(g.sub)}</p><div class="grid2">${vs.map(vidCard).join('')}</div>` : ''; }).join('')}
-  <div class="sec">Find more on YouTube</div><div class="card flat">${(W.more || []).map(m => { const d = S.days.find(x => x.id === m.unit); return `<a class="item" style="text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(m.q)}"><div class="grow"><div class="kicker">Unit ${m.unit}${d ? ' · ' + esc(d.topic) : ''}</div><div style="font-weight:600">${esc(m.q)}</div></div><span class="muted">↗</span></a>`; }).join('')}</div>`;
+  const scenes = S.texts.filter(m => m.kind === 'conversation');
+  return `${header('Watch', 'Interactive scenes from your units, plus real Russian videos with tasks.')}
+  <div class="sec">Interactive scenes <small>listen · answer · score</small></div>
+  <div class="grid2">${scenes.map(sceneCard).join('')}</div>
+  ${W.groups.map(g => { const vs = W.videos.filter(v => v.group === g.key); return vs.length ? `<div class="sec">${esc(g.title)} <small>with word hunt + quiz</small></div><p class="small muted" style="margin:-8px 0 14px">${stress(g.sub)}</p><div class="grid2">${vs.map(vidCard).join('')}</div>` : ''; }).join('')}
+  <div class="sec">Find more on YouTube</div><div class="card flat">${(W.more || []).map(m => { const d = S.days.find(x => x.id === m.unit); return `<a class="item" style="text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(m.q)}"><div class="grow"><div class="kicker">Unit ${m.unit}${d ? ' · ' + esc(d.topic) : ''}</div><div style="font-weight:700">${esc(m.q)}</div></div><span class="muted">↗</span></a>`; }).join('')}</div>`;
+}
+
+// ================= INTERACTIVE SCENES (conversations played like a video, with questions) =================
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function sceneSlides(t) {
+  const sl = [{k: 'sintro', t}], lines = t.sentences;
+  lines.forEach((s, i) => {
+    sl.push({k: 'line', t, s, i});
+    if (i % 2 === 1 || i === lines.length - 1) {
+      const kind = (sl.filter(x => x.k === 'quiz').length) % 2;
+      if (kind === 0 && lines.length >= 3) { // what did they say? (listen, choose the meaning)
+        const others = shuffle(lines.filter(x => x !== s)).slice(0, 2).map(x => x.en);
+        sl.push({k: 'quiz', t, q: 'listen', s, opts: shuffle([s.en, ...others]), ans: s.en});
+      } else { // fill the gap with the right word
+        const toks = (s.ru.match(WORD_RE) || []).filter(w => { const g = t.gloss[nk(w)]; return g && !isName(g.lemma) && nk(w).length > 2; });
+        if (!toks.length) return;
+        const w = toks[Math.floor(Math.random() * toks.length)];
+        const pool = [...new Set(lines.flatMap(x => x.ru.match(WORD_RE) || []).filter(x => nk(x) !== nk(w) && nk(x).length > 2 && t.gloss[nk(x)] && !isName(t.gloss[nk(x)].lemma)))];
+        const opts = shuffle([w, ...shuffle(pool).slice(0, 2)]);
+        sl.push({k: 'quiz', t, q: 'gap', s, w, opts, ans: w});
+      }
+    }
+  });
+  sl.push({k: 'sdone', t}); return sl;
+}
+async function openScene(id) {
+  const t = await loadText(id); L.mode = 'scene'; L.slides = sceneSlides(t); L.i = 0; L.playing = true; L.score = 0; L.total = 0; L.answered = false; showSlide();
+}
+function sceneSlideHTML(sl) { // returns {bg, body, audio, cred, wait}
+  const t = sl.t, sp = sl.s ? ((t.speakers || {})[sl.s.sp] || {}) : {};
+  if (sl.k === 'sintro') return {bg: lessonBg(t.cover, t.pic ? [t.pic] : []), cred: t.cover && t.cover.by,
+    body: `<span class="lk">Interactive scene</span><div class="lru">${stress(t.title)}</div><div class="len">${esc(t.en || '')}. Listen to each line, then answer the questions.</div>`};
+  if (sl.k === 'line') return {bg: lessonBg(sl.s.photo || t.cover, t.pic ? [t.pic] : []), cred: (sl.s.photo || t.cover || {}).by, audio: sl.s.audio,
+    body: `<div class="spk-chip">${sp.pic ? `<img src="pics/${esc(sp.pic)}" alt="">` : ''}${stress(sp.name || '')}</div><div class="lru">${spanWords(sl.s.ru)}</div><div class="lpr">${esc(trText(sl.s.ru))}</div><div class="len">${esc(sl.s.en)}</div>`};
+  if (sl.k === 'quiz') {
+    const head = sl.q === 'listen' ? `<span class="lk">Question · listen</span><div class="lq">What did ${stress(sp.name || 'they')} say?</div><button class="btn light sm" data-qplay="1">${I.spk.replace('<svg', '<svg width="18" height="18"')} Play again</button>`
+      : `<span class="lk">Question · fill the gap</span><div class="lru">${stress(sl.s.ru.replace(sl.w, '＿＿＿'))}</div><div class="len">${esc(sl.s.en)}</div>`;
+    return {bg: '<div class="lbg tile qbg"></div>', wait: true, audio: sl.q === 'listen' ? sl.s.audio : null, once: true,
+      body: `${head}<div class="qopts">${sl.opts.map((o, j) => `<button class="qopt" data-qa="${j}">${sl.q === 'gap' ? stress(o) : esc(o)}</button>`).join('')}</div><div class="qfb"></div>`};
+  }
+  const pct = L.total ? Math.round(100 * L.score / L.total) : 0;
+  return {bg: lessonBg(t.cover, []), wait: true, body: `<div class="ldone"><div style="font-size:60px">${pct >= 80 ? '🏆' : pct >= 50 ? '👍' : '💪'}</div><div class="lru">${L.score} / ${L.total}</div><div class="len">${pct >= 80 ? 'Excellent! You understood the scene.' : pct >= 50 ? 'Good! Watch it once more to catch the rest.' : 'Keep going: replay it and read the text.'}</div>
+    <div style="margin-top:18px"><button class="btn light" data-lreplay="1">Watch again</button><button class="btn brand" data-readscene="${t.id}">Read the text</button></div></div>`};
+}
+function answerQuiz(j) {
+  const sl = L.slides[L.i]; if (L.answered) return; L.answered = true; L.total++;
+  const ok = sl.opts[j] === sl.ans; if (ok) L.score++;
+  document.querySelectorAll('#lesson .qopt').forEach((b, k) => { b.disabled = true; if (sl.opts[k] === sl.ans) b.classList.add('ok'); else if (k === j) b.classList.add('bad'); });
+  const fb = document.querySelector('#lesson .qfb');
+  fb.innerHTML = `<div class="qmsg ${ok ? 'ok' : 'bad'}">${ok ? '✓ Correct!' : '✗ Not quite.'} <span>${sl.q === 'gap' ? stress(sl.s.ru) : stress(sl.s.ru)}</span></div><button class="btn ${ok ? 'brand' : ''} wide" data-lnext="1">Continue</button>`;
+  if (ok) { const ds = dayStats(); ds.xp = (ds.xp || 0) + 2; saveProg(); }
 }
 
 // ================= WORDS =================
@@ -1049,9 +1157,16 @@ document.addEventListener('click', e => {
   if (e.target.id === 'scrim') { hidePop(true); return; }
   const w = e.target.closest('.wd'); if (w) { showPop(w, true); return; }
   if (!e.target.closest('#pop')) hidePop(true);
-  const t = e.target.closest('button,[data-day],[data-go],[data-text],[data-tab],[data-vid],[data-lesson]'); if (!t) return;
+  const t = e.target.closest('button,[data-day],[data-go],[data-text],[data-tab],[data-vid],[data-lesson],[data-scene]'); if (!t) return;
   const d = t.dataset;
   if (d.lesson) return openLesson(+d.lesson);
+  if (d.scene) return openScene(+d.scene);
+  if (d.qa !== undefined) return answerQuiz(+d.qa);
+  if (d.qplay) { const sl = L.slides[L.i]; return play(sl.s.audio, sl.s.ru); }
+  if (d.readscene) { stopL(); $('#lesson').classList.remove('on'); $('#lesson').innerHTML = ''; S.view = 'read'; S.textOpen = +d.readscene; render(); return scrollTo(0, 0); }
+  if (d.heard) { const w = S.prog.watch ??= {}; const v = (w[d.vidw] ??= {heard: [], rate: null}); v.heard = v.heard.includes(d.heard) ? v.heard.filter(x => x !== d.heard) : [...v.heard, d.heard]; if (lemmaStatus(d.heard) === 'new') setLemma(d.heard, 'learning'); saveProg(); return render(); }
+  if (d.rate) { const w = S.prog.watch ??= {}; (w[d.vidw] ??= {heard: [], rate: null}).rate = d.rate; saveProg(); toast('Saved'); return render(); }
+  if (d.vq !== undefined) { const b = t; const box = b.closest('.vquiz'); if (box.dataset.done) return; box.dataset.done = 1; const ok = b.dataset.ok === '1'; box.querySelectorAll('.qopt').forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('ok'); }); if (!ok) b.classList.add('bad'); return; }
   if (d.lclose) return closeLesson();
   if (d.lnext) return nextSlide();
   if (d.lprev) return prevSlide();

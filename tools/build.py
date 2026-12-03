@@ -72,7 +72,8 @@ def pic(name):
     slug = name.lower().replace(" ", "_")
     for sub in (f"{name}/Color/{slug}_color.svg", f"{name}/Default/Color/{slug}_color_default.svg"):
         try:
-            svg = urllib.request.urlopen(FLUENT + urllib.parse.quote(sub), timeout=30).read()
+            loc = os.path.join(os.environ.get("FLUENT_DIR", "/home/claude/fe/assets"), sub)
+            svg = open(loc, "rb").read() if os.path.exists(loc) else urllib.request.urlopen(FLUENT + urllib.parse.quote(sub), timeout=30).read()
             cairosvg.svg2png(bytestring=svg, write_to=out, output_width=240, output_height=240)
             print("  picture:", fn)
             return fn
@@ -134,6 +135,14 @@ os.makedirs("texts", exist_ok=True)
 norm = lambda w: w.lower().replace("\u0301", "").replace("ё", "е")
 WORD_RE = re.compile(r"[А-Яа-яЁё\u0301]+(?:-[А-Яа-яЁё\u0301]+)*")
 tindex = []
+WORDPHOTO = {}  # lemma -> (photo, kind) from the lessons
+NOPHOTO = {norm(x) for x in "я ты он она оно мы вы они быть есть мочь хотеть это этот так очень да нет не и а но или что как где когда".split()}
+for path in glob.glob("content/day*.json"):
+    for w in json.load(open(path, encoding="utf-8"))["words"]:
+        if not w.get("photo"): continue
+        for l in (w.get("lemmas") or [x.strip() for x in w["ru"].split("/")]):
+            WORDPHOTO.setdefault(norm(re.sub(r"\s*\(.*?\)", "", l)), ({k: v for k, v in w["photo"].items() if k != "mark"}, w.get("kind", "")))
+LEXPREV = json.load(open("days/lexicon.json", encoding="utf-8")) if os.path.exists("days/lexicon.json") else None
 POOL = {}  # glosses shared between texts: a form explained in one text is reused in the others
 for path in glob.glob("content/texts/t*.json"):
     for k, v in json.load(open(path, encoding="utf-8"))["gloss"].items(): POOL.setdefault(norm(k), v)
@@ -142,6 +151,13 @@ for path in sorted(glob.glob("content/texts/t*.json"), key=lambda p: int(re.find
     for s in t["sentences"]:
         for tok in WORD_RE.findall(s["ru"]):
             if norm(tok) not in {norm(k) for k in t["gloss"]} and norm(tok) in POOL: t["gloss"][norm(tok)] = dict(POOL[norm(tok)])
+    if LEXPREV:  # forms already known from the lessons: gloss them automatically
+        for s in t["sentences"]:
+            for tok in WORD_RE.findall(s["ru"]):
+                k = norm(tok)
+                if k not in {norm(x) for x in t["gloss"]} and k in LEXPREV["forms"]:
+                    e = LEXPREV["lemmas"].get(LEXPREV["forms"][k])
+                    if e and e.get("en") and e.get("cards"): t["gloss"][k] = {"w": tok.lower(), "lemma": e["l"], "en": e["en"]}
     print(f"Text {t['id']}: {t['title']}")
     gloss = {norm(k): v for k, v in t["gloss"].items()}
     missing = set()
@@ -159,12 +175,24 @@ for path in sorted(glob.glob("content/texts/t*.json"), key=lambda p: int(re.find
         g["pr"] = g.get("pr") or word_tr(g["w"])
         g["audio"] = audio(g["w"])
     t["gloss"] = gloss
+    # pictures for the reader: each sentence shows the photo of its most picturable word from the lessons
+    for s in t["sentences"]:
+        best = None
+        for pos, tok in enumerate(WORD_RE.findall(s["ru"])):
+            g = gloss.get(norm(tok)); e = WORDPHOTO.get(norm(g["lemma"])) if g else None
+            if not e or norm(g["lemma"]) in NOPHOTO: continue
+            score = (3 if e[1] == "noun" else 2 if e[1] in ("verb", "adj") else 1, -pos)
+            if not best or score > best[0]: best = (score, e[0], tok)
+        if best: s["photo"] = best[1]; s["pw"] = best[2]; s["_noun"] = best[0][0] == 3
+        elif "photo" in s and not s.get("fixed"): s.pop("photo", None)
+    photos = [s["photo"] for s in t["sentences"] if s.pop("_noun", False)] or [s["photo"] for s in t["sentences"] if s.get("photo")]
+    if photos and not t.get("cover"): t["cover"] = max(photos, key=lambda p: (sum(1 for q in photos if q["id"] == p["id"]), -[q["id"] for q in photos].index(p["id"])))
     if t.get("pic"): t["pic"] = pic(t["pic"])
     for sp in (t.get("speakers") or {}).values():
         if sp.get("pic"): sp["pic"] = pic(sp["pic"])
     json.dump(t, open(f"texts/t{t['id']}.json", "w", encoding="utf-8"), ensure_ascii=False)
     tindex.append(dict(id=t["id"], kind=t.get("kind", "story"), file=f"texts/t{t['id']}.json", title=t["title"], en=t.get("en", ""), level=t.get("level", ""),
-                       after=t.get("after", 0), pic=t.get("pic"), words=len(gloss), sentences=len(t["sentences"])))
+                       after=t.get("after", 0), pic=t.get("pic"), cover=t.get("cover"), words=len(gloss), sentences=len(t["sentences"])))
 json.dump(dict(texts=tindex), open("texts/index.json", "w", encoding="utf-8"), ensure_ascii=False)
 
 # ---- lexicon: one entry per dictionary word (lemma), with usage examples from all lessons and texts ----
