@@ -334,6 +334,10 @@ details ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)} details li{margi
 .wchip.heard{background:var(--green-soft);border-color:var(--green);box-shadow:0 3px 0 var(--green)}
 .scene{cursor:pointer}
 .ratebtns{display:flex;gap:8px;flex-wrap:wrap}
+
+.flash{overflow:clip}
+.grades,.flash .showbar{position:sticky;bottom:calc(74px + env(safe-area-inset-bottom));z-index:6;background:linear-gradient(rgba(255,255,255,0),#fff 22%);padding:16px 0 6px;margin-bottom:-6px}
+@media (min-width:900px){.grades,.flash .showbar{bottom:8px}}
 </style>
 </head>
 <body>
@@ -455,6 +459,26 @@ function speakRu(text) {
   speechSynthesis.speak(u); return true;
 }
 if (window.speechSynthesis) { speechSynthesis.getVoices(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => speechSynthesis.getVoices()); }
+// ================= UI SOUNDS (made in the browser, no files) =================
+let AC = null;
+function sfx(kind) {
+  if (S.prog && S.prog.prefs && S.prog.prefs.sound === false) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if (AC.state === 'suspended') AC.resume();
+    const t0 = AC.currentTime, out = AC.createGain(); out.gain.value = 0.18; out.connect(AC.destination);
+    const tone = (f, at, dur, type = 'sine', vol = 1) => { const o = AC.createOscillator(), g = AC.createGain(); o.type = type; o.frequency.setValueAtTime(f, t0 + at);
+      g.gain.setValueAtTime(0.0001, t0 + at); g.gain.exponentialRampToValueAtTime(vol, t0 + at + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t0 + at + dur);
+      o.connect(g); g.connect(out); o.start(t0 + at); o.stop(t0 + at + dur + 0.02); };
+    if (kind === 'tap') tone(880, 0, 0.05, 'triangle', 0.35);
+    else if (kind === 'flip') { tone(520, 0, 0.07, 'triangle', 0.5); tone(780, 0.05, 0.08, 'triangle', 0.4); }
+    else if (kind === 'good') { tone(784, 0, 0.12); tone(1175, 0.09, 0.2); }
+    else if (kind === 'easy') { tone(784, 0, 0.1); tone(988, 0.08, 0.1); tone(1319, 0.16, 0.24); }
+    else if (kind === 'hard') tone(440, 0, 0.16, 'triangle', 0.6);
+    else if (kind === 'bad') { tone(220, 0, 0.18, 'square', 0.25); tone(165, 0.12, 0.22, 'square', 0.25); }
+    else if (kind === 'done') [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.11, 0.3));
+  } catch (e) {}
+}
 function play(file, text) {
   if (file) { try { audioEl && audioEl.pause(); audioEl = new Audio('audio/' + file); audioEl.play().catch(() => {}); } catch (e) {} return; }
   if (text && !speakRu(text)) toast('No Russian voice on this device');
@@ -713,7 +737,7 @@ function showSlide() {
     body = `<span class="lk">New word${w.g ? ' · ' + esc(GN[w.g] || w.g) : ''}</span><div class="lru">${spanWords(w.ru)}</div><div class="lpr">${esc(w.pr)}</div><div class="len">${esc(w.en)}</div>`; }
   else if (sl.k === 'sent') { const s = sl.s; bg = lessonBg(s.photo, s.pics); audio = s.audio; if (s.photo) cred = s.photo.by;
     body = `<span class="lk">${esc(s.case || 'Sentence')}</span><div class="lru">${spanWords(s.ru)}</div><div class="lpr">${esc(s.pr)}</div><div class="len">${esc(s.en)}</div>`; }
-  else { const p = unitPhoto(d); bg = lessonBg(p, []); body = `<div class="ldone"><div style="font-size:64px">🎉</div><div class="lru">Молоде́ц!</div><div class="len">Unit ${d.id} done. Now lock it in with cards.</div>
+  else { sfx('done'); const p = unitPhoto(d); bg = lessonBg(p, []); body = `<div class="ldone"><div style="font-size:64px">🎉</div><div class="lru">Молоде́ц!</div><div class="len">Unit ${d.id} done. Now lock it in with cards.</div>
     <div style="margin-top:18px"><button class="btn brand" data-study="d${d.id}">Study cards</button><button class="btn light" data-lreplay="1">Watch again</button></div></div>`; }
   el.innerHTML = `${bg}<div class="ltop"><button class="x" data-lclose="1" aria-label="Close">✕</button><div class="bar"><i style="width:${100 * L.i / (L.slides.length - 1)}%"></i></div></div>
    <div class="lbody">${body}</div>${cred ? `<div class="lcred">Photo: ${esc(cred)} / Unsplash</div>` : ''}
@@ -748,6 +772,7 @@ function settingsView() {
   <div class="card">
    <label style="margin-top:0">Daily goal (cards a day)</label><select id="goal">${[10, 20, 30, 50, 80].map(n => `<option ${n === (S.prog.prefs.goal || 20) ? 'selected' : ''}>${n}</option>`).join('')}</select>
    <label>New cards per day</label><select id="npd">${[5, 10, 15, 20, 30, 50].map(n => `<option ${n === S.prog.prefs.newPerDay ? 'selected' : ''}>${n}</option>`).join('')}</select>
+   <label>Sounds</label><select id="sound"><option value="on" ${S.prog.prefs.sound !== false ? 'selected' : ''}>On: clicks, right / wrong sounds</option><option value="off" ${S.prog.prefs.sound === false ? 'selected' : ''}>Off</option></select>
    <label>Card front</label><select id="dir"><option value="ru" ${S.prog.prefs.dir === 'ru' ? 'selected' : ''}>Russian → English</option><option value="en" ${S.prog.prefs.dir === 'en' ? 'selected' : ''}>English → Russian</option><option value="mix" ${S.prog.prefs.dir === 'mix' ? 'selected' : ''}>Mixed</option></select>
   </div>
   <div class="sec">Backup & sync</div>
@@ -800,7 +825,7 @@ function reviewView() {
    <div class="meta"><span>${esc(cur.day ? 'Unit ' + cur.day.id + ' · ' + cur.day.topic : (cur.w.deckName || 'My words'))}</span>${isNew ? '<span class="tag t-adj">NEW</span>' : ''}</div>
    ${pics}${front}
    ${shown ? `<div class="ans">${back}<button class="btn soft sm" data-askcard="1" style="margin-top:4px">💬 Ask about this</button></div><div class="grades">${['Again', 'Hard', 'Good', 'Easy'].map((l, i) => `<button class="g${i + 1}" data-grade="${i + 1}">${l}<small>${labels[i]}</small></button>`).join('')}</div>`
-    : `<div style="margin-top:auto;align-self:stretch"><button class="btn wide" id="show">Show answer</button>${isNew && cur.type === 'word' ? '<button class="btn soft wide" style="margin-top:8px" data-knowcard="1">I already know this word</button>' : ''}</div>`}
+    : `<div class="showbar" style="margin-top:auto;align-self:stretch"><button class="btn wide" id="show">Show answer</button>${isNew && cur.type === 'word' ? '<button class="btn soft wide" style="margin-top:8px" data-knowcard="1">I already know this word</button>' : ''}</div>`}
   </div><div class="kbd">Keyboard: space = show · 1 2 3 4 = grade · P = play</div>`;
 }
 function whyHTML(list) {
@@ -808,6 +833,7 @@ function whyHTML(list) {
   return `<div class="why"><span class="kicker">Why it's like this</span>${list.map(l => { const i = l.indexOf(' — '); return `<div class="wl">${i > 0 ? `<b>${stress(l.slice(0, i))}</b> — ${stress(l.slice(i + 3))}` : stress(l)}</div>`; }).join('')}</div>`;
 }
 function grade(g) {
+  sfx(['bad', 'hard', 'good', 'easy'][g - 1]);
   if (!cur || !shown) return;
   const prev = st(cur.id), ds = dayStats(), wasNew = !prev || prev.state === 'new';
   if (wasNew) ds.new++; else ds.rev++;
@@ -990,6 +1016,7 @@ function playAll(t) {
   next();
 }
 function finishText(id) {
+  sfx('done');
   const t = S.textCache[id]; let n = 0;
   for (const g of Object.values(t.gloss)) { if (isName(g.lemma)) continue; const k = glossKey(g); if (lemmaStatus(k) === 'new') { S.prog.words[k] = 'known'; n++; } }
   S.prog.read[id] = today(); saveProg(); toast(n ? `${n} new words marked as known` : 'Text finished'); render();
@@ -1085,13 +1112,13 @@ function sceneSlideHTML(sl) { // returns {bg, body, audio, cred, wait}
     return {bg: '<div class="lbg tile qbg"></div>', wait: true, audio: sl.q === 'listen' ? sl.s.audio : null, once: true,
       body: `${head}<div class="qopts">${sl.opts.map((o, j) => `<button class="qopt" data-qa="${j}">${sl.q === 'gap' ? stress(o) : esc(o)}</button>`).join('')}</div><div class="qfb"></div>`};
   }
-  const pct = L.total ? Math.round(100 * L.score / L.total) : 0;
+  const pct = L.total ? Math.round(100 * L.score / L.total) : 0; sfx('done');
   return {bg: lessonBg(t.cover, []), wait: true, body: `<div class="ldone"><div style="font-size:60px">${pct >= 80 ? '🏆' : pct >= 50 ? '👍' : '💪'}</div><div class="lru">${L.score} / ${L.total}</div><div class="len">${pct >= 80 ? 'Excellent! You understood the scene.' : pct >= 50 ? 'Good! Watch it once more to catch the rest.' : 'Keep going: replay it and read the text.'}</div>
     <div style="margin-top:18px"><button class="btn light" data-lreplay="1">Watch again</button><button class="btn brand" data-readscene="${t.id}">Read the text</button></div></div>`};
 }
 function answerQuiz(j) {
   const sl = L.slides[L.i]; if (L.answered) return; L.answered = true; L.total++;
-  const ok = sl.opts[j] === sl.ans; if (ok) L.score++;
+  const ok = sl.opts[j] === sl.ans; if (ok) L.score++; sfx(ok ? 'good' : 'bad');
   document.querySelectorAll('#lesson .qopt').forEach((b, k) => { b.disabled = true; if (sl.opts[k] === sl.ans) b.classList.add('ok'); else if (k === j) b.classList.add('bad'); });
   const fb = document.querySelector('#lesson .qfb');
   fb.innerHTML = `<div class="qmsg ${ok ? 'ok' : 'bad'}">${ok ? '✓ Correct!' : '✗ Not quite.'} <span>${sl.q === 'gap' ? stress(sl.s.ru) : stress(sl.s.ru)}</span></div><button class="btn ${ok ? 'brand' : ''} wide" data-lnext="1">Continue</button>`;
@@ -1159,14 +1186,15 @@ document.addEventListener('click', e => {
   if (!e.target.closest('#pop')) hidePop(true);
   const t = e.target.closest('button,[data-day],[data-go],[data-text],[data-tab],[data-vid],[data-lesson],[data-scene]'); if (!t) return;
   const d = t.dataset;
+  sfx(d.grade ? null : t.id === 'show' ? 'flip' : (d.qa !== undefined || d.vq !== undefined || d.play !== undefined || d.sayw || d.heard) ? null : 'tap');
   if (d.lesson) return openLesson(+d.lesson);
   if (d.scene) return openScene(+d.scene);
   if (d.qa !== undefined) return answerQuiz(+d.qa);
   if (d.qplay) { const sl = L.slides[L.i]; return play(sl.s.audio, sl.s.ru); }
   if (d.readscene) { stopL(); $('#lesson').classList.remove('on'); $('#lesson').innerHTML = ''; S.view = 'read'; S.textOpen = +d.readscene; render(); return scrollTo(0, 0); }
-  if (d.heard) { const w = S.prog.watch ??= {}; const v = (w[d.vidw] ??= {heard: [], rate: null}); v.heard = v.heard.includes(d.heard) ? v.heard.filter(x => x !== d.heard) : [...v.heard, d.heard]; if (lemmaStatus(d.heard) === 'new') setLemma(d.heard, 'learning'); saveProg(); return render(); }
+  if (d.heard) { const w = S.prog.watch ??= {}; const v = (w[d.vidw] ??= {heard: [], rate: null}); v.heard = v.heard.includes(d.heard) ? v.heard.filter(x => x !== d.heard) : [...v.heard, d.heard]; sfx(v.heard.includes(d.heard) ? 'good' : 'tap'); if (lemmaStatus(d.heard) === 'new') setLemma(d.heard, 'learning'); saveProg(); return render(); }
   if (d.rate) { const w = S.prog.watch ??= {}; (w[d.vidw] ??= {heard: [], rate: null}).rate = d.rate; saveProg(); toast('Saved'); return render(); }
-  if (d.vq !== undefined) { const b = t; const box = b.closest('.vquiz'); if (box.dataset.done) return; box.dataset.done = 1; const ok = b.dataset.ok === '1'; box.querySelectorAll('.qopt').forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('ok'); }); if (!ok) b.classList.add('bad'); return; }
+  if (d.vq !== undefined) { const b = t; const box = b.closest('.vquiz'); if (box.dataset.done) return; box.dataset.done = 1; const ok = b.dataset.ok === '1'; sfx(ok ? 'good' : 'bad'); box.querySelectorAll('.qopt').forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('ok'); }); if (!ok) b.classList.add('bad'); return; }
   if (d.lclose) return closeLesson();
   if (d.lnext) return nextSlide();
   if (d.lprev) return prevSlide();
@@ -1217,6 +1245,7 @@ document.addEventListener('change', e => {
   if (id === 'importFile' && e.target.files[0]) { importData(e.target.files[0]); e.target.value = ''; return; }
   if (id === 'npd') { S.prog.prefs.newPerDay = +e.target.value; saveProg(); render(); }
   if (id === 'goal') { S.prog.prefs.goal = +e.target.value; saveProg(); render(); }
+  if (id === 'sound') { S.prog.prefs.sound = e.target.value === 'on'; saveProg(); sfx('good'); }
   if (id === 'dir') { S.prog.prefs.dir = e.target.value; saveProg(); cur = null; render(); }
 });
 document.addEventListener('keydown', e => {
