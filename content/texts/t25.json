@@ -1,0 +1,164 @@
+{
+ "id": 25,
+ "kind": "story",
+ "title": "Моя́ исто́рия",
+ "en": "My story",
+ "level": "A2",
+ "after": 25,
+ "pic": "Baby",
+ "sentences": [
+  {
+   "ru": "Я роди́лся в Мисра́те в две ты́сячи седьмо́м году́.",
+   "en": "I was born in Misrata in 2007."
+  },
+  {
+   "ru": "В де́тстве я жил у мо́ря и ка́ждый день игра́л в футбо́л.",
+   "en": "As a child I lived by the sea and played football every day."
+  },
+  {
+   "ru": "Я зако́нчил шко́лу два го́да наза́д.",
+   "en": "I finished school two years ago."
+  },
+  {
+   "ru": "Пото́м я на́чал изуча́ть информа́тику.",
+   "en": "Then I started studying computer science."
+  },
+  {
+   "ru": "В про́шлом году́ я впервы́е прилете́л в Евро́пу.",
+   "en": "Last year I flew to Europe for the first time."
+  },
+  {
+   "ru": "Я живу́ в Ри́ге уже́ три ме́сяца.",
+   "en": "I've been living in Riga for three months already."
+  },
+  {
+   "ru": "Я учу́сь с утра́ до ве́чера, но мне э́то нра́вится.",
+   "en": "I study from morning till evening, but I like it."
+  },
+  {
+   "ru": "Неда́вно я на́чал учи́ть ру́сский язы́к.",
+   "en": "Recently I started learning Russian."
+  },
+  {
+   "ru": "Снача́ла бы́ло тру́дно, но тепе́рь я понима́ю мно́го слов.",
+   "en": "At first it was hard, but now I understand a lot of words."
+  },
+  {
+   "ru": "Я до́лго ду́мал, что бу́ду де́лать по́сле университе́та, и тепе́рь я зна́ю!",
+   "en": "I thought for a long time about what I'll do after university, and now I know!"
+  }
+ ],
+ "gloss": {
+  "родился": {
+   "w": "роди́лся",
+   "lemma": "роди́ться",
+   "en": "was born"
+  },
+  "мисрате": {
+   "w": "мисра́те",
+   "lemma": "Мисра́та",
+   "en": "Misrata",
+   "info": "в + prepositional"
+  },
+  "две": {
+   "w": "две",
+   "lemma": "два",
+   "en": "two (f)",
+   "info": "две ты́сячи"
+  },
+  "седьмом": {
+   "w": "седьмо́м",
+   "lemma": "седьмо́й",
+   "en": "seventh",
+   "info": "в … седьмо́м году́ = in …7"
+  },
+  "году": {
+   "w": "году́",
+   "lemma": "год",
+   "en": "year",
+   "info": "в … году́: special ending -у́"
+  },
+  "жил": {
+   "w": "жил",
+   "lemma": "жить",
+   "en": "lived"
+  },
+  "моря": {
+   "w": "мо́ря",
+   "lemma": "мо́ре",
+   "en": "sea",
+   "info": "у + genitive: by the sea"
+  },
+  "играл": {
+   "w": "игра́л",
+   "lemma": "игра́ть",
+   "en": "played"
+  },
+  "школу": {
+   "w": "шко́лу",
+   "lemma": "шко́ла",
+   "en": "school",
+   "info": "accusative"
+  },
+  "изучать": {
+   "w": "изуча́ть",
+   "lemma": "изуча́ть",
+   "en": "to study (a subject)"
+  },
+  "информатику": {
+   "w": "информа́тику",
+   "lemma": "информа́тика",
+   "en": "computer science"
+  },
+  "прилетел": {
+   "w": "прилете́л",
+   "lemma": "прилете́ть",
+   "en": "flew in · arrived"
+  },
+  "европу": {
+   "w": "евро́пу",
+   "lemma": "Евро́па",
+   "en": "Europe",
+   "info": "в + accusative"
+  },
+  "утра": {
+   "w": "утра́",
+   "lemma": "у́тро",
+   "en": "morning",
+   "info": "с утра́ = from the morning"
+  },
+  "вечера": {
+   "w": "ве́чера",
+   "lemma": "ве́чер",
+   "en": "evening",
+   "info": "до ве́чера = until evening"
+  },
+  "нравится": {
+   "w": "нра́вится",
+   "lemma": "нра́виться",
+   "en": "is pleasing",
+   "info": "мне нра́вится = I like"
+  },
+  "теперь": {
+   "w": "тепе́рь",
+   "lemma": "тепе́рь",
+   "en": "now"
+  },
+  "много": {
+   "w": "мно́го",
+   "lemma": "мно́го",
+   "en": "many · a lot"
+  },
+  "слов": {
+   "w": "слов",
+   "lemma": "сло́во",
+   "en": "words",
+   "info": "genitive plural after мно́го"
+  },
+  "после": {
+   "w": "по́сле",
+   "lemma": "по́сле",
+   "en": "after"
+  }
+ }
+}

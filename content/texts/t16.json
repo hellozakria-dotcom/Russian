@@ -1,0 +1,148 @@
+{
+ "id": 16,
+ "kind": "conversation",
+ "title": "Пла́ны на выходны́е",
+ "en": "Plans for the weekend",
+ "level": "A1",
+ "after": 16,
+ "pic": "Calendar",
+ "speakers": {
+  "d": {
+   "name": "Да́ня",
+   "en": "Danya",
+   "pic": "Man"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "d",
+   "ru": "Али́, что ты бу́дешь де́лать в суббо́ту?",
+   "en": "Ali, what will you do on Saturday?"
+  },
+  {
+   "sp": "a",
+   "ru": "Снача́ла я уберу́ кварти́ру, а пото́м бу́ду отдыха́ть.",
+   "en": "First I'll tidy the flat, and then I'll rest."
+  },
+  {
+   "sp": "d",
+   "ru": "Дава́й встре́тимся ве́чером! Мы с друзья́ми пойдём в кафе́.",
+   "en": "Let's meet in the evening! My friends and I are going to a café."
+  },
+  {
+   "sp": "a",
+   "ru": "Отли́чно! Во ско́лько?",
+   "en": "Great! At what time?"
+  },
+  {
+   "sp": "d",
+   "ru": "В семь. Кафе́ в це́нтре, о́коло ры́нка.",
+   "en": "At seven. The café is in the centre, near the market."
+  },
+  {
+   "sp": "a",
+   "ru": "Хорошо́. А в воскресе́нье я пригото́влю у́жин. Приходи́те ко мне!",
+   "en": "OK. And on Sunday I'll cook dinner. Come to my place!"
+  },
+  {
+   "sp": "d",
+   "ru": "Что ты пригото́вишь?",
+   "en": "What will you cook?"
+  },
+  {
+   "sp": "a",
+   "ru": "Рис с ры́бой, как у нас в Ли́вии.",
+   "en": "Rice with fish, like we do in Libya."
+  },
+  {
+   "sp": "d",
+   "ru": "Звучи́т вку́сно! Мы обяза́тельно придём.",
+   "en": "Sounds tasty! We'll definitely come."
+  },
+  {
+   "sp": "a",
+   "ru": "Тогда́ до суббо́ты!",
+   "en": "Then see you on Saturday!"
+  }
+ ],
+ "gloss": {
+  "уберу": {
+   "w": "уберу́",
+   "lemma": "убра́ть",
+   "en": "(I) will tidy"
+  },
+  "квартиру": {
+   "w": "кварти́ру",
+   "lemma": "кварти́ра",
+   "en": "flat · apartment",
+   "info": "accusative"
+  },
+  "во": {
+   "w": "во",
+   "lemma": "в",
+   "en": "at · in",
+   "info": "во before ско́лько for easy pronunciation"
+  },
+  "центре": {
+   "w": "це́нтре",
+   "lemma": "центр",
+   "en": "centre",
+   "info": "в це́нтре = in the centre"
+  },
+  "рынка": {
+   "w": "ры́нка",
+   "lemma": "ры́нок",
+   "en": "market",
+   "info": "о́коло + genitive"
+  },
+  "приготовлю": {
+   "w": "пригото́влю",
+   "lemma": "пригото́вить",
+   "en": "(I) will cook"
+  },
+  "ужин": {
+   "w": "у́жин",
+   "lemma": "у́жин",
+   "en": "dinner"
+  },
+  "ко": {
+   "w": "ко",
+   "lemma": "к",
+   "en": "to (someone's place)",
+   "info": "ко мне = to my place"
+  },
+  "приготовишь": {
+   "w": "пригото́вишь",
+   "lemma": "пригото́вить",
+   "en": "(you) will cook"
+  },
+  "рыбой": {
+   "w": "ры́бой",
+   "lemma": "ры́ба",
+   "en": "fish",
+   "info": "с + instrumental"
+  },
+  "звучит": {
+   "w": "звучи́т",
+   "lemma": "звуча́ть",
+   "en": "sounds"
+  },
+  "обязательно": {
+   "w": "обяза́тельно",
+   "lemma": "обяза́тельно",
+   "en": "definitely · for sure"
+  },
+  "субботы": {
+   "w": "суббо́ты",
+   "lemma": "суббо́та",
+   "en": "Saturday",
+   "info": "до + genitive: until Saturday"
+  }
+ }
+}

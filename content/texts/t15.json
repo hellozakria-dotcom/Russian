@@ -1,0 +1,138 @@
+{
+ "id": 15,
+ "kind": "conversation",
+ "title": "Кака́я у вас пого́да?",
+ "en": "What's the weather like there?",
+ "level": "A1",
+ "after": 15,
+ "pic": "Sun behind cloud",
+ "speakers": {
+  "m": {
+   "name": "Ма́ма",
+   "en": "Mum",
+   "pic": "Woman with headscarf"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "m",
+   "ru": "Али́, приве́т! Как у тебя́ дела́?",
+   "en": "Ali, hi! How are you?"
+  },
+  {
+   "sp": "a",
+   "ru": "Приве́т, ма́ма! Всё хорошо́, но здесь о́чень хо́лодно.",
+   "en": "Hi, mum! All good, but it's very cold here."
+  },
+  {
+   "sp": "m",
+   "ru": "Ско́лько гра́дусов?",
+   "en": "How many degrees?"
+  },
+  {
+   "sp": "a",
+   "ru": "Сего́дня ми́нус пять, и идёт снег.",
+   "en": "Today it's minus five and it's snowing."
+  },
+  {
+   "sp": "m",
+   "ru": "Снег! А у нас тепло́, плюс два́дцать, све́тит со́лнце.",
+   "en": "Snow! And here it's warm, plus twenty, the sun is shining."
+  },
+  {
+   "sp": "a",
+   "ru": "Я так скуча́ю по со́лнцу!",
+   "en": "I miss the sun so much!"
+  },
+  {
+   "sp": "m",
+   "ru": "Ты но́сишь ша́пку? Тебе́ не хо́лодно?",
+   "en": "Do you wear a hat? Aren't you cold?"
+  },
+  {
+   "sp": "a",
+   "ru": "Да, у меня́ тёплая ку́ртка и ша́пка. Не волну́йся.",
+   "en": "Yes, I have a warm jacket and a hat. Don't worry."
+  },
+  {
+   "sp": "m",
+   "ru": "А когда́ здесь бу́дет весна́?",
+   "en": "And when will spring come there?"
+  },
+  {
+   "sp": "a",
+   "ru": "В ма́рте, наве́рное. А ле́том я прие́ду домо́й!",
+   "en": "In March, probably. And in summer I'll come home!"
+  }
+ ],
+ "gloss": {
+  "дела": {
+   "w": "дела́",
+   "lemma": "де́ло",
+   "en": "matter · affair",
+   "info": "Как дела́? = How are you?"
+  },
+  "градусов": {
+   "w": "гра́дусов",
+   "lemma": "гра́дус",
+   "en": "degree",
+   "info": "genitive plural after ско́лько"
+  },
+  "плюс": {
+   "w": "плюс",
+   "lemma": "плюс",
+   "en": "plus"
+  },
+  "светит": {
+   "w": "све́тит",
+   "lemma": "свети́ть",
+   "en": "shines"
+  },
+  "так": {
+   "w": "так",
+   "lemma": "так",
+   "en": "so · like this"
+  },
+  "скучаю": {
+   "w": "скуча́ю",
+   "lemma": "скуча́ть",
+   "en": "(I) miss",
+   "info": "скуча́ть по + dative = to miss"
+  },
+  "по": {
+   "w": "по",
+   "lemma": "по",
+   "en": "along · by · (miss) + dative"
+  },
+  "солнцу": {
+   "w": "со́лнцу",
+   "lemma": "со́лнце",
+   "en": "sun",
+   "info": "dative after скуча́ть по"
+  },
+  "волнуйся": {
+   "w": "волну́йся",
+   "lemma": "волнова́ться",
+   "en": "worry!",
+   "info": "Не волну́йся = don't worry (ты)"
+  },
+  "марте": {
+   "w": "ма́рте",
+   "lemma": "март",
+   "en": "March",
+   "info": "в ма́рте = in March (prepositional)"
+  },
+  "приеду": {
+   "w": "прие́ду",
+   "lemma": "прие́хать",
+   "en": "(I) will come",
+   "info": "perfective future"
+  }
+ }
+}

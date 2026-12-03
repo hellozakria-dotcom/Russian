@@ -1,0 +1,161 @@
+{
+ "id": 22,
+ "kind": "conversation",
+ "title": "Ри́га и́ли Мисра́та?",
+ "en": "Riga or Misrata?",
+ "level": "A2",
+ "after": 22,
+ "pic": "Balance scale",
+ "speakers": {
+  "l": {
+   "name": "Ли́га",
+   "en": "Liga",
+   "pic": "Woman with headscarf"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "l",
+   "ru": "Али́, что тебе́ бо́льше нра́вится: Ри́га и́ли Мисра́та?",
+   "en": "Ali, what do you like more: Riga or Misrata?"
+  },
+  {
+   "sp": "a",
+   "ru": "Тру́дный вопро́с! В Мисра́те тепле́е, а в Ри́ге краси́вее.",
+   "en": "Difficult question! It's warmer in Misrata, and Riga is prettier."
+  },
+  {
+   "sp": "l",
+   "ru": "А где жизнь доро́же?",
+   "en": "And where is life more expensive?"
+  },
+  {
+   "sp": "a",
+   "ru": "Коне́чно, в Ри́ге. Здесь всё доро́же, осо́бенно кварти́ры.",
+   "en": "Of course in Riga. Everything is more expensive here, especially flats."
+  },
+  {
+   "sp": "l",
+   "ru": "А еда́? Где вкусне́е?",
+   "en": "And the food? Where is it tastier?"
+  },
+  {
+   "sp": "a",
+   "ru": "До́ма! Ма́мина еда́ — са́мая вку́сная в ми́ре.",
+   "en": "At home! Mum's food is the tastiest in the world."
+  },
+  {
+   "sp": "l",
+   "ru": "Ха-ха, у меня́ то́же. А како́й го́род бо́льше?",
+   "en": "Ha-ha, mine too. And which city is bigger?"
+  },
+  {
+   "sp": "a",
+   "ru": "Ри́га бо́льше Мисра́ты, но Мисра́та моло́же.",
+   "en": "Riga is bigger than Misrata, but Misrata is younger."
+  },
+  {
+   "sp": "l",
+   "ru": "Где лу́чше жить?",
+   "en": "Where is it better to live?"
+  },
+  {
+   "sp": "a",
+   "ru": "Там, где семья́ и друзья́. Тепе́рь у меня́ друзья́ и здесь!",
+   "en": "Where family and friends are. Now I have friends here too!"
+  }
+ ],
+ "gloss": {
+  "нравится": {
+   "w": "нра́вится",
+   "lemma": "нра́виться",
+   "en": "is pleasing",
+   "info": "тебе́ нра́вится = you like"
+  },
+  "мисрата": {
+   "w": "мисра́та",
+   "lemma": "Мисра́та",
+   "en": "Misrata"
+  },
+  "вопрос": {
+   "w": "вопро́с",
+   "lemma": "вопро́с",
+   "en": "question"
+  },
+  "мисрате": {
+   "w": "мисра́те",
+   "lemma": "Мисра́та",
+   "en": "Misrata",
+   "info": "в + prepositional"
+  },
+  "теплее": {
+   "w": "тепле́е",
+   "lemma": "тёплый",
+   "en": "warmer"
+  },
+  "красивее": {
+   "w": "краси́вее",
+   "lemma": "краси́вый",
+   "en": "more beautiful"
+  },
+  "жизнь": {
+   "w": "жизнь",
+   "lemma": "жизнь",
+   "en": "life"
+  },
+  "особенно": {
+   "w": "осо́бенно",
+   "lemma": "осо́бенно",
+   "en": "especially"
+  },
+  "квартиры": {
+   "w": "кварти́ры",
+   "lemma": "кварти́ра",
+   "en": "flats",
+   "info": "plural"
+  },
+  "еда": {
+   "w": "еда́",
+   "lemma": "еда́",
+   "en": "food"
+  },
+  "вкуснее": {
+   "w": "вкусне́е",
+   "lemma": "вку́сный",
+   "en": "tastier"
+  },
+  "мамина": {
+   "w": "ма́мина",
+   "lemma": "ма́мин",
+   "en": "mum's"
+  },
+  "мире": {
+   "w": "ми́ре",
+   "lemma": "мир",
+   "en": "world",
+   "info": "в ми́ре = in the world"
+  },
+  "мисраты": {
+   "w": "мисра́ты",
+   "lemma": "Мисра́та",
+   "en": "Misrata",
+   "info": "genitive after a comparative"
+  },
+  "там": {
+   "w": "там",
+   "lemma": "там",
+   "en": "there"
+  },
+  "теперь": {
+   "w": "тепе́рь",
+   "lemma": "тепе́рь",
+   "en": "now"
+  }
+ }
+}

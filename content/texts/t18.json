@@ -1,0 +1,166 @@
+{
+ "id": 18,
+ "kind": "conversation",
+ "title": "Пе́ред экза́меном",
+ "en": "Before the exam",
+ "level": "A1",
+ "after": 18,
+ "pic": "Memo",
+ "speakers": {
+  "l": {
+   "name": "Ли́га",
+   "en": "Liga",
+   "pic": "Woman with headscarf"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "l",
+   "ru": "Али́, ты гото́в к экза́мену?",
+   "en": "Ali, are you ready for the exam?"
+  },
+  {
+   "sp": "a",
+   "ru": "Не совсе́м. Э́тот предме́т о́чень тру́дный.",
+   "en": "Not quite. This subject is very difficult."
+  },
+  {
+   "sp": "l",
+   "ru": "Когда́ экза́мен?",
+   "en": "When is the exam?"
+  },
+  {
+   "sp": "a",
+   "ru": "В понеде́льник у́тром. А я ещё не вы́учил все те́мы.",
+   "en": "On Monday morning. And I haven't learned all the topics yet."
+  },
+  {
+   "sp": "l",
+   "ru": "Дава́й занима́ться вме́сте в библиоте́ке!",
+   "en": "Let's study together in the library!"
+  },
+  {
+   "sp": "a",
+   "ru": "Хоро́шая иде́я. В общежи́тии сли́шком шу́мно.",
+   "en": "Good idea. It's too noisy in the dorm."
+  },
+  {
+   "sp": "l",
+   "ru": "Я могу́ объясни́ть тебе́ ле́кции, а ты мне помо́жешь с компью́тером.",
+   "en": "I can explain the lectures to you, and you'll help me with the computer."
+  },
+  {
+   "sp": "a",
+   "ru": "Договори́лись! Во ско́лько встре́тимся?",
+   "en": "Deal! What time shall we meet?"
+  },
+  {
+   "sp": "l",
+   "ru": "В два, по́сле ле́кции.",
+   "en": "At two, after the lecture."
+  },
+  {
+   "sp": "a",
+   "ru": "Спаси́бо, Ли́га! Тепе́рь я ду́маю, что сдам.",
+   "en": "Thanks, Liga! Now I think I'll pass."
+  }
+ ],
+ "gloss": {
+  "готов": {
+   "w": "гото́в",
+   "lemma": "гото́вый",
+   "en": "ready",
+   "info": "short form: гото́в (man), гото́ва (woman)"
+  },
+  "к": {
+   "w": "к",
+   "lemma": "к",
+   "en": "to · for (+ dative)"
+  },
+  "экзамену": {
+   "w": "экза́мену",
+   "lemma": "экза́мен",
+   "en": "exam",
+   "info": "гото́в к + dative"
+  },
+  "совсем": {
+   "w": "совсе́м",
+   "lemma": "совсе́м",
+   "en": "completely",
+   "info": "не совсе́м = not quite"
+  },
+  "этот": {
+   "w": "э́тот",
+   "lemma": "э́тот",
+   "en": "this (m)"
+  },
+  "темы": {
+   "w": "те́мы",
+   "lemma": "те́ма",
+   "en": "topics"
+  },
+  "идея": {
+   "w": "иде́я",
+   "lemma": "иде́я",
+   "en": "idea"
+  },
+  "слишком": {
+   "w": "сли́шком",
+   "lemma": "сли́шком",
+   "en": "too (much)"
+  },
+  "шумно": {
+   "w": "шу́мно",
+   "lemma": "шу́мно",
+   "en": "noisy"
+  },
+  "объяснить": {
+   "w": "объясни́ть",
+   "lemma": "объясни́ть",
+   "en": "to explain"
+  },
+  "поможешь": {
+   "w": "помо́жешь",
+   "lemma": "помо́чь",
+   "en": "(you) will help"
+  },
+  "компьютером": {
+   "w": "компью́тером",
+   "lemma": "компью́тер",
+   "en": "computer",
+   "info": "с + instrumental"
+  },
+  "договорились": {
+   "w": "договори́лись",
+   "lemma": "договори́ться",
+   "en": "deal! agreed!"
+  },
+  "после": {
+   "w": "по́сле",
+   "lemma": "по́сле",
+   "en": "after",
+   "info": "+ genitive"
+  },
+  "лига": {
+   "w": "ли́га",
+   "lemma": "Ли́га",
+   "en": "Liga (a name)"
+  },
+  "теперь": {
+   "w": "тепе́рь",
+   "lemma": "тепе́рь",
+   "en": "now (as a result)"
+  },
+  "сдам": {
+   "w": "сдам",
+   "lemma": "сдать",
+   "en": "(I) will pass"
+  }
+ }
+}

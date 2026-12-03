@@ -1,0 +1,178 @@
+{
+ "id": 17,
+ "kind": "conversation",
+ "title": "У врача́",
+ "en": "At the doctor's",
+ "level": "A1",
+ "after": 17,
+ "pic": "Health worker",
+ "speakers": {
+  "v": {
+   "name": "Врач",
+   "en": "doctor",
+   "pic": "Man health worker"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "v",
+   "ru": "Здра́вствуйте! Сади́тесь. Что у вас боли́т?",
+   "en": "Hello! Sit down. What hurts?"
+  },
+  {
+   "sp": "a",
+   "ru": "Здра́вствуйте. У меня́ боли́т голова́ и го́рло.",
+   "en": "Hello. My head and throat hurt."
+  },
+  {
+   "sp": "v",
+   "ru": "Как давно́ вы боле́ете?",
+   "en": "How long have you been ill?"
+  },
+  {
+   "sp": "a",
+   "ru": "Уже́ два дня. Вчера́ была́ высо́кая температу́ра.",
+   "en": "Two days already. Yesterday I had a high temperature."
+  },
+  {
+   "sp": "v",
+   "ru": "Откро́йте рот, пожа́луйста. Да, го́рло кра́сное.",
+   "en": "Open your mouth, please. Yes, your throat is red."
+  },
+  {
+   "sp": "a",
+   "ru": "Э́то серьёзно?",
+   "en": "Is it serious?"
+  },
+  {
+   "sp": "v",
+   "ru": "Нет, не волну́йтесь. Э́то просту́да.",
+   "en": "No, don't worry. It's a cold."
+  },
+  {
+   "sp": "v",
+   "ru": "Пе́йте мно́го горя́чего ча́я и принима́йте э́то лека́рство три ра́за в день.",
+   "en": "Drink a lot of hot tea and take this medicine three times a day."
+  },
+  {
+   "sp": "a",
+   "ru": "Мне мо́жно ходи́ть в университе́т?",
+   "en": "Can I go to university?"
+  },
+  {
+   "sp": "v",
+   "ru": "Лу́чше три дня отдыха́йте до́ма. Выздора́вливайте!",
+   "en": "Better rest at home for three days. Get well soon!"
+  }
+ ],
+ "gloss": {
+  "садитесь": {
+   "w": "сади́тесь",
+   "lemma": "сади́ться",
+   "en": "sit down! (polite)"
+  },
+  "болит": {
+   "w": "боли́т",
+   "lemma": "боле́ть",
+   "en": "hurts"
+  },
+  "болеете": {
+   "w": "боле́ете",
+   "lemma": "боле́ть",
+   "en": "(you) are ill"
+  },
+  "высокая": {
+   "w": "высо́кая",
+   "lemma": "высо́кий",
+   "en": "high · tall"
+  },
+  "откройте": {
+   "w": "откро́йте",
+   "lemma": "откры́ть",
+   "en": "open! (polite)"
+  },
+  "рот": {
+   "w": "рот",
+   "lemma": "рот",
+   "en": "mouth"
+  },
+  "красное": {
+   "w": "кра́сное",
+   "lemma": "кра́сный",
+   "en": "red",
+   "info": "neuter: го́рло"
+  },
+  "серьезно": {
+   "w": "серьёзно",
+   "lemma": "серьёзно",
+   "en": "serious(ly)"
+  },
+  "волнуйтесь": {
+   "w": "волну́йтесь",
+   "lemma": "волнова́ться",
+   "en": "worry! (polite)",
+   "info": "Не волну́йтесь = don't worry"
+  },
+  "простуда": {
+   "w": "просту́да",
+   "lemma": "просту́да",
+   "en": "a cold"
+  },
+  "пейте": {
+   "w": "пе́йте",
+   "lemma": "пить",
+   "en": "drink! (polite)"
+  },
+  "много": {
+   "w": "мно́го",
+   "lemma": "мно́го",
+   "en": "a lot · much",
+   "info": "+ genitive"
+  },
+  "горячего": {
+   "w": "горя́чего",
+   "lemma": "горя́чий",
+   "en": "hot",
+   "info": "genitive: мно́го горя́чего ча́я"
+  },
+  "чая": {
+   "w": "ча́я",
+   "lemma": "чай",
+   "en": "tea",
+   "info": "genitive after мно́го"
+  },
+  "принимайте": {
+   "w": "принима́йте",
+   "lemma": "принима́ть",
+   "en": "take! (medicine)"
+  },
+  "раза": {
+   "w": "ра́за",
+   "lemma": "раз",
+   "en": "time (occasion)",
+   "info": "три ра́за = three times"
+  },
+  "ходить": {
+   "w": "ходи́ть",
+   "lemma": "ходи́ть",
+   "en": "to go (regularly, on foot)"
+  },
+  "отдыхайте": {
+   "w": "отдыха́йте",
+   "lemma": "отдыха́ть",
+   "en": "rest! (polite)"
+  },
+  "выздоравливайте": {
+   "w": "выздора́вливайте",
+   "lemma": "выздора́вливать",
+   "en": "get well!",
+   "info": "Выздора́вливай(те)! = Get well soon!"
+  }
+ }
+}

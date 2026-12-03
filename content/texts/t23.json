@@ -1,0 +1,150 @@
+{
+ "id": 23,
+ "kind": "conversation",
+ "title": "Где ты?",
+ "en": "Where are you?",
+ "level": "A2",
+ "after": 23,
+ "pic": "Bus stop",
+ "speakers": {
+  "d": {
+   "name": "Да́ня",
+   "en": "Danya",
+   "pic": "Man"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "d",
+   "ru": "Алло́, Али́, ты где? Мы уже́ пришли́ в кафе́.",
+   "en": "Hello, Ali, where are you? We've already arrived at the café."
+  },
+  {
+   "sp": "a",
+   "ru": "Извини́, я опа́здываю. Я то́лько вы́шел из до́ма.",
+   "en": "Sorry, I'm late. I've only just left home."
+  },
+  {
+   "sp": "d",
+   "ru": "Ты е́дешь на трамва́е?",
+   "en": "Are you coming by tram?"
+  },
+  {
+   "sp": "a",
+   "ru": "Да. Где мне вы́йти?",
+   "en": "Yes. Where should I get off?"
+  },
+  {
+   "sp": "d",
+   "ru": "Вы́йди на остано́вке «Центра́льный ры́нок».",
+   "en": "Get off at the “Central Market” stop."
+  },
+  {
+   "sp": "a",
+   "ru": "А пото́м?",
+   "en": "And then?"
+  },
+  {
+   "sp": "d",
+   "ru": "Перейди́ у́лицу и иди́ пря́мо до мо́ста. Кафе́ спра́ва.",
+   "en": "Cross the street and go straight to the bridge. The café is on the right."
+  },
+  {
+   "sp": "a",
+   "ru": "Поня́л. Я зайду́ в магази́н и куплю́ торт.",
+   "en": "Got it. I'll pop into a shop and buy a cake."
+  },
+  {
+   "sp": "d",
+   "ru": "Хорошо́, но не уходи́ далеко́! Мы ждём.",
+   "en": "OK, but don't go far! We're waiting."
+  },
+  {
+   "sp": "a",
+   "ru": "Я приду́ че́рез два́дцать мину́т!",
+   "en": "I'll come in twenty minutes!"
+  }
+ ],
+ "gloss": {
+  "алло": {
+   "w": "алло́",
+   "lemma": "алло́",
+   "en": "hello (on the phone)"
+  },
+  "пришли": {
+   "w": "пришли́",
+   "lemma": "прийти́",
+   "en": "came · arrived",
+   "info": "plural past"
+  },
+  "извини": {
+   "w": "извини́",
+   "lemma": "извини́ть",
+   "en": "sorry! (ты)"
+  },
+  "опаздываю": {
+   "w": "опа́здываю",
+   "lemma": "опа́здывать",
+   "en": "(I) am late"
+  },
+  "вышел": {
+   "w": "вы́шел",
+   "lemma": "вы́йти",
+   "en": "went out · left"
+  },
+  "выйди": {
+   "w": "вы́йди",
+   "lemma": "вы́йти",
+   "en": "get off! go out!"
+  },
+  "центральный": {
+   "w": "центра́льный",
+   "lemma": "центра́льный",
+   "en": "central"
+  },
+  "перейди": {
+   "w": "перейди́",
+   "lemma": "перейти́",
+   "en": "cross!"
+  },
+  "улицу": {
+   "w": "у́лицу",
+   "lemma": "у́лица",
+   "en": "street",
+   "info": "accusative: what you cross"
+  },
+  "моста": {
+   "w": "мо́ста",
+   "lemma": "мост",
+   "en": "bridge",
+   "info": "до + genitive"
+  },
+  "зайду": {
+   "w": "зайду́",
+   "lemma": "зайти́",
+   "en": "(I) will drop in"
+  },
+  "торт": {
+   "w": "торт",
+   "lemma": "торт",
+   "en": "cake"
+  },
+  "уходи": {
+   "w": "уходи́",
+   "lemma": "уходи́ть",
+   "en": "go away! leave!",
+   "info": "не уходи́ = don't go away"
+  },
+  "ждем": {
+   "w": "ждём",
+   "lemma": "ждать",
+   "en": "(we) are waiting"
+  }
+ }
+}

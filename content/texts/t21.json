@@ -1,0 +1,165 @@
+{
+ "id": 21,
+ "kind": "conversation",
+ "title": "В аэропорту́",
+ "en": "At the airport",
+ "level": "A2",
+ "after": 21,
+ "pic": "Airplane departure",
+ "speakers": {
+  "w": {
+   "name": "Сотру́дник",
+   "en": "airline employee",
+   "pic": "Man"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "w",
+   "ru": "До́брый день! Ваш па́спорт и биле́т, пожа́луйста.",
+   "en": "Good afternoon! Your passport and ticket, please."
+  },
+  {
+   "sp": "a",
+   "ru": "Вот, пожа́луйста. Я лечу́ в Стамбу́л, а пото́м в Три́поли.",
+   "en": "Here you are. I'm flying to Istanbul and then to Tripoli."
+  },
+  {
+   "sp": "w",
+   "ru": "У вас оди́н чемода́н?",
+   "en": "Do you have one suitcase?"
+  },
+  {
+   "sp": "a",
+   "ru": "Да, оди́н чемода́н и ма́ленькая су́мка.",
+   "en": "Yes, one suitcase and a small bag."
+  },
+  {
+   "sp": "w",
+   "ru": "Чемода́н сли́шком тяжёлый: два́дцать пять килогра́ммов.",
+   "en": "The suitcase is too heavy: twenty-five kilos."
+  },
+  {
+   "sp": "a",
+   "ru": "Ой! Что мне де́лать?",
+   "en": "Oh! What should I do?"
+  },
+  {
+   "sp": "w",
+   "ru": "Мо́жно заплати́ть за ли́шний вес и́ли взять ве́щи в су́мку.",
+   "en": "You can pay for the extra weight or put things in your bag."
+  },
+  {
+   "sp": "a",
+   "ru": "Я возьму́ кни́ги в су́мку. Самолёт не опа́здывает?",
+   "en": "I'll take the books in my bag. Is the plane delayed?"
+  },
+  {
+   "sp": "w",
+   "ru": "Нет, он вылета́ет во́время, в де́вять со́рок.",
+   "en": "No, it leaves on time, at nine forty."
+  },
+  {
+   "sp": "a",
+   "ru": "Спаси́бо! — Счастли́вого пути́!",
+   "en": "Thank you! — Have a good trip!"
+  }
+ ],
+ "gloss": {
+  "стамбул": {
+   "w": "стамбу́л",
+   "lemma": "Стамбу́л",
+   "en": "Istanbul"
+  },
+  "триполи": {
+   "w": "три́поли",
+   "lemma": "Три́поли",
+   "en": "Tripoli"
+  },
+  "сумка": {
+   "w": "су́мка",
+   "lemma": "су́мка",
+   "en": "bag"
+  },
+  "слишком": {
+   "w": "сли́шком",
+   "lemma": "сли́шком",
+   "en": "too"
+  },
+  "тяжелый": {
+   "w": "тяжёлый",
+   "lemma": "тяжёлый",
+   "en": "heavy"
+  },
+  "килограммов": {
+   "w": "килогра́ммов",
+   "lemma": "килогра́мм",
+   "en": "kilogram",
+   "info": "genitive plural after 25"
+  },
+  "лишний": {
+   "w": "ли́шний",
+   "lemma": "ли́шний",
+   "en": "extra · excess"
+  },
+  "вес": {
+   "w": "вес",
+   "lemma": "вес",
+   "en": "weight"
+  },
+  "взять": {
+   "w": "взять",
+   "lemma": "взять",
+   "en": "to take"
+  },
+  "вещи": {
+   "w": "ве́щи",
+   "lemma": "вещь",
+   "en": "things"
+  },
+  "сумку": {
+   "w": "су́мку",
+   "lemma": "су́мка",
+   "en": "bag",
+   "info": "в + accusative: into"
+  },
+  "опаздывает": {
+   "w": "опа́здывает",
+   "lemma": "опа́здывать",
+   "en": "is late"
+  },
+  "вылетает": {
+   "w": "вылета́ет",
+   "lemma": "вылета́ть",
+   "en": "takes off · departs"
+  },
+  "вовремя": {
+   "w": "во́время",
+   "lemma": "во́время",
+   "en": "on time"
+  },
+  "сорок": {
+   "w": "со́рок",
+   "lemma": "со́рок",
+   "en": "forty"
+  },
+  "счастливого": {
+   "w": "счастли́вого",
+   "lemma": "счастли́вый",
+   "en": "happy",
+   "info": "genitive: (I wish you) a happy…"
+  },
+  "пути": {
+   "w": "пути́",
+   "lemma": "путь",
+   "en": "way · journey",
+   "info": "Счастли́вого пути́! = Have a good trip!"
+  }
+ }
+}

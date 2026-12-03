@@ -1,0 +1,153 @@
+{
+ "id": 20,
+ "kind": "story",
+ "title": "Мой пе́рвый ме́сяц в Ри́ге",
+ "en": "My first month in Riga",
+ "level": "A1",
+ "after": 20,
+ "pic": "Cityscape",
+ "sentences": [
+  {
+   "ru": "Меня́ зову́т Али́, я из Ли́вии.",
+   "en": "My name is Ali, I'm from Libya."
+  },
+  {
+   "ru": "Я прие́хал в Ри́гу в сентябре́, потому́ что учу́сь здесь в университе́те.",
+   "en": "I came to Riga in September because I study at the university here."
+  },
+  {
+   "ru": "Снача́ла всё бы́ло тру́дно: язы́к, пого́да, еда́.",
+   "en": "At first everything was hard: the language, the weather, the food."
+  },
+  {
+   "ru": "Когда́ я пришёл в общежи́тие, я никого́ не знал.",
+   "en": "When I came to the dormitory, I didn't know anyone."
+  },
+  {
+   "ru": "Но пото́м я познако́мился с Да́ней и Ли́гой.",
+   "en": "But then I met Danya and Liga."
+  },
+  {
+   "ru": "Тепе́рь мы ча́сто гуля́ем по го́роду и́ли сиди́м в кафе́.",
+   "en": "Now we often walk around the city or sit in a café."
+  },
+  {
+   "ru": "Иногда́ я гото́влю для них ры́бу с ри́сом.",
+   "en": "Sometimes I cook fish with rice for them."
+  },
+  {
+   "ru": "Е́сли бу́дет хоро́шая пого́да, мы пое́дем на мо́ре.",
+   "en": "If the weather is good, we'll go to the sea."
+  },
+  {
+   "ru": "Я никогда́ не ви́дел так мно́го сне́га, но мне здесь нра́вится.",
+   "en": "I've never seen so much snow, but I like it here."
+  }
+ ],
+ "gloss": {
+  "ригу": {
+   "w": "ри́гу",
+   "lemma": "Ри́га",
+   "en": "Riga",
+   "info": "в + accusative: to Riga"
+  },
+  "сентябре": {
+   "w": "сентябре́",
+   "lemma": "сентя́брь",
+   "en": "September",
+   "info": "в сентябре́ = in September"
+  },
+  "еда": {
+   "w": "еда́",
+   "lemma": "еда́",
+   "en": "food"
+  },
+  "пришел": {
+   "w": "пришёл",
+   "lemma": "прийти́",
+   "en": "came"
+  },
+  "никого": {
+   "w": "никого́",
+   "lemma": "никто́",
+   "en": "nobody",
+   "info": "никого́ не знал = didn't know anyone"
+  },
+  "знал": {
+   "w": "знал",
+   "lemma": "знать",
+   "en": "knew"
+  },
+  "познакомился": {
+   "w": "познако́мился",
+   "lemma": "познако́миться",
+   "en": "met · got to know",
+   "info": "+ с + instrumental"
+  },
+  "даней": {
+   "w": "да́ней",
+   "lemma": "Да́ня",
+   "en": "Danya (a name)",
+   "info": "instrumental"
+  },
+  "лигой": {
+   "w": "ли́гой",
+   "lemma": "Ли́га",
+   "en": "Liga",
+   "info": "instrumental"
+  },
+  "теперь": {
+   "w": "тепе́рь",
+   "lemma": "тепе́рь",
+   "en": "now"
+  },
+  "часто": {
+   "w": "ча́сто",
+   "lemma": "ча́сто",
+   "en": "often"
+  },
+  "гуляем": {
+   "w": "гуля́ем",
+   "lemma": "гуля́ть",
+   "en": "(we) walk"
+  },
+  "по": {
+   "w": "по",
+   "lemma": "по",
+   "en": "around (+ dative)"
+  },
+  "сидим": {
+   "w": "сиди́м",
+   "lemma": "сиде́ть",
+   "en": "(we) sit"
+  },
+  "для": {
+   "w": "для",
+   "lemma": "для",
+   "en": "for",
+   "info": "+ genitive"
+  },
+  "них": {
+   "w": "них",
+   "lemma": "они́",
+   "en": "them",
+   "info": "genitive after для"
+  },
+  "так": {
+   "w": "так",
+   "lemma": "так",
+   "en": "so"
+  },
+  "много": {
+   "w": "мно́го",
+   "lemma": "мно́го",
+   "en": "much · a lot"
+  },
+  "нравится": {
+   "w": "нра́вится",
+   "lemma": "нра́виться",
+   "en": "(it) is pleasing",
+   "info": "мне нра́вится = I like"
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": 24,
+ "kind": "conversation",
+ "title": "Кем ты хо́чешь стать?",
+ "en": "What do you want to become?",
+ "level": "A2",
+ "after": 24,
+ "pic": "Laptop",
+ "speakers": {
+  "m": {
+   "name": "Ма́ртин",
+   "en": "Martin",
+   "pic": "Man"
+  },
+  "a": {
+   "name": "Али́",
+   "en": "Ali",
+   "pic": "Man",
+   "me": true
+  }
+ },
+ "sentences": [
+  {
+   "sp": "m",
+   "ru": "Али́, кем ты хо́чешь стать по́сле университе́та?",
+   "en": "Ali, what do you want to become after university?"
+  },
+  {
+   "sp": "a",
+   "ru": "Я интересу́юсь о́блачными техноло́гиями и иску́сственным интелле́ктом.",
+   "en": "I'm interested in cloud technologies and artificial intelligence."
+  },
+  {
+   "sp": "m",
+   "ru": "Зна́чит, ты ста́нешь программи́стом?",
+   "en": "So you'll become a programmer?"
+  },
+  {
+   "sp": "a",
+   "ru": "Мо́жет быть. Или инжене́ром DevOps.",
+   "en": "Maybe. Or a DevOps engineer."
+  },
+  {
+   "sp": "m",
+   "ru": "А кем рабо́тают твои́ роди́тели?",
+   "en": "And what do your parents do?"
+  },
+  {
+   "sp": "a",
+   "ru": "Оте́ц рабо́тает инжене́ром, а ма́ма была́ учи́тельницей.",
+   "en": "My father works as an engineer, and mum was a teacher."
+  },
+  {
+   "sp": "m",
+   "ru": "Ты ча́сто с ни́ми разгова́риваешь?",
+   "en": "Do you often talk with them?"
+  },
+  {
+   "sp": "a",
+   "ru": "Да, ка́ждый ве́чер. Я звоню́ им по видеосвя́зи.",
+   "en": "Yes, every evening. I call them by video."
+  },
+  {
+   "sp": "m",
+   "ru": "А я хочу́ стать по́варом. Я люблю́ гото́вить с друзья́ми.",
+   "en": "And I want to become a chef. I love cooking with friends."
+  },
+  {
+   "sp": "a",
+   "ru": "Отли́чно! Тогда́ ты бу́дешь гото́вить, а я бу́ду есть!",
+   "en": "Great! Then you'll cook and I'll eat!"
+  }
+ ],
+ "gloss": {
+  "кем": {
+   "w": "кем",
+   "lemma": "кто",
+   "en": "(as) whom",
+   "info": "instrumental of кто"
+  },
+  "после": {
+   "w": "по́сле",
+   "lemma": "по́сле",
+   "en": "after",
+   "info": "+ genitive"
+  },
+  "интересуюсь": {
+   "w": "интересу́юсь",
+   "lemma": "интересова́ться",
+   "en": "(I) am interested"
+  },
+  "облачными": {
+   "w": "о́блачными",
+   "lemma": "о́блачный",
+   "en": "cloud (adj.)",
+   "info": "instrumental plural"
+  },
+  "технологиями": {
+   "w": "техноло́гиями",
+   "lemma": "техноло́гия",
+   "en": "technologies",
+   "info": "instrumental plural"
+  },
+  "искусственным": {
+   "w": "иску́сственным",
+   "lemma": "иску́сственный",
+   "en": "artificial",
+   "info": "instrumental"
+  },
+  "интеллектом": {
+   "w": "интелле́ктом",
+   "lemma": "интелле́кт",
+   "en": "intelligence",
+   "info": "instrumental"
+  },
+  "станешь": {
+   "w": "ста́нешь",
+   "lemma": "стать",
+   "en": "(you) will become"
+  },
+  "программистом": {
+   "w": "программи́стом",
+   "lemma": "программи́ст",
+   "en": "programmer",
+   "info": "instrumental"
+  },
+  "отец": {
+   "w": "оте́ц",
+   "lemma": "оте́ц",
+   "en": "father"
+  },
+  "часто": {
+   "w": "ча́сто",
+   "lemma": "ча́сто",
+   "en": "often"
+  },
+  "ними": {
+   "w": "ни́ми",
+   "lemma": "они́",
+   "en": "them",
+   "info": "с ни́ми = with them (instrumental)"
+  },
+  "разговариваешь": {
+   "w": "разгова́риваешь",
+   "lemma": "разгова́ривать",
+   "en": "(you) talk"
+  },
+  "им": {
+   "w": "им",
+   "lemma": "они́",
+   "en": "(to) them",
+   "info": "dative"
+  },
+  "по": {
+   "w": "по",
+   "lemma": "по",
+   "en": "by (means)"
+  },
+  "видеосвязи": {
+   "w": "видеосвя́зи",
+   "lemma": "видеосвя́зь",
+   "en": "video call",
+   "info": "по видеосвя́зи = by video call"
+  }
+ }
+}
