@@ -48,7 +48,11 @@
    },
    "id": "d9w1",
    "audio": "11f93dbc12.mp3",
-   "pr": "yest'"
+   "pr": "yest'",
+   "photo": {
+    "id": "1528699633788-424224dc89b5",
+    "by": "João Marcelo Martins"
+   }
   },
   {
    "kind": "verb",
@@ -91,7 +95,11 @@
    },
    "id": "d9w2",
    "audio": "a879f3fdb8.mp3",
-   "pr": "pit'"
+   "pr": "pit'",
+   "photo": {
+    "id": "1607503917231-585d3d7408f4",
+    "by": "Miruna Conţ"
+   }
   },
   {
    "kind": "word",
@@ -102,7 +110,11 @@
    "note": "Мо́жно + accusative = Can I have…? Мо́жно во́ду? Мо́жно + infinitive = May I…? Мо́жно сесть?",
    "id": "d9w3",
    "audio": "62d93baab7.mp3",
-   "pr": "MOZH-na"
+   "pr": "MOZH-na",
+   "photo": {
+    "id": "1767324672864-68a0f610ccbc",
+    "by": "You Le"
+   }
   },
   {
    "kind": "noun",
@@ -112,7 +124,11 @@
    "pic": "teacup_without_handle.png",
    "id": "d9w4",
    "audio": "a0b8d0d54f.mp3",
-   "pr": "chai"
+   "pr": "chai",
+   "photo": {
+    "id": "1607503917231-585d3d7408f4",
+    "by": "Miruna Conţ"
+   }
   },
   {
    "kind": "noun",
@@ -122,7 +138,11 @@
    "pic": "glass_of_milk.png",
    "id": "d9w5",
    "audio": "373e3e0a56.mp3",
-   "pr": "ma-la-KO"
+   "pr": "ma-la-KO",
+   "photo": {
+    "id": "1767023027863-9e03d58a0d98",
+    "by": "Zhen Yao"
+   }
   },
   {
    "kind": "noun",
@@ -132,7 +152,11 @@
    "pic": "beverage_box.png",
    "id": "d9w6",
    "audio": "175a4eb105.mp3",
-   "pr": "sok"
+   "pr": "sok",
+   "photo": {
+    "id": "1600271886742-f049cd451bba",
+    "by": "ABHISHEK HAJARE"
+   }
   },
   {
    "kind": "noun",
@@ -142,7 +166,11 @@
    "pic": "bread.png",
    "id": "d9w7",
    "audio": "ee43ad1903.mp3",
-   "pr": "khlyep"
+   "pr": "khlyep",
+   "photo": {
+    "id": "1608198093002-ad4e005484ec",
+    "by": "mohamed hassouna"
+   }
   },
   {
    "kind": "noun",
@@ -152,7 +180,11 @@
    "pic": "pot_of_food.png",
    "id": "d9w8",
    "audio": "ae5dd700ec.mp3",
-   "pr": "sup"
+   "pr": "sup",
+   "photo": {
+    "id": "1780814303735-686588637714",
+    "by": "Catherine"
+   }
   },
   {
    "kind": "noun",
@@ -163,7 +195,11 @@
    "note": "Халя́льное мя́со = halal meat.",
    "id": "d9w9",
    "audio": "1005021d33.mp3",
-   "pr": "MYA-sa"
+   "pr": "MYA-sa",
+   "photo": {
+    "id": "1690983325551-b922137727be",
+    "by": "Sergey Kotenev"
+   }
   },
   {
    "kind": "noun",
@@ -173,7 +209,11 @@
    "pic": "fish.png",
    "id": "d9w10",
    "audio": "c7f17bf832.mp3",
-   "pr": "RIH-ba"
+   "pr": "RIH-ba",
+   "photo": {
+    "id": "1665332195309-9d75071138f0",
+    "by": "Keesha's Kitchen"
+   }
   },
   {
    "kind": "noun",
@@ -183,7 +223,11 @@
    "pic": "cooked_rice.png",
    "id": "d9w11",
    "audio": "940ea10edc.mp3",
-   "pr": "ris"
+   "pr": "ris",
+   "photo": {
+    "id": "1665332195309-9d75071138f0",
+    "by": "Keesha's Kitchen"
+   }
   },
   {
    "kind": "noun",
@@ -194,7 +238,11 @@
    "note": "Plural: я́блоки.",
    "id": "d9w12",
    "audio": "e710f7fc3b.mp3",
-   "pr": "YAB-la-ka"
+   "pr": "YAB-la-ka",
+   "photo": {
+    "id": "1630563451961-ac2ff27616ab",
+    "by": "Tobi"
+   }
   },
   {
    "kind": "adj",
@@ -205,7 +253,11 @@
    "note": "Очень вку́сно! = It's delicious! (вку́сно = tastily, used as “it's tasty”).",
    "id": "d9w13",
    "audio": "518b63cece.mp3",
-   "pr": "VKUS-nih"
+   "pr": "VKUS-nih",
+   "photo": {
+    "id": "1780814303735-686588637714",
+    "by": "Catherine"
+   }
   },
   {
    "kind": "noun",
@@ -216,7 +268,11 @@
    "note": "Счёт, пожа́луйста! = The bill, please!",
    "id": "d9w14",
    "audio": "f30b9241f5.mp3",
-   "pr": "schot"
+   "pr": "schot",
+   "photo": {
+    "id": "1556740720-776b84291f8e",
+    "by": "Blake Wisz"
+   }
   }
  ],
  "sentences": [
@@ -254,7 +310,11 @@
    "why": [
     "не ем — I don't eat (я form of есть).",
     "свини́ну — accusative of свини́на (pork): what I don't eat."
-   ]
+   ],
+   "photo": {
+    "id": "1690983325551-b922137727be",
+    "by": "Sergey Kotenev"
+   }
   },
   {
    "word": "d9w2",
@@ -271,7 +331,11 @@
     "пью — пить, я form.",
     "чай — accusative, unchanged (masculine thing).",
     "без са́хара — без + genitive (са́хар → са́хара)."
-   ]
+   ],
+   "photo": {
+    "id": "1607503917231-585d3d7408f4",
+    "by": "Miruna Conţ"
+   }
   },
   {
    "word": "d9w2",
@@ -287,7 +351,11 @@
    "why": [
     "бу́дете — future of быть (to be), вы form. Вы бу́дете + noun/verb = What will you have? (a waiter's question).",
     "пить — infinitive."
-   ]
+   ],
+   "photo": {
+    "id": "1521012012373-6a85bade18da",
+    "by": "Joanna Kosinska"
+   }
   },
   {
    "word": "d9w3",
@@ -323,7 +391,11 @@
    "why": [
     "Мо́жно + infinitive = may I…? сесть = to sit down (perfective).",
     "здесь — here."
-   ]
+   ],
+   "photo": {
+    "id": "1779533085628-f9798a09f811",
+    "by": "Mustafi Numann"
+   }
   },
   {
    "word": "d9w4",
@@ -338,7 +410,11 @@
    "pr": "chai s ma-la-KOM pa-ZHA-lus-ta",
    "why": [
     "с молоко́м — с + instrumental (with milk): молоко́ → молоко́м."
-   ]
+   ],
+   "photo": {
+    "id": "1607503917231-585d3d7408f4",
+    "by": "Miruna Conţ"
+   }
   },
   {
    "word": "d9w5",
@@ -432,7 +508,11 @@
    "pr": "E-ta MYA-sa kha-LYAL'-na-ye",
    "why": [
     "халя́льное — neuter adjective (-ое), because мя́со (meat) is neuter."
-   ]
+   ],
+   "photo": {
+    "id": "1690983325551-b922137727be",
+    "by": "Sergey Kotenev"
+   }
   },
   {
    "word": "d9w10",
@@ -487,7 +567,11 @@
     "ем — есть, я form.",
     "одно́ — neuter “one”, because я́блоко is neuter.",
     "в день — per day."
-   ]
+   ],
+   "photo": {
+    "id": "1630563451961-ac2ff27616ab",
+    "by": "Tobi"
+   }
   },
   {
    "word": "d9w13",
@@ -522,7 +606,11 @@
    "why": [
     "Бы́ло — past of быть, neuter: “it was”.",
     "вку́сно — the adverb form: “it was tasty” (no noun, so not вку́сный)."
-   ]
+   ],
+   "photo": {
+    "id": "1526614180703-827d23e7c8f2",
+    "by": "Manuel Cosentino"
+   }
   },
   {
    "word": "d9w14",
@@ -598,7 +686,11 @@
    "pr": "ya pyu KO-fye byez ma-la-KA",
    "why": [
     "без + genitive: молоко́ → молока́ (-о → -а)."
-   ]
+   ],
+   "photo": {
+    "id": "1484157239365-80e635261db7",
+    "by": "Kari Shea"
+   }
   },
   {
    "mk": "Чай с {молок|о́м}.",
@@ -615,7 +707,11 @@
    "pr": "chai s ma-la-KOM",
    "why": [
     "с + instrumental: молоко́ → молоко́м."
-   ]
+   ],
+   "photo": {
+    "id": "1607503917231-585d3d7408f4",
+    "by": "Miruna Conţ"
+   }
   },
   {
    "mk": "Суп с {мя́с|ом} и́ли с {ры́б|ой}?",
@@ -654,7 +750,11 @@
    "pr": "u nas nyet RI-sa",
    "why": [
     "нет + genitive: рис → ри́са."
-   ]
+   ],
+   "photo": {
+    "id": "1536304993881-ff6e9eefa2a6",
+    "by": "Pille R. Priske"
+   }
   }
  ],
  "notes": [

@@ -36,7 +36,11 @@
    },
    "id": "d12w1",
    "pr": "biht'",
-   "audio": "76abf25790.mp3"
+   "audio": "76abf25790.mp3",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   }
   },
   {
    "kind": "verb",
@@ -70,7 +74,11 @@
    },
    "id": "d12w2",
    "pr": "DU-mat' / pa-DU-mat'",
-   "audio": "d14d104267.mp3"
+   "audio": "d14d104267.mp3",
+   "photo": {
+    "id": "1509029032154-54ba8b3216d4",
+    "by": "Laurenz Kleinheider"
+   }
   },
   {
    "kind": "verb",
@@ -105,7 +113,11 @@
    },
    "id": "d12w3",
    "pr": "zva-NIT' / paz-va-NIT'",
-   "audio": "c6e05cc305.mp3"
+   "audio": "c6e05cc305.mp3",
+   "photo": {
+    "id": "1758876201450-cf77ab8b95bc",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "verb",
@@ -116,7 +128,11 @@
    "note": "Present: ви́жу, ви́дишь… Past: ви́дел / уви́дел.",
    "id": "d12w4",
    "pr": "VI-dit' / u-VI-dit'",
-   "audio": "316902e405.mp3"
+   "audio": "316902e405.mp3",
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "kind": "verb",
@@ -127,7 +143,11 @@
    "note": "Я забы́л! = I forgot! (a woman: Я забы́ла!)",
    "id": "d12w5",
    "pr": "za-bih-VAT' / za-BIHT'",
-   "audio": "e43a742f37.mp3"
+   "audio": "e43a742f37.mp3",
+   "photo": {
+    "id": "1643804926339-e94f0a655185",
+    "by": "Filip Szalbot"
+   }
   },
   {
    "kind": "verb",
@@ -142,7 +162,11 @@
    "note": "Past of идти́ is irregular: шёл, шла, шло, шли. (пойти́ → пошёл, пошла́, пошли́.)",
    "id": "d12w6",
    "pr": "id-TI → -shol",
-   "audio": "4f5d199d12.mp3"
+   "audio": "4f5d199d12.mp3",
+   "photo": {
+    "id": "1767020989851-b418c85f57b2",
+    "by": "Brooke Balentine"
+   }
   },
   {
    "kind": "word",
@@ -152,7 +176,11 @@
    "pic": "check_mark_button.png",
    "id": "d12w7",
    "pr": "u-ZHE",
-   "audio": "e6d590be02.mp3"
+   "audio": "e6d590be02.mp3",
+   "photo": {
+    "id": "1434030216411-0b793f4b4173",
+    "by": "Unseen Studio"
+   }
   },
   {
    "kind": "word",
@@ -167,7 +195,11 @@
    "note": "Я ещё не ел = I haven't eaten yet.",
    "id": "d12w8",
    "pr": "ye-SHCHO -nye",
-   "audio": "6a8740280e.mp3"
+   "audio": "6a8740280e.mp3",
+   "photo": {
+    "id": "1531928351158-2f736078e0a1",
+    "by": "Thought Catalog"
+   }
   },
   {
    "kind": "word",
@@ -178,7 +210,11 @@
    "note": "Comes after the time: два го́да наза́д = two years ago.",
    "id": "d12w9",
    "pr": "na-ZAT",
-   "audio": "9867290978.mp3"
+   "audio": "9867290978.mp3",
+   "photo": {
+    "id": "1615486131726-cf0011927a54",
+    "by": "Anita Lyri"
+   }
   },
   {
    "kind": "word",
@@ -189,7 +225,11 @@
    "note": "Ра́ньше я жил в Ли́вии = I used to live in Libya.",
    "id": "d12w10",
    "pr": "RAN'-she",
-   "audio": "3d34047c94.mp3"
+   "audio": "3d34047c94.mp3",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   }
   },
   {
    "kind": "word",
@@ -200,7 +240,11 @@
    "note": "Я давно́ здесь = I've been here for a long time.",
    "id": "d12w11",
    "pr": "dav-NO",
-   "audio": "81ef2359e9.mp3"
+   "audio": "81ef2359e9.mp3",
+   "photo": {
+    "id": "1767021473456-6d4ac1153e5b",
+    "by": "Brooke Balentine"
+   }
   }
  ],
  "notes": [
@@ -312,7 +356,11 @@
    ],
    "id": "d12s2",
    "pr": "gdye tih bih-LA",
-   "audio": "4267cf9b05.mp3"
+   "audio": "4267cf9b05.mp3",
+   "photo": {
+    "id": "1758876201450-cf77ab8b95bc",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "word": "d12w1",
@@ -345,7 +393,11 @@
    ],
    "id": "d12s4",
    "pr": "mih BIH-li DO-ma",
-   "audio": "c0ebf1f293.mp3"
+   "audio": "c0ebf1f293.mp3",
+   "photo": {
+    "id": "1583847268964-b28dc8f51f92",
+    "by": "Minh Pham"
+   }
   },
   {
    "word": "d12w2",
@@ -361,7 +413,11 @@
    ],
    "id": "d12s5",
    "pr": "ya DU-mal a ti-BYE",
-   "audio": "651628b469.mp3"
+   "audio": "651628b469.mp3",
+   "photo": {
+    "id": "1509029032154-54ba8b3216d4",
+    "by": "Laurenz Kleinheider"
+   }
   },
   {
    "word": "d12w2",
@@ -376,7 +432,11 @@
    ],
    "id": "d12s6",
    "pr": "a-NA pa-DU-ma-la i ska-ZA-la da",
-   "audio": "88fdc80cb0.mp3"
+   "audio": "88fdc80cb0.mp3",
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d12w3",
@@ -432,7 +492,11 @@
    ],
    "id": "d12s9",
    "pr": "tih VI-dil moi ti-li-FON",
-   "audio": "5ebfd03e2f.mp3"
+   "audio": "5ebfd03e2f.mp3",
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "word": "d12w4",
@@ -547,7 +611,11 @@
    ],
    "id": "d12s15",
    "pr": "ya ye-SHCHO ni yel",
-   "audio": "7b9d40af26.mp3"
+   "audio": "7b9d40af26.mp3",
+   "photo": {
+    "id": "1531928351158-2f736078e0a1",
+    "by": "Thought Catalog"
+   }
   },
   {
    "word": "d12w9",
@@ -583,7 +651,11 @@
    ],
    "id": "d12s17",
    "pr": "RAN'-she ya zhil v LI-vi-i",
-   "audio": "3c2c1a712d.mp3"
+   "audio": "3c2c1a712d.mp3",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   }
   },
   {
    "word": "d12w11",
@@ -662,7 +734,11 @@
    "id": "d12s21",
    "ru": "Они́ чита́ли.",
    "pr": "a-NI chi-TA-li",
-   "audio": "c0bafb81ef.mp3"
+   "audio": "c0bafb81ef.mp3",
+   "photo": {
+    "id": "1692864626388-27357518e5ea",
+    "by": "Tolu Akinyemi"
+   }
   },
   {
    "mk": "Я {чита́л} кни́гу, но не {прочита́л} её.",
@@ -680,7 +756,11 @@
    "id": "d12s22",
    "ru": "Я чита́л кни́гу, но не прочита́л её.",
    "pr": "ya chi-TAL KNI-gu no ni pra-chi-TAL ye-YO",
-   "audio": "1cd34f8584.mp3"
+   "audio": "1cd34f8584.mp3",
+   "photo": {
+    "id": "1692864626388-27357518e5ea",
+    "by": "Tolu Akinyemi"
+   }
   },
   {
    "mk": "Вчера́ я {написа́л} три письма́.",
@@ -698,7 +778,11 @@
    "id": "d12s23",
    "ru": "Вчера́ я написа́л три письма́.",
    "pr": "fchi-RA ya na-pi-SAL tri pis'-MA",
-   "audio": "c267a92efd.mp3"
+   "audio": "c267a92efd.mp3",
+   "photo": {
+    "id": "1517971071642-34a2d3ecc9cd",
+    "by": "Hannah Olinger"
+   }
   }
  ],
  "video": "videos/day12.mp4"

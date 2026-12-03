@@ -13,7 +13,11 @@
    "pic": "boy.png",
    "audio": "52eed4f175.mp3",
    "note": "",
-   "pr": "brat"
+   "pr": "brat",
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   }
   },
   {
    "id": "d2w2",
@@ -24,7 +28,11 @@
    "pic": "cat.png",
    "audio": "0601515e32.mp3",
    "note": "",
-   "pr": "kot"
+   "pr": "kot",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   }
   },
   {
    "id": "d2w3",
@@ -35,7 +43,11 @@
    "pic": "girl.png",
    "audio": "876bc80644.mp3",
    "note": "",
-   "pr": "sist-RA"
+   "pr": "sist-RA",
+   "photo": {
+    "id": "1553729784-e91953dec042",
+    "by": "Joel Muniz"
+   }
   },
   {
    "id": "d2w4",
@@ -46,7 +58,11 @@
    "pic": "automobile.png",
    "audio": "ee5c4501cc.mp3",
    "note": "",
-   "pr": "ma-SHI-na"
+   "pr": "ma-SHI-na",
+   "photo": {
+    "id": "1550355291-bbee04a92027",
+    "by": "Adam Stefanca"
+   }
   },
   {
    "id": "d2w5",
@@ -57,7 +73,11 @@
    "pic": "window.png",
    "audio": "9a86408565.mp3",
    "note": "",
-   "pr": "ak-NO"
+   "pr": "ak-NO",
+   "photo": {
+    "id": "1793193500752-6d7df74e7708",
+    "by": "tommao wang"
+   }
   },
   {
    "id": "d2w6",
@@ -68,7 +88,11 @@
    "pic": "envelope.png",
    "audio": "7786b8940e.mp3",
    "note": "",
-   "pr": "pis'-MO"
+   "pr": "pis'-MO",
+   "photo": {
+    "id": "1517971071642-34a2d3ecc9cd",
+    "by": "Hannah Olinger"
+   }
   },
   {
    "id": "d2w7",
@@ -103,7 +127,11 @@
      ]
     ]
    },
-   "pr": "bal'-SHOI"
+   "pr": "bal'-SHOI",
+   "photo": {
+    "id": "1580587771525-78b9dba3b914",
+    "by": "Ярослав Алексеенко"
+   }
   },
   {
    "id": "d2w8",
@@ -138,7 +166,11 @@
      ]
     ]
    },
-   "pr": "MA-lin'-kiy"
+   "pr": "MA-lin'-kiy",
+   "photo": {
+    "id": "1668015642451-a3bb11afb441",
+    "by": "Thomas Werneken"
+   }
   },
   {
    "id": "d2w9",
@@ -173,7 +205,11 @@
      ]
     ]
    },
-   "pr": "NO-vih"
+   "pr": "NO-vih",
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "id": "d2w10",
@@ -208,7 +244,11 @@
      ]
     ]
    },
-   "pr": "kha-RO-shiy"
+   "pr": "kha-RO-shiy",
+   "photo": {
+    "id": "1511988617509-a57c8a288659",
+    "by": "Helena Lopes"
+   }
   }
  ],
  "sentences": [
@@ -226,7 +266,11 @@
    "why": [
     "Э́то — this is (no word for “is”).",
     "мой брат — nominative; мой is masculine because брат is masculine."
-   ]
+   ],
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   }
   },
   {
    "id": "d2s2",
@@ -263,7 +307,11 @@
    "why": [
     "Моя́ — feminine “my” (сестра́ is feminine).",
     "чита́ет — чита́ть, она́ form."
-   ]
+   ],
+   "photo": {
+    "id": "1553729784-e91953dec042",
+    "by": "Joel Muniz"
+   }
   },
   {
    "id": "d2s4",
@@ -298,7 +346,11 @@
    "why": [
     "Окно́ — neuter noun, nominative.",
     "большо́е — neuter adjective -о́е (stressed), agreeing with окно́. No “is” needed."
-   ]
+   ],
+   "photo": {
+    "id": "1793193500752-6d7df74e7708",
+    "by": "tommao wang"
+   }
   },
   {
    "id": "d2s6",
@@ -375,7 +427,11 @@
    "why": [
     "У меня́ — I have.",
     "но́вый телефо́н — nominative: the thing I have. Masculine adjective -ый."
-   ]
+   ],
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "id": "d2s10",
@@ -391,7 +447,11 @@
    "why": [
     "Он — he. хоро́ший — masculine adjective; after ш you write -ий.",
     "друг — nominative (no word for “is”)."
-   ]
+   ],
+   "photo": {
+    "id": "1511988617509-a57c8a288659",
+    "by": "Helena Lopes"
+   }
   },
   {
    "id": "d2s11",
@@ -458,7 +518,11 @@
     "Ма́ленькие — plural adjective -ие (after к: и, not ы).",
     "коты́ — nominative plural of кот; the stress moves to the ending.",
     "до́ма — at home."
-   ]
+   ],
+   "photo": {
+    "id": "1777210597714-5c14d3782065",
+    "by": "zeliha turk"
+   }
   },
   {
    "id": "d2s14",
@@ -478,7 +542,11 @@
     "нет + genitive: “there isn't (a) …”.",
     "большо́го — masculine genitive adjective -ого (said -ova).",
     "до́ма — genitive of дом (-а). Here до́ма = “of a house”, same spelling as “at home”."
-   ]
+   ],
+   "photo": {
+    "id": "1668015642451-a3bb11afb441",
+    "by": "Thomas Werneken"
+   }
   },
   {
    "id": "d2s15",
@@ -498,7 +566,11 @@
     "кни́га — nominative (this is the book).",
     "мое́й сестры́ — genitive = “whose?”: my sister's. Feminine adjective -ей / -ой, noun -ы.",
     "The owner comes AFTER the thing: кни́га сестры́ = sister's book."
-   ]
+   ],
+   "photo": {
+    "id": "1576872381149-7847515ce5d8",
+    "by": "Fang-Wei Lin"
+   }
   },
   {
    "id": "d2s16",
@@ -779,7 +851,11 @@
     "Кни́га — the subject; no “is” needed.",
     "в + prepositional = location (in the car).",
     "но́вой маши́не — feminine prepositional: adjective -ой, noun -е."
-   ]
+   ],
+   "photo": {
+    "id": "1550355291-bbee04a92027",
+    "by": "Adam Stefanca"
+   }
   },
   {
    "id": "d2s28",
@@ -798,7 +874,11 @@
    "why": [
     "говори́м о + prepositional = talk about.",
     "хоро́ших кни́гах — prepositional plural: adjective -их, noun -ах."
-   ]
+   ],
+   "photo": {
+    "id": "1576872381149-7847515ce5d8",
+    "by": "Fang-Wei Lin"
+   }
   }
  ],
  "notes": [

@@ -11,7 +11,11 @@
    "pic": "waving_hand.png",
    "id": "d4w1",
    "audio": "2ea5d89158.mp3",
-   "pr": "ZDRAST-vui-tye"
+   "pr": "ZDRAST-vui-tye",
+   "photo": {
+    "id": "1758600435233-258658d68648",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "phrase",
@@ -21,7 +25,11 @@
    "pic": "grinning_face_with_smiling_eyes.png",
    "id": "d4w2",
    "audio": "fcd886436c.mp3",
-   "pr": "pri-VYET"
+   "pr": "pri-VYET",
+   "photo": {
+    "id": "1758600435233-258658d68648",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "phrase",
@@ -32,7 +40,11 @@
    "say": "Меня́ зову́т.",
    "id": "d4w3",
    "audio": "80e9916385.mp3",
-   "pr": "mi-NYA -za-vut…"
+   "pr": "mi-NYA -za-vut…",
+   "photo": {
+    "id": "1521791136064-7986c2920216",
+    "by": "Cytonn Photography"
+   }
   },
   {
    "kind": "phrase",
@@ -43,7 +55,11 @@
    "say": "Как?",
    "id": "d4w4",
    "audio": "6464d0e567.mp3",
-   "pr": "kak?"
+   "pr": "kak?",
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "kind": "phrase",
@@ -53,7 +69,11 @@
    "pic": "handshake.png",
    "id": "d4w5",
    "audio": "cad06ee394.mp3",
-   "pr": "O-chin' p-ri-yat-na"
+   "pr": "O-chin' p-ri-yat-na",
+   "photo": {
+    "id": "1521791136064-7986c2920216",
+    "by": "Cytonn Photography"
+   }
   },
   {
    "kind": "phrase",
@@ -64,7 +84,11 @@
    "say": "Отку́да?",
    "id": "d4w6",
    "audio": "85e9f6bc53.mp3",
-   "pr": "at-KU-da?"
+   "pr": "at-KU-da?",
+   "photo": {
+    "id": "1524661135-423995f22d0b",
+    "by": "Andrew Stutesman"
+   }
   },
   {
    "kind": "phrase",
@@ -74,7 +98,11 @@
    "pic": "folded_hands.png",
    "id": "d4w7",
    "audio": "7cd62b96ac.mp3",
-   "pr": "spa-SI-ba"
+   "pr": "spa-SI-ba",
+   "photo": {
+    "id": "1526614180703-827d23e7c8f2",
+    "by": "Manuel Cosentino"
+   }
   },
   {
    "kind": "phrase",
@@ -84,7 +112,11 @@
    "pic": "smiling_face_with_smiling_eyes.png",
    "id": "d4w8",
    "audio": "b3d6a525b2.mp3",
-   "pr": "pa-ZHA-lus-ta"
+   "pr": "pa-ZHA-lus-ta",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   }
   },
   {
    "kind": "phrase",
@@ -94,7 +126,11 @@
    "pic": "raising_hands.png",
    "id": "d4w9",
    "audio": "ceeb1fe302.mp3",
-   "pr": "iz-vi-NI-tye"
+   "pr": "iz-vi-NI-tye",
+   "photo": {
+    "id": "1763060722684-db26bea7001d",
+    "by": "selcuk sarikoz"
+   }
   },
   {
    "kind": "phrase",
@@ -104,7 +140,11 @@
    "pic": "door.png",
    "id": "d4w10",
    "audio": "f2b7db76cf.mp3",
-   "pr": "da s-vi-DA-ni-ya"
+   "pr": "da s-vi-DA-ni-ya",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "phrase",
@@ -114,7 +154,11 @@
    "pic": "victory_hand.png",
    "id": "d4w11",
    "audio": "6696b6847e.mp3",
-   "pr": "pa-KA"
+   "pr": "pa-KA",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   }
   }
  ],
  "sentences": [
@@ -152,7 +196,11 @@
     "как — “how”: Russians ask “how do they call you?”, not “what is your name?”.",
     "вас — accusative of вы (polite you): the person being called.",
     "зову́т — звать (to call), они́ form: “they call”. There is no subject: it means people in general."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d4w2",
@@ -188,7 +236,11 @@
    "why": [
     "Хорошо́ — good / well (an adverb, not an adjective).",
     "А у тебя́? — “and with you?”: а = and (switching to the other person), у тебя́ = by you (genitive)."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d4w3",
@@ -204,7 +256,11 @@
    "why": [
     "Меня́ — accusative of я: “me”. Меня́ зову́т = they call me = my name is.",
     "Ива́н — the name stays in the nominative."
-   ]
+   ],
+   "photo": {
+    "id": "1521791136064-7986c2920216",
+    "by": "Cytonn Photography"
+   }
   },
   {
    "word": "d4w3",
@@ -220,7 +276,11 @@
    "why": [
     "Меня́ зову́т — “they call me”. The verb doesn't change for men or women.",
     "А́нна — nominative."
-   ]
+   ],
+   "photo": {
+    "id": "1521791136064-7986c2920216",
+    "by": "Cytonn Photography"
+   }
   },
   {
    "word": "d4w4",
@@ -235,7 +295,11 @@
    "pr": "kak ti-BYA za-VUT",
    "why": [
     "тебя́ — accusative of ты (informal). Use this with friends and people your age."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d4w4",
@@ -250,7 +314,11 @@
    "pr": "kak vas za-VUT",
    "why": [
     "вас — accusative of вы (polite or plural)."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d4w5",
@@ -305,7 +373,11 @@
    "why": [
     "Отку́да — “from where?”.",
     "вы — polite you. No verb needed: “where (are) you from?”."
-   ]
+   ],
+   "photo": {
+    "id": "1524661135-423995f22d0b",
+    "by": "Andrew Stutesman"
+   }
   },
   {
    "word": "d4w6",
@@ -320,7 +392,11 @@
    "pr": "at-KU-da tih",
    "why": [
     "ты — informal you. Same question for a friend."
-   ]
+   ],
+   "photo": {
+    "id": "1524661135-423995f22d0b",
+    "by": "Andrew Stutesman"
+   }
   },
   {
    "word": "d4w7",
@@ -335,7 +411,11 @@
    "pr": "spa-SI-ba bal'-SHO-ye",
    "why": [
     "Спаси́бо большо́е — “thank you very much”. большо́е (big) agrees with спаси́бо, which is neuter."
-   ]
+   ],
+   "photo": {
+    "id": "1526614180703-827d23e7c8f2",
+    "by": "Manuel Cosentino"
+   }
   },
   {
    "word": "d4w8",
@@ -369,7 +449,11 @@
    "pr": "spa-SI-ba pa-ZHA-lus-ta",
    "why": [
     "Пожа́луйста — here it means “you're welcome”, the answer to спаси́бо."
-   ]
+   ],
+   "photo": {
+    "id": "1526614180703-827d23e7c8f2",
+    "by": "Manuel Cosentino"
+   }
   },
   {
    "word": "d4w9",
@@ -447,7 +531,11 @@
    "why": [
     "из + genitive = from.",
     "Ли́вии — genitive of Ли́вия: countries in -ия change -я → -и."
-   ]
+   ],
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   }
   },
   {
    "mk": "Он из {Росси́|и}.",
@@ -464,7 +552,11 @@
    "pr": "on is ra-SI-i",
    "why": [
     "из Росси́и — Росси́я → Росси́и (-ия → -ии)."
-   ]
+   ],
+   "photo": {
+    "id": "1664019597420-da9184af1e9e",
+    "by": "Dmitry Ant"
+   }
   },
   {
    "mk": "Она́ из {Ла́тви|и}.",
@@ -481,7 +573,11 @@
    "pr": "a-NA is LAT-vi-i",
    "why": [
     "из Ла́твии — Ла́твия → Ла́твии."
-   ]
+   ],
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   }
   },
   {
    "mk": "Мы из {Кана́д|ы}.",
@@ -497,7 +593,11 @@
    "pr": "mih is ka-NA-dih",
    "why": [
     "из Кана́ды — Кана́да ends in -а, so the genitive is -ы (after д you write ы)."
-   ]
+   ],
+   "photo": {
+    "id": "1517935706615-2717063c2225",
+    "by": "mwangi gatheca"
+   }
   },
   {
    "mk": "Я живу́ в {Ри́г|е}.",

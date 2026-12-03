@@ -11,7 +11,11 @@
    "pic": "house_with_garden.png",
    "id": "d6w1",
    "audio": "c41a5e1388.mp3",
-   "pr": "si-MYA"
+   "pr": "si-MYA",
+   "photo": {
+    "id": "1761839258568-fd466a93f68b",
+    "by": "Land O'Lakes, Inc."
+   }
   },
   {
    "kind": "noun",
@@ -22,7 +26,11 @@
    "note": "Formal word: мать (gen. ма́тери).",
    "id": "d6w2",
    "audio": "85fd157b70.mp3",
-   "pr": "MA-ma"
+   "pr": "MA-ma",
+   "photo": {
+    "id": "1647616906873-ba5d9b8a7b7d",
+    "by": "Trust Katsande"
+   }
   },
   {
    "kind": "noun",
@@ -33,7 +41,11 @@
    "note": "Masculine, but it changes like кни́га: па́пы, па́пе, па́пу. Formal word: оте́ц (gen. отца́).",
    "id": "d6w3",
    "audio": "30d6b55a04.mp3",
-   "pr": "PA-pa"
+   "pr": "PA-pa",
+   "photo": {
+    "id": "1555474488-d2282fe0593f",
+    "by": "Ronnie George"
+   }
   },
   {
    "kind": "noun",
@@ -44,7 +56,11 @@
    "note": "Only used in the plural.",
    "id": "d6w4",
    "audio": "cd5813ecfb.mp3",
-   "pr": "ra-DI-ti-li"
+   "pr": "ra-DI-ti-li",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   }
   },
   {
    "kind": "noun",
@@ -55,7 +71,11 @@
    "note": "Plural: сыновья́.",
    "id": "d6w5",
    "audio": "dd0da91961.mp3",
-   "pr": "sihn"
+   "pr": "sihn",
+   "photo": {
+    "id": "1547948577-438c80482068",
+    "by": "Jakob Owens"
+   }
   },
   {
    "kind": "noun",
@@ -66,7 +86,11 @@
    "note": "Irregular: до́чери (gen.), до́чери (pl.).",
    "id": "d6w6",
    "audio": "7281fd2a86.mp3",
-   "pr": "doch'"
+   "pr": "doch'",
+   "photo": {
+    "id": "1764697383508-b7f53784ffc0",
+    "by": "Jackie Best"
+   }
   },
   {
    "kind": "noun",
@@ -77,7 +101,11 @@
    "note": "Plural is a different word: де́ти.",
    "id": "d6w7",
    "audio": "db5d9d5da7.mp3",
-   "pr": "ri-BYO-nak"
+   "pr": "ri-BYO-nak",
+   "photo": {
+    "id": "1770059706518-ece8f7264055",
+    "by": "Ana Curcan"
+   }
   },
   {
    "kind": "noun",
@@ -88,7 +116,11 @@
    "note": "Genitive: дете́й (5 дете́й, у нас нет дете́й).",
    "id": "d6w8",
    "audio": "46c6b827b6.mp3",
-   "pr": "DYE-ti"
+   "pr": "DYE-ti",
+   "photo": {
+    "id": "1547948577-438c80482068",
+    "by": "Jakob Owens"
+   }
   },
   {
    "kind": "noun",
@@ -98,7 +130,11 @@
    "pic": "old_woman.png",
    "id": "d6w9",
    "audio": "c572cdbead.mp3",
-   "pr": "BA-bush-ka"
+   "pr": "BA-bush-ka",
+   "photo": {
+    "id": "1593100126453-19b562a800c1",
+    "by": "Ekaterina Shakharova"
+   }
   },
   {
    "kind": "noun",
@@ -109,7 +145,11 @@
    "note": "Masculine, but it changes like кни́га (like па́па).",
    "id": "d6w10",
    "audio": "6348207558.mp3",
-   "pr": "DYE-dush-ka"
+   "pr": "DYE-dush-ka",
+   "photo": {
+    "id": "1758612897150-210b2a72b275",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "noun",
@@ -119,7 +159,11 @@
    "pic": "man_in_tuxedo.png",
    "id": "d6w11",
    "audio": "8934af3be7.mp3",
-   "pr": "mush"
+   "pr": "mush",
+   "photo": {
+    "id": "1664019597420-da9184af1e9e",
+    "by": "Dmitry Ant"
+   }
   },
   {
    "kind": "noun",
@@ -129,7 +173,11 @@
    "pic": "woman_with_veil.png",
    "id": "d6w12",
    "audio": "ae1a00b2c8.mp3",
-   "pr": "zhe-NA"
+   "pr": "zhe-NA",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   }
   }
  ],
  "sentences": [
@@ -186,7 +234,11 @@
    "why": [
     "Ма́ма — subject.",
     "до́ма — at home. No verb “is”."
-   ]
+   ],
+   "photo": {
+    "id": "1647616906873-ba5d9b8a7b7d",
+    "by": "Trust Katsande"
+   }
   },
   {
    "word": "d6w2",
@@ -264,7 +316,11 @@
     "Мои́ — plural my (роди́тели is plural).",
     "живу́т — жить, они́ form.",
     "в Ли́вии — prepositional."
-   ]
+   ],
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   }
   },
   {
    "word": "d6w4",
@@ -280,7 +336,11 @@
    "why": [
     "У меня́ — I have.",
     "хоро́шие — plural adjective (after ш: -ие)."
-   ]
+   ],
+   "photo": {
+    "id": "1547948577-438c80482068",
+    "by": "Jakob Owens"
+   }
   },
   {
    "word": "d6w5",
@@ -296,7 +356,11 @@
    "why": [
     "У них — they have (them + н after у).",
     "сын — nominative."
-   ]
+   ],
+   "photo": {
+    "id": "1547948577-438c80482068",
+    "by": "Jakob Owens"
+   }
   },
   {
    "word": "d6w5",
@@ -313,7 +377,11 @@
     "Их — their (never changes).",
     "сы́ну — dative of сын: age is “to” someone.",
     "пять лет — 5 → genitive plural лет."
-   ]
+   ],
+   "photo": {
+    "id": "1547948577-438c80482068",
+    "by": "Jakob Owens"
+   }
   },
   {
    "word": "d6w6",
@@ -327,7 +395,11 @@
    "pr": "E-ta ma-YA doch'",
    "why": [
     "моя́ — дочь is feminine (ends in -ь)."
-   ]
+   ],
+   "photo": {
+    "id": "1764697383508-b7f53784ffc0",
+    "by": "Jackie Best"
+   }
   },
   {
    "word": "d6w6",
@@ -404,7 +476,11 @@
    "why": [
     "У вас — polite “do you have”.",
     "де́ти — nominative plural (children); the singular is a different word, ребёнок."
-   ]
+   ],
+   "photo": {
+    "id": "1547948577-438c80482068",
+    "by": "Jakob Owens"
+   }
   },
   {
    "word": "d6w8",
@@ -500,7 +576,11 @@
    "why": [
     "Её муж — her husband.",
     "из Росси́и — из + genitive."
-   ]
+   ],
+   "photo": {
+    "id": "1664019597420-da9184af1e9e",
+    "by": "Dmitry Ant"
+   }
   },
   {
    "word": "d6w12",
@@ -516,7 +596,11 @@
    "why": [
     "Его́ жена́ — his wife.",
     "из Ла́твии — из + genitive."
-   ]
+   ],
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   }
   },
   {
    "mk": "Как зову́т {тво|ю́} {ма́м|у}?",
@@ -535,7 +619,11 @@
     "Как зову́т…? — “how do they call…”: the person is the OBJECT, so accusative.",
     "твою́ — feminine accusative of твой (-ю).",
     "ма́му — accusative of ма́ма (-у)."
-   ]
+   ],
+   "photo": {
+    "id": "1647616906873-ba5d9b8a7b7d",
+    "by": "Trust Katsande"
+   }
   },
   {
    "mk": "Э́то кни́га {мо|е́й} {ма́м|ы}.",
@@ -553,7 +641,11 @@
    "why": [
     "кни́га — nominative.",
     "мое́й ма́мы — genitive = whose? my mum's. Adjective -ей, noun -ы."
-   ]
+   ],
+   "photo": {
+    "id": "1576872381149-7847515ce5d8",
+    "by": "Fang-Wei Lin"
+   }
   },
   {
    "mk": "Я пишу́ {па́п|е}.",
@@ -593,7 +685,11 @@
    "why": [
     "два бра́та — after 2: genitive singular.",
     "одна́ сестра́ — after 1: nominative; одна́ because сестра́ is feminine."
-   ]
+   ],
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   }
   },
   {
    "mk": "Ско́лько у тебя́ {бра́ть|ев}?",
@@ -611,7 +707,11 @@
    "why": [
     "Ско́лько + genitive plural.",
     "бра́тьев — genitive plural of брат (plural бра́тья → бра́тьев)."
-   ]
+   ],
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   }
   }
  ],
  "notes": [

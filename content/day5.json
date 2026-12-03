@@ -12,7 +12,11 @@
    "note": "Polite or plural: вы.",
    "id": "d5w1",
    "audio": "6421a53c53.mp3",
-   "pr": "tih"
+   "pr": "tih",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "pron",
@@ -23,7 +27,11 @@
    "note": "он also means “it” for masculine things: Где дом? — Он там.",
    "id": "d5w2",
    "audio": "e7e72986e0.mp3",
-   "pr": "on"
+   "pr": "on",
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "kind": "pron",
@@ -34,7 +42,11 @@
    "note": "Где кни́га? — Она́ здесь. (It is here.)",
    "id": "d5w3",
    "audio": "05a1a8210f.mp3",
-   "pr": "a-NA"
+   "pr": "a-NA",
+   "photo": {
+    "id": "1503676382389-4809596d5290",
+    "by": "Element5 Digital"
+   }
   },
   {
    "kind": "pron",
@@ -45,7 +57,11 @@
    "note": "For neuter nouns: окно́, письмо́ → оно́.",
    "id": "d5w4",
    "audio": "4d4aa364e9.mp3",
-   "pr": "a-NO"
+   "pr": "a-NO",
+   "photo": {
+    "id": "1566125882500-87e10f726cdc",
+    "by": "Kate Macate"
+   }
   },
   {
    "kind": "pron",
@@ -55,7 +71,11 @@
    "pic": "people_hugging.png",
    "id": "d5w5",
    "audio": "78ee86abec.mp3",
-   "pr": "mih"
+   "pr": "mih",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   }
   },
   {
    "kind": "pron",
@@ -65,7 +85,11 @@
    "pic": "busts_in_silhouette.png",
    "id": "d5w6",
    "audio": "5ddf8ec8a4.mp3",
-   "pr": "vih"
+   "pr": "vih",
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "kind": "pron",
@@ -75,7 +99,11 @@
    "pic": "houses.png",
    "id": "d5w7",
    "audio": "0f47b9d266.mp3",
-   "pr": "a-NI"
+   "pr": "a-NI",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   }
   },
   {
    "kind": "poss",
@@ -112,7 +140,11 @@
    },
    "id": "d5w8",
    "audio": "578a09191a.mp3",
-   "pr": "moi / ma-YA / ma-YO / ma-I"
+   "pr": "moi / ma-YA / ma-YO / ma-I",
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "kind": "poss",
@@ -125,7 +157,11 @@
    "pic": "index_pointing_at_the_viewer.png",
    "id": "d5w9",
    "audio": "2678b335ee.mp3",
-   "pr": "tvoi / tva-YA / tva-YO / tva-I"
+   "pr": "tvoi / tva-YA / tva-YO / tva-I",
+   "photo": {
+    "id": "1550355291-bbee04a92027",
+    "by": "Adam Stefanca"
+   }
   },
   {
    "kind": "poss",
@@ -138,7 +174,11 @@
    "pic": "house.png",
    "id": "d5w10",
    "audio": "29b5a495a8.mp3",
-   "pr": "nash / NA-sha / NA-she / NA-shi"
+   "pr": "nash / NA-sha / NA-she / NA-shi",
+   "photo": {
+    "id": "1668015642451-a3bb11afb441",
+    "by": "Thomas Werneken"
+   }
   },
   {
    "kind": "poss",
@@ -151,7 +191,11 @@
    "pic": "briefcase.png",
    "id": "d5w11",
    "audio": "23f426e100.mp3",
-   "pr": "vash / VA-sha / VA-she / VA-shi"
+   "pr": "vash / VA-sha / VA-she / VA-shi",
+   "photo": {
+    "id": "1779533085628-f9798a09f811",
+    "by": "Mustafi Numann"
+   }
   },
   {
    "kind": "poss",
@@ -167,7 +211,11 @@
    "note": "These never change: его́ брат, его́ сестра́, его́ друзья́. Said yi-VO, yi-YO, ikh.",
    "id": "d5w12",
    "audio": "660675c51d.mp3",
-   "pr": "yi-VO / ye-YO / ikh"
+   "pr": "yi-VO / ye-YO / ikh",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   }
   },
   {
    "kind": "word",
@@ -178,7 +226,11 @@
    "note": "У меня́ есть… = I have… (literally: by me there is…).",
    "id": "d5w13",
    "audio": "12fe235616.mp3",
-   "pr": "yest'"
+   "pr": "yest'",
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "kind": "word",
@@ -189,7 +241,11 @@
    "note": "У меня́ нет + genitive: нет маши́ны, нет бра́та.",
    "id": "d5w14",
    "audio": "53cb3ac6a1.mp3",
-   "pr": "nyet"
+   "pr": "nyet",
+   "photo": {
+    "id": "1550355291-bbee04a92027",
+    "by": "Adam Stefanca"
+   }
   }
  ],
  "sentences": [
@@ -227,7 +283,11 @@
    "why": [
     "говори́шь — говори́ть, ты form (-ишь, pattern 2).",
     "по-ру́сски — in Russian."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d5w2",
@@ -243,7 +303,11 @@
    "why": [
     "мой телефо́н — masculine.",
     "Он здесь — телефо́н is masculine, so “it” is он (he). Russians use он / она́ / оно́ for things too."
-   ]
+   ],
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "word": "d5w2",
@@ -258,7 +322,11 @@
    "pr": "on is LI-vi-i",
    "why": [
     "Он из + genitive: Ли́вия → Ли́вии."
-   ]
+   ],
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   }
   },
   {
    "word": "d5w3",
@@ -273,7 +341,11 @@
    "pr": "a-NA stu-DYENT-ka",
    "why": [
     "студе́нтка — female student (-ка makes it feminine)."
-   ]
+   ],
+   "photo": {
+    "id": "1503676382389-4809596d5290",
+    "by": "Element5 Digital"
+   }
   },
   {
    "word": "d5w3",
@@ -289,7 +361,11 @@
    "why": [
     "кни́га is feminine → “it” = она́.",
     "на столе́ — на + prepositional of стол: on the table."
-   ]
+   ],
+   "photo": {
+    "id": "1576872381149-7847515ce5d8",
+    "by": "Fang-Wei Lin"
+   }
   },
   {
    "word": "d5w4",
@@ -305,7 +381,11 @@
    "why": [
     "письмо́ is neuter → “it” = оно́.",
     "здесь — here."
-   ]
+   ],
+   "photo": {
+    "id": "1566125882500-87e10f726cdc",
+    "by": "Kate Macate"
+   }
   },
   {
    "word": "d5w5",
@@ -359,7 +439,11 @@
    "why": [
     "говори́те — говори́ть, вы form (-ите).",
     "по-англи́йски — in English."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d5w6",
@@ -394,7 +478,11 @@
    "why": [
     "Они́ — they.",
     "из Ла́твии — из + genitive."
-   ]
+   ],
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   }
   },
   {
    "word": "d5w7",
@@ -410,7 +498,11 @@
    "why": [
     "Где они́? — where are they?",
     "до́ма — at home."
-   ]
+   ],
+   "photo": {
+    "id": "1583847268964-b28dc8f51f92",
+    "by": "Minh Pham"
+   }
   },
   {
    "word": "d5w8",
@@ -425,7 +517,11 @@
    "pr": "E-ta moi ti-li-FON",
    "why": [
     "мой — masculine, matching телефо́н."
-   ]
+   ],
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "word": "d5w8",
@@ -499,7 +595,11 @@
    "pr": "E-ta VA-she MYES-ta",
    "why": [
     "ва́ше — neuter “your” (polite), matching ме́сто (seat, place), which is neuter (-о)."
-   ]
+   ],
+   "photo": {
+    "id": "1779533085628-f9798a09f811",
+    "by": "Mustafi Numann"
+   }
   },
   {
    "word": "d5w12",
@@ -533,7 +633,11 @@
    "pr": "E-ta ye-YO sist-RA",
    "why": [
     "её — “her”: never changes. Said yi-YO."
-   ]
+   ],
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   }
   },
   {
    "word": "d5w12",
@@ -568,7 +672,11 @@
    "why": [
     "У тебя́ есть…? — do you have…? (by you is there…?).",
     "Да, есть — the short answer just repeats есть: “yes, there is”."
-   ]
+   ],
+   "photo": {
+    "id": "1592890288564-76628a30a657",
+    "by": "Jonas Leupe"
+   }
   },
   {
    "word": "d5w14",
@@ -584,7 +692,11 @@
    "why": [
     "маши́на — nominative after есть.",
     "Нет — no."
-   ]
+   ],
+   "photo": {
+    "id": "1550355291-bbee04a92027",
+    "by": "Adam Stefanca"
+   }
   },
   {
    "mk": "У меня́ нет {маши́н|ы}.",
@@ -601,7 +713,11 @@
    "pr": "u mi-NYA nyet ma-SHI-nih",
    "why": [
     "нет + genitive: маши́на → маши́ны (-а → -ы). Once you say “there is NO”, the thing goes into the genitive."
-   ]
+   ],
+   "photo": {
+    "id": "1550355291-bbee04a92027",
+    "by": "Adam Stefanca"
+   }
   },
   {
    "mk": "У нас нет {хле́б|а}.",
@@ -640,7 +756,11 @@
    "why": [
     "у + genitive of он = него́: after a preposition он / она́ / они́ get an extra н.",
     "сестра́ — nominative after есть."
-   ]
+   ],
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   }
   },
   {
    "mk": "У {неё} есть кот.",

@@ -12,7 +12,11 @@
    "note": "Always plural: мои́ де́ньги. Genitive: де́нег (у меня́ нет де́нег).",
    "id": "d14w1",
    "pr": "DYEN'-gi",
-   "audio": "a68f2c97da.mp3"
+   "audio": "a68f2c97da.mp3",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   }
   },
   {
    "kind": "verb",
@@ -62,7 +66,11 @@
    },
    "id": "d14w2",
    "pr": "pa-ku-PAT' / ku-PIT'",
-   "audio": "b6d55f9d46.mp3"
+   "audio": "b6d55f9d46.mp3",
+   "photo": {
+    "id": "1608198093002-ad4e005484ec",
+    "by": "mohamed hassouna"
+   }
   },
   {
    "kind": "verb",
@@ -73,7 +81,11 @@
    "note": "плачу́, пла́тишь, пла́тит… (т → ч in the я form).",
    "id": "d14w3",
    "pr": "pla-TIT' / zap-la-TIT'",
-   "audio": "bf43bb5d14.mp3"
+   "audio": "bf43bb5d14.mp3",
+   "photo": {
+    "id": "1556740720-776b84291f8e",
+    "by": "Blake Wisz"
+   }
   },
   {
    "kind": "adj",
@@ -84,7 +96,11 @@
    "note": "Э́то до́рого! = That's expensive! (adverb до́рого).",
    "id": "d14w4",
    "pr": "da-ra-GOI",
-   "audio": "86b772d0ed.mp3"
+   "audio": "86b772d0ed.mp3",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   }
   },
   {
    "kind": "adj",
@@ -95,7 +111,11 @@
    "note": "Adverb: дёшево.",
    "id": "d14w5",
    "pr": "di-SHO-vih",
-   "audio": "c3ca4d992b.mp3"
+   "audio": "c3ca4d992b.mp3",
+   "photo": {
+    "id": "1488459716781-31db52582fe9",
+    "by": "Jacopo Maiarelli"
+   }
   },
   {
    "kind": "noun",
@@ -106,7 +126,11 @@
    "note": "ка́ртой = by card (instrumental).",
    "id": "d14w6",
    "pr": "KAR-ta",
-   "audio": "b772d7b60d.mp3"
+   "audio": "b772d7b60d.mp3",
+   "photo": {
+    "id": "1567130538731-d510fa214fdc",
+    "by": "Joshua Freake"
+   }
   },
   {
    "kind": "noun",
@@ -117,7 +141,11 @@
    "note": "An adjective used as a noun, always plural: нали́чными = in cash.",
    "id": "d14w7",
    "pr": "na-LICH-nih-ye",
-   "audio": "2063bd6171.mp3"
+   "audio": "2063bd6171.mp3",
+   "photo": {
+    "id": "1556740720-776b84291f8e",
+    "by": "Blake Wisz"
+   }
   },
   {
    "kind": "noun",
@@ -127,7 +155,11 @@
    "pic": "label.png",
    "id": "d14w8",
    "pr": "SKID-ka",
-   "audio": "4fa5a7fdab.mp3"
+   "audio": "4fa5a7fdab.mp3",
+   "photo": {
+    "id": "1760565030346-4b947220fe3a",
+    "by": "Iuliia Pilipeichenko"
+   }
   },
   {
    "kind": "noun",
@@ -137,7 +169,11 @@
    "pic": "dress.png",
    "id": "d14w9",
    "pr": "raz-MYER",
-   "audio": "52dbfe9ff5.mp3"
+   "audio": "52dbfe9ff5.mp3",
+   "photo": {
+    "id": "1753161028168-ecb995559560",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "noun",
@@ -147,7 +183,11 @@
    "pic": "receipt.png",
    "id": "d14w10",
    "pr": "chyek",
-   "audio": "d8b54557df.mp3"
+   "audio": "d8b54557df.mp3",
+   "photo": {
+    "id": "1731686602391-7484df33a03c",
+    "by": "Annie Spratt"
+   }
   },
   {
    "kind": "num",
@@ -338,7 +378,11 @@
    ],
    "id": "d14s4",
    "pr": "shto tih ku-PIL",
-   "audio": "a67b16966c.mp3"
+   "audio": "a67b16966c.mp3",
+   "photo": {
+    "id": "1483985988355-763728e1935b",
+    "by": "freestocks"
+   }
   },
   {
    "word": "d14w2",
@@ -433,7 +477,11 @@
    ],
    "id": "d14s9",
    "pr": "E-ta SLISH-kam DO-ra-ga",
-   "audio": "17272fc0ae.mp3"
+   "audio": "17272fc0ae.mp3",
+   "photo": {
+    "id": "1571907483086-3c0ea40cc16d",
+    "by": "Angèle Kamp"
+   }
   },
   {
    "word": "d14w5",
@@ -467,7 +515,11 @@
    ],
    "id": "d14s11",
    "pr": "u vas yest' KAR-ta RI-gi",
-   "audio": "7760c5c0c5.mp3"
+   "audio": "7760c5c0c5.mp3",
+   "photo": {
+    "id": "1567130538731-d510fa214fdc",
+    "by": "Joshua Freake"
+   }
   },
   {
    "word": "d14w7",
@@ -501,7 +553,11 @@
    ],
    "id": "d14s13",
    "pr": "si-VOD-nya SKID-ka pyat'-di-SYAT pra-TSEN-taf",
-   "audio": "186b5e2225.mp3"
+   "audio": "186b5e2225.mp3",
+   "photo": {
+    "id": "1760565030346-4b947220fe3a",
+    "by": "Iuliia Pilipeichenko"
+   }
   },
   {
    "word": "d14w9",
@@ -592,7 +648,11 @@
    ],
    "id": "d14s18",
    "pr": "dvye TIH-sya-chi pya-TSOT",
-   "audio": "4f212dff41.mp3"
+   "audio": "4f212dff41.mp3",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   }
   },
   {
    "word": "d14w12",
@@ -689,7 +749,11 @@
    "id": "d14s23",
    "ru": "Ско́лько сто́ит э́та ша́пка?",
    "pr": "SKOL'-ka STO-it E-ta SHAP-ka",
-   "audio": "10abffd2e2.mp3"
+   "audio": "10abffd2e2.mp3",
+   "photo": {
+    "id": "1571907483086-3c0ea40cc16d",
+    "by": "Angèle Kamp"
+   }
   },
   {
    "mk": "Ско́лько сто́ят {э́т|и} {брю́к|и}?",

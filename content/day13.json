@@ -12,7 +12,11 @@
    "note": "кра́сный, кра́сная, кра́сное, кра́сные. Кра́сная пло́щадь = Red Square.",
    "id": "d13w1",
    "pr": "KRAS-nih",
-   "audio": "2db23b411a.mp3"
+   "audio": "2db23b411a.mp3",
+   "photo": {
+    "id": "1612736873428-d2367aecd118",
+    "by": "Brecht Denil"
+   }
   },
   {
    "kind": "adj",
@@ -23,7 +27,11 @@
    "note": "A “soft” adjective: си́ний, си́няя, си́нее, си́ние. Light blue is a different colour in Russian: голубо́й.",
    "id": "d13w2",
    "pr": "SI-niy",
-   "audio": "cc1b5e30aa.mp3"
+   "audio": "cc1b5e30aa.mp3",
+   "photo": {
+    "id": "1714729382668-7bc3bb261662",
+    "by": "TuanAnh Blue"
+   }
   },
   {
    "kind": "adj",
@@ -33,7 +41,11 @@
    "pic": "green_circle.png",
    "id": "d13w3",
    "pr": "zi-LYO-nih",
-   "audio": "3d7f0174c4.mp3"
+   "audio": "3d7f0174c4.mp3",
+   "photo": {
+    "id": "1672669612505-0e9f2939d351",
+    "by": "Kristaps Grundsteins"
+   }
   },
   {
    "kind": "adj",
@@ -43,7 +55,11 @@
    "pic": "yellow_circle.png",
    "id": "d13w4",
    "pr": "ZHOL-tih",
-   "audio": "af230f9e35.mp3"
+   "audio": "af230f9e35.mp3",
+   "photo": {
+    "id": "1628947733273-cdae71c9bfd3",
+    "by": "Nick Fewings"
+   }
   },
   {
    "kind": "adj",
@@ -53,7 +69,11 @@
    "pic": "black_circle.png",
    "id": "d13w5",
    "pr": "CHOR-nih",
-   "audio": "d13dce4870.mp3"
+   "audio": "d13dce4870.mp3",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   }
   },
   {
    "kind": "adj",
@@ -63,7 +83,11 @@
    "pic": "white_circle.png",
    "id": "d13w6",
    "pr": "BYE-lih",
-   "audio": "aabac279a9.mp3"
+   "audio": "aabac279a9.mp3",
+   "photo": {
+    "id": "1603252109612-24fa03d145c8",
+    "by": "Nimble Made"
+   }
   },
   {
    "kind": "noun",
@@ -74,7 +98,11 @@
    "note": "Како́го цве́та…? = What colour is…? (genitive).",
    "id": "d13w7",
    "pr": "tsvyet",
-   "audio": "ad485e90ae.mp3"
+   "audio": "ad485e90ae.mp3",
+   "photo": {
+    "id": "1550355291-bbee04a92027",
+    "by": "Adam Stefanca"
+   }
   },
   {
    "kind": "noun",
@@ -84,7 +112,11 @@
    "pic": "coat.png",
    "id": "d13w8",
    "pr": "KURT-ka",
-   "audio": "0dabe2dcff.mp3"
+   "audio": "0dabe2dcff.mp3",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   }
   },
   {
    "kind": "noun",
@@ -94,7 +126,11 @@
    "pic": "t-shirt.png",
    "id": "d13w9",
    "pr": "ru-BASH-ka",
-   "audio": "43a1321375.mp3"
+   "audio": "43a1321375.mp3",
+   "photo": {
+    "id": "1603252109612-24fa03d145c8",
+    "by": "Nimble Made"
+   }
   },
   {
    "kind": "noun",
@@ -105,7 +141,11 @@
    "note": "Only plural, like English “trousers”: мои́ брю́ки.",
    "id": "d13w10",
    "pr": "BRYU-ki",
-   "audio": "2577467107.mp3"
+   "audio": "2577467107.mp3",
+   "photo": {
+    "id": "1714729382668-7bc3bb261662",
+    "by": "TuanAnh Blue"
+   }
   },
   {
    "kind": "noun",
@@ -115,7 +155,11 @@
    "pic": "billed_cap.png",
    "id": "d13w11",
    "pr": "SHAP-ka",
-   "audio": "e0ed8ad20d.mp3"
+   "audio": "e0ed8ad20d.mp3",
+   "photo": {
+    "id": "1677253170860-b5f20dab49c3",
+    "by": "Marcin Skalij"
+   }
   },
   {
    "kind": "verb",
@@ -158,7 +202,11 @@
    },
    "id": "d13w12",
    "pr": "na-SIT'",
-   "audio": "5168c28e57.mp3"
+   "audio": "5168c28e57.mp3",
+   "photo": {
+    "id": "1753161028168-ecb995559560",
+    "by": "Vitaly Gariev"
+   }
   }
  ],
  "notes": [
@@ -434,7 +482,11 @@
    ],
    "id": "d13s11",
    "pr": "byez KURT-ki KHO-lad-na",
-   "audio": "f5c998d3de.mp3"
+   "audio": "f5c998d3de.mp3",
+   "photo": {
+    "id": "1677253170860-b5f20dab49c3",
+    "by": "Marcin Skalij"
+   }
   },
   {
    "word": "d13w9",
@@ -528,7 +580,11 @@
    "id": "d13s16",
    "ru": "Кра́сный цвет",
    "pr": "KRAS-nih tsvyet",
-   "audio": "06ca99bef4.mp3"
+   "audio": "06ca99bef4.mp3",
+   "photo": {
+    "id": "1612736873428-d2367aecd118",
+    "by": "Brecht Denil"
+   }
   },
   {
    "mk": "{Кра́сн|ая} {ку́ртк|а}",
@@ -565,7 +621,11 @@
    "id": "d13s18",
    "ru": "Кра́сное я́блоко",
    "pr": "KRAS-na-ye YAB-la-ka",
-   "audio": "3693d9481e.mp3"
+   "audio": "3693d9481e.mp3",
+   "photo": {
+    "id": "1630563451961-ac2ff27616ab",
+    "by": "Tobi"
+   }
   },
   {
    "mk": "{Кра́сн|ые} {брю́к|и}",
@@ -582,7 +642,11 @@
    "id": "d13s19",
    "ru": "Кра́сные брю́ки",
    "pr": "KRAS-nih-ye BRYU-ki",
-   "audio": "f711634a32.mp3"
+   "audio": "f711634a32.mp3",
+   "photo": {
+    "id": "1611501957840-08060c4e485e",
+    "by": "Maximilian Jaenicke"
+   }
   },
   {
    "mk": "Я ношу́ {чёрн|ую} {ша́пк|у}.",
@@ -599,7 +663,11 @@
    "id": "d13s20",
    "ru": "Я ношу́ чёрную ша́пку.",
    "pr": "ya na-SHU CHOR-nu-yu SHAP-ku",
-   "audio": "5eeb9261bc.mp3"
+   "audio": "5eeb9261bc.mp3",
+   "photo": {
+    "id": "1793560386411-520ae81edca5",
+    "by": "Bernd Dittrich"
+   }
   },
   {
    "mk": "Я ви́жу {бе́л|ый} {авто́бус}.",
@@ -616,7 +684,11 @@
    "id": "d13s21",
    "ru": "Я ви́жу бе́лый авто́бус.",
    "pr": "ya VI-zhu BYE-lih av-TO-bus",
-   "audio": "12677d4c25.mp3"
+   "audio": "12677d4c25.mp3",
+   "photo": {
+    "id": "1667921419930-c2f90ebbffd5",
+    "by": "chris robert"
+   }
   }
  ],
  "video": "videos/day13.mp4"

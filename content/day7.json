@@ -44,7 +44,11 @@
    },
    "id": "d7w1",
    "audio": "a97d51b335.mp3",
-   "pr": "zhit'"
+   "pr": "zhit'",
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   }
   },
   {
    "kind": "verb",
@@ -87,7 +91,11 @@
    },
    "id": "d7w2",
    "audio": "94cfd4a2f1.mp3",
-   "pr": "ra-BO-tat'"
+   "pr": "ra-BO-tat'",
+   "photo": {
+    "id": "1764983255241-3768b4df0c57",
+    "by": "Leo_Visions"
+   }
   },
   {
    "kind": "noun",
@@ -98,7 +106,11 @@
    "note": "на рабо́те = at work, на рабо́ту = to work (на, not в!).",
    "id": "d7w3",
    "audio": "8a453dff4c.mp3",
-   "pr": "ra-BO-ta"
+   "pr": "ra-BO-ta",
+   "photo": {
+    "id": "1555474488-d2282fe0593f",
+    "by": "Ronnie George"
+   }
   },
   {
    "kind": "verb",
@@ -141,7 +153,11 @@
    },
    "id": "d7w4",
    "audio": "45ca94f4cd.mp3",
-   "pr": "u-CHI-tsya"
+   "pr": "u-CHI-tsya",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   }
   },
   {
    "kind": "verb",
@@ -191,7 +207,11 @@
    },
    "id": "d7w5",
    "audio": "5b4157aa49.mp3",
-   "pr": "ga-va-RIT' / ska-ZAT'"
+   "pr": "ga-va-RIT' / ska-ZAT'",
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "kind": "verb",
@@ -234,7 +254,11 @@
    },
    "id": "d7w6",
    "audio": "7be2ebe29d.mp3",
-   "pr": "znat'"
+   "pr": "znat'",
+   "photo": {
+    "id": "1550379877-456d16c9fa13",
+    "by": "mana5280"
+   }
   },
   {
    "kind": "verb",
@@ -277,7 +301,11 @@
    },
    "id": "d7w7",
    "audio": "8a1c59514d.mp3",
-   "pr": "lyu-BIT'"
+   "pr": "lyu-BIT'",
+   "photo": {
+    "id": "1547347298-4074fc3086f0",
+    "by": "Vince Fleming"
+   }
   },
   {
    "kind": "verb",
@@ -320,7 +348,11 @@
    },
    "id": "d7w8",
    "audio": "0b59fef563.mp3",
-   "pr": "kha-TYET'"
+   "pr": "kha-TYET'",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   }
   },
   {
    "kind": "verb",
@@ -363,7 +395,11 @@
    },
    "id": "d7w9",
    "audio": "75db1d60df.mp3",
-   "pr": "moch'"
+   "pr": "moch'",
+   "photo": {
+    "id": "1586726370832-3440a511e479",
+    "by": "Sebastian Dumitru"
+   }
   },
   {
    "kind": "word",
@@ -374,7 +410,11 @@
    "note": "по- + language + -ски: по-ру́сски, по-англи́йски, по-ара́бски, по-латы́шски.",
    "id": "d7w10",
    "audio": "dd5dfaffd6.mp3",
-   "pr": "pa-ang-LIIS-ki"
+   "pr": "pa-ang-LIIS-ki",
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "kind": "word",
@@ -384,7 +424,11 @@
    "pic": "globe_showing_europe-africa.png",
    "id": "d7w11",
    "audio": "50a4f7c9a6.mp3",
-   "pr": "pa-a-RABS-ki"
+   "pr": "pa-a-RABS-ki",
+   "photo": {
+    "id": "1647616906873-ba5d9b8a7b7d",
+    "by": "Trust Katsande"
+   }
   }
  ],
  "sentences": [
@@ -402,7 +446,11 @@
    "why": [
     "Где — where (location).",
     "живёшь — жить, ты form: живу́, живёшь, живёт… (ё is always stressed)."
-   ]
+   ],
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   }
   },
   {
    "word": "d7w1",
@@ -556,7 +604,11 @@
    "why": [
     "говорю́ — говори́ть, я form.",
     "по-ара́бски и по-англи́йски — in Arabic and in English: по- + -ски, never change."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d7w5",
@@ -591,7 +643,11 @@
    "pr": "shto on ska-ZAL",
    "why": [
     "сказа́л — сказа́ть, past, masculine. Perfective: said once. (говори́л = was saying / used to say.)"
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d7w6",
@@ -606,7 +662,11 @@
    "pr": "ya ni ZNA-yu",
    "why": [
     "не зна́ю — знать, я form, with не before the verb: I don't know."
-   ]
+   ],
+   "photo": {
+    "id": "1550379877-456d16c9fa13",
+    "by": "mana5280"
+   }
   },
   {
    "word": "d7w6",
@@ -622,7 +682,11 @@
    "why": [
     "зна́ешь — знать, ты form.",
     "где апте́ка — an indirect question: no change in word order, just a comma."
-   ]
+   ],
+   "photo": {
+    "id": "1580281657527-47f249e8f4df",
+    "by": "National Cancer Institute"
+   }
   },
   {
    "word": "d7w7",
@@ -696,7 +760,11 @@
    "pr": "shto vih kha-TI-tye",
    "why": [
     "хоти́те — хоте́ть, вы form (plural forms are pattern 2: хоти́м, хоти́те, хотя́т)."
-   ]
+   ],
+   "photo": {
+    "id": "1767324672864-68a0f610ccbc",
+    "by": "You Le"
+   }
   },
   {
    "word": "d7w9",
@@ -712,7 +780,11 @@
    "why": [
     "могу́ — мочь, я form (irregular: могу́, мо́жешь… мо́гут).",
     "помо́чь — infinitive after могу́: to help."
-   ]
+   ],
+   "photo": {
+    "id": "1586726370832-3440a511e479",
+    "by": "Sebastian Dumitru"
+   }
   },
   {
    "word": "d7w9",
@@ -728,7 +800,11 @@
    "why": [
     "мо́жете — мочь, вы form.",
     "повтори́ть — to repeat (infinitive). A polite way to ask."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d7w10",
@@ -744,7 +820,11 @@
    "why": [
     "говори́те — говори́ть, вы form.",
     "по-англи́йски — in English."
-   ]
+   ],
+   "photo": {
+    "id": "1573497491208-6b1acb260507",
+    "by": "Christina @ wocintechchat.com"
+   }
   },
   {
    "word": "d7w11",
@@ -760,7 +840,11 @@
    "why": [
     "говори́т — говори́ть, она́ form.",
     "то́лько — only (goes right before the word it limits)."
-   ]
+   ],
+   "photo": {
+    "id": "1647616906873-ba5d9b8a7b7d",
+    "by": "Trust Katsande"
+   }
   },
   {
    "mk": "Я хочу́ {чита́ть}.",
