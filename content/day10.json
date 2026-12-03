@@ -179,7 +179,11 @@
    "why": [
     "Где — where (location).",
     "метро́ — never changes. No verb “is”."
-   ]
+   ],
+   "photo": {
+    "id": "1763060722684-db26bea7001d",
+    "by": "selcuk sarikoz"
+   }
   },
   {
    "word": "d10w1",
@@ -212,7 +216,11 @@
    "why": [
     "На у́лице — outside: на + prepositional.",
     "хо́лодно — “it is cold” (adverb form: no subject needed)."
-   ]
+   ],
+   "photo": {
+    "id": "1677253170860-b5f20dab49c3",
+    "by": "Marcin Skalij"
+   }
   },
   {
    "word": "d10w2",
@@ -228,7 +236,11 @@
    "why": [
     "живу́ — жить, я form.",
     "на э́той у́лице — on this street: на + prepositional; э́той = feminine prepositional of э́та (this)."
-   ]
+   ],
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   }
   },
   {
    "word": "d10w3",
@@ -275,7 +287,11 @@
    "why": [
     "Мне ну́жно — “to me (it is) necessary” = I need (dative мне).",
     "в банк — в + accusative = where to (the verb “to go” is left out)."
-   ]
+   ],
+   "photo": {
+    "id": "1764983255241-3768b4df0c57",
+    "by": "Leo_Visions"
+   }
   },
   {
    "word": "d10w6",
@@ -291,7 +307,11 @@
    "why": [
     "Ба́бушка — subject.",
     "в больни́це — в + prepositional of больни́ца (-а → -е)."
-   ]
+   ],
+   "photo": {
+    "id": "1519494026892-80bbd2d6fd0d",
+    "by": "Martha Dominguez de Gouveia"
+   }
   },
   {
    "word": "d10w7",
@@ -307,7 +327,11 @@
    "why": [
     "жду — ждать (to wait), я form.",
     "на остано́вке — на + prepositional: остано́вка is a на-word."
-   ]
+   ],
+   "photo": {
+    "id": "1670883455924-453e0e93f5ac",
+    "by": "fabian jones"
+   }
   },
   {
    "word": "d10w8",
@@ -323,7 +347,11 @@
    "why": [
     "Как дое́хать до…? — how do I get to… (by transport)?",
     "до вокза́ла — до + genitive (вокза́л → вокза́ла)."
-   ]
+   ],
+   "photo": {
+    "id": "1723716970183-c9185c8ff916",
+    "by": "Tomasz Anusiewicz"
+   }
   },
   {
    "word": "d10w9",
@@ -339,7 +367,11 @@
    "why": [
     "На ры́нке — на + prepositional of ры́нок: the о drops out → ры́нке.",
     "дешёвые фру́кты — cheap fruit (plural adjective + noun, nominative)."
-   ]
+   ],
+   "photo": {
+    "id": "1488459716781-31db52582fe9",
+    "by": "Jacopo Maiarelli"
+   }
   },
   {
    "word": "d10w10",
@@ -355,7 +387,11 @@
    "why": [
     "гуля́ем — гуля́ть (to walk for fun), мы form.",
     "в па́рке — в + prepositional."
-   ]
+   ],
+   "photo": {
+    "id": "1767259119685-b78a6ea25423",
+    "by": "You Le"
+   }
   },
   {
    "word": "d10w11",
@@ -371,7 +407,11 @@
    "why": [
     "Мече́ть — subject (feminine).",
     "на у́лице Бри́вибас — on Brīvības Street: the street name itself doesn't change."
-   ]
+   ],
+   "photo": {
+    "id": "1764115105414-5de98f4cb73d",
+    "by": "Dimitris Asproloupos"
+   }
   },
   {
    "word": "d10w11",
@@ -387,7 +427,11 @@
    "why": [
     "В пя́тницу — on Friday (в + accusative).",
     "в мече́ти — в + prepositional: feminine nouns in -ь take -и."
-   ]
+   ],
+   "photo": {
+    "id": "1764115105414-5de98f4cb73d",
+    "by": "Dimitris Asproloupos"
+   }
   },
   {
    "word": "d10w12",
@@ -485,7 +529,11 @@
    "pr": "mih na vak-ZA-lye",
    "why": [
     "на вокза́ле — на + prepositional: вокза́л is a на-word."
-   ]
+   ],
+   "photo": {
+    "id": "1723716970183-c9185c8ff916",
+    "by": "Tomasz Anusiewicz"
+   }
   },
   {
    "mk": "Он на {остано́вк|е}.",
@@ -502,7 +550,11 @@
    "pr": "on na as-ta-NOV-kye",
    "why": [
     "на остано́вке — на + prepositional."
-   ]
+   ],
+   "photo": {
+    "id": "1670883455924-453e0e93f5ac",
+    "by": "fabian jones"
+   }
   },
   {
    "mk": "Я иду́ в {апте́к|у}.",
@@ -537,7 +589,11 @@
    "why": [
     "е́дем — е́хать (go by transport), мы form.",
     "на ры́нок — на + accusative: masculine things don't change, so ры́нок stays the same (compare на ры́нке = at the market)."
-   ]
+   ],
+   "photo": {
+    "id": "1488459716781-31db52582fe9",
+    "by": "Jacopo Maiarelli"
+   }
   }
  ],
  "notes": [

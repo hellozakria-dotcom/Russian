@@ -2,6 +2,8 @@
 const VERSION = '__VERSION__';
 const CACHE = 'russian-' + VERSION;
 const FILES = __FILES__;
+const MEDIA = 'ru-media-v1'; // not tied to the app version, so photos stay cached across updates
+const MEDIA_HOSTS = ['images.unsplash.com', 'i.ytimg.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
@@ -11,8 +13,17 @@ self.addEventListener('activate', e => {
 });
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // Photos (Unsplash), video thumbnails and fonts: keep a copy so they work offline after the first view.
+  if (MEDIA_HOSTS.includes(url.hostname)) {
+    e.respondWith(caches.open(MEDIA).then(c => c.match(req).then(r => r || fetch(req).then(res => {
+      if (res.ok || res.type === 'opaque') c.put(req, res.clone());
+      return res;
+    }))));
+    return;
+  }
+  if (url.origin !== location.origin) return;
   // Videos stream from the network (too big to keep offline).
   if (url.pathname.includes('/videos/')) return;
   // Page and lesson list: network first so new days show up, cache when offline.

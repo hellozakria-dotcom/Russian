@@ -70,3 +70,7 @@ tools/                 build.py, translit.py, voice.py, setup.sh
    the new day the next time they are opened online.
 
 Pictures: Microsoft Fluent Emoji (MIT). Voice: Piper `ru-irinia-medium`.
+
+## Photos and videos
+- Sentences can have a real photo: `"photo": {"id": "<Unsplash photo id>", "by": "<photographer>"}` in `content/dayN.json`. Photos are free Unsplash photos, loaded from images.unsplash.com and kept in the offline cache after the first view; if one can't load, the emoji pictures show instead.
+- The Watch tab reads `content/watch.json` (YouTube ids, checked with YouTube's oEmbed endpoint, plus notes and theme words per video).

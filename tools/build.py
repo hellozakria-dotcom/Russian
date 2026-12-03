@@ -126,6 +126,8 @@ for path in sorted(glob.glob("content/day*.json"), key=lambda p: int(re.findall(
 json.dump(dict(days=index), open("days/index.json", "w", encoding="utf-8"), ensure_ascii=False)
 if os.path.exists("content/plan.json"):
     json.dump(json.load(open("content/plan.json", encoding="utf-8")), open("days/plan.json", "w", encoding="utf-8"), ensure_ascii=False)
+if os.path.exists("content/watch.json"):
+    json.dump(json.load(open("content/watch.json", encoding="utf-8")), open("days/watch.json", "w", encoding="utf-8"), ensure_ascii=False)
 
 # ---- graded reading texts ----
 os.makedirs("texts", exist_ok=True)
