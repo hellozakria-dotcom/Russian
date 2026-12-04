@@ -23,52 +23,102 @@
   {
    "sp": "m",
    "ru": "Али́, кем ты хо́чешь стать по́сле университе́та?",
-   "en": "Ali, what do you want to become after university?"
+   "en": "Ali, what do you want to become after university?",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я интересу́юсь о́блачными техноло́гиями и иску́сственным интелле́ктом.",
-   "en": "I'm interested in cloud technologies and artificial intelligence."
+   "en": "I'm interested in cloud technologies and artificial intelligence.",
+   "photo": {
+    "id": "1485827404703-89b55fcc595e",
+    "by": "Alex Knight"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Зна́чит, ты ста́нешь программи́стом?",
-   "en": "So you'll become a programmer?"
+   "en": "So you'll become a programmer?",
+   "photo": {
+    "id": "1675869940341-d495d49010b5",
+    "by": "Af Hfmn"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Мо́жет быть. Или инжене́ром DevOps.",
-   "en": "Maybe. Or a DevOps engineer."
+   "en": "Maybe. Or a DevOps engineer.",
+   "photo": {
+    "id": "1675869940341-d495d49010b5",
+    "by": "Af Hfmn"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "А кем рабо́тают твои́ роди́тели?",
-   "en": "And what do your parents do?"
+   "en": "And what do your parents do?",
+   "photo": {
+    "id": "1621905253185-95614217f357",
+    "by": "Emmanuel Ikwuegbu"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Оте́ц рабо́тает инжене́ром, а ма́ма была́ учи́тельницей.",
-   "en": "My father works as an engineer, and mum was a teacher."
+   "en": "My father works as an engineer, and mum was a teacher.",
+   "photo": {
+    "id": "1621905253185-95614217f357",
+    "by": "Emmanuel Ikwuegbu"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Ты ча́сто с ни́ми разгова́риваешь?",
-   "en": "Do you often talk with them?"
+   "en": "Do you often talk with them?",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да, ка́ждый ве́чер. Я звоню́ им по видеосвя́зи.",
-   "en": "Yes, every evening. I call them by video."
+   "en": "Yes, every evening. I call them by video.",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "А я хочу́ стать по́варом. Я люблю́ гото́вить с друзья́ми.",
-   "en": "And I want to become a chef. I love cooking with friends."
+   "en": "And I want to become a chef. I love cooking with friends.",
+   "photo": {
+    "id": "1622021142947-da7dedc7c39a",
+    "by": "Pylyp Sukhenko"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Отли́чно! Тогда́ ты бу́дешь гото́вить, а я бу́ду есть!",
-   "en": "Great! Then you'll cook and I'll eat!"
+   "en": "Great! Then you'll cook and I'll eat!",
+   "photo": {
+    "id": "1622021142947-da7dedc7c39a",
+    "by": "Pylyp Sukhenko"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -162,5 +212,9 @@
    "en": "video call",
    "info": "по видеосвя́зи = by video call"
   }
+ },
+ "cover": {
+  "id": "1758270704602-9d4103704ad4",
+  "by": "Vitaly Gariev"
  }
 }

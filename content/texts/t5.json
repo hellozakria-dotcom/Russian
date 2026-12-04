@@ -23,57 +23,113 @@
   {
    "sp": "a",
    "ru": "Здра́вствуйте! У вас есть хлеб?",
-   "en": "Hello! Do you have bread?"
+   "en": "Hello! Do you have bread?",
+   "photo": {
+    "id": "1608198093002-ad4e005484ec",
+    "by": "mohamed hassouna"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Здра́вствуйте! Да, есть.",
-   "en": "Hello! Yes, we do."
+   "en": "Hello! Yes, we do.",
+   "photo": {
+    "id": "1608198093002-ad4e005484ec",
+    "by": "mohamed hassouna"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да́йте, пожа́луйста, оди́н хлеб.",
-   "en": "One loaf of bread, please."
+   "en": "One loaf of bread, please.",
+   "photo": {
+    "id": "1608198093002-ad4e005484ec",
+    "by": "mohamed hassouna"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Что ещё?",
-   "en": "Anything else?"
+   "en": "Anything else?",
+   "photo": {
+    "id": "1604719312566-8912e9227c6a",
+    "by": "Franki Chamaki"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "У вас есть молоко́?",
-   "en": "Do you have milk?"
+   "en": "Do you have milk?",
+   "photo": {
+    "id": "1550583724-b2692b85b150",
+    "by": "Eiliv Aceron"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Нет, молока́ сейча́с нет. Есть вода́ и сок.",
-   "en": "No, there's no milk right now. There's water and juice."
+   "en": "No, there's no milk right now. There's water and juice.",
+   "photo": {
+    "id": "1550583724-b2692b85b150",
+    "by": "Eiliv Aceron",
+    "mark": "no"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Хорошо́, тогда́ сок, пожа́луйста.",
-   "en": "OK, then juice, please."
+   "en": "OK, then juice, please.",
+   "photo": {
+    "id": "1600271886742-f049cd451bba",
+    "by": "ABHISHEK HAJARE"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ско́лько всё сто́ит?",
-   "en": "How much is everything?"
+   "en": "How much is everything?",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Хлеб — оди́н е́вро, сок — два е́вро. Всего́ три е́вро.",
-   "en": "Bread is one euro, juice two euros. Three euros in total."
+   "en": "Bread is one euro, juice two euros. Three euros in total.",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Вот, пожа́луйста.",
-   "en": "Here you are."
+   "en": "Here you are.",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Спаси́бо! До свида́ния!",
-   "en": "Thank you! Goodbye!"
+   "en": "Thank you! Goodbye!",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -263,5 +319,9 @@
    "en": "meeting",
    "info": "До свида́ния = goodbye"
   }
+ },
+ "cover": {
+  "id": "1608198093002-ad4e005484ec",
+  "by": "mohamed hassouna"
  }
 }

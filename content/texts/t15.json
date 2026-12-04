@@ -23,52 +23,102 @@
   {
    "sp": "m",
    "ru": "Али́, приве́т! Как у тебя́ дела́?",
-   "en": "Ali, hi! How are you?"
+   "en": "Ali, hi! How are you?",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Приве́т, ма́ма! Всё хорошо́, но здесь о́чень хо́лодно.",
-   "en": "Hi, mum! All good, but it's very cold here."
+   "en": "Hi, mum! All good, but it's very cold here.",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Ско́лько гра́дусов?",
-   "en": "How many degrees?"
+   "en": "How many degrees?",
+   "photo": {
+    "id": "1677253170860-b5f20dab49c3",
+    "by": "Marcin Skalij"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Сего́дня ми́нус пять, и идёт снег.",
-   "en": "Today it's minus five and it's snowing."
+   "en": "Today it's minus five and it's snowing.",
+   "photo": {
+    "id": "1677253170860-b5f20dab49c3",
+    "by": "Marcin Skalij"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Снег! А у нас тепло́, плюс два́дцать, све́тит со́лнце.",
-   "en": "Snow! And here it's warm, plus twenty, the sun is shining."
+   "en": "Snow! And here it's warm, plus twenty, the sun is shining.",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я так скуча́ю по со́лнцу!",
-   "en": "I miss the sun so much!"
+   "en": "I miss the sun so much!",
+   "photo": {
+    "id": "1609595781367-fd69dc2a3442",
+    "by": "Álvaro Bernal"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Ты но́сишь ша́пку? Тебе́ не хо́лодно?",
-   "en": "Do you wear a hat? Aren't you cold?"
+   "en": "Do you wear a hat? Aren't you cold?",
+   "photo": {
+    "id": "1618354691792-d1d42acfd860",
+    "by": "Ryan Hoffman"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да, у меня́ тёплая ку́ртка и ша́пка. Не волну́йся.",
-   "en": "Yes, I have a warm jacket and a hat. Don't worry."
+   "en": "Yes, I have a warm jacket and a hat. Don't worry.",
+   "photo": {
+    "id": "1607444930944-0147dfac939d",
+    "by": "Mikhail Tyrsyna"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "А когда́ здесь бу́дет весна́?",
-   "en": "And when will spring come there?"
+   "en": "And when will spring come there?",
+   "photo": {
+    "id": "1775582254334-1b61121d4392",
+    "by": "Ivy Tang"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "В ма́рте, наве́рное. А ле́том я прие́ду домо́й!",
-   "en": "In March, probably. And in summer I'll come home!"
+   "en": "In March, probably. And in summer I'll come home!",
+   "photo": {
+    "id": "1775582254334-1b61121d4392",
+    "by": "Ivy Tang"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -134,5 +184,9 @@
    "en": "(I) will come",
    "info": "perfective future"
   }
+ },
+ "cover": {
+  "id": "1663743629961-c6134ef1afc9",
+  "by": "Sincerely Media"
  }
 }

@@ -12,11 +12,7 @@
    "note": "From большо́й and мно́го.",
    "id": "d22w1",
    "pr": "BOL'-she",
-   "audio": "e46f09dede.mp3",
-   "photo": {
-    "id": "1637060871681-7826171cd3b8",
-    "by": "Dmitry Kropachev"
-   }
+   "audio": "e46f09dede.mp3"
   },
   {
    "kind": "adv",
@@ -27,11 +23,7 @@
    "note": "From ма́ленький and ма́ло.",
    "id": "d22w2",
    "pr": "MYEN'-she",
-   "audio": "a2e0b8920a.mp3",
-   "photo": {
-    "id": "1765464184843-105e144bd54b",
-    "by": "SR LEE"
-   }
+   "audio": "a2e0b8920a.mp3"
   },
   {
    "kind": "adv",
@@ -42,11 +34,7 @@
    "note": "From хоро́ший / хорошо́.",
    "id": "d22w3",
    "pr": "LUCH-she",
-   "audio": "bffc085c84.mp3",
-   "photo": {
-    "id": "1758600432307-2f5ea934be75",
-    "by": "Vitaly Gariev"
-   }
+   "audio": "bffc085c84.mp3"
   },
   {
    "kind": "adv",
@@ -57,11 +45,7 @@
    "note": "From плохо́й / пло́хо.",
    "id": "d22w4",
    "pr": "KHU-zhe",
-   "audio": "acf98e6da3.mp3",
-   "photo": {
-    "id": "1747907378400-7d77a8928f8b",
-    "by": "qi"
-   }
+   "audio": "acf98e6da3.mp3"
   },
   {
    "kind": "conj",
@@ -72,11 +56,7 @@
    "note": "Always a comma before чем: Ри́га ме́ньше, чем Москва́.",
    "id": "d22w5",
    "pr": "chyem",
-   "audio": "5283b7b48b.mp3",
-   "photo": {
-    "id": "1607503917231-585d3d7408f4",
-    "by": "Miruna Conţ"
-   }
+   "audio": "5283b7b48b.mp3"
   },
   {
    "kind": "adj",
@@ -102,11 +82,7 @@
    "note": "From дорого́й (г → ж).",
    "id": "d22w7",
    "pr": "da-RO-zhe",
-   "audio": "618c3a6b8d.mp3",
-   "photo": {
-    "id": "1628947733273-cdae71c9bfd3",
-    "by": "Nick Fewings"
-   }
+   "audio": "618c3a6b8d.mp3"
   },
   {
    "kind": "adv",
@@ -116,11 +92,7 @@
    "pic": "chart_decreasing.png",
    "id": "d22w8",
    "pr": "di-SHEV-lye",
-   "audio": "7897af2a8f.mp3",
-   "photo": {
-    "id": "1488459716781-31db52582fe9",
-    "by": "Jacopo Maiarelli"
-   }
+   "audio": "7897af2a8f.mp3"
   },
   {
    "kind": "adv",
@@ -131,11 +103,7 @@
    "note": "Regular: бы́стрый → быстре́е (-ее).",
    "id": "d22w9",
    "pr": "bihst-RYE-ye",
-   "audio": "9faf009929.mp3",
-   "photo": {
-    "id": "1777026050794-a5e4ef7cd254",
-    "by": "Spenser Sembrat"
-   }
+   "audio": "9faf009929.mp3"
   },
   {
    "kind": "adv",
@@ -145,11 +113,7 @@
    "pic": "star-struck.png",
    "id": "d22w10",
    "pr": "in-ti-RYES-ni-ye",
-   "audio": "a31f1fd2f6.mp3",
-   "photo": {
-    "id": "1485095329183-d0797cdc5676",
-    "by": "Jake Hills"
-   }
+   "audio": "a31f1fd2f6.mp3"
   },
   {
    "kind": "adv",
@@ -160,11 +124,7 @@
    "note": "For age: Брат ста́рше меня́. Opposite: моло́же.",
    "id": "d22w11",
    "pr": "STAR-she",
-   "audio": "6dabc94fec.mp3",
-   "photo": {
-    "id": "1605713288610-00c1c630ca1e",
-    "by": "Patty Brito"
-   }
+   "audio": "6dabc94fec.mp3"
   },
   {
    "kind": "adv",
@@ -174,11 +134,7 @@
    "pic": "baby.png",
    "id": "d22w12",
    "pr": "ma-LO-zhe",
-   "audio": "4bfc9c56ef.mp3",
-   "photo": {
-    "id": "1605713288610-00c1c630ca1e",
-    "by": "Patty Brito"
-   }
+   "audio": "4bfc9c56ef.mp3"
   }
  ],
  "notes": [
@@ -626,7 +582,7 @@
    "pr": "E-ta SA-ma-ya VKUS-na-ya RIH-ba",
    "audio": "a33dec1ec5.mp3",
    "photo": {
-    "id": "1665332195309-9d75071138f0",
+    "id": "1665401015549-712c0dc5ef85",
     "by": "Keesha's Kitchen"
    }
   }

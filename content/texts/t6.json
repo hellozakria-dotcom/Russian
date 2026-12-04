@@ -23,52 +23,102 @@
   {
    "sp": "n",
    "ru": "Кто э́то на фотогра́фии?",
-   "en": "Who is that in the photo?"
+   "en": "Who is that in the photo?",
+   "photo": {
+    "id": "1767617774446-5bb3ce40824d",
+    "by": "Asep S.Pd"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Э́то моя́ семья́. Вот мой па́па и моя́ ма́ма.",
-   "en": "This is my family. Here are my dad and my mum."
+   "en": "This is my family. Here are my dad and my mum.",
+   "photo": {
+    "id": "1767617774446-5bb3ce40824d",
+    "by": "Asep S.Pd"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "А э́то кто?",
-   "en": "And who is this?"
+   "en": "And who is this?",
+   "photo": {
+    "id": "1767617774446-5bb3ce40824d",
+    "by": "Asep S.Pd"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Э́то мой брат. Его́ зову́т Ома́р. Ему́ два́дцать три го́да.",
-   "en": "That's my brother. His name is Omar. He is twenty-three."
+   "en": "That's my brother. His name is Omar. He is twenty-three.",
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "А де́вочка?",
-   "en": "And the girl?"
+   "en": "And the girl?",
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Э́то моя́ сестра́ Ле́йла. Ей пять лет.",
-   "en": "That's my sister Leila. She is five."
+   "en": "That's my sister Leila. She is five.",
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Кака́я краси́вая! У тебя́ больша́я семья́.",
-   "en": "How pretty! You have a big family."
+   "en": "How pretty! You have a big family.",
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да. А у тебя́ есть бра́тья и́ли сёстры?",
-   "en": "Yes. And do you have brothers or sisters?"
+   "en": "Yes. And do you have brothers or sisters?",
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Нет, у меня́ нет ни бра́та, ни сестры́. Но у меня́ есть кот!",
-   "en": "No, I have neither a brother nor a sister. But I have a cat!"
+   "en": "No, I have neither a brother nor a sister. But I have a cat!",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ха-ха, кот — то́же семья́!",
-   "en": "Ha-ha, a cat is family too!"
+   "en": "Ha-ha, a cat is family too!",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -342,5 +392,9 @@
    "en": "too, also",
    "info": ""
   }
+ },
+ "cover": {
+  "id": "1767617774446-5bb3ce40824d",
+  "by": "Asep S.Pd"
  }
 }

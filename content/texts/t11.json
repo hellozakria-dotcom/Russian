@@ -23,47 +23,92 @@
   {
    "sp": "a",
    "ru": "Извини́те, како́й авто́бус идёт в центр?",
-   "en": "Excuse me, which bus goes to the centre?"
+   "en": "Excuse me, which bus goes to the centre?",
+   "photo": {
+    "id": "1670883455924-453e0e93f5ac",
+    "by": "fabian jones"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Тре́тий и́ли пя́тый.",
-   "en": "The number three or five."
+   "en": "The number three or five.",
+   "photo": {
+    "id": "1670883455924-453e0e93f5ac",
+    "by": "fabian jones"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "А трамва́й?",
-   "en": "And the tram?"
+   "en": "And the tram?",
+   "photo": {
+    "id": "1755628338095-c7b01800387b",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Трамва́й то́же идёт, но ме́дленно.",
-   "en": "The tram goes there too, but slowly."
+   "en": "The tram goes there too, but slowly.",
+   "photo": {
+    "id": "1755628338095-c7b01800387b",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Где мо́жно купи́ть биле́т?",
-   "en": "Where can I buy a ticket?"
+   "en": "Where can I buy a ticket?",
+   "photo": {
+    "id": "1763736810514-afceb64f702c",
+    "by": "Jonathan Borba"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "В авто́бусе и́ли в приложе́нии.",
-   "en": "On the bus or in the app."
+   "en": "On the bus or in the app.",
+   "photo": {
+    "id": "1763736810514-afceb64f702c",
+    "by": "Jonathan Borba"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Спаси́бо! А вы то́же е́дете в центр?",
-   "en": "Thanks! Are you going to the centre too?"
+   "en": "Thanks! Are you going to the centre too?",
+   "photo": {
+    "id": "1672352621589-15d890c7f5db",
+    "by": "Anton Kalinin"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Нет, я е́ду домо́й. Смотри́те, ваш авто́бус!",
-   "en": "No, I'm going home. Look, your bus!"
+   "en": "No, I'm going home. Look, your bus!",
+   "photo": {
+    "id": "1672352621589-15d890c7f5db",
+    "by": "Anton Kalinin"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ой, спаси́бо! Всего́ до́брого!",
-   "en": "Oh, thanks! All the best!"
+   "en": "Oh, thanks! All the best!",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -181,5 +226,9 @@
    "en": "good",
    "info": "Всего́ до́брого = all the best"
   }
+ },
+ "cover": {
+  "id": "1670883455924-453e0e93f5ac",
+  "by": "fabian jones"
  }
 }

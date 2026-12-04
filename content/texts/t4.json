@@ -23,67 +23,132 @@
   {
    "sp": "n",
    "ru": "Приве́т! Ты но́вый студе́нт?",
-   "en": "Hi! Are you a new student?"
+   "en": "Hi! Are you a new student?",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да. Меня́ зову́т Али́. А тебя́?",
-   "en": "Yes. My name is Ali. And yours?"
+   "en": "Yes. My name is Ali. And yours?",
+   "photo": {
+    "id": "1521791136064-7986c2920216",
+    "by": "Cytonn Photography"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Я А́нна. О́чень прия́тно!",
-   "en": "I'm Anna. Nice to meet you!"
+   "en": "I'm Anna. Nice to meet you!",
+   "photo": {
+    "id": "1521791136064-7986c2920216",
+    "by": "Cytonn Photography"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Мне то́же. Ты из Ри́ги?",
-   "en": "Me too. Are you from Riga?"
+   "en": "Me too. Are you from Riga?",
+   "photo": {
+    "id": "1521791136064-7986c2920216",
+    "by": "Cytonn Photography"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Да, я из Ри́ги. А ты отку́да?",
-   "en": "Yes, I'm from Riga. And where are you from?"
+   "en": "Yes, I'm from Riga. And where are you from?",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я из Ли́вии.",
-   "en": "I'm from Libya."
+   "en": "I'm from Libya.",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Здо́рово! Ты говори́шь по-ру́сски?",
-   "en": "Cool! Do you speak Russian?"
+   "en": "Cool! Do you speak Russian?",
+   "photo": {
+    "id": "1788247835203-6f2e9694ad14",
+    "by": "Declan Sun"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Немно́го. Я ещё учу́ ру́сский.",
-   "en": "A little. I'm still learning Russian."
+   "en": "A little. I'm still learning Russian.",
+   "photo": {
+    "id": "1788247835203-6f2e9694ad14",
+    "by": "Declan Sun"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Ты хорошо́ говори́шь!",
-   "en": "You speak well!"
+   "en": "You speak well!",
+   "photo": {
+    "id": "1788247835203-6f2e9694ad14",
+    "by": "Declan Sun"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Спаси́бо! Како́й у тебя́ но́мер телефо́на?",
-   "en": "Thanks! What's your phone number?"
+   "en": "Thanks! What's your phone number?",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Два, три, пять, во́семь, ноль, оди́н, де́вять, де́вять.",
-   "en": "Two, three, five, eight, zero, one, nine, nine."
+   "en": "Two, three, five, eight, zero, one, nine, nine.",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Спаси́бо! Пока́!",
-   "en": "Thanks! Bye!"
+   "en": "Thanks! Bye!",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Пока́! До за́втра!",
-   "en": "Bye! See you tomorrow!"
+   "en": "Bye! See you tomorrow!",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -345,5 +410,9 @@
    "en": "tomorrow",
    "info": "adverb"
   }
+ },
+ "cover": {
+  "id": "1758270704602-9d4103704ad4",
+  "by": "Vitaly Gariev"
  }
 }

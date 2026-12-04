@@ -23,52 +23,102 @@
   {
    "sp": "v",
    "ru": "Здра́вствуйте! Сади́тесь. Что у вас боли́т?",
-   "en": "Hello! Sit down. What hurts?"
+   "en": "Hello! Sit down. What hurts?",
+   "photo": {
+    "id": "1622253692010-333f2da6031d",
+    "by": "Bruno Rodrigues"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Здра́вствуйте. У меня́ боли́т голова́ и го́рло.",
-   "en": "Hello. My head and throat hurt."
+   "en": "Hello. My head and throat hurt.",
+   "photo": {
+    "id": "1714646183974-099d000b6a84",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "sp": "v",
    "ru": "Как давно́ вы боле́ете?",
-   "en": "How long have you been ill?"
+   "en": "How long have you been ill?",
+   "photo": {
+    "id": "1594790628624-9e563bea851d",
+    "by": "Winel Sutanto"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Уже́ два дня. Вчера́ была́ высо́кая температу́ра.",
-   "en": "Two days already. Yesterday I had a high temperature."
+   "en": "Two days already. Yesterday I had a high temperature.",
+   "photo": {
+    "id": "1594790628624-9e563bea851d",
+    "by": "Winel Sutanto"
+   },
+   "fixed": true
   },
   {
    "sp": "v",
    "ru": "Откро́йте рот, пожа́луйста. Да, го́рло кра́сное.",
-   "en": "Open your mouth, please. Yes, your throat is red."
+   "en": "Open your mouth, please. Yes, your throat is red.",
+   "photo": {
+    "id": "1622253692010-333f2da6031d",
+    "by": "Bruno Rodrigues"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Э́то серьёзно?",
-   "en": "Is it serious?"
+   "en": "Is it serious?",
+   "photo": {
+    "id": "1622253692010-333f2da6031d",
+    "by": "Bruno Rodrigues"
+   },
+   "fixed": true
   },
   {
    "sp": "v",
    "ru": "Нет, не волну́йтесь. Э́то просту́да.",
-   "en": "No, don't worry. It's a cold."
+   "en": "No, don't worry. It's a cold.",
+   "photo": {
+    "id": "1622253692010-333f2da6031d",
+    "by": "Bruno Rodrigues"
+   },
+   "fixed": true
   },
   {
    "sp": "v",
    "ru": "Пе́йте мно́го горя́чего ча́я и принима́йте э́то лека́рство три ра́за в день.",
-   "en": "Drink a lot of hot tea and take this medicine three times a day."
+   "en": "Drink a lot of hot tea and take this medicine three times a day.",
+   "photo": {
+    "id": "1631549916768-4119b2e5f926",
+    "by": "Roberto Sorin"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Мне мо́жно ходи́ть в университе́т?",
-   "en": "Can I go to university?"
+   "en": "Can I go to university?",
+   "photo": {
+    "id": "1720668981034-1b7fc5991081",
+    "by": "Aedrian Salazar"
+   },
+   "fixed": true
   },
   {
    "sp": "v",
    "ru": "Лу́чше три дня отдыха́йте до́ма. Выздора́вливайте!",
-   "en": "Better rest at home for three days. Get well soon!"
+   "en": "Better rest at home for three days. Get well soon!",
+   "photo": {
+    "id": "1720668981034-1b7fc5991081",
+    "by": "Aedrian Salazar"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -174,5 +224,9 @@
    "en": "get well!",
    "info": "Выздора́вливай(те)! = Get well soon!"
   }
+ },
+ "cover": {
+  "id": "1622253692010-333f2da6031d",
+  "by": "Bruno Rodrigues"
  }
 }

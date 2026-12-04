@@ -23,52 +23,102 @@
   {
    "sp": "m",
    "ru": "Али́, что ты де́лаешь в свобо́дное вре́мя?",
-   "en": "Ali, what do you do in your free time?"
+   "en": "Ali, what do you do in your free time?",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я игра́ю в волейбо́л. Э́то моё люби́мое хо́бби.",
-   "en": "I play volleyball. It's my favourite hobby."
+   "en": "I play volleyball. It's my favourite hobby.",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Пра́вда? Я то́же люблю́ волейбо́л! Где ты игра́ешь?",
-   "en": "Really? I love volleyball too! Where do you play?"
+   "en": "Really? I love volleyball too! Where do you play?",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "В спортза́ле университе́та, по четверга́м.",
-   "en": "In the university gym, on Thursdays."
+   "en": "In the university gym, on Thursdays.",
+   "photo": {
+    "id": "1641337221253-fdc7237f6b61",
+    "by": "Luke Witter"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "А ещё чем ты занима́ешься?",
-   "en": "And what else do you do?"
+   "en": "And what else do you do?",
+   "photo": {
+    "id": "1708437888590-9eed085a4b19",
+    "by": "Andrei Castanha"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Иногда́ я бе́гаю в па́рке и смотрю́ футбо́л.",
-   "en": "Sometimes I run in the park and watch football."
+   "en": "Sometimes I run in the park and watch football.",
+   "photo": {
+    "id": "1708437888590-9eed085a4b19",
+    "by": "Andrei Castanha"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "А я игра́ю на гита́ре и рису́ю.",
-   "en": "And I play the guitar and draw."
+   "en": "And I play the guitar and draw.",
+   "photo": {
+    "id": "1525201548942-d8732f6617a0",
+    "by": "Jacek Dylag"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Здо́рово! Ты мо́жешь сыгра́ть что́-нибудь?",
-   "en": "Cool! Can you play something?"
+   "en": "Cool! Can you play something?",
+   "photo": {
+    "id": "1525201548942-d8732f6617a0",
+    "by": "Jacek Dylag"
+   },
+   "fixed": true
   },
   {
    "sp": "m",
    "ru": "Коне́чно. А ты возьми́ меня́ на волейбо́л!",
-   "en": "Sure. And you take me to volleyball!"
+   "en": "Sure. And you take me to volleyball!",
+   "photo": {
+    "id": "1525201548942-d8732f6617a0",
+    "by": "Jacek Dylag"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Договори́лись, в четве́рг пойдём вме́сте.",
-   "en": "Deal, on Thursday we'll go together."
+   "en": "Deal, on Thursday we'll go together.",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -128,7 +178,7 @@
   }
  },
  "cover": {
-  "id": "1525201548942-d8732f6617a0",
-  "by": "Jacek Dylag"
+  "id": "1592656094267-764a45160876",
+  "by": "Miguel Teirlinck"
  }
 }

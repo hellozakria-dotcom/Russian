@@ -11,11 +11,7 @@
    "pic": "keycap_1.png",
    "id": "d20w1",
    "pr": "sna-CHA-la",
-   "audio": "68eb4fbc2d.mp3",
-   "photo": {
-    "id": "1528699633788-424224dc89b5",
-    "by": "João Marcelo Martins"
-   }
+   "audio": "68eb4fbc2d.mp3"
   },
   {
    "kind": "conj",
@@ -26,11 +22,7 @@
    "note": "Question: Когда́? Linking: Когда́ я пришёл, …",
    "id": "d20w2",
    "pr": "kag-DA",
-   "audio": "bc00ebae16.mp3",
-   "photo": {
-    "id": "1761839258568-fd466a93f68b",
-    "by": "Land O'Lakes, Inc."
-   }
+   "audio": "bc00ebae16.mp3"
   },
   {
    "kind": "conj",
@@ -43,11 +35,7 @@
    "pic": "light_bulb.png",
    "id": "d20w3",
    "pr": "pa-ta-MU CH-ta",
-   "audio": "b6fa8391aa.mp3",
-   "photo": {
-    "id": "1788247835203-6f2e9694ad14",
-    "by": "Declan Sun"
-   }
+   "audio": "b6fa8391aa.mp3"
   },
   {
    "kind": "conj",
@@ -57,11 +45,7 @@
    "pic": "right_arrow.png",
    "id": "d20w4",
    "pr": "pa-E-ta-mu",
-   "audio": "d96e7b7d2f.mp3",
-   "photo": {
-    "id": "1747907378400-7d77a8928f8b",
-    "by": "qi"
-   }
+   "audio": "d96e7b7d2f.mp3"
   },
   {
    "kind": "conj",
@@ -71,11 +55,7 @@
    "pic": "left-right_arrow.png",
    "id": "d20w5",
    "pr": "no",
-   "audio": "3a21ab695d.mp3",
-   "photo": {
-    "id": "1509048191080-d2984bad6ae5",
-    "by": "Andrik Langfield"
-   }
+   "audio": "3a21ab695d.mp3"
   },
   {
    "kind": "conj",
@@ -85,11 +65,7 @@
    "pic": "thinking_face.png",
    "id": "d20w6",
    "pr": "I-li",
-   "audio": "1e4cac0399.mp3",
-   "photo": {
-    "id": "1507133750040-4a8f57021571",
-    "by": "Nathan Dumlao"
-   }
+   "audio": "1e4cac0399.mp3"
   },
   {
    "kind": "conj",
@@ -100,11 +76,7 @@
    "note": "Future after е́сли: Е́сли бу́дет дождь, … (Russian uses the future, English the present).",
    "id": "d20w7",
    "pr": "YES-li",
-   "audio": "87549d68d2.mp3",
-   "photo": {
-    "id": "1609595781367-fd69dc2a3442",
-    "by": "Álvaro Bernal"
-   }
+   "audio": "87549d68d2.mp3"
   },
   {
    "kind": "adv",
@@ -114,11 +86,7 @@
    "pic": "infinity.png",
    "id": "d20w8",
    "pr": "vsig-DA",
-   "audio": "35bbc12c9a.mp3",
-   "photo": {
-    "id": "1503481766315-7a586b20f66d",
-    "by": "Jason W"
-   }
+   "audio": "35bbc12c9a.mp3"
   },
   {
    "kind": "adv",
@@ -128,11 +96,7 @@
    "pic": "shuffle_tracks_button.png",
    "id": "d20w9",
    "pr": "i-nag-DA",
-   "audio": "a4d498abcb.mp3",
-   "photo": {
-    "id": "1556911220-dabc1f02913a",
-    "by": "Jason Briscoe"
-   }
+   "audio": "a4d498abcb.mp3"
   },
   {
    "kind": "adv",
@@ -143,11 +107,7 @@
    "note": "Double negative is normal: Я никогда́ не был в Москве́.",
    "id": "d20w10",
    "pr": "ni-kag-DA",
-   "audio": "698d6f6398.mp3",
-   "photo": {
-    "id": "1664019597420-da9184af1e9e",
-    "by": "Dmitry Ant"
-   }
+   "audio": "698d6f6398.mp3"
   }
  ],
  "notes": [
@@ -245,8 +205,8 @@
    "pr": "kag-DA ya pri-SHOL da-MOI MA-ma ga-TO-vi-la U-zhin",
    "audio": "5ed801d73c.mp3",
    "photo": {
-    "id": "1761839258568-fd466a93f68b",
-    "by": "Land O'Lakes, Inc."
+    "id": "1767617774446-5bb3ce40824d",
+    "by": "Asep S.Pd"
    }
   },
   {

@@ -23,52 +23,102 @@
   {
    "sp": "w",
    "ru": "До́брый день! Ваш па́спорт и биле́т, пожа́луйста.",
-   "en": "Good afternoon! Your passport and ticket, please."
+   "en": "Good afternoon! Your passport and ticket, please.",
+   "photo": {
+    "id": "1454496406107-dc34337da8d6",
+    "by": "Nicole Geri"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Вот, пожа́луйста. Я лечу́ в Стамбу́л, а пото́м в Три́поли.",
-   "en": "Here you are. I'm flying to Istanbul and then to Tripoli."
+   "en": "Here you are. I'm flying to Istanbul and then to Tripoli.",
+   "photo": {
+    "id": "1454496406107-dc34337da8d6",
+    "by": "Nicole Geri"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "У вас оди́н чемода́н?",
-   "en": "Do you have one suitcase?"
+   "en": "Do you have one suitcase?",
+   "photo": {
+    "id": "1757865579170-8d64d9aab467",
+    "by": "Fujiphilm"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да, оди́н чемода́н и ма́ленькая су́мка.",
-   "en": "Yes, one suitcase and a small bag."
+   "en": "Yes, one suitcase and a small bag.",
+   "photo": {
+    "id": "1757865579170-8d64d9aab467",
+    "by": "Fujiphilm"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "Чемода́н сли́шком тяжёлый: два́дцать пять килогра́ммов.",
-   "en": "The suitcase is too heavy: twenty-five kilos."
+   "en": "The suitcase is too heavy: twenty-five kilos.",
+   "photo": {
+    "id": "1757865579170-8d64d9aab467",
+    "by": "Fujiphilm"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ой! Что мне де́лать?",
-   "en": "Oh! What should I do?"
+   "en": "Oh! What should I do?",
+   "photo": {
+    "id": "1757865579170-8d64d9aab467",
+    "by": "Fujiphilm"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "Мо́жно заплати́ть за ли́шний вес и́ли взять ве́щи в су́мку.",
-   "en": "You can pay for the extra weight or put things in your bag."
+   "en": "You can pay for the extra weight or put things in your bag.",
+   "photo": {
+    "id": "1757865579170-8d64d9aab467",
+    "by": "Fujiphilm"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я возьму́ кни́ги в су́мку. Самолёт не опа́здывает?",
-   "en": "I'll take the books in my bag. Is the plane delayed?"
+   "en": "I'll take the books in my bag. Is the plane delayed?",
+   "photo": {
+    "id": "1781629784120-3c0cc98b233f",
+    "by": "emma soupart"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "Нет, он вылета́ет во́время, в де́вять со́рок.",
-   "en": "No, it leaves on time, at nine forty."
+   "en": "No, it leaves on time, at nine forty.",
+   "photo": {
+    "id": "1490430657723-4d607c1503fc",
+    "by": "JESHOOTS.COM"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Спаси́бо! — Счастли́вого пути́!",
-   "en": "Thank you! — Have a good trip!"
+   "en": "Thank you! — Have a good trip!",
+   "photo": {
+    "id": "1542296332-2e4473faf563",
+    "by": "Rocker Sta"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -161,5 +211,9 @@
    "en": "way · journey",
    "info": "Счастли́вого пути́! = Have a good trip!"
   }
+ },
+ "cover": {
+  "id": "1454496406107-dc34337da8d6",
+  "by": "Nicole Geri"
  }
 }

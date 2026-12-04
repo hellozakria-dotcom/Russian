@@ -23,52 +23,102 @@
   {
    "sp": "l",
    "ru": "Али́, ты гото́в к экза́мену?",
-   "en": "Ali, are you ready for the exam?"
+   "en": "Ali, are you ready for the exam?",
+   "photo": {
+    "id": "1534644107580-3a4dbd494a95",
+    "by": "Ben Mullins"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Не совсе́м. Э́тот предме́т о́чень тру́дный.",
-   "en": "Not quite. This subject is very difficult."
+   "en": "Not quite. This subject is very difficult.",
+   "photo": {
+    "id": "1534644107580-3a4dbd494a95",
+    "by": "Ben Mullins"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "Когда́ экза́мен?",
-   "en": "When is the exam?"
+   "en": "When is the exam?",
+   "photo": {
+    "id": "1534644107580-3a4dbd494a95",
+    "by": "Ben Mullins"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "В понеде́льник у́тром. А я ещё не вы́учил все те́мы.",
-   "en": "On Monday morning. And I haven't learned all the topics yet."
+   "en": "On Monday morning. And I haven't learned all the topics yet.",
+   "photo": {
+    "id": "1534644107580-3a4dbd494a95",
+    "by": "Ben Mullins"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "Дава́й занима́ться вме́сте в библиоте́ке!",
-   "en": "Let's study together in the library!"
+   "en": "Let's study together in the library!",
+   "photo": {
+    "id": "1758885698366-47d44c6ec6ba",
+    "by": "Jim Petkiewicz"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Хоро́шая иде́я. В общежи́тии сли́шком шу́мно.",
-   "en": "Good idea. It's too noisy in the dorm."
+   "en": "Good idea. It's too noisy in the dorm.",
+   "photo": {
+    "id": "1555854877-bab0e564b8d5",
+    "by": "Marcus Loke"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "Я могу́ объясни́ть тебе́ ле́кции, а ты мне помо́жешь с компью́тером.",
-   "en": "I can explain the lectures to you, and you'll help me with the computer."
+   "en": "I can explain the lectures to you, and you'll help me with the computer.",
+   "photo": {
+    "id": "1675869940341-d495d49010b5",
+    "by": "Af Hfmn"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Договори́лись! Во ско́лько встре́тимся?",
-   "en": "Deal! What time shall we meet?"
+   "en": "Deal! What time shall we meet?",
+   "photo": {
+    "id": "1509048191080-d2984bad6ae5",
+    "by": "Andrik Langfield"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "В два, по́сле ле́кции.",
-   "en": "At two, after the lecture."
+   "en": "At two, after the lecture.",
+   "photo": {
+    "id": "1509048191080-d2984bad6ae5",
+    "by": "Andrik Langfield"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Спаси́бо, Ли́га! Тепе́рь я ду́маю, что сдам.",
-   "en": "Thanks, Liga! Now I think I'll pass."
+   "en": "Thanks, Liga! Now I think I'll pass.",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -162,5 +212,9 @@
    "lemma": "сдать",
    "en": "(I) will pass"
   }
+ },
+ "cover": {
+  "id": "1534644107580-3a4dbd494a95",
+  "by": "Ben Mullins"
  }
 }

@@ -23,52 +23,102 @@
   {
    "sp": "n",
    "ru": "Али́, ты рабо́таешь и́ли у́чишься?",
-   "en": "Ali, do you work or study?"
+   "en": "Ali, do you work or study?",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я учу́сь. А ещё я рабо́таю в кафе́ в суббо́ту.",
-   "en": "I study. And I also work in a café on Saturdays."
+   "en": "I study. And I also work in a café on Saturdays.",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Здо́рово! А что ты лю́бишь де́лать?",
-   "en": "Cool! And what do you like doing?"
+   "en": "Cool! And what do you like doing?",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я люблю́ игра́ть в волейбо́л и смотре́ть фи́льмы.",
-   "en": "I like playing volleyball and watching films."
+   "en": "I like playing volleyball and watching films.",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Я то́же люблю́ волейбо́л! Но я пло́хо игра́ю.",
-   "en": "I love volleyball too! But I play badly."
+   "en": "I love volleyball too! But I play badly.",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ничего́. Хо́чешь игра́ть с на́ми?",
-   "en": "No problem. Do you want to play with us?"
+   "en": "No problem. Do you want to play with us?",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Да, коне́чно! А где вы игра́ете?",
-   "en": "Yes, of course! And where do you play?"
+   "en": "Yes, of course! And where do you play?",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "В па́рке, о́коло университе́та.",
-   "en": "In the park, near the university."
+   "en": "In the park, near the university.",
+   "photo": {
+    "id": "1728750556070-5796f8948bef",
+    "by": "E I"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Я не зна́ю, где э́то. Ты мо́жешь сказа́ть а́дрес?",
-   "en": "I don't know where that is. Can you tell me the address?"
+   "en": "I don't know where that is. Can you tell me the address?",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Коне́чно. Я напишу́ тебе́.",
-   "en": "Of course. I'll text you."
+   "en": "Of course. I'll text you.",
+   "photo": {
+    "id": "1663743629961-c6134ef1afc9",
+    "by": "Sincerely Media"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -288,5 +338,9 @@
    "en": "(I) work",
    "info": "рабо́тать, я form"
   }
+ },
+ "cover": {
+  "id": "1758270704602-9d4103704ad4",
+  "by": "Vitaly Gariev"
  }
 }

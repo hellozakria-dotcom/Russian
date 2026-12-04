@@ -189,11 +189,7 @@
    "pic": "soon_arrow.png",
    "id": "d16w8",
    "pr": "SKO-ra",
-   "audio": "7baad3aa5a.mp3",
-   "photo": {
-    "id": "1588714225808-84c439557977",
-    "by": "Cristian Tarzi"
-   }
+   "audio": "7baad3aa5a.mp3"
   },
   {
    "kind": "adv",
@@ -203,11 +199,7 @@
    "pic": "right_arrow.png",
    "id": "d16w9",
    "pr": "pa-TOM",
-   "audio": "a192902c11.mp3",
-   "photo": {
-    "id": "1592890288564-76628a30a657",
-    "by": "Jonas Leupe"
-   }
+   "audio": "a192902c11.mp3"
   },
   {
    "kind": "prep",
@@ -218,11 +210,7 @@
    "note": "че́рез + accusative: че́рез час = in an hour, че́рез неде́лю = in a week.",
    "id": "d16w10",
    "pr": "CHYE-ris",
-   "audio": "2b6ea6c312.mp3",
-   "photo": {
-    "id": "1509048191080-d2984bad6ae5",
-    "by": "Andrik Langfield"
-   }
+   "audio": "2b6ea6c312.mp3"
   },
   {
    "kind": "noun",
@@ -493,8 +481,8 @@
    "pr": "ya VSTRYE-chus' s DRU-gam v TSENT-rye",
    "audio": "a999a2d8a9.mp3",
    "photo": {
-    "id": "1511988617509-a57c8a288659",
-    "by": "Helena Lopes"
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
    }
   },
   {
@@ -533,8 +521,8 @@
    "pr": "MA-ma ga-TO-vit O-chin' VKUS-na",
    "audio": "23c230f5ce.mp3",
    "photo": {
-    "id": "1761839258568-fd466a93f68b",
-    "by": "Land O'Lakes, Inc."
+    "id": "1556911220-dabc1f02913a",
+    "by": "Jason Briscoe"
    }
   },
   {
@@ -710,8 +698,8 @@
    "pr": "ZAVT-ra ya BU-du chi-TAT'",
    "audio": "c39ffcb878.mp3",
    "photo": {
-    "id": "1525715843408-5c6ec44503b1",
-    "by": "Seven Shooter"
+    "id": "1758523668629-84908c91a66c",
+    "by": "Vitaly Gariev"
    }
   },
   {

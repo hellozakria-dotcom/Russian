@@ -9,39 +9,84 @@
  "sentences": [
   {
    "ru": "Меня́ зову́т Али́, я из Ли́вии.",
-   "en": "My name is Ali, I'm from Libya."
+   "en": "My name is Ali, I'm from Libya.",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   },
+   "fixed": true
   },
   {
    "ru": "Я прие́хал в Ри́гу в сентябре́, потому́ что учу́сь здесь в университе́те.",
-   "en": "I came to Riga in September because I study at the university here."
+   "en": "I came to Riga in September because I study at the university here.",
+   "photo": {
+    "id": "1615486131726-cf0011927a54",
+    "by": "Anita Lyri"
+   },
+   "fixed": true
   },
   {
    "ru": "Снача́ла всё бы́ло тру́дно: язы́к, пого́да, еда́.",
-   "en": "At first everything was hard: the language, the weather, the food."
+   "en": "At first everything was hard: the language, the weather, the food.",
+   "photo": {
+    "id": "1677253170860-b5f20dab49c3",
+    "by": "Marcin Skalij"
+   },
+   "fixed": true
   },
   {
    "ru": "Когда́ я пришёл в общежи́тие, я никого́ не знал.",
-   "en": "When I came to the dormitory, I didn't know anyone."
+   "en": "When I came to the dormitory, I didn't know anyone.",
+   "photo": {
+    "id": "1555854877-bab0e564b8d5",
+    "by": "Marcus Loke"
+   },
+   "fixed": true
   },
   {
    "ru": "Но пото́м я познако́мился с Да́ней и Ли́гой.",
-   "en": "But then I met Danya and Liga."
+   "en": "But then I met Danya and Liga.",
+   "photo": {
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
+   },
+   "fixed": true
   },
   {
    "ru": "Тепе́рь мы ча́сто гуля́ем по го́роду и́ли сиди́м в кафе́.",
-   "en": "Now we often walk around the city or sit in a café."
+   "en": "Now we often walk around the city or sit in a café.",
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "ru": "Иногда́ я гото́влю для них ры́бу с ри́сом.",
-   "en": "Sometimes I cook fish with rice for them."
+   "en": "Sometimes I cook fish with rice for them.",
+   "photo": {
+    "id": "1665401015549-712c0dc5ef85",
+    "by": "Keesha's Kitchen"
+   },
+   "fixed": true
   },
   {
    "ru": "Е́сли бу́дет хоро́шая пого́да, мы пое́дем на мо́ре.",
-   "en": "If the weather is good, we'll go to the sea."
+   "en": "If the weather is good, we'll go to the sea.",
+   "photo": {
+    "id": "1609256866926-de09dbf75c9a",
+    "by": "Erik Gazi"
+   },
+   "fixed": true
   },
   {
    "ru": "Я никогда́ не ви́дел так мно́го сне́га, но мне здесь нра́вится.",
-   "en": "I've never seen so much snow, but I like it here."
+   "en": "I've never seen so much snow, but I like it here.",
+   "photo": {
+    "id": "1588714225808-84c439557977",
+    "by": "Cristian Tarzi"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -151,7 +196,7 @@
   }
  },
  "cover": {
-  "id": "1683730796330-06e60e3438d8",
-  "by": "Martti Salmi"
+  "id": "1588889802078-67ce0634a6a3",
+  "by": "Z El Baz"
  }
 }

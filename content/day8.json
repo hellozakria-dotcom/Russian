@@ -62,11 +62,7 @@
    "note": "Said si-VOD-nya: the г sounds like в.",
    "id": "d8w3",
    "audio": "8ba366c9b4.mp3",
-   "pr": "si-VOD-nya",
-   "photo": {
-    "id": "1578625155481-7bc40a6481b6",
-    "by": "Nathan Dumlao"
-   }
+   "pr": "si-VOD-nya"
   },
   {
    "kind": "word",
@@ -76,11 +72,7 @@
    "pic": "sunrise.png",
    "id": "d8w4",
    "audio": "6c634bcac4.mp3",
-   "pr": "ZAVT-ra",
-   "photo": {
-    "id": "1758600432307-2f5ea934be75",
-    "by": "Vitaly Gariev"
-   }
+   "pr": "ZAVT-ra"
   },
   {
    "kind": "word",
@@ -90,11 +82,7 @@
    "pic": "hourglass_done.png",
    "id": "d8w5",
    "audio": "ec39fec5da.mp3",
-   "pr": "fchi-RA",
-   "photo": {
-    "id": "1583847268964-b28dc8f51f92",
-    "by": "Minh Pham"
-   }
+   "pr": "fchi-RA"
   },
   {
    "kind": "word",
@@ -105,11 +93,7 @@
    "note": "у́тро (morning) → у́тром; день → днём; ве́чер → ве́чером; ночь → но́чью.",
    "id": "d8w6",
    "audio": "419c72d04f.mp3",
-   "pr": "UT-ram",
-   "photo": {
-    "id": "1528699633788-424224dc89b5",
-    "by": "João Marcelo Martins"
-   }
+   "pr": "UT-ram"
   },
   {
    "kind": "word",
@@ -119,11 +103,7 @@
    "pic": "crescent_moon.png",
    "id": "d8w7",
    "audio": "e51f071c20.mp3",
-   "pr": "VYE-chi-ram",
-   "photo": {
-    "id": "1692864626388-27357518e5ea",
-    "by": "Tolu Akinyemi"
-   }
+   "pr": "VYE-chi-ram"
   },
   {
    "kind": "noun",

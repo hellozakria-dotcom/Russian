@@ -23,42 +23,82 @@
   {
    "sp": "n",
    "ru": "Приве́т, Али́! Как прошли́ выходны́е?",
-   "en": "Hi Ali! How was your weekend?"
+   "en": "Hi Ali! How was your weekend?",
+   "photo": {
+    "id": "1544486927-c903fcc7dcc3",
+    "by": "Ben Moreland"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Хорошо́! В суббо́ту я рабо́тал, а в воскресе́нье мы игра́ли в волейбо́л.",
-   "en": "Good! On Saturday I worked, and on Sunday we played volleyball."
+   "en": "Good! On Saturday I worked, and on Sunday we played volleyball.",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Здо́рово! Вы вы́играли?",
-   "en": "Great! Did you win?"
+   "en": "Great! Did you win?",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Нет, мы проигра́ли. Но бы́ло ве́село. А ты что де́лала?",
-   "en": "No, we lost. But it was fun. And what did you do?"
+   "en": "No, we lost. But it was fun. And what did you do?",
+   "photo": {
+    "id": "1592656094267-764a45160876",
+    "by": "Miguel Teirlinck"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Я была́ у ба́бушки. Мы гото́вили и смотре́ли ста́рые фотогра́фии.",
-   "en": "I was at my grandma's. We cooked and looked at old photos."
+   "en": "I was at my grandma's. We cooked and looked at old photos.",
+   "photo": {
+    "id": "1593100126453-19b562a800c1",
+    "by": "Ekaterina Shakharova"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Как ми́ло! А ты прочита́ла кни́гу, кото́рую я тебе́ дал?",
-   "en": "How nice! And did you finish the book I gave you?"
+   "en": "How nice! And did you finish the book I gave you?",
+   "photo": {
+    "id": "1692864626388-27357518e5ea",
+    "by": "Tolu Akinyemi"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Ещё нет. Я чита́ла её вчера́ ве́чером, но усну́ла!",
-   "en": "Not yet. I was reading it last night, but I fell asleep!"
+   "en": "Not yet. I was reading it last night, but I fell asleep!",
+   "photo": {
+    "id": "1692864626388-27357518e5ea",
+    "by": "Tolu Akinyemi"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ха-ха! Ничего́, ещё прочита́ешь.",
-   "en": "Ha-ha! Never mind, you'll still finish it."
+   "en": "Ha-ha! Never mind, you'll still finish it.",
+   "photo": {
+    "id": "1781629784120-3c0cc98b233f",
+    "by": "emma soupart"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -242,5 +282,9 @@
    "en": "we",
    "info": "pronoun (Day 5)"
   }
+ },
+ "cover": {
+  "id": "1544486927-c903fcc7dcc3",
+  "by": "Ben Moreland"
  }
 }

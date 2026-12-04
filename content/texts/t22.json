@@ -23,52 +23,102 @@
   {
    "sp": "l",
    "ru": "Али́, что тебе́ бо́льше нра́вится: Ри́га и́ли Мисра́та?",
-   "en": "Ali, what do you like more: Riga or Misrata?"
+   "en": "Ali, what do you like more: Riga or Misrata?",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Тру́дный вопро́с! В Мисра́те тепле́е, а в Ри́ге краси́вее.",
-   "en": "Difficult question! It's warmer in Misrata, and Riga is prettier."
+   "en": "Difficult question! It's warmer in Misrata, and Riga is prettier.",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "А где жизнь доро́же?",
-   "en": "And where is life more expensive?"
+   "en": "And where is life more expensive?",
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Коне́чно, в Ри́ге. Здесь всё доро́же, осо́бенно кварти́ры.",
-   "en": "Of course in Riga. Everything is more expensive here, especially flats."
+   "en": "Of course in Riga. Everything is more expensive here, especially flats.",
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "А еда́? Где вкусне́е?",
-   "en": "And the food? Where is it tastier?"
+   "en": "And the food? Where is it tastier?",
+   "photo": {
+    "id": "1665401015549-712c0dc5ef85",
+    "by": "Keesha's Kitchen"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "До́ма! Ма́мина еда́ — са́мая вку́сная в ми́ре.",
-   "en": "At home! Mum's food is the tastiest in the world."
+   "en": "At home! Mum's food is the tastiest in the world.",
+   "photo": {
+    "id": "1665401015549-712c0dc5ef85",
+    "by": "Keesha's Kitchen"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "Ха-ха, у меня́ то́же. А како́й го́род бо́льше?",
-   "en": "Ha-ha, mine too. And which city is bigger?"
+   "en": "Ha-ha, mine too. And which city is bigger?",
+   "photo": {
+    "id": "1683730796330-06e60e3438d8",
+    "by": "Martti Salmi"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ри́га бо́льше Мисра́ты, но Мисра́та моло́же.",
-   "en": "Riga is bigger than Misrata, but Misrata is younger."
+   "en": "Riga is bigger than Misrata, but Misrata is younger.",
+   "photo": {
+    "id": "1683730796330-06e60e3438d8",
+    "by": "Martti Salmi"
+   },
+   "fixed": true
   },
   {
    "sp": "l",
    "ru": "Где лу́чше жить?",
-   "en": "Where is it better to live?"
+   "en": "Where is it better to live?",
+   "photo": {
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Там, где семья́ и друзья́. Тепе́рь у меня́ друзья́ и здесь!",
-   "en": "Where family and friends are. Now I have friends here too!"
+   "en": "Where family and friends are. Now I have friends here too!",
+   "photo": {
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -159,7 +209,7 @@
   }
  },
  "cover": {
-  "id": "1657892479099-24fe3be52490",
-  "by": "Tori Lesh"
+  "id": "1685470934582-3636319a3be9",
+  "by": "Martti Salmi"
  }
 }

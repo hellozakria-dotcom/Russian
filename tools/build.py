@@ -177,6 +177,7 @@ for path in sorted(glob.glob("content/texts/t*.json"), key=lambda p: int(re.find
     t["gloss"] = gloss
     # pictures for the reader: each sentence shows the photo of its most picturable word from the lessons
     for s in t["sentences"]:
+        if s.get("fixed"): continue  # hand-picked scene photo
         best = None
         for pos, tok in enumerate(WORD_RE.findall(s["ru"])):
             g = gloss.get(norm(tok)); e = WORDPHOTO.get(norm(g["lemma"])) if g else None

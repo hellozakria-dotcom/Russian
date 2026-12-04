@@ -9,52 +9,102 @@
   {
    "ru": "Здра́вствуйте!",
    "en": "Hello!",
-   "sp": "a"
+   "sp": "a",
+   "photo": {
+    "id": "1767324672864-68a0f610ccbc",
+    "by": "You Le"
+   },
+   "fixed": true
   },
   {
    "ru": "Здра́вствуйте! Что вы хоти́те?",
    "en": "Hello! What would you like?",
-   "sp": "w"
+   "sp": "w",
+   "photo": {
+    "id": "1767324672864-68a0f610ccbc",
+    "by": "You Le"
+   },
+   "fixed": true
   },
   {
    "ru": "Оди́н ко́фе и во́ду, пожа́луйста.",
    "en": "One coffee and some water, please.",
-   "sp": "a"
+   "sp": "a",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "ru": "Большо́й и́ли ма́ленький ко́фе?",
    "en": "A big or a small coffee?",
-   "sp": "w"
+   "sp": "w",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "ru": "Ма́ленький, пожа́луйста. Ско́лько э́то сто́ит?",
    "en": "Small, please. How much is it?",
-   "sp": "a"
+   "sp": "a",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "ru": "Ко́фе сто́ит три е́вро, вода́ — два е́вро.",
    "en": "The coffee is three euros, the water two euros.",
-   "sp": "w"
+   "sp": "w",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   },
+   "fixed": true
   },
   {
    "ru": "Зна́чит, пять е́вро.",
    "en": "So, five euros.",
-   "sp": "w"
+   "sp": "w",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   },
+   "fixed": true
   },
   {
    "ru": "Да. Вот, пожа́луйста.",
    "en": "Yes. Here you are.",
-   "sp": "a"
+   "sp": "a",
+   "photo": {
+    "id": "1579846704347-39fcfab0994d",
+    "by": "Markus Spiske"
+   },
+   "fixed": true
   },
   {
    "ru": "Спаси́бо! Хоро́шего дня!",
    "en": "Thank you! Have a nice day!",
-   "sp": "w"
+   "sp": "w",
+   "photo": {
+    "id": "1526614180703-827d23e7c8f2",
+    "by": "Manuel Cosentino"
+   },
+   "fixed": true
   },
   {
    "ru": "Спаси́бо, вам то́же! До свида́ния!",
    "en": "Thanks, you too! Goodbye!",
-   "sp": "a"
+   "sp": "a",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   }
  ],
  "gloss": {

@@ -8,51 +8,111 @@
  "sentences": [
   {
    "ru": "Приве́т! Меня́ зову́т Али́.",
-   "en": "Hi! My name is Ali."
+   "en": "Hi! My name is Ali.",
+   "photo": {
+    "id": "1763570646197-ff314e02937c",
+    "by": "Kwami Fattah Al Sissi"
+   },
+   "fixed": true
   },
   {
    "ru": "Мне девятна́дцать лет.",
-   "en": "I am nineteen (years old)."
+   "en": "I am nineteen (years old).",
+   "photo": {
+    "id": "1610670444950-0b29430891b4",
+    "by": "Duncan Kidd"
+   },
+   "fixed": true
   },
   {
    "ru": "Я из Ли́вии, но сейча́с я живу́ в Ри́ге.",
-   "en": "I'm from Libya, but now I live in Riga."
+   "en": "I'm from Libya, but now I live in Riga.",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   },
+   "fixed": true
   },
   {
    "ru": "Я студе́нт. Я учу́сь в университе́те.",
-   "en": "I'm a student. I study at university."
+   "en": "I'm a student. I study at university.",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "ru": "Ри́га — краси́вый го́род.",
-   "en": "Riga is a beautiful city."
+   "en": "Riga is a beautiful city.",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   },
+   "fixed": true
   },
   {
    "ru": "У меня́ есть брат и сестра́.",
-   "en": "I have a brother and a sister."
+   "en": "I have a brother and a sister.",
+   "photo": {
+    "id": "1605713288610-00c1c630ca1e",
+    "by": "Patty Brito"
+   },
+   "fixed": true
   },
   {
    "ru": "Мой брат живёт в Ли́вии.",
-   "en": "My brother lives in Libya."
+   "en": "My brother lives in Libya.",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   },
+   "fixed": true
   },
   {
    "ru": "Ему́ два́дцать три го́да.",
-   "en": "He is twenty-three."
+   "en": "He is twenty-three.",
+   "photo": {
+    "id": "1588889802078-67ce0634a6a3",
+    "by": "Z El Baz"
+   },
+   "fixed": true
   },
   {
    "ru": "Моя́ сестра́ ма́ленькая, ей пять лет.",
-   "en": "My sister is little, she is five."
+   "en": "My sister is little, she is five.",
+   "photo": {
+    "id": "1549737221-bef65e2604a6",
+    "by": "Josh Applegate"
+   },
+   "fixed": true
   },
   {
    "ru": "Я чита́ю кни́ги и смотрю́ фи́льмы по-ру́сски.",
-   "en": "I read books and watch films in Russian."
+   "en": "I read books and watch films in Russian.",
+   "photo": {
+    "id": "1758523668629-84908c91a66c",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "ru": "Я ещё пло́хо понима́ю, но я учу́ ру́сский язы́к ка́ждый день.",
-   "en": "I still understand poorly, but I learn Russian every day."
+   "en": "I still understand poorly, but I learn Russian every day.",
+   "photo": {
+    "id": "1788247835203-6f2e9694ad14",
+    "by": "Declan Sun"
+   },
+   "fixed": true
   },
   {
    "ru": "Пока́!",
-   "en": "Bye!"
+   "en": "Bye!",
+   "photo": {
+    "id": "1758600432307-2f5ea934be75",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -359,7 +419,7 @@
  },
  "kind": "story",
  "cover": {
-  "id": "1685470934582-3636319a3be9",
-  "by": "Martti Salmi"
+  "id": "1763570646197-ff314e02937c",
+  "by": "Kwami Fattah Al Sissi"
  }
 }

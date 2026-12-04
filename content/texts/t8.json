@@ -23,52 +23,102 @@
   {
    "sp": "a",
    "ru": "Приве́т! Что ты де́лаешь за́втра?",
-   "en": "Hi! What are you doing tomorrow?"
+   "en": "Hi! What are you doing tomorrow?",
+   "photo": {
+    "id": "1578625155481-7bc40a6481b6",
+    "by": "Nathan Dumlao"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "За́втра вто́рник… У́тром у меня́ уро́к, а днём я рабо́таю.",
-   "en": "Tomorrow is Tuesday… In the morning I have a lesson, and in the afternoon I work."
+   "en": "Tomorrow is Tuesday… In the morning I have a lesson, and in the afternoon I work.",
+   "photo": {
+    "id": "1578625155481-7bc40a6481b6",
+    "by": "Nathan Dumlao"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "А ве́чером?",
-   "en": "And in the evening?"
+   "en": "And in the evening?",
+   "photo": {
+    "id": "1599945439730-fc0342517915",
+    "by": "Christian Lue"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Ве́чером я свобо́дна. Ты хо́чешь встре́титься?",
-   "en": "In the evening I'm free. Do you want to meet?"
+   "en": "In the evening I'm free. Do you want to meet?",
+   "photo": {
+    "id": "1599945439730-fc0342517915",
+    "by": "Christian Lue"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да. Дава́й в кафе́ в семь часо́в?",
-   "en": "Yes. Let's meet at the café at seven?"
+   "en": "Yes. Let's meet at the café at seven?",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "В семь я не могу́. Мо́жет быть, в во́семь?",
-   "en": "I can't at seven. Maybe at eight?"
+   "en": "I can't at seven. Maybe at eight?",
+   "photo": {
+    "id": "1509048191080-d2984bad6ae5",
+    "by": "Andrik Langfield"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Хорошо́, в во́семь. А где?",
-   "en": "OK, at eight. And where?"
+   "en": "OK, at eight. And where?",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "В кафе́ на у́лице Бри́вибас. Э́то бли́зко от метро́.",
-   "en": "At the café on Brīvības Street. It's close to the metro."
+   "en": "At the café on Brīvības Street. It's close to the metro.",
+   "photo": {
+    "id": "1763060722684-db26bea7001d",
+    "by": "selcuk sarikoz"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Отли́чно! Кото́рый час сейча́с?",
-   "en": "Great! What time is it now?"
+   "en": "Great! What time is it now?",
+   "photo": {
+    "id": "1509048191080-d2984bad6ae5",
+    "by": "Andrik Langfield"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Сейча́с пять мину́т пе́рвого. Мне пора́! До за́втра!",
-   "en": "It's five past twelve. I have to go! See you tomorrow!"
+   "en": "It's five past twelve. I have to go! See you tomorrow!",
+   "photo": {
+    "id": "1509048191080-d2984bad6ae5",
+    "by": "Andrik Langfield"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -270,5 +320,9 @@
    "en": "(you) do",
    "info": "де́лать, ты form. Что ты де́лаешь? = What are you doing?"
   }
+ },
+ "cover": {
+  "id": "1578625155481-7bc40a6481b6",
+  "by": "Nathan Dumlao"
  }
 }

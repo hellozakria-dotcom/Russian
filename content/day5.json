@@ -12,11 +12,7 @@
    "note": "Polite or plural: вы.",
    "id": "d5w1",
    "audio": "6421a53c53.mp3",
-   "pr": "tih",
-   "photo": {
-    "id": "1758270704602-9d4103704ad4",
-    "by": "Vitaly Gariev"
-   }
+   "pr": "tih"
   },
   {
    "kind": "pron",
@@ -27,11 +23,7 @@
    "note": "он also means “it” for masculine things: Где дом? — Он там.",
    "id": "d5w2",
    "audio": "e7e72986e0.mp3",
-   "pr": "on",
-   "photo": {
-    "id": "1592890288564-76628a30a657",
-    "by": "Jonas Leupe"
-   }
+   "pr": "on"
   },
   {
    "kind": "pron",
@@ -42,11 +34,7 @@
    "note": "Где кни́га? — Она́ здесь. (It is here.)",
    "id": "d5w3",
    "audio": "05a1a8210f.mp3",
-   "pr": "a-NA",
-   "photo": {
-    "id": "1503676382389-4809596d5290",
-    "by": "Element5 Digital"
-   }
+   "pr": "a-NA"
   },
   {
    "kind": "pron",
@@ -57,11 +45,7 @@
    "note": "For neuter nouns: окно́, письмо́ → оно́.",
    "id": "d5w4",
    "audio": "4d4aa364e9.mp3",
-   "pr": "a-NO",
-   "photo": {
-    "id": "1566125882500-87e10f726cdc",
-    "by": "Kate Macate"
-   }
+   "pr": "a-NO"
   },
   {
    "kind": "pron",
@@ -71,11 +55,7 @@
    "pic": "people_hugging.png",
    "id": "d5w5",
    "audio": "78ee86abec.mp3",
-   "pr": "mih",
-   "photo": {
-    "id": "1685470934582-3636319a3be9",
-    "by": "Martti Salmi"
-   }
+   "pr": "mih"
   },
   {
    "kind": "pron",
@@ -85,11 +65,7 @@
    "pic": "busts_in_silhouette.png",
    "id": "d5w6",
    "audio": "5ddf8ec8a4.mp3",
-   "pr": "vih",
-   "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
-   }
+   "pr": "vih"
   },
   {
    "kind": "pron",
@@ -99,11 +75,7 @@
    "pic": "houses.png",
    "id": "d5w7",
    "audio": "0f47b9d266.mp3",
-   "pr": "a-NI",
-   "photo": {
-    "id": "1685470934582-3636319a3be9",
-    "by": "Martti Salmi"
-   }
+   "pr": "a-NI"
   },
   {
    "kind": "poss",
@@ -140,11 +112,7 @@
    },
    "id": "d5w8",
    "audio": "578a09191a.mp3",
-   "pr": "moi / ma-YA / ma-YO / ma-I",
-   "photo": {
-    "id": "1592890288564-76628a30a657",
-    "by": "Jonas Leupe"
-   }
+   "pr": "moi / ma-YA / ma-YO / ma-I"
   },
   {
    "kind": "poss",
@@ -157,11 +125,7 @@
    "pic": "index_pointing_at_the_viewer.png",
    "id": "d5w9",
    "audio": "2678b335ee.mp3",
-   "pr": "tvoi / tva-YA / tva-YO / tva-I",
-   "photo": {
-    "id": "1550355291-bbee04a92027",
-    "by": "Adam Stefanca"
-   }
+   "pr": "tvoi / tva-YA / tva-YO / tva-I"
   },
   {
    "kind": "poss",
@@ -174,11 +138,7 @@
    "pic": "house.png",
    "id": "d5w10",
    "audio": "29b5a495a8.mp3",
-   "pr": "nash / NA-sha / NA-she / NA-shi",
-   "photo": {
-    "id": "1668015642451-a3bb11afb441",
-    "by": "Thomas Werneken"
-   }
+   "pr": "nash / NA-sha / NA-she / NA-shi"
   },
   {
    "kind": "poss",
@@ -191,11 +151,7 @@
    "pic": "briefcase.png",
    "id": "d5w11",
    "audio": "23f426e100.mp3",
-   "pr": "vash / VA-sha / VA-she / VA-shi",
-   "photo": {
-    "id": "1678250707989-c97faf1ef02f",
-    "by": "Alexander Kaufmann"
-   }
+   "pr": "vash / VA-sha / VA-she / VA-shi"
   },
   {
    "kind": "poss",
@@ -211,11 +167,7 @@
    "note": "These never change: его́ брат, его́ сестра́, его́ друзья́. Said yi-VO, yi-YO, ikh.",
    "id": "d5w12",
    "audio": "660675c51d.mp3",
-   "pr": "yi-VO / ye-YO / ikh",
-   "photo": {
-    "id": "1604916287784-c324202b3205",
-    "by": "Anton Ponomarenko"
-   }
+   "pr": "yi-VO / ye-YO / ikh"
   },
   {
    "kind": "word",
@@ -226,11 +178,7 @@
    "note": "У меня́ есть… = I have… (literally: by me there is…).",
    "id": "d5w13",
    "audio": "12fe235616.mp3",
-   "pr": "yest'",
-   "photo": {
-    "id": "1592890288564-76628a30a657",
-    "by": "Jonas Leupe"
-   }
+   "pr": "yest'"
   },
   {
    "kind": "word",
@@ -241,11 +189,7 @@
    "note": "У меня́ нет + genitive: нет маши́ны, нет бра́та.",
    "id": "d5w14",
    "audio": "53cb3ac6a1.mp3",
-   "pr": "nyet",
-   "photo": {
-    "id": "1550355291-bbee04a92027",
-    "by": "Adam Stefanca"
-   }
+   "pr": "nyet"
   }
  ],
  "sentences": [
@@ -285,8 +229,8 @@
     "по-ру́сски — in Russian."
    ],
    "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
+    "id": "1544486927-c903fcc7dcc3",
+    "by": "Ben Moreland"
    }
   },
   {
@@ -343,8 +287,8 @@
     "студе́нтка — female student (-ка makes it feminine)."
    ],
    "photo": {
-    "id": "1503676382389-4809596d5290",
-    "by": "Element5 Digital"
+    "id": "1738831811837-d202b8db8df5",
+    "by": "Syaiful Lil M"
    }
   },
   {
@@ -421,8 +365,8 @@
     "друзья́ — irregular plural of друг. No “are”: “we friends”."
    ],
    "photo": {
-    "id": "1511988617509-a57c8a288659",
-    "by": "Helena Lopes"
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
    }
   },
   {
@@ -441,8 +385,8 @@
     "по-англи́йски — in English."
    ],
    "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
+    "id": "1544486927-c903fcc7dcc3",
+    "by": "Ben Moreland"
    }
   },
   {
@@ -539,8 +483,8 @@
     "Э́то stays the same even for plurals: э́то = “this is / these are”."
    ],
    "photo": {
-    "id": "1511988617509-a57c8a288659",
-    "by": "Helena Lopes"
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
    }
   },
   {

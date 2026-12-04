@@ -23,52 +23,102 @@
   {
    "sp": "d",
    "ru": "Али́, что ты бу́дешь де́лать в суббо́ту?",
-   "en": "Ali, what will you do on Saturday?"
+   "en": "Ali, what will you do on Saturday?",
+   "photo": {
+    "id": "1578625155481-7bc40a6481b6",
+    "by": "Nathan Dumlao"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Снача́ла я уберу́ кварти́ру, а пото́м бу́ду отдыха́ть.",
-   "en": "First I'll tidy the flat, and then I'll rest."
+   "en": "First I'll tidy the flat, and then I'll rest.",
+   "photo": {
+    "id": "1527515637462-cff94eecc1ac",
+    "by": "No Revisions"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "Дава́й встре́тимся ве́чером! Мы с друзья́ми пойдём в кафе́.",
-   "en": "Let's meet in the evening! My friends and I are going to a café."
+   "en": "Let's meet in the evening! My friends and I are going to a café.",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Отли́чно! Во ско́лько?",
-   "en": "Great! At what time?"
+   "en": "Great! At what time?",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "В семь. Кафе́ в це́нтре, о́коло ры́нка.",
-   "en": "At seven. The café is in the centre, near the market."
+   "en": "At seven. The café is in the centre, near the market.",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Хорошо́. А в воскресе́нье я пригото́влю у́жин. Приходи́те ко мне!",
-   "en": "OK. And on Sunday I'll cook dinner. Come to my place!"
+   "en": "OK. And on Sunday I'll cook dinner. Come to my place!",
+   "photo": {
+    "id": "1556911220-dabc1f02913a",
+    "by": "Jason Briscoe"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "Что ты пригото́вишь?",
-   "en": "What will you cook?"
+   "en": "What will you cook?",
+   "photo": {
+    "id": "1556911220-dabc1f02913a",
+    "by": "Jason Briscoe"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Рис с ры́бой, как у нас в Ли́вии.",
-   "en": "Rice with fish, like we do in Libya."
+   "en": "Rice with fish, like we do in Libya.",
+   "photo": {
+    "id": "1665401015549-712c0dc5ef85",
+    "by": "Keesha's Kitchen"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "Звучи́т вку́сно! Мы обяза́тельно придём.",
-   "en": "Sounds tasty! We'll definitely come."
+   "en": "Sounds tasty! We'll definitely come.",
+   "photo": {
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Тогда́ до суббо́ты!",
-   "en": "Then see you on Saturday!"
+   "en": "Then see you on Saturday!",
+   "photo": {
+    "id": "1591980607210-8ea99bee96f0",
+    "by": "NONRESIDENT"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -144,5 +194,9 @@
    "en": "Saturday",
    "info": "до + genitive: until Saturday"
   }
+ },
+ "cover": {
+  "id": "1578625155481-7bc40a6481b6",
+  "by": "Nathan Dumlao"
  }
 }

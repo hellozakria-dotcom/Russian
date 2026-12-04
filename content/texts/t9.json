@@ -23,52 +23,102 @@
   {
    "sp": "w",
    "ru": "До́брый ве́чер! Вот меню́.",
-   "en": "Good evening! Here is the menu."
+   "en": "Good evening! Here is the menu.",
+   "photo": {
+    "id": "1767324672864-68a0f610ccbc",
+    "by": "You Le"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Спаси́бо. Скажи́те, пожа́луйста, мя́со у вас халя́льное?",
-   "en": "Thank you. Tell me please, is your meat halal?"
+   "en": "Thank you. Tell me please, is your meat halal?",
+   "photo": {
+    "id": "1690983325551-b922137727be",
+    "by": "Sergey Kotenev"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "Извини́те, нет. Но у нас есть о́чень вку́сная ры́ба.",
-   "en": "Sorry, no. But we have very tasty fish."
+   "en": "Sorry, no. But we have very tasty fish.",
+   "photo": {
+    "id": "1665401015549-712c0dc5ef85",
+    "by": "Keesha's Kitchen"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Хорошо́. Тогда́ я бу́ду ры́бу с ри́сом.",
-   "en": "OK. Then I'll have the fish with rice."
+   "en": "OK. Then I'll have the fish with rice.",
+   "photo": {
+    "id": "1665401015549-712c0dc5ef85",
+    "by": "Keesha's Kitchen"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "А суп? Сего́дня у нас овощно́й суп.",
-   "en": "And soup? Today we have vegetable soup."
+   "en": "And soup? Today we have vegetable soup.",
+   "photo": {
+    "id": "1780814303735-686588637714",
+    "by": "Catherine"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да, суп то́же, пожа́луйста.",
-   "en": "Yes, the soup too, please."
+   "en": "Yes, the soup too, please.",
+   "photo": {
+    "id": "1780814303735-686588637714",
+    "by": "Catherine"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "Что вы бу́дете пить?",
-   "en": "What would you like to drink?"
+   "en": "What would you like to drink?",
+   "photo": {
+    "id": "1607503917231-585d3d7408f4",
+    "by": "Miruna Conţ"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Чай без са́хара. И мо́жно стака́н воды́?",
-   "en": "Tea without sugar. And can I have a glass of water?"
+   "en": "Tea without sugar. And can I have a glass of water?",
+   "photo": {
+    "id": "1607503917231-585d3d7408f4",
+    "by": "Miruna Conţ"
+   },
+   "fixed": true
   },
   {
    "sp": "w",
    "ru": "Коне́чно.",
-   "en": "Of course."
+   "en": "Of course.",
+   "photo": {
+    "id": "1534616042650-80f5c9b61f09",
+    "by": "manu schwendener"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Бы́ло о́чень вку́сно! Счёт, пожа́луйста.",
-   "en": "It was delicious! The bill, please."
+   "en": "It was delicious! The bill, please.",
+   "photo": {
+    "id": "1556740720-776b84291f8e",
+    "by": "Blake Wisz"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -342,5 +392,9 @@
    "en": "the bill",
    "info": ""
   }
+ },
+ "cover": {
+  "id": "1665401015549-712c0dc5ef85",
+  "by": "Keesha's Kitchen"
  }
 }

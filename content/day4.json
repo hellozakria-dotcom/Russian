@@ -13,8 +13,8 @@
    "audio": "2ea5d89158.mp3",
    "pr": "ZDRAST-vui-tye",
    "photo": {
-    "id": "1758600435233-258658d68648",
-    "by": "Vitaly Gariev"
+    "id": "1763570646197-ff314e02937c",
+    "by": "Kwami Fattah Al Sissi"
    }
   },
   {
@@ -27,8 +27,8 @@
    "audio": "fcd886436c.mp3",
    "pr": "pri-VYET",
    "photo": {
-    "id": "1758600435233-258658d68648",
-    "by": "Vitaly Gariev"
+    "id": "1763570646197-ff314e02937c",
+    "by": "Kwami Fattah Al Sissi"
    }
   },
   {
@@ -40,11 +40,7 @@
    "say": "Меня́ зову́т.",
    "id": "d4w3",
    "audio": "80e9916385.mp3",
-   "pr": "mi-NYA -za-vut…",
-   "photo": {
-    "id": "1521791136064-7986c2920216",
-    "by": "Cytonn Photography"
-   }
+   "pr": "mi-NYA -za-vut…"
   },
   {
    "kind": "phrase",
@@ -55,11 +51,7 @@
    "say": "Как?",
    "id": "d4w4",
    "audio": "6464d0e567.mp3",
-   "pr": "kak?",
-   "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
-   }
+   "pr": "kak?"
   },
   {
    "kind": "phrase",
@@ -84,11 +76,7 @@
    "say": "Отку́да?",
    "id": "d4w6",
    "audio": "85e9f6bc53.mp3",
-   "pr": "at-KU-da?",
-   "photo": {
-    "id": "1524661135-423995f22d0b",
-    "by": "Andrew Stutesman"
-   }
+   "pr": "at-KU-da?"
   },
   {
    "kind": "phrase",
@@ -112,11 +100,7 @@
    "pic": "smiling_face_with_smiling_eyes.png",
    "id": "d4w8",
    "audio": "b3d6a525b2.mp3",
-   "pr": "pa-ZHA-lus-ta",
-   "photo": {
-    "id": "1503481766315-7a586b20f66d",
-    "by": "Jason W"
-   }
+   "pr": "pa-ZHA-lus-ta"
   },
   {
    "kind": "phrase",
@@ -126,11 +110,7 @@
    "pic": "raising_hands.png",
    "id": "d4w9",
    "audio": "ceeb1fe302.mp3",
-   "pr": "iz-vi-NI-tye",
-   "photo": {
-    "id": "1763060722684-db26bea7001d",
-    "by": "selcuk sarikoz"
-   }
+   "pr": "iz-vi-NI-tye"
   },
   {
    "kind": "phrase",
@@ -177,8 +157,8 @@
     "Use it with strangers, teachers, or several people."
    ],
    "photo": {
-    "id": "1758600435233-258658d68648",
-    "by": "Vitaly Gariev"
+    "id": "1763570646197-ff314e02937c",
+    "by": "Kwami Fattah Al Sissi"
    }
   },
   {
@@ -198,8 +178,8 @@
     "зову́т — звать (to call), они́ form: “they call”. There is no subject: it means people in general."
    ],
    "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
+    "id": "1544486927-c903fcc7dcc3",
+    "by": "Ben Moreland"
    }
   },
   {
@@ -218,8 +198,8 @@
     "Как дела́? — literally “how are things?”. дела́ = plural of де́ло (matter, affair)."
    ],
    "photo": {
-    "id": "1758600435233-258658d68648",
-    "by": "Vitaly Gariev"
+    "id": "1763570646197-ff314e02937c",
+    "by": "Kwami Fattah Al Sissi"
    }
   },
   {
@@ -238,8 +218,8 @@
     "А у тебя́? — “and with you?”: а = and (switching to the other person), у тебя́ = by you (genitive)."
    ],
    "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
+    "id": "1544486927-c903fcc7dcc3",
+    "by": "Ben Moreland"
    }
   },
   {
@@ -297,8 +277,8 @@
     "тебя́ — accusative of ты (informal). Use this with friends and people your age."
    ],
    "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
+    "id": "1544486927-c903fcc7dcc3",
+    "by": "Ben Moreland"
    }
   },
   {
@@ -316,8 +296,8 @@
     "вас — accusative of вы (polite or plural)."
    ],
    "photo": {
-    "id": "1573497491208-6b1acb260507",
-    "by": "Christina @ wocintechchat.com"
+    "id": "1544486927-c903fcc7dcc3",
+    "by": "Ben Moreland"
    }
   },
   {

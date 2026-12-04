@@ -8,39 +8,84 @@
  "sentences": [
   {
    "ru": "У нас есть кот.",
-   "en": "We have a cat."
+   "en": "We have a cat.",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   },
+   "fixed": true
   },
   {
    "ru": "Его́ зову́т Ба́рсик.",
-   "en": "His name is Barsik."
+   "en": "His name is Barsik.",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   },
+   "fixed": true
   },
   {
    "ru": "Ба́рсик ма́ленький, но о́чень у́мный.",
-   "en": "Barsik is small but very smart."
+   "en": "Barsik is small but very smart.",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   },
+   "fixed": true
   },
   {
    "ru": "Ему́ два го́да.",
-   "en": "He is two years old."
+   "en": "He is two years old.",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   },
+   "fixed": true
   },
   {
    "ru": "Ка́ждое у́тро он смо́трит в окно́.",
-   "en": "Every morning he looks out of the window."
+   "en": "Every morning he looks out of the window.",
+   "photo": {
+    "id": "1793193500752-6d7df74e7708",
+    "by": "tommao wang"
+   },
+   "fixed": true
   },
   {
    "ru": "Он ви́дит большо́й го́род, маши́ны и люде́й.",
-   "en": "He sees the big city, cars and people."
+   "en": "He sees the big city, cars and people.",
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "ru": "Днём Ба́рсик спит на кни́гах.",
-   "en": "In the daytime Barsik sleeps on the books."
+   "en": "In the daytime Barsik sleeps on the books.",
+   "photo": {
+    "id": "1781629784120-3c0cc98b233f",
+    "by": "emma soupart"
+   },
+   "fixed": true
   },
   {
    "ru": "Моя́ сестра́ пи́шет ему́ пи́сьма.",
-   "en": "My sister writes him letters."
+   "en": "My sister writes him letters.",
+   "photo": {
+    "id": "1517971071642-34a2d3ecc9cd",
+    "by": "Hannah Olinger"
+   },
+   "fixed": true
   },
   {
    "ru": "Ба́рсик не уме́ет чита́ть, но он всё понима́ет.",
-   "en": "Barsik can't read, but he understands everything."
+   "en": "Barsik can't read, but he understands everything.",
+   "photo": {
+    "id": "1604916287784-c324202b3205",
+    "by": "Anton Ponomarenko"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -279,5 +324,9 @@
    "info": "verb понима́ть, он form (Day 1)"
   }
  },
- "kind": "story"
+ "kind": "story",
+ "cover": {
+  "id": "1604916287784-c324202b3205",
+  "by": "Anton Ponomarenko"
+ }
 }

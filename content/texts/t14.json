@@ -23,52 +23,102 @@
   {
    "sp": "s",
    "ru": "Здра́вствуйте! Вам помо́чь?",
-   "en": "Hello! Can I help you?"
+   "en": "Hello! Can I help you?",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да, пожа́луйста. Я ищу́ зи́мнюю ку́ртку.",
-   "en": "Yes, please. I'm looking for a winter jacket."
+   "en": "Yes, please. I'm looking for a winter jacket.",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Како́й у вас разме́р?",
-   "en": "What size are you?"
+   "en": "What size are you?",
+   "photo": {
+    "id": "1790009719782-599af34d57f2",
+    "by": "Stefan Vibes"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Пятидеся́тый, наве́рное.",
-   "en": "Fifty, probably."
+   "en": "Fifty, probably.",
+   "photo": {
+    "id": "1790009719782-599af34d57f2",
+    "by": "Stefan Vibes"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Вот, посмотри́те. Э́та зелёная о́чень тёплая.",
-   "en": "Here, have a look. This green one is very warm."
+   "en": "Here, have a look. This green one is very warm.",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Краси́вая! Ско́лько она́ сто́ит?",
-   "en": "Nice! How much does it cost?"
+   "en": "Nice! How much does it cost?",
+   "photo": {
+    "id": "1698934219783-3c002a192aab",
+    "by": "Anastasiya Doicheva"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Сто два́дцать е́вро, но сего́дня ски́дка два́дцать проце́нтов.",
-   "en": "A hundred and twenty euros, but today there's twenty percent off."
+   "en": "A hundred and twenty euros, but today there's twenty percent off.",
+   "photo": {
+    "id": "1698934219783-3c002a192aab",
+    "by": "Anastasiya Doicheva"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Зна́чит, девяно́сто шесть. Хорошо́, я её возьму́!",
-   "en": "So ninety-six. OK, I'll take it!"
+   "en": "So ninety-six. OK, I'll take it!",
+   "photo": {
+    "id": "1698934219783-3c002a192aab",
+    "by": "Anastasiya Doicheva"
+   },
+   "fixed": true
   },
   {
    "sp": "s",
    "ru": "Отли́чно! Ка́ртой и́ли нали́чными?",
-   "en": "Great! By card or in cash?"
+   "en": "Great! By card or in cash?",
+   "photo": {
+    "id": "1556740720-776b84291f8e",
+    "by": "Blake Wisz"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Ка́ртой. И мо́жно чек, пожа́луйста?",
-   "en": "By card. And can I have the receipt, please?"
+   "en": "By card. And can I have the receipt, please?",
+   "photo": {
+    "id": "1731686602391-7484df33a03c",
+    "by": "Annie Spratt"
+   },
+   "fixed": true
   }
  ],
  "gloss": {

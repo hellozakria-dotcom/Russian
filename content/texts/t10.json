@@ -23,47 +23,92 @@
   {
    "sp": "a",
    "ru": "Извини́те, вы не зна́ете, где здесь апте́ка?",
-   "en": "Excuse me, do you know where there's a pharmacy here?"
+   "en": "Excuse me, do you know where there's a pharmacy here?",
+   "photo": {
+    "id": "1586015555751-63bb77f4322a",
+    "by": "freestocks"
+   },
+   "fixed": true
   },
   {
    "sp": "p",
    "ru": "Апте́ка? Да, зна́ю. Э́то недалеко́.",
-   "en": "A pharmacy? Yes, I know. It's not far."
+   "en": "A pharmacy? Yes, I know. It's not far.",
+   "photo": {
+    "id": "1586015555751-63bb77f4322a",
+    "by": "freestocks"
+   },
+   "fixed": true
   },
   {
    "sp": "p",
    "ru": "Иди́те пря́мо, пото́м напра́во.",
-   "en": "Go straight, then to the right."
+   "en": "Go straight, then to the right.",
+   "photo": {
+    "id": "1463680942456-e4230dbeaec7",
+    "by": "Pablo García Saldaña"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Пря́мо и напра́во. А пото́м?",
-   "en": "Straight and to the right. And then?"
+   "en": "Straight and to the right. And then?",
+   "photo": {
+    "id": "1463680942456-e4230dbeaec7",
+    "by": "Pablo García Saldaña"
+   },
+   "fixed": true
   },
   {
    "sp": "p",
    "ru": "Пото́м вы уви́дите банк. Апте́ка сле́ва от ба́нка.",
-   "en": "Then you'll see a bank. The pharmacy is to the left of the bank."
+   "en": "Then you'll see a bank. The pharmacy is to the left of the bank.",
+   "photo": {
+    "id": "1764983255241-3768b4df0c57",
+    "by": "Leo_Visions"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "А э́то далеко́? Мо́жно дойти́ пешко́м?",
-   "en": "And is it far? Can I walk there?"
+   "en": "And is it far? Can I walk there?",
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "p",
    "ru": "Да, коне́чно. Пять мину́т пешко́м.",
-   "en": "Yes, of course. Five minutes on foot."
+   "en": "Yes, of course. Five minutes on foot.",
+   "photo": {
+    "id": "1711206663049-32476dbc6b59",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Большо́е спаси́бо!",
-   "en": "Thank you very much!"
+   "en": "Thank you very much!",
+   "photo": {
+    "id": "1526614180703-827d23e7c8f2",
+    "by": "Manuel Cosentino"
+   },
+   "fixed": true
   },
   {
    "sp": "p",
    "ru": "Не́ за что. Всего́ хоро́шего!",
-   "en": "You're welcome. All the best!"
+   "en": "You're welcome. All the best!",
+   "photo": {
+    "id": "1526614180703-827d23e7c8f2",
+    "by": "Manuel Cosentino"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -271,5 +316,9 @@
    "en": "good",
    "info": "genitive: всего́ хоро́шего"
   }
+ },
+ "cover": {
+  "id": "1586015555751-63bb77f4322a",
+  "by": "freestocks"
  }
 }

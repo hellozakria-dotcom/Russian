@@ -9,43 +9,93 @@
  "sentences": [
   {
    "ru": "Я роди́лся в Мисра́те в две ты́сячи седьмо́м году́.",
-   "en": "I was born in Misrata in 2007."
+   "en": "I was born in Misrata in 2007.",
+   "photo": {
+    "id": "1770059706518-ece8f7264055",
+    "by": "Ana Curcan"
+   },
+   "fixed": true
   },
   {
    "ru": "В де́тстве я жил у мо́ря и ка́ждый день игра́л в футбо́л.",
-   "en": "As a child I lived by the sea and played football every day."
+   "en": "As a child I lived by the sea and played football every day.",
+   "photo": {
+    "id": "1502086223501-7ea6ecd79368",
+    "by": "Robert Collins"
+   },
+   "fixed": true
   },
   {
    "ru": "Я зако́нчил шко́лу два го́да наза́д.",
-   "en": "I finished school two years ago."
+   "en": "I finished school two years ago.",
+   "photo": {
+    "id": "1636231945376-3d40fdcbc462",
+    "by": "Dragos Blaga"
+   },
+   "fixed": true
   },
   {
    "ru": "Пото́м я на́чал изуча́ть информа́тику.",
-   "en": "Then I started studying computer science."
+   "en": "Then I started studying computer science.",
+   "photo": {
+    "id": "1675869940341-d495d49010b5",
+    "by": "Af Hfmn"
+   },
+   "fixed": true
   },
   {
    "ru": "В про́шлом году́ я впервы́е прилете́л в Евро́пу.",
-   "en": "Last year I flew to Europe for the first time."
+   "en": "Last year I flew to Europe for the first time.",
+   "photo": {
+    "id": "1615486131726-cf0011927a54",
+    "by": "Anita Lyri"
+   },
+   "fixed": true
   },
   {
    "ru": "Я живу́ в Ри́ге уже́ три ме́сяца.",
-   "en": "I've been living in Riga for three months already."
+   "en": "I've been living in Riga for three months already.",
+   "photo": {
+    "id": "1685470934582-3636319a3be9",
+    "by": "Martti Salmi"
+   },
+   "fixed": true
   },
   {
    "ru": "Я учу́сь с утра́ до ве́чера, но мне э́то нра́вится.",
-   "en": "I study from morning till evening, but I like it."
+   "en": "I study from morning till evening, but I like it.",
+   "photo": {
+    "id": "1758270704602-9d4103704ad4",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
   },
   {
    "ru": "Неда́вно я на́чал учи́ть ру́сский язы́к.",
-   "en": "Recently I started learning Russian."
+   "en": "Recently I started learning Russian.",
+   "photo": {
+    "id": "1788247835203-6f2e9694ad14",
+    "by": "Declan Sun"
+   },
+   "fixed": true
   },
   {
    "ru": "Снача́ла бы́ло тру́дно, но тепе́рь я понима́ю мно́го слов.",
-   "en": "At first it was hard, but now I understand a lot of words."
+   "en": "At first it was hard, but now I understand a lot of words.",
+   "photo": {
+    "id": "1788247835203-6f2e9694ad14",
+    "by": "Declan Sun"
+   },
+   "fixed": true
   },
   {
    "ru": "Я до́лго ду́мал, что бу́ду де́лать по́сле университе́та, и тепе́рь я зна́ю!",
-   "en": "I thought for a long time about what I'll do after university, and now I know!"
+   "en": "I thought for a long time about what I'll do after university, and now I know!",
+   "photo": {
+    "id": "1509029032154-54ba8b3216d4",
+    "by": "Laurenz Kleinheider"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -162,7 +212,7 @@
   }
  },
  "cover": {
-  "id": "1588889802078-67ce0634a6a3",
-  "by": "Z El Baz"
+  "id": "1770059706518-ece8f7264055",
+  "by": "Ana Curcan"
  }
 }

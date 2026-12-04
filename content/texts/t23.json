@@ -23,52 +23,102 @@
   {
    "sp": "d",
    "ru": "Алло́, Али́, ты где? Мы уже́ пришли́ в кафе́.",
-   "en": "Hello, Ali, where are you? We've already arrived at the café."
+   "en": "Hello, Ali, where are you? We've already arrived at the café.",
+   "photo": {
+    "id": "1503481766315-7a586b20f66d",
+    "by": "Jason W"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Извини́, я опа́здываю. Я то́лько вы́шел из до́ма.",
-   "en": "Sorry, I'm late. I've only just left home."
+   "en": "Sorry, I'm late. I've only just left home.",
+   "photo": {
+    "id": "1536737841565-ec82d0824347",
+    "by": "matthew Feeney"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "Ты е́дешь на трамва́е?",
-   "en": "Are you coming by tram?"
+   "en": "Are you coming by tram?",
+   "photo": {
+    "id": "1755628338095-c7b01800387b",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да. Где мне вы́йти?",
-   "en": "Yes. Where should I get off?"
+   "en": "Yes. Where should I get off?",
+   "photo": {
+    "id": "1755628338095-c7b01800387b",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "Вы́йди на остано́вке «Центра́льный ры́нок».",
-   "en": "Get off at the “Central Market” stop."
+   "en": "Get off at the “Central Market” stop.",
+   "photo": {
+    "id": "1670883455924-453e0e93f5ac",
+    "by": "fabian jones"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "А пото́м?",
-   "en": "And then?"
+   "en": "And then?",
+   "photo": {
+    "id": "1670883455924-453e0e93f5ac",
+    "by": "fabian jones"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "Перейди́ у́лицу и иди́ пря́мо до мо́ста. Кафе́ спра́ва.",
-   "en": "Cross the street and go straight to the bridge. The café is on the right."
+   "en": "Cross the street and go straight to the bridge. The café is on the right.",
+   "photo": {
+    "id": "1541580696095-f37f93131a92",
+    "by": "青 晨"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Поня́л. Я зайду́ в магази́н и куплю́ торт.",
-   "en": "Got it. I'll pop into a shop and buy a cake."
+   "en": "Got it. I'll pop into a shop and buy a cake.",
+   "photo": {
+    "id": "1604719312566-8912e9227c6a",
+    "by": "Franki Chamaki"
+   },
+   "fixed": true
   },
   {
    "sp": "d",
    "ru": "Хорошо́, но не уходи́ далеко́! Мы ждём.",
-   "en": "OK, but don't go far! We're waiting."
+   "en": "OK, but don't go far! We're waiting.",
+   "photo": {
+    "id": "1509048191080-d2984bad6ae5",
+    "by": "Andrik Langfield"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я приду́ че́рез два́дцать мину́т!",
-   "en": "I'll come in twenty minutes!"
+   "en": "I'll come in twenty minutes!",
+   "photo": {
+    "id": "1509048191080-d2984bad6ae5",
+    "by": "Andrik Langfield"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -148,7 +198,7 @@
   }
  },
  "cover": {
-  "id": "1755628338095-c7b01800387b",
-  "by": "Kristīne Kozaka"
+  "id": "1503481766315-7a586b20f66d",
+  "by": "Jason W"
  }
 }

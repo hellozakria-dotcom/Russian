@@ -23,42 +23,82 @@
   {
    "sp": "a",
    "ru": "А́нна, на у́лице о́чень хо́лодно?",
-   "en": "Anna, is it very cold outside?"
+   "en": "Anna, is it very cold outside?",
+   "photo": {
+    "id": "1607444930944-0147dfac939d",
+    "by": "Mikhail Tyrsyna"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Да, ми́нус де́сять! Наде́нь тёплую ку́ртку.",
-   "en": "Yes, minus ten! Put on a warm jacket."
+   "en": "Yes, minus ten! Put on a warm jacket.",
+   "photo": {
+    "id": "1607444930944-0147dfac939d",
+    "by": "Mikhail Tyrsyna"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "У меня́ то́лько си́няя ку́ртка. Она́ не о́чень тёплая.",
-   "en": "I only have a blue jacket. It's not very warm."
+   "en": "I only have a blue jacket. It's not very warm.",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Тогда́ ну́жно купи́ть зи́мнюю. И ша́пку!",
-   "en": "Then you need to buy a winter one. And a hat!"
+   "en": "Then you need to buy a winter one. And a hat!",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Я никогда́ не носи́л ша́пку. В Ли́вии жа́рко.",
-   "en": "I've never worn a hat. It's hot in Libya."
+   "en": "I've never worn a hat. It's hot in Libya.",
+   "photo": {
+    "id": "1542401886-65d6c61db217",
+    "by": "Wolfgang Hasselmann"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Здесь без ша́пки нельзя́! Хо́чешь, пойдём в магази́н вме́сте?",
-   "en": "Here you can't go without a hat! Want to go to the shop together?"
+   "en": "Here you can't go without a hat! Want to go to the shop together?",
+   "photo": {
+    "id": "1618354691792-d1d42acfd860",
+    "by": "Ryan Hoffman"
+   },
+   "fixed": true
   },
   {
    "sp": "a",
    "ru": "Да, коне́чно. Каки́е цвета́ сейча́с в мо́де?",
-   "en": "Yes, of course. Which colours are in fashion now?"
+   "en": "Yes, of course. Which colours are in fashion now?",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   },
+   "fixed": true
   },
   {
    "sp": "n",
    "ru": "Чёрный всегда́ в мо́де. Но тебе́ пойдёт зелёный!",
-   "en": "Black is always in fashion. But green will suit you!"
+   "en": "Black is always in fashion. But green will suit you!",
+   "photo": {
+    "id": "1551488831-00ddcb6c6bd3",
+    "by": "Amanda Vick"
+   },
+   "fixed": true
   }
  ],
  "gloss": {
@@ -266,5 +306,9 @@
    "en": "green",
    "info": ""
   }
+ },
+ "cover": {
+  "id": "1607444930944-0147dfac939d",
+  "by": "Mikhail Tyrsyna"
  }
 }
