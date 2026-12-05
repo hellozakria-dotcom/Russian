@@ -11,7 +11,15 @@
    "pic": "num_0.png",
    "id": "d3w1",
    "audio": "28d7990a06.mp3",
-   "pr": "nol'"
+   "pr": "nol'",
+   "use": [
+    {
+     "ru": "Сего́дня ноль гра́дусов.",
+     "en": "It's zero degrees today.",
+     "audio": "e9a77625e2.mp3"
+    }
+   ],
+   "tip": "In phone numbers Russians say ноль for 0."
   },
   {
    "kind": "num",
@@ -25,7 +33,20 @@
    "lemmas": [
     "оди́н"
    ],
-   "pr": "a-DIN / ad-NA / ad-NO"
+   "pr": "a-DIN / ad-NA / ad-NO",
+   "use": [
+    {
+     "ru": "Оди́н ко́фе, пожа́луйста.",
+     "en": "One coffee, please.",
+     "audio": "70388ff2c9.mp3"
+    },
+    {
+     "ru": "У меня́ одна́ сестра́.",
+     "en": "I have one sister.",
+     "audio": "029d5344b9.mp3"
+    }
+   ],
+   "tip": "оди́н (m), одна́ (f), одно́ (n) — it agrees with the noun."
   },
   {
    "kind": "num",
@@ -39,7 +60,20 @@
    "lemmas": [
     "два"
    ],
-   "pr": "dva / dvye"
+   "pr": "dva / dvye",
+   "use": [
+    {
+     "ru": "Два ча́я, пожа́луйста.",
+     "en": "Two teas, please.",
+     "audio": "d36a919b2b.mp3"
+    },
+    {
+     "ru": "У меня́ две сестры́.",
+     "en": "I have two sisters.",
+     "audio": "491731fb15.mp3"
+    }
+   ],
+   "tip": "два for masculine and neuter nouns, две for feminine. After 2, 3, 4 the noun takes the genitive singular: два ча́я."
   },
   {
    "kind": "num",
@@ -49,7 +83,19 @@
    "pic": "num_3.png",
    "id": "d3w4",
    "audio": "a529074d31.mp3",
-   "pr": "tri"
+   "pr": "tri",
+   "use": [
+    {
+     "ru": "Мне три́дцать… нет, три го́да!",
+     "en": "I'm thirty… no, three years old!",
+     "audio": "4f12c538f6.mp3"
+    },
+    {
+     "ru": "Три ко́мнаты.",
+     "en": "Three rooms.",
+     "audio": "4085e3b1a7.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -59,7 +105,14 @@
    "pic": "num_4.png",
    "id": "d3w5",
    "audio": "44fb6bdb4e.mp3",
-   "pr": "chi-TIH-rye"
+   "pr": "chi-TIH-rye",
+   "use": [
+    {
+     "ru": "Четы́ре кни́ги.",
+     "en": "Four books.",
+     "audio": "56d430fd40.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -69,7 +122,15 @@
    "pic": "num_5.png",
    "id": "d3w6",
    "audio": "ee1064bc89.mp3",
-   "pr": "pyat'"
+   "pr": "pyat'",
+   "use": [
+    {
+     "ru": "Пять мину́т.",
+     "en": "Five minutes.",
+     "audio": "bd0607485b.mp3"
+    }
+   ],
+   "tip": "From 5 upwards the noun takes the genitive plural: пять мину́т, пять книг."
   },
   {
    "kind": "num",
@@ -79,7 +140,14 @@
    "pic": "num_6.png",
    "id": "d3w7",
    "audio": "999ec60248.mp3",
-   "pr": "shest'"
+   "pr": "shest'",
+   "use": [
+    {
+     "ru": "Встре́тимся в шесть.",
+     "en": "Let's meet at six.",
+     "audio": "ac7fb84f38.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -89,7 +157,14 @@
    "pic": "num_7.png",
    "id": "d3w8",
    "audio": "a91ab39f07.mp3",
-   "pr": "syem'"
+   "pr": "syem'",
+   "use": [
+    {
+     "ru": "Семь дней в неде́ле.",
+     "en": "Seven days in a week.",
+     "audio": "09e71f3fa8.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -99,7 +174,14 @@
    "pic": "num_8.png",
    "id": "d3w9",
    "audio": "69858625c9.mp3",
-   "pr": "VO-sim'"
+   "pr": "VO-sim'",
+   "use": [
+    {
+     "ru": "Уро́к в во́семь.",
+     "en": "The lesson is at eight.",
+     "audio": "dcd6d75c00.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -109,7 +191,14 @@
    "pic": "num_9.png",
    "id": "d3w10",
    "audio": "ec4f1f872b.mp3",
-   "pr": "DYE-vyat'"
+   "pr": "DYE-vyat'",
+   "use": [
+    {
+     "ru": "Магази́н рабо́тает до девяти́.",
+     "en": "The shop is open until nine.",
+     "audio": "f8d674a344.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -119,7 +208,14 @@
    "pic": "num_10.png",
    "id": "d3w11",
    "audio": "aff211a157.mp3",
-   "pr": "DYE-syat'"
+   "pr": "DYE-syat'",
+   "use": [
+    {
+     "ru": "Э́то сто́ит де́сять е́вро.",
+     "en": "It costs ten euros.",
+     "audio": "f13feabe61.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -129,7 +225,14 @@
    "pic": "num_20.png",
    "id": "d3w12",
    "audio": "a0a633d7f6.mp3",
-   "pr": "DVA-tsat'"
+   "pr": "DVA-tsat'",
+   "use": [
+    {
+     "ru": "Мне два́дцать лет.",
+     "en": "I'm twenty.",
+     "audio": "2db0ae8849.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -139,7 +242,14 @@
    "pic": "num_100.png",
    "id": "d3w13",
    "audio": "c4ab4c1ee8.mp3",
-   "pr": "sto"
+   "pr": "sto",
+   "use": [
+    {
+     "ru": "Сто проце́нтов!",
+     "en": "A hundred percent!",
+     "audio": "a971cc929e.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -150,7 +260,25 @@
    "say": "Ско́лько?",
    "id": "d3w14",
    "audio": "db89929aec.mp3",
-   "pr": "SKOL'-ka?"
+   "pr": "SKOL'-ka?",
+   "use": [
+    {
+     "ru": "Ско́лько э́то сто́ит?",
+     "en": "How much does it cost?",
+     "audio": "cf876fa12c.mp3"
+    },
+    {
+     "ru": "Ско́лько тебе́ лет?",
+     "en": "How old are you?",
+     "audio": "470b3f8800.mp3"
+    },
+    {
+     "ru": "Ско́лько вре́мени?",
+     "en": "What time is it?",
+     "audio": "298e56644a.mp3"
+    }
+   ],
+   "tip": "\"Ско́лько вре́мени?\" is the everyday way to ask the time."
   },
   {
    "kind": "noun",
@@ -185,6 +313,24 @@
    "photo": {
     "id": "1642489216436-4c5075b34d53",
     "by": "Behnam Norouzi"
+   },
+   "use": [
+    {
+     "ru": "Мне девятна́дцать лет.",
+     "en": "I'm nineteen.",
+     "audio": "a299d2d4d1.mp3"
+    },
+    {
+     "ru": "С Но́вым го́дом!",
+     "en": "Happy New Year!",
+     "audio": "8d56fe6fda.mp3"
+    }
+   ],
+   "tip": "Age: 1 год, 2–4 го́да, 5+ лет (21 год, 22 го́да, 25 лет).",
+   "formAudio": {
+    "оди́н год": "73e75c31ae.mp3",
+    "два го́да": "545d0dd850.mp3",
+    "пять лет": "5f2a448c92.mp3"
    }
   }
  ],

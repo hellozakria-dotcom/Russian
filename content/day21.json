@@ -16,7 +16,20 @@
    "photo": {
     "id": "1561101904-da649fcbf03f",
     "by": "Jue Huang"
-   }
+   },
+   "use": [
+    {
+     "ru": "Как дое́хать до аэропо́рта?",
+     "en": "How do I get to the airport?",
+     "audio": "b5ce70d169.mp3"
+    },
+    {
+     "ru": "Я жду тебя́ в аэропорту́.",
+     "en": "I'm waiting for you at the airport.",
+     "audio": "26f2941b6a.mp3"
+    }
+   ],
+   "tip": "\"at the airport\" = в аэропорту́ (special ending -у́)."
   },
   {
    "kind": "verb",
@@ -70,6 +83,33 @@
    "photo": {
     "id": "1499063078284-f78f7d89616a",
     "by": "Leio McLaren"
+   },
+   "use": [
+    {
+     "ru": "За́втра я лечу́ в Стамбу́л.",
+     "en": "Tomorrow I'm flying to Istanbul.",
+     "audio": "476a02eff6.mp3"
+    },
+    {
+     "ru": "Ско́лько лете́ть до Три́поли?",
+     "en": "How long is the flight to Tripoli?",
+     "audio": "b5210649b3.mp3"
+    }
+   ],
+   "tip": "лечу́, лети́шь (т → ч in the \"I\" form).",
+   "formAudio": {
+    "лечу́": "439c0d7981.mp3",
+    "полечу́": "c0c8fc0f7e.mp3",
+    "лети́шь": "971d0be5ca.mp3",
+    "полети́шь": "847b1f6df8.mp3",
+    "лети́т": "adf7194963.mp3",
+    "полети́т": "076ce79109.mp3",
+    "лети́м": "1253b13fb9.mp3",
+    "полети́м": "5ee09ed87a.mp3",
+    "лети́те": "e75c3e166e.mp3",
+    "полети́те": "d5fc9626a6.mp3",
+    "летя́т": "6b90c15512.mp3",
+    "полетя́т": "61d90cd946.mp3"
    }
   },
   {
@@ -84,7 +124,14 @@
    "photo": {
     "id": "1663030083159-5a58ca80c4ef",
     "by": "Dev Schwartz"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мой чемода́н сли́шком тяжёлый.",
+     "en": "My suitcase is too heavy.",
+     "audio": "6ebaad7041.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -99,7 +146,19 @@
    "photo": {
     "id": "1581553673739-c4906b5d0de8",
     "by": "Kit"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ваш па́спорт, пожа́луйста.",
+     "en": "Your passport, please.",
+     "audio": "093a06566e.mp3"
+    },
+    {
+     "ru": "Я забы́л па́спорт до́ма.",
+     "en": "I forgot my passport at home.",
+     "audio": "318faeb588.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -114,7 +173,20 @@
    "photo": {
     "id": "1537430802614-118bf14be50c",
     "by": "Tristan Pineda"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я люблю́ путеше́ствовать.",
+     "en": "I love travelling.",
+     "audio": "2c4c5eca4f.mp3"
+    },
+    {
+     "ru": "Ле́том мы путеше́ствовали по Евро́пе.",
+     "en": "In summer we travelled around Europe.",
+     "audio": "b84fc544be.mp3"
+    }
+   ],
+   "tip": "путеше́ствую, путеше́ствуешь (-ова- becomes -у-)."
   },
   {
    "kind": "noun",
@@ -128,7 +200,14 @@
    "photo": {
     "id": "1758448500688-3ababa93fd67",
     "by": "Aalo Lens"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я заброни́ровал гости́ницу в це́нтре.",
+     "en": "I booked a hotel in the centre.",
+     "audio": "c168774755.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -143,7 +222,20 @@
    "photo": {
     "id": "1550534791-2677533605ab",
     "by": "Malvestida"
-   }
+   },
+   "use": [
+    {
+     "ru": "Извини́те, я опозда́л.",
+     "en": "Sorry, I'm late.",
+     "audio": "ff6739e502.mp3"
+    },
+    {
+     "ru": "Мы опозда́ли на по́езд.",
+     "en": "We missed the train.",
+     "audio": "c41a66e159.mp3"
+    }
+   ],
+   "tip": "\"Sorry I'm late\" uses the past: я опозда́л (lit. I was late)."
   },
   {
    "kind": "noun",
@@ -157,7 +249,14 @@
    "photo": {
     "id": "1721592872734-3398900b195c",
     "by": "Amsterdam City Archives"
-   }
+   },
+   "use": [
+    {
+     "ru": "Где мо́жно посмотре́ть расписа́ние?",
+     "en": "Where can I see the timetable?",
+     "audio": "f220ff3ee3.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -172,7 +271,20 @@
    "photo": {
     "id": "1503891617560-5b8c2e28cbf6",
     "by": "Ian Keefe"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ле́том мы пое́дем на мо́ре.",
+     "en": "In summer we'll go to the seaside.",
+     "audio": "3f7463e6f8.mp3"
+    },
+    {
+     "ru": "Мо́ре споко́йное.",
+     "en": "The sea is calm.",
+     "audio": "0f1c1f380a.mp3"
+    }
+   ],
+   "tip": "\"to the seaside\" = на мо́ре."
   },
   {
    "kind": "noun",
@@ -187,7 +299,14 @@
    "photo": {
     "id": "1706823871410-ed8b01faef7e",
     "by": "Nikhilesh Boppana"
-   }
+   },
+   "use": [
+    {
+     "ru": "В каки́х стра́нах ты был?",
+     "en": "Which countries have you been to?",
+     "audio": "929096e340.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -201,7 +320,14 @@
    "photo": {
     "id": "1767474998490-b5d73cc49741",
     "by": "Nbrs Nbrs"
-   }
+   },
+   "use": [
+    {
+     "ru": "Самолёт прилета́ет в пять.",
+     "en": "The plane arrives at five.",
+     "audio": "cb1ea96dd9.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -216,7 +342,20 @@
    "photo": {
     "id": "1542242476-5a3565835a38",
     "by": "Holden Baxter"
-   }
+   },
+   "use": [
+    {
+     "ru": "Счастли́вого пути́!",
+     "en": "Have a good trip!",
+     "audio": "614586e587.mp3"
+    },
+    {
+     "ru": "Я зна́ю доро́гу.",
+     "en": "I know the way.",
+     "audio": "1676080d31.mp3"
+    }
+   ],
+   "tip": "\"Счастли́вого пути́!\" (lit. happy way) = bon voyage."
   }
  ],
  "notes": [

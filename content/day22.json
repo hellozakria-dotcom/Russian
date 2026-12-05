@@ -12,7 +12,19 @@
    "note": "From большо́й and мно́го.",
    "id": "d22w1",
    "pr": "BOL'-she",
-   "audio": "e46f09dede.mp3"
+   "audio": "e46f09dede.mp3",
+   "use": [
+    {
+     "ru": "Москва́ бо́льше, чем Ри́га.",
+     "en": "Moscow is bigger than Riga.",
+     "audio": "83adf4a163.mp3"
+    },
+    {
+     "ru": "Я хочу́ зараба́тывать бо́льше.",
+     "en": "I want to earn more.",
+     "audio": "898ff34a72.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -23,7 +35,14 @@
    "note": "From ма́ленький and ма́ло.",
    "id": "d22w2",
    "pr": "MYEN'-she",
-   "audio": "a2e0b8920a.mp3"
+   "audio": "a2e0b8920a.mp3",
+   "use": [
+    {
+     "ru": "Моя́ ко́мната ме́ньше.",
+     "en": "My room is smaller.",
+     "audio": "8ebcc13049.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -34,7 +53,19 @@
    "note": "From хоро́ший / хорошо́.",
    "id": "d22w3",
    "pr": "LUCH-she",
-   "audio": "bffc085c84.mp3"
+   "audio": "bffc085c84.mp3",
+   "use": [
+    {
+     "ru": "Сего́дня мне лу́чше.",
+     "en": "I feel better today.",
+     "audio": "f714aa31a2.mp3"
+    },
+    {
+     "ru": "Лу́чше по́здно, чем никогда́.",
+     "en": "Better late than never.",
+     "audio": "2ada64a0f9.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -45,7 +76,14 @@
    "note": "From плохо́й / пло́хо.",
    "id": "d22w4",
    "pr": "KHU-zhe",
-   "audio": "acf98e6da3.mp3"
+   "audio": "acf98e6da3.mp3",
+   "use": [
+    {
+     "ru": "Пого́да сего́дня ху́же.",
+     "en": "The weather is worse today.",
+     "audio": "8fba38ac01.mp3"
+    }
+   ]
   },
   {
    "kind": "conj",
@@ -56,7 +94,15 @@
    "note": "Always a comma before чем: Ри́га ме́ньше, чем Москва́.",
    "id": "d22w5",
    "pr": "chyem",
-   "audio": "5283b7b48b.mp3"
+   "audio": "5283b7b48b.mp3",
+   "use": [
+    {
+     "ru": "Я люблю́ чай бо́льше, чем ко́фе.",
+     "en": "I like tea more than coffee.",
+     "audio": "bf2e036d24.mp3"
+    }
+   ],
+   "tip": "Shorter way without чем: Москва́ бо́льше Ри́ги (the second thing goes into the genitive)."
   },
   {
    "kind": "adj",
@@ -71,7 +117,19 @@
    "photo": {
     "id": "1683730796330-06e60e3438d8",
     "by": "Martti Salmi"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ри́га — са́мый большо́й го́род Ла́твии.",
+     "en": "Riga is the biggest city in Latvia.",
+     "audio": "bc77676c77.mp3"
+    },
+    {
+     "ru": "Э́то са́мая краси́вая у́лица.",
+     "en": "This is the most beautiful street.",
+     "audio": "d8b28b6a52.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -82,7 +140,14 @@
    "note": "From дорого́й (г → ж).",
    "id": "d22w7",
    "pr": "da-RO-zhe",
-   "audio": "618c3a6b8d.mp3"
+   "audio": "618c3a6b8d.mp3",
+   "use": [
+    {
+     "ru": "Такси́ доро́же, чем авто́бус.",
+     "en": "A taxi is more expensive than the bus.",
+     "audio": "9f34cb140f.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -92,7 +157,14 @@
    "pic": "chart_decreasing.png",
    "id": "d22w8",
    "pr": "di-SHEV-lye",
-   "audio": "7897af2a8f.mp3"
+   "audio": "7897af2a8f.mp3",
+   "use": [
+    {
+     "ru": "На ры́нке фру́кты деше́вле.",
+     "en": "Fruit is cheaper at the market.",
+     "audio": "11da99bc3a.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -103,7 +175,19 @@
    "note": "Regular: бы́стрый → быстре́е (-ее).",
    "id": "d22w9",
    "pr": "bihst-RYE-ye",
-   "audio": "9faf009929.mp3"
+   "audio": "9faf009929.mp3",
+   "use": [
+    {
+     "ru": "По́езд быстре́е, чем авто́бус.",
+     "en": "The train is faster than the bus.",
+     "audio": "2e2533136f.mp3"
+    },
+    {
+     "ru": "Быстре́е!",
+     "en": "Faster! / Hurry up!",
+     "audio": "0165068f9f.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -113,7 +197,14 @@
    "pic": "star-struck.png",
    "id": "d22w10",
    "pr": "in-ti-RYES-ni-ye",
-   "audio": "a31f1fd2f6.mp3"
+   "audio": "a31f1fd2f6.mp3",
+   "use": [
+    {
+     "ru": "Кни́га интере́снее, чем фильм.",
+     "en": "The book is more interesting than the film.",
+     "audio": "c64f46fc7b.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -124,7 +215,15 @@
    "note": "For age: Брат ста́рше меня́. Opposite: моло́же.",
    "id": "d22w11",
    "pr": "STAR-she",
-   "audio": "6dabc94fec.mp3"
+   "audio": "6dabc94fec.mp3",
+   "use": [
+    {
+     "ru": "Моя́ сестра́ ста́рше меня́ на два го́да.",
+     "en": "My sister is two years older than me.",
+     "audio": "d1e2f7a487.mp3"
+    }
+   ],
+   "tip": "\"by two years\" = на два го́да."
   },
   {
    "kind": "adv",
@@ -134,7 +233,14 @@
    "pic": "baby.png",
    "id": "d22w12",
    "pr": "ma-LO-zhe",
-   "audio": "4bfc9c56ef.mp3"
+   "audio": "4bfc9c56ef.mp3",
+   "use": [
+    {
+     "ru": "Ты моло́же, чем я ду́мал.",
+     "en": "You're younger than I thought.",
+     "audio": "92121b7a8d.mp3"
+    }
+   ]
   }
  ],
  "notes": [

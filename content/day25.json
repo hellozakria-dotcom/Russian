@@ -16,7 +16,20 @@
    "photo": {
     "id": "1773243086679-20c427d28092",
     "by": "Olivia Anne Snyder"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я роди́лся в Мисура́те.",
+     "en": "I was born in Misrata.",
+     "audio": "0a4973360b.mp3"
+    },
+    {
+     "ru": "Когда́ ты роди́лся?",
+     "en": "When were you born?",
+     "audio": "5951df08fd.mp3"
+    }
+   ],
+   "tip": "Woman: я родила́сь."
   },
   {
    "kind": "verb",
@@ -27,7 +40,20 @@
    "note": "нача́ть: начну́, начнёшь… Past: на́чал, начала́. Intransitive: начина́ться (Уро́к начина́ется).",
    "id": "d25w2",
    "pr": "na-chi-NAT' / na-CHAT'",
-   "audio": "21395ad244.mp3"
+   "audio": "21395ad244.mp3",
+   "use": [
+    {
+     "ru": "Я на́чал учи́ть ру́сский три ме́сяца наза́д.",
+     "en": "I started learning Russian three months ago.",
+     "audio": "dd4d13335c.mp3"
+    },
+    {
+     "ru": "Уро́к начина́ется в де́вять.",
+     "en": "The lesson starts at nine.",
+     "audio": "f6573cd2eb.mp3"
+    }
+   ],
+   "tip": "With a thing as subject add -ся: уро́к начина́ется."
   },
   {
    "kind": "verb",
@@ -41,7 +67,14 @@
    "photo": {
     "id": "1636231945376-3d40fdcbc462",
     "by": "Dragos Blaga"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я зако́нчил шко́лу в 2024 году́.",
+     "en": "I finished school in 2024.",
+     "audio": "ee97d8ff77.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -52,7 +85,14 @@
    "note": "До́лго → imperfective: Я до́лго ждал.",
    "id": "d25w4",
    "pr": "DOL-ga",
-   "audio": "1c7e234189.mp3"
+   "audio": "1c7e234189.mp3",
+   "use": [
+    {
+     "ru": "Я до́лго ждал авто́бус.",
+     "en": "I waited for the bus for a long time.",
+     "audio": "b3cc7cf25f.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -62,7 +102,14 @@
    "pic": "spiral_calendar.png",
    "id": "d25w5",
    "pr": "ni-DAV-na",
-   "audio": "62e0f4165b.mp3"
+   "audio": "62e0f4165b.mp3",
+   "use": [
+    {
+     "ru": "Я неда́вно перее́хал.",
+     "en": "I moved recently.",
+     "audio": "31bd785c5a.mp3"
+    }
+   ]
   },
   {
    "kind": "adj",
@@ -73,7 +120,19 @@
    "note": "в про́шлом году́ = last year; на про́шлой неде́ле = last week.",
    "id": "d25w6",
    "pr": "PROSH-lih",
-   "audio": "913a19c96f.mp3"
+   "audio": "913a19c96f.mp3",
+   "use": [
+    {
+     "ru": "В про́шлом году́ я был в Ли́вии.",
+     "en": "Last year I was in Libya.",
+     "audio": "3ecd8e954e.mp3"
+    },
+    {
+     "ru": "На про́шлой неде́ле шёл снег.",
+     "en": "Last week it snowed.",
+     "audio": "918ff941fb.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -88,7 +147,14 @@
    "photo": {
     "id": "1641386337567-c824f91bea87",
     "by": "Behnam Norouzi"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я здесь уже́ четы́ре ме́сяца.",
+     "en": "I've been here for four months already.",
+     "audio": "0704d7ff4c.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -98,7 +164,14 @@
    "pic": "keycap_1.png",
    "id": "d25w8",
    "pr": "vpir-VIH-ye",
-   "audio": "b0fe0f72af.mp3"
+   "audio": "b0fe0f72af.mp3",
+   "use": [
+    {
+     "ru": "Я впервы́е ви́жу снег.",
+     "en": "I'm seeing snow for the first time.",
+     "audio": "c776a0750e.mp3"
+    }
+   ]
   },
   {
    "kind": "prep",
@@ -113,7 +186,15 @@
    "note": "Both + genitive: с утра́ до ве́чера, с 2020 до 2024 го́да.",
    "id": "d25w9",
    "pr": "s … do …",
-   "audio": "6848d2c56a.mp3"
+   "audio": "6848d2c56a.mp3",
+   "use": [
+    {
+     "ru": "Я рабо́таю с девяти́ до пяти́.",
+     "en": "I work from nine to five.",
+     "audio": "11e3b4f746.mp3"
+    }
+   ],
+   "tip": "Both numbers go into the genitive: с девяти́ до пяти́."
   },
   {
    "kind": "noun",
@@ -128,7 +209,14 @@
    "photo": {
     "id": "1588575716903-d85c71322e9b",
     "by": "Pichara"
-   }
+   },
+   "use": [
+    {
+     "ru": "В де́тстве я жил у мо́ря.",
+     "en": "As a child I lived by the sea.",
+     "audio": "4717134cad.mp3"
+    }
+   ]
   }
  ],
  "notes": [

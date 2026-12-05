@@ -16,7 +16,19 @@
    "photo": {
     "id": "1683362673136-0c078ea99d47",
     "by": "amir maleky"
-   }
+   },
+   "use": [
+    {
+     "ru": "У меня́ боли́т голова́.",
+     "en": "I have a headache.",
+     "audio": "479dc99fca.mp3"
+    },
+    {
+     "ru": "Голова́ кру́жится.",
+     "en": "I feel dizzy.",
+     "audio": "16e9f4594f.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -30,7 +42,14 @@
    "photo": {
     "id": "1634463278803-f9f71890e67d",
     "by": "Towfiqu barbhuiya"
-   }
+   },
+   "use": [
+    {
+     "ru": "У него́ боли́т живо́т.",
+     "en": "He has a stomach ache.",
+     "audio": "a70138c541.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -45,7 +64,19 @@
    "photo": {
     "id": "1606811971618-4486d14f3f99",
     "by": "Caroline LM"
-   }
+   },
+   "use": [
+    {
+     "ru": "У меня́ боли́т зуб.",
+     "en": "I have toothache.",
+     "audio": "ecdfbc6729.mp3"
+    },
+    {
+     "ru": "Я чи́щу зу́бы.",
+     "en": "I brush my teeth.",
+     "audio": "dc84841783.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -59,7 +90,14 @@
    "photo": {
     "id": "1529386317747-0a2a51add902",
     "by": "Brittany Colette"
-   }
+   },
+   "use": [
+    {
+     "ru": "У меня́ боли́т го́рло.",
+     "en": "I have a sore throat.",
+     "audio": "0b13cfc2e4.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -74,7 +112,20 @@
    "photo": {
     "id": "1600531105235-7a82db92fc46",
     "by": "Daniel Lloyd Blunk-Fernández"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мой ру́ки пе́ред едо́й.",
+     "en": "Wash your hands before eating.",
+     "audio": "b4af74ee44.mp3"
+    },
+    {
+     "ru": "У меня́ боля́т ру́ки.",
+     "en": "My arms hurt.",
+     "audio": "c3071f2124.mp3"
+    }
+   ],
+   "tip": "One word for hand and arm. Stress moves: рука́ → ру́ку → ру́ки."
   },
   {
    "kind": "noun",
@@ -89,7 +140,15 @@
    "photo": {
     "id": "1755548259916-c497dd7545b6",
     "by": "Frederick Shaw"
-   }
+   },
+   "use": [
+    {
+     "ru": "У меня́ боли́т нога́.",
+     "en": "My leg hurts.",
+     "audio": "117eabc6ed.mp3"
+    }
+   ],
+   "tip": "One word for leg and foot. Stress moves: нога́ → но́гу → но́ги."
   },
   {
    "kind": "verb",
@@ -104,7 +163,20 @@
    "photo": {
     "id": "1758687127236-0da5ff52f4bc",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Что у вас боли́т?",
+     "en": "What hurts? (doctor's question)",
+     "audio": "814d1a173d.mp3"
+    },
+    {
+     "ru": "Я боле́ю уже́ три дня.",
+     "en": "I've been ill for three days.",
+     "audio": "f0bd555f65.mp3"
+    }
+   ],
+   "tip": "Two verbs that look alike: боли́т / боля́т (something hurts) and боле́ю (I'm ill)."
   },
   {
    "kind": "noun",
@@ -119,7 +191,19 @@
    "photo": {
     "id": "1758691463582-11aea602cd4a",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мне ну́жно к врачу́.",
+     "en": "I need to see a doctor.",
+     "audio": "b509f74830.mp3"
+    },
+    {
+     "ru": "Врач сказа́л пить во́ду.",
+     "en": "The doctor said to drink water.",
+     "audio": "2c7feb4375.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -133,7 +217,15 @@
    "photo": {
     "id": "1631549916768-4119b2e5f926",
     "by": "Roberto Sorin"
-   }
+   },
+   "use": [
+    {
+     "ru": "Принима́йте лека́рство три ра́за в день.",
+     "en": "Take the medicine three times a day.",
+     "audio": "017c20bfd7.mp3"
+    }
+   ],
+   "tip": "\"take medicine\" = принима́ть лека́рство (not брать)."
   },
   {
    "kind": "adj",
@@ -148,7 +240,20 @@
    "photo": {
     "id": "1714646184341-4c8092912ee2",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я бо́лен, не пойду́ на рабо́ту.",
+     "en": "I'm ill, I won't go to work.",
+     "audio": "8244eb6ebd.mp3"
+    },
+    {
+     "ru": "Больно́й ребёнок.",
+     "en": "A sick child.",
+     "audio": "2b2af2de1b.mp3"
+    }
+   ],
+   "tip": "\"I am ill\" usually uses the short form: я бо́лен (m) / я больна́ (f)."
   },
   {
    "kind": "noun",
@@ -163,7 +268,14 @@
    "photo": {
     "id": "1580917922805-f8f57e08c0ae",
     "by": "Matteo Fusco"
-   }
+   },
+   "use": [
+    {
+     "ru": "У меня́ высо́кая температу́ра.",
+     "en": "I have a high temperature.",
+     "audio": "ebcf823a2a.mp3"
+    }
+   ]
   },
   {
    "kind": "adj",
@@ -178,7 +290,20 @@
    "photo": {
     "id": "1708437888590-9eed085a4b19",
     "by": "Andrei Castanha"
-   }
+   },
+   "use": [
+    {
+     "ru": "Спорт — э́то здоро́во!",
+     "en": "Sport is healthy!",
+     "audio": "c075c1af3c.mp3"
+    },
+    {
+     "ru": "Будь здоро́в!",
+     "en": "Bless you! (lit. be healthy)",
+     "audio": "32498cf3ab.mp3"
+    }
+   ],
+   "tip": "\"Будь здоро́в!\" is what you say when someone sneezes."
   }
  ],
  "notes": [

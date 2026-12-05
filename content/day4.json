@@ -15,7 +15,15 @@
    "photo": {
     "id": "1763570646197-ff314e02937c",
     "by": "Kwami Fattah Al Sissi"
-   }
+   },
+   "use": [
+    {
+     "ru": "Здра́вствуйте! Как вас зову́т?",
+     "en": "Hello! What's your name?",
+     "audio": "7b9b9a2652.mp3"
+    }
+   ],
+   "tip": "Say it to strangers, teachers, older people and groups. The first в is silent: ZDRAST-vuy-tye."
   },
   {
    "kind": "phrase",
@@ -29,7 +37,15 @@
    "photo": {
     "id": "1680817167205-5ab86aee7a09",
     "by": "John Wayne Hill"
-   }
+   },
+   "use": [
+    {
+     "ru": "Приве́т! Как дела́?",
+     "en": "Hi! How are you?",
+     "audio": "041b3f6704.mp3"
+    }
+   ],
+   "tip": "Only for friends and people your age."
   },
   {
    "kind": "phrase",
@@ -40,7 +56,19 @@
    "say": "Меня́ зову́т.",
    "id": "d4w3",
    "audio": "80e9916385.mp3",
-   "pr": "mi-NYA -za-vut…"
+   "pr": "mi-NYA -za-vut…",
+   "use": [
+    {
+     "ru": "Меня́ зову́т Закри́я.",
+     "en": "My name is Zakria.",
+     "audio": "c239da3b93.mp3"
+    },
+    {
+     "ru": "Как тебя́ зову́т?",
+     "en": "What's your name?",
+     "audio": "5f6526830b.mp3"
+    }
+   ]
   },
   {
    "kind": "phrase",
@@ -51,7 +79,24 @@
    "say": "Как?",
    "id": "d4w4",
    "audio": "6464d0e567.mp3",
-   "pr": "kak?"
+   "pr": "kak?",
+   "use": [
+    {
+     "ru": "Как дела́?",
+     "en": "How are you?",
+     "audio": "446c832de3.mp3"
+    },
+    {
+     "ru": "Как э́то по-ру́сски?",
+     "en": "How do you say this in Russian?",
+     "audio": "b045818c53.mp3"
+    },
+    {
+     "ru": "Как ты?",
+     "en": "How are you? (friendly)",
+     "audio": "0eaa800942.mp3"
+    }
+   ]
   },
   {
    "kind": "phrase",
@@ -65,7 +110,19 @@
    "photo": {
     "id": "1672380135241-c024f7fbfa13",
     "by": "Radission US"
-   }
+   },
+   "use": [
+    {
+     "ru": "О́чень прия́тно!",
+     "en": "Nice to meet you!",
+     "audio": "651a625a0f.mp3"
+    },
+    {
+     "ru": "Мне то́же.",
+     "en": "Me too.",
+     "audio": "ad51bda819.mp3"
+    }
+   ]
   },
   {
    "kind": "phrase",
@@ -76,7 +133,20 @@
    "say": "Отку́да?",
    "id": "d4w6",
    "audio": "85e9f6bc53.mp3",
-   "pr": "at-KU-da?"
+   "pr": "at-KU-da?",
+   "use": [
+    {
+     "ru": "Отку́да вы?",
+     "en": "Where are you from?",
+     "audio": "30f1cfe5c4.mp3"
+    },
+    {
+     "ru": "Я из Ли́вии.",
+     "en": "I'm from Libya.",
+     "audio": "28ae1cac54.mp3"
+    }
+   ],
+   "tip": "\"from\" = из + genitive: из Ли́вии, из Кана́ды, из Ри́ги."
   },
   {
    "kind": "phrase",
@@ -90,7 +160,20 @@
    "photo": {
     "id": "1526614180703-827d23e7c8f2",
     "by": "Manuel Cosentino"
-   }
+   },
+   "use": [
+    {
+     "ru": "Спаси́бо большо́е!",
+     "en": "Thanks a lot!",
+     "audio": "606f70bc1b.mp3"
+    },
+    {
+     "ru": "Спаси́бо за по́мощь.",
+     "en": "Thanks for the help.",
+     "audio": "906b77727d.mp3"
+    }
+   ],
+   "tip": "Reply: Пожа́луйста / Не за что (you're welcome)."
   },
   {
    "kind": "phrase",
@@ -100,7 +183,25 @@
    "pic": "smiling_face_with_smiling_eyes.png",
    "id": "d4w8",
    "audio": "b3d6a525b2.mp3",
-   "pr": "pa-ZHA-lus-ta"
+   "pr": "pa-ZHA-lus-ta",
+   "use": [
+    {
+     "ru": "Ко́фе, пожа́луйста.",
+     "en": "Coffee, please.",
+     "audio": "20ff108edc.mp3"
+    },
+    {
+     "ru": "— Спаси́бо! — Пожа́луйста!",
+     "en": "— Thank you! — You're welcome!",
+     "audio": "7042b0d24f.mp3"
+    },
+    {
+     "ru": "Вот, пожа́луйста.",
+     "en": "Here you go.",
+     "audio": "8c8a6e6109.mp3"
+    }
+   ],
+   "tip": "One word for \"please\", \"you're welcome\" and \"here you go\". Said quickly: pa-ZHAL-sta."
   },
   {
    "kind": "phrase",
@@ -110,7 +211,20 @@
    "pic": "raising_hands.png",
    "id": "d4w9",
    "audio": "ceeb1fe302.mp3",
-   "pr": "iz-vi-NI-tye"
+   "pr": "iz-vi-NI-tye",
+   "use": [
+    {
+     "ru": "Извини́те, где метро́?",
+     "en": "Excuse me, where is the metro?",
+     "audio": "d32f6f8f06.mp3"
+    },
+    {
+     "ru": "Извини́те, я опозда́л.",
+     "en": "Sorry, I'm late.",
+     "audio": "ff6739e502.mp3"
+    }
+   ],
+   "tip": "Polite form. To a friend: извини́."
   },
   {
    "kind": "phrase",
@@ -124,7 +238,14 @@
    "photo": {
     "id": "1758518730642-539be45925a7",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "До свида́ния! До за́втра!",
+     "en": "Goodbye! See you tomorrow!",
+     "audio": "d05daf6343.mp3"
+    }
+   ]
   },
   {
    "kind": "phrase",
@@ -138,7 +259,15 @@
    "photo": {
     "id": "1640976044256-07918794f735",
     "by": "Sheyda Najafi"
-   }
+   },
+   "use": [
+    {
+     "ru": "Пока́! До ве́чера!",
+     "en": "Bye! See you tonight!",
+     "audio": "93d587f522.mp3"
+    }
+   ],
+   "tip": "Friends only. With strangers use до свида́ния."
   }
  ],
  "sentences": [

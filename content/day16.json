@@ -47,7 +47,33 @@
    },
    "id": "d16w1",
    "pr": "BU-du (-biht')",
-   "audio": "a2b736ed00.mp3"
+   "audio": "a2b736ed00.mp3",
+   "use": [
+    {
+     "ru": "За́втра я бу́ду рабо́тать.",
+     "en": "Tomorrow I'll be working.",
+     "audio": "f1a1ce36a2.mp3"
+    },
+    {
+     "ru": "Ты бу́дешь до́ма?",
+     "en": "Will you be at home?",
+     "audio": "55cc7742bc.mp3"
+    },
+    {
+     "ru": "Что ты бу́дешь де́лать?",
+     "en": "What will you do?",
+     "audio": "6c4904b3dd.mp3"
+    }
+   ],
+   "tip": "Future of imperfective verbs = бу́ду + infinitive: бу́ду чита́ть (I'll be reading).",
+   "formAudio": {
+    "бу́ду": "7b1b0ca311.mp3",
+    "бу́дешь": "ee364c7a0b.mp3",
+    "бу́дет": "757720d9bc.mp3",
+    "бу́дем": "2d9a96f4ee.mp3",
+    "бу́дете": "c414580839.mp3",
+    "бу́дут": "d8718eeaca.mp3"
+   }
   },
   {
    "kind": "noun",
@@ -62,7 +88,19 @@
    "photo": {
     "id": "1769596722510-b92780d03424",
     "by": "Swello"
-   }
+   },
+   "use": [
+    {
+     "ru": "Каки́е у тебя́ пла́ны на выходны́е?",
+     "en": "What are your plans for the weekend?",
+     "audio": "96e152f9df.mp3"
+    },
+    {
+     "ru": "У меня́ нет пла́нов.",
+     "en": "I have no plans.",
+     "audio": "e0e860a620.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -77,7 +115,19 @@
    "photo": {
     "id": "1776260000446-6b6e5da154fd",
     "by": "set.sj"
-   }
+   },
+   "use": [
+    {
+     "ru": "На выходны́х я отдыха́ю.",
+     "en": "At the weekend I rest.",
+     "audio": "1eca088b51.mp3"
+    },
+    {
+     "ru": "Хоро́ших выходны́х!",
+     "en": "Have a good weekend!",
+     "audio": "8847e29a48.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -130,6 +180,32 @@
    "photo": {
     "id": "1559965368-a6adb91e12fe",
     "by": "Steph Quernemoen"
+   },
+   "use": [
+    {
+     "ru": "Хорошо́ отдохни́!",
+     "en": "Have a good rest!",
+     "audio": "7715d34464.mp3"
+    },
+    {
+     "ru": "Я хочу́ отдохну́ть.",
+     "en": "I want to have a rest.",
+     "audio": "1992d64128.mp3"
+    }
+   ],
+   "formAudio": {
+    "отдыха́ю": "6eb351d496.mp3",
+    "отдохну́": "3af1495ae6.mp3",
+    "отдыха́ешь": "e883079cb1.mp3",
+    "отдохнёшь": "3cebc8a1e2.mp3",
+    "отдыха́ет": "c4b031deea.mp3",
+    "отдохнёт": "52f871d23e.mp3",
+    "отдыха́ем": "bb07c1dd4d.mp3",
+    "отдохнём": "00c55e3a9e.mp3",
+    "отдыха́ете": "a46aa96513.mp3",
+    "отдохнёте": "65140bf41c.mp3",
+    "отдыха́ют": "1130c077ab.mp3",
+    "отдохну́т": "6747fe5de5.mp3"
    }
   },
   {
@@ -145,7 +221,20 @@
    "photo": {
     "id": "1783774809086-dc71d48bdd62",
     "by": "Naufal Hilmy"
-   }
+   },
+   "use": [
+    {
+     "ru": "Дава́й встре́тимся в суббо́ту.",
+     "en": "Let's meet on Saturday.",
+     "audio": "abf97caf20.mp3"
+    },
+    {
+     "ru": "Где встреча́емся?",
+     "en": "Where are we meeting?",
+     "audio": "07313ec425.mp3"
+    }
+   ],
+   "tip": "\"Дава́й встре́тимся…\" = let's meet… — a very common pattern."
   },
   {
    "kind": "verb",
@@ -160,7 +249,25 @@
    "photo": {
     "id": "1528712306091-ed0763094c98",
     "by": "Kevin McCutcheon"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я гото́влю у́жин.",
+     "en": "I'm cooking dinner.",
+     "audio": "73337c8566.mp3"
+    },
+    {
+     "ru": "Ма́ма хорошо́ гото́вит.",
+     "en": "Mum cooks well.",
+     "audio": "6612193d5c.mp3"
+    },
+    {
+     "ru": "Я гото́влюсь к экза́мену.",
+     "en": "I'm preparing for the exam.",
+     "audio": "a9c4d973ea.mp3"
+    }
+   ],
+   "tip": "гото́виться к… = to prepare for (an exam, a trip)."
   },
   {
    "kind": "verb",
@@ -175,7 +282,19 @@
    "photo": {
     "id": "1527515637462-cff94eecc1ac",
     "by": "No Revisions"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я убира́ю кварти́ру.",
+     "en": "I'm cleaning the flat.",
+     "audio": "4825cc67d3.mp3"
+    },
+    {
+     "ru": "Убери́ в ко́мнате!",
+     "en": "Tidy your room!",
+     "audio": "7fccad9e41.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -185,7 +304,19 @@
    "pic": "soon_arrow.png",
    "id": "d16w8",
    "pr": "SKO-ra",
-   "audio": "7baad3aa5a.mp3"
+   "audio": "7baad3aa5a.mp3",
+   "use": [
+    {
+     "ru": "Ско́ро зима́.",
+     "en": "Winter is coming soon.",
+     "audio": "4494240457.mp3"
+    },
+    {
+     "ru": "До ско́рого!",
+     "en": "See you soon!",
+     "audio": "c93001d3ae.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -195,7 +326,19 @@
    "pic": "right_arrow.png",
    "id": "d16w9",
    "pr": "pa-TOM",
-   "audio": "a192902c11.mp3"
+   "audio": "a192902c11.mp3",
+   "use": [
+    {
+     "ru": "Снача́ла у́жин, пото́м позвоню́.",
+     "en": "Dinner first, then I'll call.",
+     "audio": "cbbefb74cf.mp3"
+    },
+    {
+     "ru": "Пото́м!",
+     "en": "Later!",
+     "audio": "67cf3ea0d9.mp3"
+    }
+   ]
   },
   {
    "kind": "prep",
@@ -206,7 +349,20 @@
    "note": "че́рез + accusative: че́рез час = in an hour, че́рез неде́лю = in a week.",
    "id": "d16w10",
    "pr": "CHYE-ris",
-   "audio": "2b6ea6c312.mp3"
+   "audio": "2b6ea6c312.mp3",
+   "use": [
+    {
+     "ru": "Я верну́сь че́рез час.",
+     "en": "I'll be back in an hour.",
+     "audio": "48b35fa310.mp3"
+    },
+    {
+     "ru": "Че́рез неде́лю экза́мен.",
+     "en": "The exam is in a week.",
+     "audio": "0993899b60.mp3"
+    }
+   ],
+   "tip": "че́рез + time = \"in … from now\". Also \"through / across\": че́рез у́лицу."
   },
   {
    "kind": "noun",
@@ -221,7 +377,15 @@
    "photo": {
     "id": "1615486131726-cf0011927a54",
     "by": "Anita Lyri"
-   }
+   },
+   "use": [
+    {
+     "ru": "На каникулах я пое́ду домо́й.",
+     "en": "In the holidays I'll go home.",
+     "audio": "5a0687bffe.mp3"
+    }
+   ],
+   "tip": "Always plural: каникулы (school or university holidays). Work holiday is о́тпуск."
   },
   {
    "kind": "noun",
@@ -235,7 +399,19 @@
    "photo": {
     "id": "1478059299873-f047d8c5fe1a",
     "by": "Mark Basarab"
-   }
+   },
+   "use": [
+    {
+     "ru": "Как прошла́ пое́здка?",
+     "en": "How did the trip go?",
+     "audio": "694e01cd6e.mp3"
+    },
+    {
+     "ru": "Хоро́шей пое́здки!",
+     "en": "Have a good trip!",
+     "audio": "8c9f52226c.mp3"
+    }
+   ]
   }
  ],
  "notes": [

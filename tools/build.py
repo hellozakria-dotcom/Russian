@@ -103,6 +103,17 @@ def audio(text):
     return fn
 
 
+USAGE = json.load(open("content/usage.json", encoding="utf-8")) if os.path.exists("content/usage.json") else {}
+def table_forms(cell):
+    """Every sayable Russian form in a table cell: 'чита́й(те)' -> чита́й, чита́йте; 'a · b / c' -> a, b, c."""
+    out = []
+    for part in re.split(r"\s*(?:·|/|,)\s*", cell):
+        part = part.replace("*", "").strip()
+        if not re.search(r"[А-Яа-яЁё]", part): continue
+        m = re.match(r"^(.*?)\((.+?)\)(.*)$", part)
+        if m: out += [(m.group(1) + m.group(3)).strip(), (m.group(1) + m.group(2) + m.group(3)).strip()]
+        else: out.append(part)
+    return [x for x in out if x]
 index = []
 for path in sorted(glob.glob("content/day*.json"), key=lambda p: int(re.findall(r"\d+", p)[-1])):
     d = json.load(open(path, encoding="utf-8"))
@@ -114,6 +125,17 @@ for path in sorted(glob.glob("content/day*.json"), key=lambda p: int(re.findall(
             w["pr"] = " / ".join(word_tr(x.strip()) for x in w["ru"].split("/"))
         if w.get("pic"): w["pic"] = pic(w["pic"])
         w["audio"] = audio(w.get("say") or (". ".join(x.strip() for x in w["ru"].split("/")) + "."))
+        u = USAGE.get(w["id"])
+        if u:
+            w["use"] = [dict(e, audio=audio(e["ru"])) for e in u.get("ex", [])]
+            if u.get("note"): w["tip"] = u["note"]
+        if w.get("table"):
+            fa = {}
+            for r in w["table"]["rows"]:
+                for cell in r[1:]:
+                    for f in table_forms(cell):
+                        fa[f] = audio(f + ".")
+            w["formAudio"] = fa
     for i, s in enumerate(d["sentences"], 1):
         s.setdefault("id", f"d{n}s{i}")
         if s.get("mk"): s["ru"] = plain(s["mk"])

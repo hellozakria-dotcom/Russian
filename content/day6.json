@@ -15,7 +15,19 @@
    "photo": {
     "id": "1770871821382-60ea99b0a941",
     "by": "Aleksandra Sapozhnikova"
-   }
+   },
+   "use": [
+    {
+     "ru": "Э́то моя́ семья́.",
+     "en": "This is my family.",
+     "audio": "4c364873c5.mp3"
+    },
+    {
+     "ru": "У меня́ больша́я семья́.",
+     "en": "I have a big family.",
+     "audio": "b931b08212.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -30,7 +42,20 @@
    "photo": {
     "id": "1736479493823-e3f70299c1fa",
     "by": "Ivan Andriavani"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я звоню́ ма́ме ка́ждый день.",
+     "en": "I call my mum every day.",
+     "audio": "72aa90d9ab.mp3"
+    },
+    {
+     "ru": "Ма́ма до́ма.",
+     "en": "Mum is at home.",
+     "audio": "f554b684ff.mp3"
+    }
+   ],
+   "tip": "Some words ending in -а are masculine: па́па, де́душка, мужчи́на — but they change like feminine nouns."
   },
   {
    "kind": "noun",
@@ -45,7 +70,19 @@
    "photo": {
     "id": "1555474488-d2282fe0593f",
     "by": "Ronnie George"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мой па́па рабо́тает в Ли́вии.",
+     "en": "My dad works in Libya.",
+     "audio": "a0ad13ed2b.mp3"
+    },
+    {
+     "ru": "Па́па чита́ет газе́ту.",
+     "en": "Dad is reading the newspaper.",
+     "audio": "e9f1371169.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -60,7 +97,15 @@
    "photo": {
     "id": "1774812897964-19e10cbcea8e",
     "by": "Mehmet Can Özgümüş"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мои́ роди́тели живу́т в Ли́вии.",
+     "en": "My parents live in Libya.",
+     "audio": "4429525846.mp3"
+    }
+   ],
+   "tip": "роди́тели has no singular in everyday use (for one parent say ма́ма or па́па)."
   },
   {
    "kind": "noun",
@@ -75,7 +120,20 @@
    "photo": {
     "id": "1564989951309-d4cfecbf1990",
     "by": "Brett Jordan"
-   }
+   },
+   "use": [
+    {
+     "ru": "У них есть сын.",
+     "en": "They have a son.",
+     "audio": "2c15a06d74.mp3"
+    },
+    {
+     "ru": "Их сы́ну пять лет.",
+     "en": "Their son is five.",
+     "audio": "5bdec02d62.mp3"
+    }
+   ],
+   "tip": "Plural: сыновья́."
   },
   {
    "kind": "noun",
@@ -90,7 +148,20 @@
    "photo": {
     "id": "1764697383508-b7f53784ffc0",
     "by": "Jackie Best"
-   }
+   },
+   "use": [
+    {
+     "ru": "Э́то моя́ дочь.",
+     "en": "This is my daughter.",
+     "audio": "4006ca8f42.mp3"
+    },
+    {
+     "ru": "Её дочь хо́дит в шко́лу.",
+     "en": "Her daughter goes to school.",
+     "audio": "b4933ed150.mp3"
+    }
+   ],
+   "tip": "Irregular: до́чери (of the daughter), до́чери (daughters)."
   },
   {
    "kind": "noun",
@@ -105,7 +176,20 @@
    "photo": {
     "id": "1496174742515-d2146dcf8e80",
     "by": "Dakota Corbin"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ребёнок спит.",
+     "en": "The baby is sleeping.",
+     "audio": "72543417e0.mp3"
+    },
+    {
+     "ru": "У них оди́н ребёнок.",
+     "en": "They have one child.",
+     "audio": "b77779552e.mp3"
+    }
+   ],
+   "tip": "Plural is a different word: де́ти."
   },
   {
    "kind": "noun",
@@ -120,7 +204,19 @@
    "photo": {
     "id": "1777138653711-f59e274de4e4",
     "by": "Zhen Yao"
-   }
+   },
+   "use": [
+    {
+     "ru": "У вас есть де́ти?",
+     "en": "Do you have children?",
+     "audio": "afe36692a6.mp3"
+    },
+    {
+     "ru": "Де́ти игра́ют в футбо́л.",
+     "en": "The children are playing football.",
+     "audio": "149adf948f.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -134,7 +230,19 @@
    "photo": {
     "id": "1593100126453-19b562a800c1",
     "by": "Ekaterina Shakharova"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ба́бушке во́семьдесят лет.",
+     "en": "Grandma is eighty.",
+     "audio": "ac4aced0f1.mp3"
+    },
+    {
+     "ru": "Я е́ду к ба́бушке.",
+     "en": "I'm going to see grandma.",
+     "audio": "24715763e4.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -149,7 +257,15 @@
    "photo": {
     "id": "1758612897055-3d17a4a1e8fb",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Де́душка чита́ет кни́ги.",
+     "en": "Grandpa reads books.",
+     "audio": "586547add6.mp3"
+    }
+   ],
+   "tip": "Masculine even though it ends in -а: мой де́душка."
   },
   {
    "kind": "noun",
@@ -163,7 +279,15 @@
    "photo": {
     "id": "1664019597420-da9184af1e9e",
     "by": "Dmitry Ant"
-   }
+   },
+   "use": [
+    {
+     "ru": "Её муж из Росси́и.",
+     "en": "Her husband is from Russia.",
+     "audio": "acc5216856.mp3"
+    }
+   ],
+   "tip": "Plural: мужья́."
   },
   {
    "kind": "noun",
@@ -177,7 +301,15 @@
    "photo": {
     "id": "1550546094-9835463f9f71",
     "by": "Muhammad Ruqi Yaddin"
-   }
+   },
+   "use": [
+    {
+     "ru": "Его́ жена́ из Ла́твии.",
+     "en": "His wife is from Latvia.",
+     "audio": "dbb1735c42.mp3"
+    }
+   ],
+   "tip": "Plural: жёны."
   }
  ],
  "sentences": [

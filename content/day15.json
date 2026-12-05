@@ -16,7 +16,19 @@
    "photo": {
     "id": "1563447621945-a12697b39346",
     "by": "Aurora Fox"
-   }
+   },
+   "use": [
+    {
+     "ru": "Кака́я сего́дня пого́да?",
+     "en": "What's the weather like today?",
+     "audio": "e34cfa80e3.mp3"
+    },
+    {
+     "ru": "Сего́дня хоро́шая пого́да.",
+     "en": "The weather is nice today.",
+     "audio": "5fbb59049b.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -31,7 +43,20 @@
    "photo": {
     "id": "1707214455289-cda89d23e4ef",
     "by": "Madara"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я люблю́ зи́му.",
+     "en": "I love winter.",
+     "audio": "ad2006b6b0.mp3"
+    },
+    {
+     "ru": "Зимо́й хо́лодно.",
+     "en": "It's cold in winter.",
+     "audio": "5d672223fd.mp3"
+    }
+   ],
+   "tip": "\"in winter\" = зимо́й (no preposition). Same for весно́й, ле́том, о́сенью."
   },
   {
    "kind": "noun",
@@ -46,7 +71,14 @@
    "photo": {
     "id": "1775582254334-1b61121d4392",
     "by": "Ivy Tang"
-   }
+   },
+   "use": [
+    {
+     "ru": "Весно́й всё зелёное.",
+     "en": "In spring everything is green.",
+     "audio": "d8bc56d89f.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -61,7 +93,19 @@
    "photo": {
     "id": "1609256866926-de09dbf75c9a",
     "by": "Erik Gazi"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ле́том я пое́ду в Ли́вию.",
+     "en": "In summer I'll go to Libya.",
+     "audio": "f7ac3146d9.mp3"
+    },
+    {
+     "ru": "Ле́то — моё люби́мое вре́мя го́да.",
+     "en": "Summer is my favourite season.",
+     "audio": "6e73d0316d.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -76,7 +120,15 @@
    "photo": {
     "id": "1747907378400-7d77a8928f8b",
     "by": "qi"
-   }
+   },
+   "use": [
+    {
+     "ru": "О́сенью ча́сто идёт дождь.",
+     "en": "In autumn it often rains.",
+     "audio": "0feb75c861.mp3"
+    }
+   ],
+   "tip": "о́сень is feminine (ends in ь). \"in autumn\" = о́сенью."
   },
   {
    "kind": "adv",
@@ -91,7 +143,20 @@
    "photo": {
     "id": "1607444930944-0147dfac939d",
     "by": "Mikhail Tyrsyna"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мне хо́лодно.",
+     "en": "I'm cold.",
+     "audio": "285566de60.mp3"
+    },
+    {
+     "ru": "На у́лице хо́лодно.",
+     "en": "It's cold outside.",
+     "audio": "2cb13915db.mp3"
+    }
+   ],
+   "tip": "\"I'm cold\" = Мне хо́лодно (lit. to me it is cold), not \"я хо́лодный\"."
   },
   {
    "kind": "adv",
@@ -106,7 +171,19 @@
    "photo": {
     "id": "1609595781367-fd69dc2a3442",
     "by": "Álvaro Bernal"
-   }
+   },
+   "use": [
+    {
+     "ru": "Сего́дня тепло́.",
+     "en": "It's warm today.",
+     "audio": "58bc753d08.mp3"
+    },
+    {
+     "ru": "Оде́нься тепле́е.",
+     "en": "Dress warmer.",
+     "audio": "e3c2fd61a1.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -121,7 +198,19 @@
    "photo": {
     "id": "1542401886-65d6c61db217",
     "by": "Wolfgang Hasselmann"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мне жа́рко, откро́й окно́!",
+     "en": "I'm hot, open the window!",
+     "audio": "edfd718734.mp3"
+    },
+    {
+     "ru": "Ле́том в Ли́вии о́чень жа́рко.",
+     "en": "In summer it's very hot in Libya.",
+     "audio": "26270712eb.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -136,7 +225,20 @@
    "photo": {
     "id": "1519692933481-e162a57d6721",
     "by": "Osman Rana"
-   }
+   },
+   "use": [
+    {
+     "ru": "Идёт дождь.",
+     "en": "It's raining.",
+     "audio": "91ad3910c5.mp3"
+    },
+    {
+     "ru": "Возьми́ зо́нтик, бу́дет дождь.",
+     "en": "Take an umbrella, it's going to rain.",
+     "audio": "4f3249701b.mp3"
+    }
+   ],
+   "tip": "Rain and snow \"go\" in Russian: идёт дождь / идёт снег."
   },
   {
    "kind": "noun",
@@ -151,7 +253,19 @@
    "photo": {
     "id": "1588714225808-84c439557977",
     "by": "Cristian Tarzi"
-   }
+   },
+   "use": [
+    {
+     "ru": "Идёт снег.",
+     "en": "It's snowing.",
+     "audio": "a436fd2fb7.mp3"
+    },
+    {
+     "ru": "Вчера́ шёл снег.",
+     "en": "It snowed yesterday.",
+     "audio": "725341cb84.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -166,7 +280,15 @@
    "photo": {
     "id": "1594315590298-329f49c8dcb9",
     "by": "Rajiv Bajaj"
-   }
+   },
+   "use": [
+    {
+     "ru": "Сего́дня све́тит со́лнце.",
+     "en": "The sun is shining today.",
+     "audio": "62ab96f7a4.mp3"
+    }
+   ],
+   "tip": "The first л is silent: SON-tse."
   },
   {
    "kind": "noun",
@@ -181,7 +303,15 @@
    "photo": {
     "id": "1791439897347-7c251b70c373",
     "by": "boris misevic"
-   }
+   },
+   "use": [
+    {
+     "ru": "Сего́дня си́льный ве́тер.",
+     "en": "There's a strong wind today.",
+     "audio": "0fec865e2f.mp3"
+    }
+   ],
+   "tip": "The е disappears: ве́тер → ве́тра, ве́тром."
   }
  ],
  "notes": [

@@ -12,7 +12,25 @@
    "note": "с дру́гом, с ма́мой, с молоко́м. Before some clusters: со мной.",
    "id": "d24w1",
    "pr": "s",
-   "audio": "51a5f49dfb.mp3"
+   "audio": "51a5f49dfb.mp3",
+   "use": [
+    {
+     "ru": "Пойдём со мной!",
+     "en": "Come with me!",
+     "audio": "ce5e2437a4.mp3"
+    },
+    {
+     "ru": "Чай с молоко́м.",
+     "en": "Tea with milk.",
+     "audio": "97eab0f5ba.mp3"
+    },
+    {
+     "ru": "Я живу́ с бра́том.",
+     "en": "I live with my brother.",
+     "audio": "ba412e8cbe.mp3"
+    }
+   ],
+   "tip": "Before some consonant clusters с becomes со: со мной."
   },
   {
    "kind": "verb",
@@ -27,7 +45,20 @@
    "photo": {
     "id": "1588333313104-1778f102e5ff",
     "by": "Danylo Suprun"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я занима́юсь ру́сским ка́ждый день.",
+     "en": "I study Russian every day.",
+     "audio": "2b865183f7.mp3"
+    },
+    {
+     "ru": "Он занима́ется спо́ртом.",
+     "en": "He does sport.",
+     "audio": "3f7f79ed4c.mp3"
+    }
+   ],
+   "tip": "Always followed by the instrumental: занима́ться спо́ртом, му́зыкой."
   },
   {
    "kind": "verb",
@@ -42,7 +73,19 @@
    "photo": {
     "id": "1485827404703-89b55fcc595e",
     "by": "Alex Knight"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я интересу́юсь иску́сственным интелле́ктом.",
+     "en": "I'm interested in artificial intelligence.",
+     "audio": "6a8ef44863.mp3"
+    },
+    {
+     "ru": "Чем ты интересу́ешься?",
+     "en": "What are you interested in?",
+     "audio": "d6e6b048b4.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -53,7 +96,20 @@
    "note": "+ instrumental: стать врачо́м. стать: ста́ну, ста́нешь…",
    "id": "d24w4",
    "pr": "sta-na-VI-tsya / stat'",
-   "audio": "91e2ec70ed.mp3"
+   "audio": "91e2ec70ed.mp3",
+   "use": [
+    {
+     "ru": "Я хочу́ стать программи́стом.",
+     "en": "I want to become a programmer.",
+     "audio": "4aecb8f23d.mp3"
+    },
+    {
+     "ru": "Стано́вится хо́лодно.",
+     "en": "It's getting cold.",
+     "audio": "dfd417715f.mp3"
+    }
+   ],
+   "tip": "стать + instrumental: стать врачо́м."
   },
   {
    "kind": "verb",
@@ -67,7 +123,20 @@
    "note": "рабо́тать + instrumental: рабо́тать инжене́ром = to work as an engineer.",
    "id": "d24w5",
    "pr": "ra-BO-tat' (-kim)",
-   "audio": "a22b74ab2f.mp3"
+   "audio": "a22b74ab2f.mp3",
+   "use": [
+    {
+     "ru": "Кем вы рабо́таете?",
+     "en": "What do you do (for work)?",
+     "audio": "000dd411ac.mp3"
+    },
+    {
+     "ru": "Мой оте́ц рабо́тает инжене́ром.",
+     "en": "My father works as an engineer.",
+     "audio": "3caacc8f9a.mp3"
+    }
+   ],
+   "tip": "The job goes into the instrumental: рабо́тать врачо́м, учи́телем."
   },
   {
    "kind": "noun",
@@ -81,7 +150,14 @@
    "photo": {
     "id": "1621905253185-95614217f357",
     "by": "Emmanuel Ikwuegbu"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мой оте́ц — инжене́р.",
+     "en": "My father is an engineer.",
+     "audio": "06afd16ffe.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -95,7 +171,14 @@
    "photo": {
     "id": "1760548425298-22aa4b60fc16",
     "by": "Jakub Żerdzicki"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мой друг — программи́ст.",
+     "en": "My friend is a programmer.",
+     "audio": "2e59446c74.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -110,7 +193,15 @@
    "photo": {
     "id": "1758685734312-5134968399a8",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Моя́ ма́ма была́ учи́тельницей.",
+     "en": "My mother was a teacher.",
+     "audio": "9ebe3bcc44.mp3"
+    }
+   ],
+   "tip": "A female teacher: учи́тельница."
   },
   {
    "kind": "noun",
@@ -124,7 +215,14 @@
    "photo": {
     "id": "1622021142947-da7dedc7c39a",
     "by": "Pylyp Sukhenko"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мой дя́дя рабо́тает по́варом.",
+     "en": "My uncle works as a chef.",
+     "audio": "e324a32f2e.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -138,7 +236,14 @@
    "photo": {
     "id": "1758101755915-462eddc23f57",
     "by": "Toolmash Expo"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мо́жет быть, я ста́ну электри́ком.",
+     "en": "Maybe I'll become an electrician.",
+     "audio": "a23a478ab1.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -149,7 +254,15 @@
    "note": "+ instrumental: по́льзоваться телефо́ном. -ова- → -у-: по́льзуюсь.",
    "id": "d24w11",
    "pr": "POL'-za-va-tsya",
-   "audio": "b8ae819610.mp3"
+   "audio": "b8ae819610.mp3",
+   "use": [
+    {
+     "ru": "Ты уме́ешь по́льзоваться э́той програ́ммой?",
+     "en": "Do you know how to use this program?",
+     "audio": "619982b0a9.mp3"
+    }
+   ],
+   "tip": "Followed by the instrumental: по́льзоваться телефо́ном."
   }
  ],
  "notes": [

@@ -55,6 +55,38 @@
    "photo": {
     "id": "1536737841565-ec82d0824347",
     "by": "matthew Feeney"
+   },
+   "use": [
+    {
+     "ru": "Куда́ ты идёшь?",
+     "en": "Where are you going?",
+     "audio": "3e24db043c.mp3"
+    },
+    {
+     "ru": "Я иду́ домо́й.",
+     "en": "I'm going home.",
+     "audio": "d61258f32f.mp3"
+    },
+    {
+     "ru": "Пойдём!",
+     "en": "Let's go!",
+     "audio": "174de3f715.mp3"
+    }
+   ],
+   "tip": "идти́ = on foot, one direction, right now. On transport use е́хать. Пойдём! = let's go.",
+   "formAudio": {
+    "иду́": "c3b96fed2c.mp3",
+    "пойду́": "2697c4f746.mp3",
+    "идёшь": "9980dd716f.mp3",
+    "пойдёшь": "9dcc76ee1a.mp3",
+    "идёт": "89cc893fbf.mp3",
+    "пойдёт": "b74fb2ff00.mp3",
+    "идём": "b0ee822b23.mp3",
+    "пойдём": "e848a08f01.mp3",
+    "идёте": "d13c02cf4d.mp3",
+    "пойдёте": "cab9fb6bdb.mp3",
+    "иду́т": "da720f29fd.mp3",
+    "пойду́т": "39f958dfb7.mp3"
    }
   },
   {
@@ -109,6 +141,38 @@
    "photo": {
     "id": "1672352621589-15d890c7f5db",
     "by": "Anton Kalinin"
+   },
+   "use": [
+    {
+     "ru": "Я е́ду на рабо́ту.",
+     "en": "I'm going to work (by transport).",
+     "audio": "d7391935d7.mp3"
+    },
+    {
+     "ru": "Мы пое́дем на такси́.",
+     "en": "We'll go by taxi.",
+     "audio": "a8ac4f1aad.mp3"
+    },
+    {
+     "ru": "Пое́хали!",
+     "en": "Let's go! (by car)",
+     "audio": "5b6ed59402.mp3"
+    }
+   ],
+   "tip": "е́ду, е́дешь, е́дет… \"by bus/taxi\" = на авто́бусе / на такси́.",
+   "formAudio": {
+    "е́ду": "616fa45aad.mp3",
+    "пое́ду": "c1172336e6.mp3",
+    "е́дешь": "010db4d457.mp3",
+    "пое́дешь": "67436dd605.mp3",
+    "е́дет": "44584c97f7.mp3",
+    "пое́дет": "e30a75e7da.mp3",
+    "е́дем": "476a1f2f9b.mp3",
+    "пое́дем": "f58b0a4126.mp3",
+    "е́дете": "2a5ac7d547.mp3",
+    "пое́дете": "0e3a17daa3.mp3",
+    "е́дут": "6ad5c43ff7.mp3",
+    "пое́дут": "d90121fee9.mp3"
    }
   },
   {
@@ -120,7 +184,19 @@
    "note": "куда́? asks about direction (→ в / на + accusative). где? asks about location (→ в / на + prepositional).",
    "id": "d11w3",
    "pr": "ku-DA",
-   "audio": "351af59789.mp3"
+   "audio": "351af59789.mp3",
+   "use": [
+    {
+     "ru": "Куда́ ты идёшь?",
+     "en": "Where are you going?",
+     "audio": "3e24db043c.mp3"
+    },
+    {
+     "ru": "Куда́ вы е́дете?",
+     "en": "Where are you going? (by transport)",
+     "audio": "21100574c8.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -131,7 +207,19 @@
    "note": "Direction: иду́ домо́й. Location: я до́ма.",
    "id": "d11w4",
    "pr": "da-MOI",
-   "audio": "e683eba1fd.mp3"
+   "audio": "e683eba1fd.mp3",
+   "use": [
+    {
+     "ru": "Я иду́ домо́й.",
+     "en": "I'm going home.",
+     "audio": "d61258f32f.mp3"
+    },
+    {
+     "ru": "Пора́ домо́й.",
+     "en": "Time to go home.",
+     "audio": "85735b7e2b.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -146,7 +234,20 @@
    "note": "Direction words. Location: здесь (here), там (there).",
    "id": "d11w5",
    "pr": "syu-DA / tu-DA",
-   "audio": "bd1efdb41f.mp3"
+   "audio": "bd1efdb41f.mp3",
+   "use": [
+    {
+     "ru": "Иди́ сюда́!",
+     "en": "Come here!",
+     "audio": "8571c4dbba.mp3"
+    },
+    {
+     "ru": "Мы е́дем туда́ на такси́.",
+     "en": "We're going there by taxi.",
+     "audio": "f268d0d22d.mp3"
+    }
+   ],
+   "tip": "здесь / там = here / there (location); сюда́ / туда́ = to here / to there (direction)."
   },
   {
    "kind": "noun",
@@ -161,7 +262,19 @@
    "photo": {
     "id": "1776164653113-2d0b443118b5",
     "by": "Caine Rodriguez"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я е́ду на авто́бусе.",
+     "en": "I'm going by bus.",
+     "audio": "3c96d41c74.mp3"
+    },
+    {
+     "ru": "Когда́ сле́дующий авто́бус?",
+     "en": "When is the next bus?",
+     "audio": "e470039cca.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -176,7 +289,19 @@
    "photo": {
     "id": "1761663669545-5b52d62cff03",
     "by": "Armands Brants"
-   }
+   },
+   "use": [
+    {
+     "ru": "В Ри́ге мно́го трамва́ев.",
+     "en": "There are many trams in Riga.",
+     "audio": "a853cb596c.mp3"
+    },
+    {
+     "ru": "Я е́ду на трамва́е.",
+     "en": "I'm going by tram.",
+     "audio": "411d274569.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -191,7 +316,15 @@
    "photo": {
     "id": "1777026050794-a5e4ef7cd254",
     "by": "Spenser Sembrat"
-   }
+   },
+   "use": [
+    {
+     "ru": "По́езд в Та́ллин в во́семь.",
+     "en": "The train to Tallinn is at eight.",
+     "audio": "b8b3b2bf91.mp3"
+    }
+   ],
+   "tip": "Plural: поезда́."
   },
   {
    "kind": "noun",
@@ -206,7 +339,15 @@
    "photo": {
     "id": "1572013343866-dfdb9b416810",
     "by": "Scott Gummerson"
-   }
+   },
+   "use": [
+    {
+     "ru": "Вы́зовите такси́, пожа́луйста.",
+     "en": "Please call a taxi.",
+     "audio": "7940f1b824.mp3"
+    }
+   ],
+   "tip": "такси́ never changes its ending: на такси́, без такси́."
   },
   {
    "kind": "noun",
@@ -221,7 +362,14 @@
    "photo": {
     "id": "1542296332-2e4473faf563",
     "by": "Rocker Sta"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мы лети́м на самолёте.",
+     "en": "We're flying by plane.",
+     "audio": "4caf80bf67.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -236,7 +384,24 @@
    "photo": {
     "id": "1568667075686-306d743e6dc9",
     "by": "Taylor Flowe"
-   }
+   },
+   "use": [
+    {
+     "ru": "Оди́н биле́т, пожа́луйста.",
+     "en": "One ticket, please.",
+     "audio": "0e84629e6f.mp3"
+    },
+    {
+     "ru": "Ско́лько сто́ит биле́т?",
+     "en": "How much is a ticket?",
+     "audio": "46f10c6676.mp3"
+    },
+    {
+     "ru": "Биле́т туда́ и обра́тно.",
+     "en": "A return ticket.",
+     "audio": "b3c4dcd355.mp3"
+    }
+   ]
   }
  ],
  "notes": [

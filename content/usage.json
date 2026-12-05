@@ -1,0 +1,3586 @@
+{
+ "d1w1": {
+  "ex": [
+   {
+    "ru": "Что ты чита́ешь?",
+    "en": "What are you reading?"
+   },
+   {
+    "ru": "Я люблю́ чита́ть пе́ред сном.",
+    "en": "I like reading before bed."
+   },
+   {
+    "ru": "Я уже́ прочита́л э́ту кни́гу.",
+    "en": "I've already read this book."
+   }
+  ],
+  "note": "чита́ть = the process (I am reading / I read often). прочита́ть = finished it, so it has no present tense: прочита́ю means \"I will read (it all)\"."
+ },
+ "d1w2": {
+  "ex": [
+   {
+    "ru": "Напиши́ мне, когда́ бу́дешь до́ма.",
+    "en": "Text me when you're home."
+   },
+   {
+    "ru": "Как пи́шется э́то сло́во?",
+    "en": "How is this word spelled?"
+   },
+   {
+    "ru": "Я пишу́ по-ру́сски ме́дленно.",
+    "en": "I write slowly in Russian."
+   }
+  ],
+  "note": "\"Напиши́ мне\" is the everyday way to say \"text me / message me\"."
+ },
+ "d1w3": {
+  "ex": [
+   {
+    "ru": "Что ты де́лаешь?",
+    "en": "What are you doing?"
+   },
+   {
+    "ru": "Ничего́ не де́лаю, отдыха́ю.",
+    "en": "I'm not doing anything, I'm resting."
+   },
+   {
+    "ru": "Я сде́лал дома́шнее зада́ние.",
+    "en": "I did my homework."
+   }
+  ],
+  "note": "\"Что де́лаешь?\" is the normal way to ask \"what's up?\" in a message."
+ },
+ "d1w4": {
+  "ex": [
+   {
+    "ru": "Посмотри́ сюда́!",
+    "en": "Look here!"
+   },
+   {
+    "ru": "Мы смо́трим фильм.",
+    "en": "We're watching a film."
+   },
+   {
+    "ru": "Мо́жно посмотре́ть?",
+    "en": "Can I have a look?"
+   }
+  ],
+  "note": "смотре́ть = to look / to watch on purpose. To simply see something is ви́деть (Unit 12)."
+ },
+ "d1w5": {
+  "ex": [
+   {
+    "ru": "Я не понима́ю.",
+    "en": "I don't understand."
+   },
+   {
+    "ru": "Вы меня́ понима́ете?",
+    "en": "Do you understand me?"
+   },
+   {
+    "ru": "Поня́тно, спаси́бо!",
+    "en": "Got it, thanks!"
+   }
+  ],
+  "note": "\"Я не понима́ю\" and \"Поня́тно\" (got it) are two of the most useful phrases for a beginner."
+ },
+ "d1w6": {
+  "ex": [
+   {
+    "ru": "Э́то интере́сная кни́га.",
+    "en": "This is an interesting book."
+   },
+   {
+    "ru": "Где мо́я кни́га?",
+    "en": "Where is my book?"
+   },
+   {
+    "ru": "Я чита́ю кни́гу.",
+    "en": "I'm reading a book."
+   }
+  ],
+  "note": "After чита́ть the ending changes: кни́га → кни́гу (accusative)."
+ },
+ "d1w7": {
+  "ex": [
+   {
+    "ru": "Я до́ма.",
+    "en": "I'm at home."
+   },
+   {
+    "ru": "Я иду́ домо́й.",
+    "en": "I'm going home."
+   },
+   {
+    "ru": "Э́то наш дом.",
+    "en": "This is our house."
+   }
+  ],
+  "note": "до́ма = at home (location), домо́й = (to) home (direction). Two different words, very common mistake."
+ },
+ "d1w8": {
+  "ex": [
+   {
+    "ru": "Мо́жно воды́?",
+    "en": "Can I have some water?"
+   },
+   {
+    "ru": "Стака́н воды́, пожа́луйста.",
+    "en": "A glass of water, please."
+   },
+   {
+    "ru": "Вода́ холо́дная.",
+    "en": "The water is cold."
+   }
+  ],
+  "note": "\"some water\" uses the genitive: воды́."
+ },
+ "d1w9": {
+  "ex": [
+   {
+    "ru": "Э́то мой друг.",
+    "en": "This is my friend."
+   },
+   {
+    "ru": "Мы ста́рые друзья́.",
+    "en": "We're old friends."
+   },
+   {
+    "ru": "Я звоню́ дру́гу.",
+    "en": "I'm calling a friend."
+   }
+  ],
+  "note": "Irregular plural: друг → друзья́."
+ },
+ "d1w10": {
+  "ex": [
+   {
+    "ru": "Я живу́ в го́роде.",
+    "en": "I live in the city."
+   },
+   {
+    "ru": "Ри́га — краси́вый го́род.",
+    "en": "Riga is a beautiful city."
+   },
+   {
+    "ru": "В како́м го́роде ты живёшь?",
+    "en": "Which city do you live in?"
+   }
+  ],
+  "note": "Plural: города́ (stress moves to the end)."
+ },
+ "d2w1": {
+  "ex": [
+   {
+    "ru": "У меня́ есть брат.",
+    "en": "I have a brother."
+   },
+   {
+    "ru": "Мой брат ста́рше меня́.",
+    "en": "My brother is older than me."
+   },
+   {
+    "ru": "Э́то мой мла́дший брат.",
+    "en": "This is my younger brother."
+   }
+  ],
+  "note": "Plural: бра́тья. ста́рший брат = older brother, мла́дший брат = younger brother."
+ },
+ "d2w2": {
+  "ex": [
+   {
+    "ru": "У нас есть кот.",
+    "en": "We have a cat."
+   },
+   {
+    "ru": "Кот спит на дива́не.",
+    "en": "The cat is sleeping on the sofa."
+   }
+  ],
+  "note": "кот = male cat, ко́шка = female cat or \"a cat\" in general."
+ },
+ "d2w3": {
+  "ex": [
+   {
+    "ru": "Моя́ сестра́ — студе́нтка.",
+    "en": "My sister is a student."
+   },
+   {
+    "ru": "У меня́ две сестры́.",
+    "en": "I have two sisters."
+   }
+  ],
+  "note": "Plural: сёстры."
+ },
+ "d2w4": {
+  "ex": [
+   {
+    "ru": "У тебя́ есть маши́на?",
+    "en": "Do you have a car?"
+   },
+   {
+    "ru": "Я е́ду на маши́не.",
+    "en": "I'm going by car."
+   }
+  ],
+  "note": "\"by car\" = на маши́не."
+ },
+ "d2w5": {
+  "ex": [
+   {
+    "ru": "Откро́й окно́, пожа́луйста.",
+    "en": "Open the window, please."
+   },
+   {
+    "ru": "Закро́й окно́, хо́лодно.",
+    "en": "Close the window, it's cold."
+   }
+  ],
+  "note": "Plural: о́кна (stress moves)."
+ },
+ "d2w6": {
+  "ex": [
+   {
+    "ru": "Я пишу́ письмо́ бра́ту.",
+    "en": "I'm writing a letter to my brother."
+   },
+   {
+    "ru": "Мне пришло́ письмо́.",
+    "en": "I got a letter."
+   }
+  ],
+  "note": ""
+ },
+ "d2w7": {
+  "ex": [
+   {
+    "ru": "У нас большо́й дом.",
+    "en": "We have a big house."
+   },
+   {
+    "ru": "Большо́е спаси́бо!",
+    "en": "Thank you very much!"
+   }
+  ],
+  "note": "\"Большо́е спаси́бо\" (lit. big thanks) is a very common way to say thank you very much."
+ },
+ "d2w8": {
+  "ex": [
+   {
+    "ru": "У меня́ ма́ленькая ко́мната.",
+    "en": "I have a small room."
+   },
+   {
+    "ru": "Когда́ я был ма́леньким…",
+    "en": "When I was little…"
+   }
+  ],
+  "note": ""
+ },
+ "d2w9": {
+  "ex": [
+   {
+    "ru": "У меня́ но́вый телефо́н.",
+    "en": "I have a new phone."
+   },
+   {
+    "ru": "С Но́вым го́дом!",
+    "en": "Happy New Year!"
+   },
+   {
+    "ru": "Что но́вого?",
+    "en": "What's new?"
+   }
+  ],
+  "note": "\"Что но́вого?\" = what's new? — a very common greeting question."
+ },
+ "d2w10": {
+  "ex": [
+   {
+    "ru": "Хоро́ший день!",
+    "en": "A good day!"
+   },
+   {
+    "ru": "Всего́ хоро́шего!",
+    "en": "All the best! (when leaving)"
+   },
+   {
+    "ru": "Хорошо́!",
+    "en": "OK! / Good!"
+   }
+  ],
+  "note": "хоро́ший describes a noun; хорошо́ means \"well / OK\" and is used all the time."
+ },
+ "d3w1": {
+  "ex": [
+   {
+    "ru": "Сего́дня ноль гра́дусов.",
+    "en": "It's zero degrees today."
+   }
+  ],
+  "note": "In phone numbers Russians say ноль for 0."
+ },
+ "d3w2": {
+  "ex": [
+   {
+    "ru": "Оди́н ко́фе, пожа́луйста.",
+    "en": "One coffee, please."
+   },
+   {
+    "ru": "У меня́ одна́ сестра́.",
+    "en": "I have one sister."
+   }
+  ],
+  "note": "оди́н (m), одна́ (f), одно́ (n) — it agrees with the noun."
+ },
+ "d3w3": {
+  "ex": [
+   {
+    "ru": "Два ча́я, пожа́луйста.",
+    "en": "Two teas, please."
+   },
+   {
+    "ru": "У меня́ две сестры́.",
+    "en": "I have two sisters."
+   }
+  ],
+  "note": "два for masculine and neuter nouns, две for feminine. After 2, 3, 4 the noun takes the genitive singular: два ча́я."
+ },
+ "d3w4": {
+  "ex": [
+   {
+    "ru": "Мне три́дцать… нет, три го́да!",
+    "en": "I'm thirty… no, three years old!"
+   },
+   {
+    "ru": "Три ко́мнаты.",
+    "en": "Three rooms."
+   }
+  ],
+  "note": ""
+ },
+ "d3w5": {
+  "ex": [
+   {
+    "ru": "Четы́ре кни́ги.",
+    "en": "Four books."
+   }
+  ],
+  "note": ""
+ },
+ "d3w6": {
+  "ex": [
+   {
+    "ru": "Пять мину́т.",
+    "en": "Five minutes."
+   }
+  ],
+  "note": "From 5 upwards the noun takes the genitive plural: пять мину́т, пять книг."
+ },
+ "d3w7": {
+  "ex": [
+   {
+    "ru": "Встре́тимся в шесть.",
+    "en": "Let's meet at six."
+   }
+  ],
+  "note": ""
+ },
+ "d3w8": {
+  "ex": [
+   {
+    "ru": "Семь дней в неде́ле.",
+    "en": "Seven days in a week."
+   }
+  ],
+  "note": ""
+ },
+ "d3w9": {
+  "ex": [
+   {
+    "ru": "Уро́к в во́семь.",
+    "en": "The lesson is at eight."
+   }
+  ],
+  "note": ""
+ },
+ "d3w10": {
+  "ex": [
+   {
+    "ru": "Магази́н рабо́тает до девяти́.",
+    "en": "The shop is open until nine."
+   }
+  ],
+  "note": ""
+ },
+ "d3w11": {
+  "ex": [
+   {
+    "ru": "Э́то сто́ит де́сять е́вро.",
+    "en": "It costs ten euros."
+   }
+  ],
+  "note": ""
+ },
+ "d3w12": {
+  "ex": [
+   {
+    "ru": "Мне два́дцать лет.",
+    "en": "I'm twenty."
+   }
+  ],
+  "note": ""
+ },
+ "d3w13": {
+  "ex": [
+   {
+    "ru": "Сто проце́нтов!",
+    "en": "A hundred percent!"
+   }
+  ],
+  "note": ""
+ },
+ "d3w14": {
+  "ex": [
+   {
+    "ru": "Ско́лько э́то сто́ит?",
+    "en": "How much does it cost?"
+   },
+   {
+    "ru": "Ско́лько тебе́ лет?",
+    "en": "How old are you?"
+   },
+   {
+    "ru": "Ско́лько вре́мени?",
+    "en": "What time is it?"
+   }
+  ],
+  "note": "\"Ско́лько вре́мени?\" is the everyday way to ask the time."
+ },
+ "d3w15": {
+  "ex": [
+   {
+    "ru": "Мне девятна́дцать лет.",
+    "en": "I'm nineteen."
+   },
+   {
+    "ru": "С Но́вым го́дом!",
+    "en": "Happy New Year!"
+   }
+  ],
+  "note": "Age: 1 год, 2–4 го́да, 5+ лет (21 год, 22 го́да, 25 лет)."
+ },
+ "d4w1": {
+  "ex": [
+   {
+    "ru": "Здра́вствуйте! Как вас зову́т?",
+    "en": "Hello! What's your name?"
+   }
+  ],
+  "note": "Say it to strangers, teachers, older people and groups. The first в is silent: ZDRAST-vuy-tye."
+ },
+ "d4w2": {
+  "ex": [
+   {
+    "ru": "Приве́т! Как дела́?",
+    "en": "Hi! How are you?"
+   }
+  ],
+  "note": "Only for friends and people your age."
+ },
+ "d4w3": {
+  "ex": [
+   {
+    "ru": "Меня́ зову́т Закри́я.",
+    "en": "My name is Zakria."
+   },
+   {
+    "ru": "Как тебя́ зову́т?",
+    "en": "What's your name?"
+   }
+  ],
+  "note": ""
+ },
+ "d4w4": {
+  "ex": [
+   {
+    "ru": "Как дела́?",
+    "en": "How are you?"
+   },
+   {
+    "ru": "Как э́то по-ру́сски?",
+    "en": "How do you say this in Russian?"
+   },
+   {
+    "ru": "Как ты?",
+    "en": "How are you? (friendly)"
+   }
+  ],
+  "note": ""
+ },
+ "d4w5": {
+  "ex": [
+   {
+    "ru": "О́чень прия́тно!",
+    "en": "Nice to meet you!"
+   },
+   {
+    "ru": "Мне то́же.",
+    "en": "Me too."
+   }
+  ],
+  "note": ""
+ },
+ "d4w6": {
+  "ex": [
+   {
+    "ru": "Отку́да вы?",
+    "en": "Where are you from?"
+   },
+   {
+    "ru": "Я из Ли́вии.",
+    "en": "I'm from Libya."
+   }
+  ],
+  "note": "\"from\" = из + genitive: из Ли́вии, из Кана́ды, из Ри́ги."
+ },
+ "d4w7": {
+  "ex": [
+   {
+    "ru": "Спаси́бо большо́е!",
+    "en": "Thanks a lot!"
+   },
+   {
+    "ru": "Спаси́бо за по́мощь.",
+    "en": "Thanks for the help."
+   }
+  ],
+  "note": "Reply: Пожа́луйста / Не за что (you're welcome)."
+ },
+ "d4w8": {
+  "ex": [
+   {
+    "ru": "Ко́фе, пожа́луйста.",
+    "en": "Coffee, please."
+   },
+   {
+    "ru": "— Спаси́бо! — Пожа́луйста!",
+    "en": "— Thank you! — You're welcome!"
+   },
+   {
+    "ru": "Вот, пожа́луйста.",
+    "en": "Here you go."
+   }
+  ],
+  "note": "One word for \"please\", \"you're welcome\" and \"here you go\". Said quickly: pa-ZHAL-sta."
+ },
+ "d4w9": {
+  "ex": [
+   {
+    "ru": "Извини́те, где метро́?",
+    "en": "Excuse me, where is the metro?"
+   },
+   {
+    "ru": "Извини́те, я опозда́л.",
+    "en": "Sorry, I'm late."
+   }
+  ],
+  "note": "Polite form. To a friend: извини́."
+ },
+ "d4w10": {
+  "ex": [
+   {
+    "ru": "До свида́ния! До за́втра!",
+    "en": "Goodbye! See you tomorrow!"
+   }
+  ],
+  "note": ""
+ },
+ "d4w11": {
+  "ex": [
+   {
+    "ru": "Пока́! До ве́чера!",
+    "en": "Bye! See you tonight!"
+   }
+  ],
+  "note": "Friends only. With strangers use до свида́ния."
+ },
+ "d5w1": {
+  "ex": [
+   {
+    "ru": "Ты где?",
+    "en": "Where are you?"
+   },
+   {
+    "ru": "Ты говори́шь по-ру́сски?",
+    "en": "Do you speak Russian?"
+   }
+  ],
+  "note": "ты is for one friend, family or a child. To a stranger or a teacher use вы."
+ },
+ "d5w2": {
+  "ex": [
+   {
+    "ru": "Он мой брат.",
+    "en": "He is my brother."
+   },
+   {
+    "ru": "— Где телефо́н? — Он здесь.",
+    "en": "— Where's the phone? — It's here."
+   }
+  ],
+  "note": "Masculine things are also он: телефо́н, дом, стол."
+ },
+ "d5w3": {
+  "ex": [
+   {
+    "ru": "Она́ студе́нтка.",
+    "en": "She is a student."
+   },
+   {
+    "ru": "— Где кни́га? — Она́ на столе́.",
+    "en": "— Where's the book? — It's on the table."
+   }
+  ],
+  "note": "Feminine things are она́: кни́га, маши́на."
+ },
+ "d5w4": {
+  "ex": [
+   {
+    "ru": "— Где письмо́? — Оно́ здесь.",
+    "en": "— Where's the letter? — It's here."
+   }
+  ],
+  "note": ""
+ },
+ "d5w5": {
+  "ex": [
+   {
+    "ru": "Мы друзья́.",
+    "en": "We are friends."
+   },
+   {
+    "ru": "Мы живём в Ри́ге.",
+    "en": "We live in Riga."
+   }
+  ],
+  "note": ""
+ },
+ "d5w6": {
+  "ex": [
+   {
+    "ru": "Вы говори́те по-англи́йски?",
+    "en": "Do you speak English?"
+   },
+   {
+    "ru": "Как вас зову́т?",
+    "en": "What's your name? (polite)"
+   }
+  ],
+  "note": "вы is polite (one person) or plural (several people). Verbs always take the plural form."
+ },
+ "d5w7": {
+  "ex": [
+   {
+    "ru": "Они́ из Ла́твии.",
+    "en": "They are from Latvia."
+   },
+   {
+    "ru": "Они́ до́ма.",
+    "en": "They are at home."
+   }
+  ],
+  "note": ""
+ },
+ "d5w8": {
+  "ex": [
+   {
+    "ru": "Э́то мой телефо́н.",
+    "en": "This is my phone."
+   },
+   {
+    "ru": "Моя́ сестра́ — студе́нтка.",
+    "en": "My sister is a student."
+   },
+   {
+    "ru": "Мои́ друзья́.",
+    "en": "My friends."
+   }
+  ],
+  "note": "мой (m), моя́ (f), моё (n), мои́ (plural) — it agrees with the thing, not with you."
+ },
+ "d5w9": {
+  "ex": [
+   {
+    "ru": "Э́то твоя́ маши́на?",
+    "en": "Is this your car?"
+   },
+   {
+    "ru": "Как твои́ дела́?",
+    "en": "How are things with you?"
+   }
+  ],
+  "note": ""
+ },
+ "d5w10": {
+  "ex": [
+   {
+    "ru": "На́ша кварти́ра ма́ленькая.",
+    "en": "Our flat is small."
+   },
+   {
+    "ru": "Э́то наш дом.",
+    "en": "This is our house."
+   }
+  ],
+  "note": ""
+ },
+ "d5w11": {
+  "ex": [
+   {
+    "ru": "Э́то ва́ше ме́сто?",
+    "en": "Is this your seat?"
+   },
+   {
+    "ru": "Ваш па́спорт, пожа́луйста.",
+    "en": "Your passport, please."
+   }
+  ],
+  "note": ""
+ },
+ "d5w12": {
+  "ex": [
+   {
+    "ru": "Э́то его́ кот.",
+    "en": "This is his cat."
+   },
+   {
+    "ru": "Её сестра́ — врач.",
+    "en": "Her sister is a doctor."
+   },
+   {
+    "ru": "Их дом бли́зко.",
+    "en": "Their house is close."
+   }
+  ],
+  "note": "его́ / её / их never change their ending. Note: in его́ the г sounds like в (yi-VO)."
+ },
+ "d5w13": {
+  "ex": [
+   {
+    "ru": "У меня́ есть маши́на.",
+    "en": "I have a car."
+   },
+   {
+    "ru": "У тебя́ есть вре́мя?",
+    "en": "Do you have time?"
+   }
+  ],
+  "note": "\"I have\" = у меня́ есть (lit. \"at me there is\")."
+ },
+ "d5w14": {
+  "ex": [
+   {
+    "ru": "Нет, спаси́бо.",
+    "en": "No, thank you."
+   },
+   {
+    "ru": "У меня́ нет вре́мени.",
+    "en": "I don't have time."
+   },
+   {
+    "ru": "Хле́ба нет.",
+    "en": "There's no bread."
+   }
+  ],
+  "note": "After нет (there is no) the noun goes into the genitive: нет вре́мени, нет хле́ба."
+ },
+ "d6w1": {
+  "ex": [
+   {
+    "ru": "Э́то моя́ семья́.",
+    "en": "This is my family."
+   },
+   {
+    "ru": "У меня́ больша́я семья́.",
+    "en": "I have a big family."
+   }
+  ],
+  "note": ""
+ },
+ "d6w2": {
+  "ex": [
+   {
+    "ru": "Я звоню́ ма́ме ка́ждый день.",
+    "en": "I call my mum every day."
+   },
+   {
+    "ru": "Ма́ма до́ма.",
+    "en": "Mum is at home."
+   }
+  ],
+  "note": "Some words ending in -а are masculine: па́па, де́душка, мужчи́на — but they change like feminine nouns."
+ },
+ "d6w3": {
+  "ex": [
+   {
+    "ru": "Мой па́па рабо́тает в Ли́вии.",
+    "en": "My dad works in Libya."
+   },
+   {
+    "ru": "Па́па чита́ет газе́ту.",
+    "en": "Dad is reading the newspaper."
+   }
+  ],
+  "note": ""
+ },
+ "d6w4": {
+  "ex": [
+   {
+    "ru": "Мои́ роди́тели живу́т в Ли́вии.",
+    "en": "My parents live in Libya."
+   }
+  ],
+  "note": "роди́тели has no singular in everyday use (for one parent say ма́ма or па́па)."
+ },
+ "d6w5": {
+  "ex": [
+   {
+    "ru": "У них есть сын.",
+    "en": "They have a son."
+   },
+   {
+    "ru": "Их сы́ну пять лет.",
+    "en": "Their son is five."
+   }
+  ],
+  "note": "Plural: сыновья́."
+ },
+ "d6w6": {
+  "ex": [
+   {
+    "ru": "Э́то моя́ дочь.",
+    "en": "This is my daughter."
+   },
+   {
+    "ru": "Её дочь хо́дит в шко́лу.",
+    "en": "Her daughter goes to school."
+   }
+  ],
+  "note": "Irregular: до́чери (of the daughter), до́чери (daughters)."
+ },
+ "d6w7": {
+  "ex": [
+   {
+    "ru": "Ребёнок спит.",
+    "en": "The baby is sleeping."
+   },
+   {
+    "ru": "У них оди́н ребёнок.",
+    "en": "They have one child."
+   }
+  ],
+  "note": "Plural is a different word: де́ти."
+ },
+ "d6w8": {
+  "ex": [
+   {
+    "ru": "У вас есть де́ти?",
+    "en": "Do you have children?"
+   },
+   {
+    "ru": "Де́ти игра́ют в футбо́л.",
+    "en": "The children are playing football."
+   }
+  ],
+  "note": ""
+ },
+ "d6w9": {
+  "ex": [
+   {
+    "ru": "Ба́бушке во́семьдесят лет.",
+    "en": "Grandma is eighty."
+   },
+   {
+    "ru": "Я е́ду к ба́бушке.",
+    "en": "I'm going to see grandma."
+   }
+  ],
+  "note": ""
+ },
+ "d6w10": {
+  "ex": [
+   {
+    "ru": "Де́душка чита́ет кни́ги.",
+    "en": "Grandpa reads books."
+   }
+  ],
+  "note": "Masculine even though it ends in -а: мой де́душка."
+ },
+ "d6w11": {
+  "ex": [
+   {
+    "ru": "Её муж из Росси́и.",
+    "en": "Her husband is from Russia."
+   }
+  ],
+  "note": "Plural: мужья́."
+ },
+ "d6w12": {
+  "ex": [
+   {
+    "ru": "Его́ жена́ из Ла́твии.",
+    "en": "His wife is from Latvia."
+   }
+  ],
+  "note": "Plural: жёны."
+ },
+ "d7w1": {
+  "ex": [
+   {
+    "ru": "Где ты живёшь?",
+    "en": "Where do you live?"
+   },
+   {
+    "ru": "Я живу́ в Ри́ге.",
+    "en": "I live in Riga."
+   },
+   {
+    "ru": "Мы живём в це́нтре.",
+    "en": "We live in the centre."
+   }
+  ],
+  "note": "Present: живу́, живёшь, живёт, живём, живёте, живу́т (a hidden в)."
+ },
+ "d7w2": {
+  "ex": [
+   {
+    "ru": "Где вы рабо́таете?",
+    "en": "Where do you work?"
+   },
+   {
+    "ru": "Я рабо́таю до шести́.",
+    "en": "I work until six."
+   }
+  ],
+  "note": ""
+ },
+ "d7w3": {
+  "ex": [
+   {
+    "ru": "Я на рабо́те.",
+    "en": "I'm at work."
+   },
+   {
+    "ru": "У меня́ хоро́шая рабо́та.",
+    "en": "I have a good job."
+   }
+  ],
+  "note": "\"at work\" = на рабо́те (not в)."
+ },
+ "d7w4": {
+  "ex": [
+   {
+    "ru": "Я учу́сь в университе́те.",
+    "en": "I study at university."
+   },
+   {
+    "ru": "Где ты у́чишься?",
+    "en": "Where do you study?"
+   }
+  ],
+  "note": "учи́ться = to be a student somewhere. To learn a subject or words is учи́ть (Unit 18)."
+ },
+ "d7w5": {
+  "ex": [
+   {
+    "ru": "Вы говори́те по-ру́сски?",
+    "en": "Do you speak Russian?"
+   },
+   {
+    "ru": "Скажи́те, пожа́луйста, где метро́?",
+    "en": "Tell me please, where is the metro?"
+   },
+   {
+    "ru": "Говори́те ме́дленнее, пожа́луйста.",
+    "en": "Please speak more slowly."
+   }
+  ],
+  "note": "\"Скажи́те, пожа́луйста…\" is the polite way to start a question to a stranger."
+ },
+ "d7w6": {
+  "ex": [
+   {
+    "ru": "Я не зна́ю.",
+    "en": "I don't know."
+   },
+   {
+    "ru": "Ты зна́ешь, где апте́ка?",
+    "en": "Do you know where the pharmacy is?"
+   }
+  ],
+  "note": "знать = to know a fact. To know how to do something use уме́ть."
+ },
+ "d7w7": {
+  "ex": [
+   {
+    "ru": "Я люблю́ волейбо́л.",
+    "en": "I love volleyball."
+   },
+   {
+    "ru": "Я люблю́ чита́ть.",
+    "en": "I like reading."
+   }
+  ],
+  "note": "Stress jumps: люблю́, but лю́бишь, лю́бит. Also л appears: люблю́ (not любю)."
+ },
+ "d7w8": {
+  "ex": [
+   {
+    "ru": "Я хочу́ ко́фе.",
+    "en": "I want a coffee."
+   },
+   {
+    "ru": "Что ты хо́чешь?",
+    "en": "What do you want?"
+   },
+   {
+    "ru": "Мы хоти́м пое́сть.",
+    "en": "We want to eat."
+   }
+  ],
+  "note": "Irregular: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т. Politer: я бы хоте́л… (I would like…)"
+ },
+ "d7w9": {
+  "ex": [
+   {
+    "ru": "Я могу́ помо́чь.",
+    "en": "I can help."
+   },
+   {
+    "ru": "Мо́жете повтори́ть?",
+    "en": "Could you repeat that?"
+   }
+  ],
+  "note": "могу́, мо́жешь, мо́жет, мо́жем, мо́жете, мо́гут (г ↔ ж)."
+ },
+ "d7w10": {
+  "ex": [
+   {
+    "ru": "Вы говори́те по-англи́йски?",
+    "en": "Do you speak English?"
+   }
+  ],
+  "note": "Written with a hyphen and never capitalised."
+ },
+ "d7w11": {
+  "ex": [
+   {
+    "ru": "Ма́ма говори́т то́лько по-ара́бски.",
+    "en": "Mum only speaks Arabic."
+   }
+  ],
+  "note": ""
+ },
+ "d8w1": {
+  "ex": [
+   {
+    "ru": "Кото́рый час?",
+    "en": "What time is it?"
+   },
+   {
+    "ru": "Сейча́с три часа́.",
+    "en": "It's three o'clock now."
+   },
+   {
+    "ru": "Я рабо́таю во́семь часо́в.",
+    "en": "I work eight hours."
+   }
+  ],
+  "note": "1 час, 2–4 часа́, 5+ часо́в."
+ },
+ "d8w2": {
+  "ex": [
+   {
+    "ru": "Подожди́те мину́ту!",
+    "en": "Wait a minute!"
+   },
+   {
+    "ru": "Ещё пять мину́т!",
+    "en": "Five more minutes!"
+   }
+  ],
+  "note": ""
+ },
+ "d8w3": {
+  "ex": [
+   {
+    "ru": "Что ты де́лаешь сего́дня?",
+    "en": "What are you doing today?"
+   }
+  ],
+  "note": "Said se-VOD-nya: the г sounds like в."
+ },
+ "d8w4": {
+  "ex": [
+   {
+    "ru": "До за́втра!",
+    "en": "See you tomorrow!"
+   },
+   {
+    "ru": "За́втра я рабо́таю.",
+    "en": "Tomorrow I'm working."
+   }
+  ],
+  "note": ""
+ },
+ "d8w5": {
+  "ex": [
+   {
+    "ru": "Вчера́ я был до́ма.",
+    "en": "Yesterday I was at home."
+   }
+  ],
+  "note": ""
+ },
+ "d8w6": {
+  "ex": [
+   {
+    "ru": "У́тром я пью ко́фе.",
+    "en": "In the morning I drink coffee."
+   }
+  ],
+  "note": ""
+ },
+ "d8w7": {
+  "ex": [
+   {
+    "ru": "Ве́чером я чита́ю.",
+    "en": "In the evening I read."
+   },
+   {
+    "ru": "Что ты де́лаешь сего́дня ве́чером?",
+    "en": "What are you doing tonight?"
+   }
+  ],
+  "note": ""
+ },
+ "d8w8": {
+  "ex": [
+   {
+    "ru": "В неде́ле семь дней.",
+    "en": "There are seven days in a week."
+   },
+   {
+    "ru": "На сле́дующей неде́ле.",
+    "en": "Next week."
+   }
+  ],
+  "note": "\"next week\" = на сле́дующей неде́ле."
+ },
+ "d8w9": {
+  "ex": [
+   {
+    "ru": "В понеде́льник у меня́ уро́к.",
+    "en": "On Monday I have a lesson."
+   }
+  ],
+  "note": "\"on Monday\" = в понеде́льник. Days are not capitalised."
+ },
+ "d8w10": {
+  "ex": [
+   {
+    "ru": "Во вто́рник я рабо́таю.",
+    "en": "On Tuesday I work."
+   }
+  ],
+  "note": "Note the extra о: во вто́рник (easier to say)."
+ },
+ "d8w11": {
+  "ex": [
+   {
+    "ru": "Сего́дня среда́.",
+    "en": "Today is Wednesday."
+   },
+   {
+    "ru": "Встре́тимся в сре́ду?",
+    "en": "Shall we meet on Wednesday?"
+   }
+  ],
+  "note": "\"on Wednesday\" = в сре́ду (а → у, stress moves)."
+ },
+ "d8w12": {
+  "ex": [
+   {
+    "ru": "В четве́рг мы игра́ем в волейбо́л.",
+    "en": "On Thursday we play volleyball."
+   }
+  ],
+  "note": ""
+ },
+ "d8w13": {
+  "ex": [
+   {
+    "ru": "В пя́тницу я хожу́ в мече́ть.",
+    "en": "On Friday I go to the mosque."
+   }
+  ],
+  "note": "в пя́тницу (а → у)."
+ },
+ "d8w14": {
+  "ex": [
+   {
+    "ru": "В суббо́ту я свобо́ден.",
+    "en": "On Saturday I'm free."
+   }
+  ],
+  "note": "в суббо́ту (а → у)."
+ },
+ "d8w15": {
+  "ex": [
+   {
+    "ru": "В воскресе́нье магази́н закры́т.",
+    "en": "On Sunday the shop is closed."
+   }
+  ],
+  "note": ""
+ },
+ "d9w1": {
+  "ex": [
+   {
+    "ru": "Что ты ешь на за́втрак?",
+    "en": "What do you eat for breakfast?"
+   },
+   {
+    "ru": "Я не ем свини́ну.",
+    "en": "I don't eat pork."
+   },
+   {
+    "ru": "Хо́чешь есть?",
+    "en": "Are you hungry?"
+   }
+  ],
+  "note": "Irregular: ем, ешь, ест, еди́м, еди́те, едя́т. Same spelling as есть \"there is\", different word."
+ },
+ "d9w2": {
+  "ex": [
+   {
+    "ru": "Я пью чай без са́хара.",
+    "en": "I drink tea without sugar."
+   },
+   {
+    "ru": "Что вы бу́дете пить?",
+    "en": "What will you have to drink?"
+   }
+  ],
+  "note": "пью, пьёшь, пьёт, пьём, пьёте, пьют."
+ },
+ "d9w3": {
+  "ex": [
+   {
+    "ru": "Мо́жно меню́?",
+    "en": "Can I have the menu?"
+   },
+   {
+    "ru": "Мо́жно сесть здесь?",
+    "en": "May I sit here?"
+   },
+   {
+    "ru": "Здесь нельзя́ кури́ть.",
+    "en": "You can't smoke here."
+   }
+  ],
+  "note": "The opposite is нельзя́ (not allowed / impossible)."
+ },
+ "d9w4": {
+  "ex": [
+   {
+    "ru": "Чай с молоко́м, пожа́луйста.",
+    "en": "Tea with milk, please."
+   },
+   {
+    "ru": "Хо́чешь ча́ю?",
+    "en": "Would you like some tea?"
+   }
+  ],
+  "note": ""
+ },
+ "d9w5": {
+  "ex": [
+   {
+    "ru": "Молоко́ в холоди́льнике.",
+    "en": "The milk is in the fridge."
+   },
+   {
+    "ru": "Ко́фе без молока́.",
+    "en": "Coffee without milk."
+   }
+  ],
+  "note": ""
+ },
+ "d9w6": {
+  "ex": [
+   {
+    "ru": "Я хочу́ апельси́новый сок.",
+    "en": "I want orange juice."
+   }
+  ],
+  "note": ""
+ },
+ "d9w7": {
+  "ex": [
+   {
+    "ru": "Хлеб свежий.",
+    "en": "The bread is fresh."
+   },
+   {
+    "ru": "Купи́ хле́ба, пожа́луйста.",
+    "en": "Buy some bread, please."
+   }
+  ],
+  "note": ""
+ },
+ "d9w8": {
+  "ex": [
+   {
+    "ru": "Суп о́чень вку́сный.",
+    "en": "The soup is very tasty."
+   },
+   {
+    "ru": "Суп дня.",
+    "en": "Soup of the day."
+   }
+  ],
+  "note": "In Russian you \"eat\" soup: я ем суп."
+ },
+ "d9w9": {
+  "ex": [
+   {
+    "ru": "Э́то мя́со хала́льное?",
+    "en": "Is this meat halal?"
+   },
+   {
+    "ru": "Я не ем мя́со.",
+    "en": "I don't eat meat."
+   }
+  ],
+  "note": ""
+ },
+ "d9w10": {
+  "ex": [
+   {
+    "ru": "Я люблю́ ры́бу.",
+    "en": "I love fish."
+   },
+   {
+    "ru": "Ры́ба с ри́сом.",
+    "en": "Fish with rice."
+   }
+  ],
+  "note": ""
+ },
+ "d9w11": {
+  "ex": [
+   {
+    "ru": "Ри́са нет.",
+    "en": "There's no rice."
+   },
+   {
+    "ru": "Ку́рица с ри́сом.",
+    "en": "Chicken with rice."
+   }
+  ],
+  "note": ""
+ },
+ "d9w12": {
+  "ex": [
+   {
+    "ru": "Я ем одно́ я́блоко в день.",
+    "en": "I eat one apple a day."
+   }
+  ],
+  "note": "Plural: я́блоки."
+ },
+ "d9w13": {
+  "ex": [
+   {
+    "ru": "Бы́ло о́чень вку́сно, спаси́бо!",
+    "en": "It was very tasty, thank you!"
+   },
+   {
+    "ru": "Вку́сный суп!",
+    "en": "Tasty soup!"
+   }
+  ],
+  "note": "вку́сно (tasty, as a comment) is what you say most: Вку́сно!"
+ },
+ "d9w14": {
+  "ex": [
+   {
+    "ru": "Счёт, пожа́луйста!",
+    "en": "The bill, please!"
+   },
+   {
+    "ru": "Мо́жно счёт?",
+    "en": "Can I have the bill?"
+   }
+  ],
+  "note": "In a restaurant you can also say: Рассчита́йте нас, пожа́луйста."
+ },
+ "d10w1": {
+  "ex": [
+   {
+    "ru": "Где метро́?",
+    "en": "Where is the metro?"
+   },
+   {
+    "ru": "Где ты?",
+    "en": "Where are you?"
+   }
+  ],
+  "note": "где = where something is. Where to (direction) is куда́ (Unit 11)."
+ },
+ "d10w2": {
+  "ex": [
+   {
+    "ru": "Я живу́ на э́той у́лице.",
+    "en": "I live on this street."
+   },
+   {
+    "ru": "На у́лице хо́лодно.",
+    "en": "It's cold outside."
+   }
+  ],
+  "note": "\"на у́лице\" also simply means \"outside\"."
+ },
+ "d10w3": {
+  "ex": [
+   {
+    "ru": "Магази́н рабо́тает до десяти́.",
+    "en": "The shop is open until ten."
+   },
+   {
+    "ru": "Я в магази́не.",
+    "en": "I'm in the shop."
+   }
+  ],
+  "note": "\"Магази́н рабо́тает\" = the shop is open (lit. works)."
+ },
+ "d10w4": {
+  "ex": [
+   {
+    "ru": "Где ближа́йшая апте́ка?",
+    "en": "Where is the nearest pharmacy?"
+   },
+   {
+    "ru": "Она́ в апте́ке.",
+    "en": "She's at the pharmacy."
+   }
+  ],
+  "note": ""
+ },
+ "d10w5": {
+  "ex": [
+   {
+    "ru": "Мне на́до в банк.",
+    "en": "I need to go to the bank."
+   }
+  ],
+  "note": ""
+ },
+ "d10w6": {
+  "ex": [
+   {
+    "ru": "Ба́бушка в больни́це.",
+    "en": "Grandma is in hospital."
+   }
+  ],
+  "note": ""
+ },
+ "d10w7": {
+  "ex": [
+   {
+    "ru": "Я жду на остано́вке.",
+    "en": "I'm waiting at the stop."
+   },
+   {
+    "ru": "Где остано́вка авто́буса?",
+    "en": "Where's the bus stop?"
+   },
+   {
+    "ru": "Вы выхо́дите на сле́дующей остано́вке?",
+    "en": "Are you getting off at the next stop?"
+   }
+  ],
+  "note": "The last phrase is what people say on a crowded bus to get past you."
+ },
+ "d10w8": {
+  "ex": [
+   {
+    "ru": "Как дое́хать до вокза́ла?",
+    "en": "How do I get to the station?"
+   },
+   {
+    "ru": "Мы на вокза́ле.",
+    "en": "We're at the station."
+   }
+  ],
+  "note": "\"at the station\" = на вокза́ле."
+ },
+ "d10w9": {
+  "ex": [
+   {
+    "ru": "Фру́кты на ры́нке дешевле́.",
+    "en": "Fruit is cheaper at the market."
+   },
+   {
+    "ru": "Я иду́ на ры́нок.",
+    "en": "I'm going to the market."
+   }
+  ],
+  "note": "на ры́нке / на ры́нок (not в)."
+ },
+ "d10w10": {
+  "ex": [
+   {
+    "ru": "Мы гуля́ем в па́рке.",
+    "en": "We're walking in the park."
+   }
+  ],
+  "note": ""
+ },
+ "d10w11": {
+  "ex": [
+   {
+    "ru": "Мече́ть на Бри́вибас.",
+    "en": "The mosque is on Brīvības."
+   },
+   {
+    "ru": "В пя́тницу я в мече́ти.",
+    "en": "On Friday I'm at the mosque."
+   }
+  ],
+  "note": ""
+ },
+ "d10w12": {
+  "ex": [
+   {
+    "ru": "Апте́ка сле́ва.",
+    "en": "The pharmacy is on the left."
+   },
+   {
+    "ru": "Спра́ва от ба́нка.",
+    "en": "To the right of the bank."
+   }
+  ],
+  "note": "To turn: напра́во (to the right), нале́во (to the left)."
+ },
+ "d10w13": {
+  "ex": [
+   {
+    "ru": "Иди́те пря́мо, пото́м напра́во.",
+    "en": "Go straight, then right."
+   }
+  ],
+  "note": ""
+ },
+ "d10w14": {
+  "ex": [
+   {
+    "ru": "— Э́то далеко́? — Нет, бли́зко.",
+    "en": "— Is it far? — No, close."
+   },
+   {
+    "ru": "Я живу́ недалеко́.",
+    "en": "I live not far away."
+   }
+  ],
+  "note": ""
+ },
+ "d11w1": {
+  "ex": [
+   {
+    "ru": "Куда́ ты идёшь?",
+    "en": "Where are you going?"
+   },
+   {
+    "ru": "Я иду́ домо́й.",
+    "en": "I'm going home."
+   },
+   {
+    "ru": "Пойдём!",
+    "en": "Let's go!"
+   }
+  ],
+  "note": "идти́ = on foot, one direction, right now. On transport use е́хать. Пойдём! = let's go."
+ },
+ "d11w2": {
+  "ex": [
+   {
+    "ru": "Я е́ду на рабо́ту.",
+    "en": "I'm going to work (by transport)."
+   },
+   {
+    "ru": "Мы пое́дем на такси́.",
+    "en": "We'll go by taxi."
+   },
+   {
+    "ru": "Пое́хали!",
+    "en": "Let's go! (by car)"
+   }
+  ],
+  "note": "е́ду, е́дешь, е́дет… \"by bus/taxi\" = на авто́бусе / на такси́."
+ },
+ "d11w3": {
+  "ex": [
+   {
+    "ru": "Куда́ ты идёшь?",
+    "en": "Where are you going?"
+   },
+   {
+    "ru": "Куда́ вы е́дете?",
+    "en": "Where are you going? (by transport)"
+   }
+  ],
+  "note": ""
+ },
+ "d11w4": {
+  "ex": [
+   {
+    "ru": "Я иду́ домо́й.",
+    "en": "I'm going home."
+   },
+   {
+    "ru": "Пора́ домо́й.",
+    "en": "Time to go home."
+   }
+  ],
+  "note": ""
+ },
+ "d11w5": {
+  "ex": [
+   {
+    "ru": "Иди́ сюда́!",
+    "en": "Come here!"
+   },
+   {
+    "ru": "Мы е́дем туда́ на такси́.",
+    "en": "We're going there by taxi."
+   }
+  ],
+  "note": "здесь / там = here / there (location); сюда́ / туда́ = to here / to there (direction)."
+ },
+ "d11w6": {
+  "ex": [
+   {
+    "ru": "Я е́ду на авто́бусе.",
+    "en": "I'm going by bus."
+   },
+   {
+    "ru": "Когда́ сле́дующий авто́бус?",
+    "en": "When is the next bus?"
+   }
+  ],
+  "note": ""
+ },
+ "d11w7": {
+  "ex": [
+   {
+    "ru": "В Ри́ге мно́го трамва́ев.",
+    "en": "There are many trams in Riga."
+   },
+   {
+    "ru": "Я е́ду на трамва́е.",
+    "en": "I'm going by tram."
+   }
+  ],
+  "note": ""
+ },
+ "d11w8": {
+  "ex": [
+   {
+    "ru": "По́езд в Та́ллин в во́семь.",
+    "en": "The train to Tallinn is at eight."
+   }
+  ],
+  "note": "Plural: поезда́."
+ },
+ "d11w9": {
+  "ex": [
+   {
+    "ru": "Вы́зовите такси́, пожа́луйста.",
+    "en": "Please call a taxi."
+   }
+  ],
+  "note": "такси́ never changes its ending: на такси́, без такси́."
+ },
+ "d11w10": {
+  "ex": [
+   {
+    "ru": "Мы лети́м на самолёте.",
+    "en": "We're flying by plane."
+   }
+  ],
+  "note": ""
+ },
+ "d11w11": {
+  "ex": [
+   {
+    "ru": "Оди́н биле́т, пожа́луйста.",
+    "en": "One ticket, please."
+   },
+   {
+    "ru": "Ско́лько сто́ит биле́т?",
+    "en": "How much is a ticket?"
+   },
+   {
+    "ru": "Биле́т туда́ и обра́тно.",
+    "en": "A return ticket."
+   }
+  ],
+  "note": ""
+ },
+ "d12w1": {
+  "ex": [
+   {
+    "ru": "Вчера́ я был в Ри́ге.",
+    "en": "Yesterday I was in Riga."
+   },
+   {
+    "ru": "Где ты была́?",
+    "en": "Where were you? (to a woman)"
+   },
+   {
+    "ru": "Бы́ло хо́лодно.",
+    "en": "It was cold."
+   }
+  ],
+  "note": "Past: был (he), была́ (she), бы́ло (it), бы́ли (they). In the present it disappears: Я студе́нт = I am a student."
+ },
+ "d12w2": {
+  "ex": [
+   {
+    "ru": "Я ду́маю о тебе́.",
+    "en": "I'm thinking about you."
+   },
+   {
+    "ru": "Я ду́маю, что ты прав.",
+    "en": "I think you're right."
+   },
+   {
+    "ru": "Я поду́маю.",
+    "en": "I'll think about it."
+   }
+  ],
+  "note": "\"think about\" = ду́мать о + prepositional."
+ },
+ "d12w3": {
+  "ex": [
+   {
+    "ru": "Позвони́ мне за́втра!",
+    "en": "Call me tomorrow!"
+   },
+   {
+    "ru": "Я звоню́ ма́ме.",
+    "en": "I'm calling mum."
+   }
+  ],
+  "note": "You call TO someone: звони́ть + dative (ма́ме, дру́гу)."
+ },
+ "d12w4": {
+  "ex": [
+   {
+    "ru": "Ты ви́дел мой телефо́н?",
+    "en": "Have you seen my phone?"
+   },
+   {
+    "ru": "Я тебя́ не ви́жу.",
+    "en": "I can't see you."
+   },
+   {
+    "ru": "Уви́димся!",
+    "en": "See you!"
+   }
+  ],
+  "note": "ви́жу (д → ж in the \"I\" form). \"Уви́димся!\" = see you!"
+ },
+ "d12w5": {
+  "ex": [
+   {
+    "ru": "Я забы́л ключи́!",
+    "en": "I forgot the keys!"
+   },
+   {
+    "ru": "Не забу́дь!",
+    "en": "Don't forget!"
+   }
+  ],
+  "note": ""
+ },
+ "d12w6": {
+  "ex": [
+   {
+    "ru": "Я шёл домо́й.",
+    "en": "I was walking home."
+   },
+   {
+    "ru": "Она́ шла в магази́н.",
+    "en": "She was walking to the shop."
+   }
+  ],
+  "note": "Irregular past of идти́: шёл, шла, шло, шли."
+ },
+ "d12w7": {
+  "ex": [
+   {
+    "ru": "Я уже́ сде́лал дома́шнее зада́ние.",
+    "en": "I've already done my homework."
+   },
+   {
+    "ru": "Уже́ по́здно.",
+    "en": "It's already late."
+   }
+  ],
+  "note": ""
+ },
+ "d12w8": {
+  "ex": [
+   {
+    "ru": "Я ещё не ел.",
+    "en": "I haven't eaten yet."
+   },
+   {
+    "ru": "Ещё нет.",
+    "en": "Not yet."
+   }
+  ],
+  "note": ""
+ },
+ "d12w9": {
+  "ex": [
+   {
+    "ru": "Я прие́хал в Ри́гу три ме́сяца наза́д.",
+    "en": "I came to Riga three months ago."
+   }
+  ],
+  "note": "Goes after the time: два дня наза́д (two days ago)."
+ },
+ "d12w10": {
+  "ex": [
+   {
+    "ru": "Ра́ньше я жил в Ли́вии.",
+    "en": "I used to live in Libya."
+   },
+   {
+    "ru": "Приходи́ ра́ньше.",
+    "en": "Come earlier."
+   }
+  ],
+  "note": ""
+ },
+ "d12w11": {
+  "ex": [
+   {
+    "ru": "Давно́ не ви́делись!",
+    "en": "Long time no see!"
+   },
+   {
+    "ru": "Я давно́ живу́ здесь.",
+    "en": "I've lived here for a long time."
+   }
+  ],
+  "note": ""
+ },
+ "d13w1": {
+  "ex": [
+   {
+    "ru": "У меня́ кра́сная ку́ртка.",
+    "en": "I have a red jacket."
+   },
+   {
+    "ru": "Кра́сный — мой люби́мый цвет.",
+    "en": "Red is my favourite colour."
+   }
+  ],
+  "note": ""
+ },
+ "d13w2": {
+  "ex": [
+   {
+    "ru": "Я ношу́ си́ние брю́ки.",
+    "en": "I wear blue trousers."
+   }
+  ],
+  "note": "Russian has two blues: си́ний (dark blue) and голубо́й (light blue). They feel like different colours."
+ },
+ "d13w3": {
+  "ex": [
+   {
+    "ru": "Ла́твия о́чень зелёная.",
+    "en": "Latvia is very green."
+   },
+   {
+    "ru": "Зелёный чай.",
+    "en": "Green tea."
+   }
+  ],
+  "note": ""
+ },
+ "d13w4": {
+  "ex": [
+   {
+    "ru": "Такси́ жёлтое.",
+    "en": "The taxi is yellow."
+   }
+  ],
+  "note": ""
+ },
+ "d13w5": {
+  "ex": [
+   {
+    "ru": "Мой кот чёрный.",
+    "en": "My cat is black."
+   },
+   {
+    "ru": "Чёрный ко́фе.",
+    "en": "Black coffee."
+   }
+  ],
+  "note": ""
+ },
+ "d13w6": {
+  "ex": [
+   {
+    "ru": "Он в бе́лой руба́шке.",
+    "en": "He's wearing a white shirt."
+   },
+   {
+    "ru": "Бе́лый снег.",
+    "en": "White snow."
+   }
+  ],
+  "note": ""
+ },
+ "d13w7": {
+  "ex": [
+   {
+    "ru": "Како́го цве́та твоя́ маши́на?",
+    "en": "What colour is your car?"
+   }
+  ],
+  "note": "\"What colour…?\" = Како́го цве́та…? (genitive)."
+ },
+ "d13w8": {
+  "ex": [
+   {
+    "ru": "Без ку́ртки хо́лодно.",
+    "en": "It's cold without a jacket."
+   },
+   {
+    "ru": "Наде́нь ку́ртку!",
+    "en": "Put your jacket on!"
+   }
+  ],
+  "note": ""
+ },
+ "d13w9": {
+  "ex": [
+   {
+    "ru": "Мне нра́вится твоя́ руба́шка.",
+    "en": "I like your shirt."
+   }
+  ],
+  "note": ""
+ },
+ "d13w10": {
+  "ex": [
+   {
+    "ru": "Где мои́ брю́ки?",
+    "en": "Where are my trousers?"
+   }
+  ],
+  "note": "Always plural, even for one pair: мои́ брю́ки."
+ },
+ "d13w11": {
+  "ex": [
+   {
+    "ru": "Зимо́й в Ри́ге ну́жна ша́пка.",
+    "en": "In winter in Riga you need a hat."
+   },
+   {
+    "ru": "Наде́нь ша́пку!",
+    "en": "Put your hat on!"
+   }
+  ],
+  "note": ""
+ },
+ "d13w12": {
+  "ex": [
+   {
+    "ru": "Что ты обы́чно но́сишь?",
+    "en": "What do you usually wear?"
+   },
+   {
+    "ru": "Я ношу́ очки́.",
+    "en": "I wear glasses."
+   }
+  ],
+  "note": "носи́ть = wear regularly. Right now \"wearing\" is often на мне… or я в… (Я в ку́ртке)."
+ },
+ "d14w1": {
+  "ex": [
+   {
+    "ru": "У меня́ нет де́нег.",
+    "en": "I have no money."
+   },
+   {
+    "ru": "Ско́лько у тебя́ де́нег?",
+    "en": "How much money do you have?"
+   }
+  ],
+  "note": "Always plural: де́ньги, де́нег (no money)."
+ },
+ "d14w2": {
+  "ex": [
+   {
+    "ru": "Я куплю́ хлеб.",
+    "en": "I'll buy bread."
+   },
+   {
+    "ru": "Что ты купи́л?",
+    "en": "What did you buy?"
+   },
+   {
+    "ru": "Где мо́жно купи́ть биле́т?",
+    "en": "Where can I buy a ticket?"
+   }
+  ],
+  "note": "купи́ть: куплю́, ку́пишь (an extra л in the \"I\" form)."
+ },
+ "d14w3": {
+  "ex": [
+   {
+    "ru": "Мо́жно заплати́ть ка́ртой?",
+    "en": "Can I pay by card?"
+   },
+   {
+    "ru": "Я заплачу́ нали́чными.",
+    "en": "I'll pay cash."
+   }
+  ],
+  "note": "плачу́, пла́тишь (т → ч). \"by card\" = ка́ртой, \"cash\" = нали́чными."
+ },
+ "d14w4": {
+  "ex": [
+   {
+    "ru": "Э́та ку́ртка о́чень дорога́я.",
+    "en": "This jacket is very expensive."
+   },
+   {
+    "ru": "Сли́шком до́рого.",
+    "en": "Too expensive."
+   },
+   {
+    "ru": "Дорого́й друг!",
+    "en": "Dear friend!"
+   }
+  ],
+  "note": "Also means \"dear\" at the start of a letter."
+ },
+ "d14w5": {
+  "ex": [
+   {
+    "ru": "На ры́нке всё дешёвое.",
+    "en": "Everything is cheap at the market."
+   },
+   {
+    "ru": "Э́то дёшево.",
+    "en": "That's cheap."
+   }
+  ],
+  "note": ""
+ },
+ "d14w6": {
+  "ex": [
+   {
+    "ru": "Нали́чные и́ли ка́рта?",
+    "en": "Cash or card?"
+   },
+   {
+    "ru": "У тебя́ есть ка́рта Ри́ги?",
+    "en": "Do you have a map of Riga?"
+   }
+  ],
+  "note": "One word for a bank card and a map."
+ },
+ "d14w7": {
+  "ex": [
+   {
+    "ru": "Я плачу́ нали́чными.",
+    "en": "I'm paying cash."
+   }
+  ],
+  "note": "Always plural: нали́чные. \"in cash\" = нали́чными."
+ },
+ "d14w8": {
+  "ex": [
+   {
+    "ru": "Ски́дка пятьдеся́т проце́нтов!",
+    "en": "50% off!"
+   },
+   {
+    "ru": "У вас есть ски́дка для студе́нтов?",
+    "en": "Do you have a student discount?"
+   }
+  ],
+  "note": ""
+ },
+ "d14w9": {
+  "ex": [
+   {
+    "ru": "Како́й у вас разме́р?",
+    "en": "What size are you?"
+   },
+   {
+    "ru": "Э́тот разме́р мне мал.",
+    "en": "This size is too small for me."
+   }
+  ],
+  "note": ""
+ },
+ "d14w10": {
+  "ex": [
+   {
+    "ru": "Чек, пожа́луйста.",
+    "en": "The receipt, please."
+   },
+   {
+    "ru": "Вам ну́жен чек?",
+    "en": "Do you need a receipt?"
+   }
+  ],
+  "note": ""
+ },
+ "d14w11": {
+  "ex": [
+   {
+    "ru": "Э́то сто́ит ты́сячу е́вро.",
+    "en": "It costs a thousand euros."
+   }
+  ],
+  "note": ""
+ },
+ "d14w12": {
+  "ex": [
+   {
+    "ru": "Биле́т сто́ит две́сти е́вро.",
+    "en": "The ticket costs two hundred euros."
+   },
+   {
+    "ru": "Пятьсо́т рубле́й.",
+    "en": "Five hundred roubles."
+   }
+  ],
+  "note": ""
+ },
+ "d15w1": {
+  "ex": [
+   {
+    "ru": "Кака́я сего́дня пого́да?",
+    "en": "What's the weather like today?"
+   },
+   {
+    "ru": "Сего́дня хоро́шая пого́да.",
+    "en": "The weather is nice today."
+   }
+  ],
+  "note": ""
+ },
+ "d15w2": {
+  "ex": [
+   {
+    "ru": "Я люблю́ зи́му.",
+    "en": "I love winter."
+   },
+   {
+    "ru": "Зимо́й хо́лодно.",
+    "en": "It's cold in winter."
+   }
+  ],
+  "note": "\"in winter\" = зимо́й (no preposition). Same for весно́й, ле́том, о́сенью."
+ },
+ "d15w3": {
+  "ex": [
+   {
+    "ru": "Весно́й всё зелёное.",
+    "en": "In spring everything is green."
+   }
+  ],
+  "note": ""
+ },
+ "d15w4": {
+  "ex": [
+   {
+    "ru": "Ле́том я пое́ду в Ли́вию.",
+    "en": "In summer I'll go to Libya."
+   },
+   {
+    "ru": "Ле́то — моё люби́мое вре́мя го́да.",
+    "en": "Summer is my favourite season."
+   }
+  ],
+  "note": ""
+ },
+ "d15w5": {
+  "ex": [
+   {
+    "ru": "О́сенью ча́сто идёт дождь.",
+    "en": "In autumn it often rains."
+   }
+  ],
+  "note": "о́сень is feminine (ends in ь). \"in autumn\" = о́сенью."
+ },
+ "d15w6": {
+  "ex": [
+   {
+    "ru": "Мне хо́лодно.",
+    "en": "I'm cold."
+   },
+   {
+    "ru": "На у́лице хо́лодно.",
+    "en": "It's cold outside."
+   }
+  ],
+  "note": "\"I'm cold\" = Мне хо́лодно (lit. to me it is cold), not \"я хо́лодный\"."
+ },
+ "d15w7": {
+  "ex": [
+   {
+    "ru": "Сего́дня тепло́.",
+    "en": "It's warm today."
+   },
+   {
+    "ru": "Оде́нься тепле́е.",
+    "en": "Dress warmer."
+   }
+  ],
+  "note": ""
+ },
+ "d15w8": {
+  "ex": [
+   {
+    "ru": "Мне жа́рко, откро́й окно́!",
+    "en": "I'm hot, open the window!"
+   },
+   {
+    "ru": "Ле́том в Ли́вии о́чень жа́рко.",
+    "en": "In summer it's very hot in Libya."
+   }
+  ],
+  "note": ""
+ },
+ "d15w9": {
+  "ex": [
+   {
+    "ru": "Идёт дождь.",
+    "en": "It's raining."
+   },
+   {
+    "ru": "Возьми́ зо́нтик, бу́дет дождь.",
+    "en": "Take an umbrella, it's going to rain."
+   }
+  ],
+  "note": "Rain and snow \"go\" in Russian: идёт дождь / идёт снег."
+ },
+ "d15w10": {
+  "ex": [
+   {
+    "ru": "Идёт снег.",
+    "en": "It's snowing."
+   },
+   {
+    "ru": "Вчера́ шёл снег.",
+    "en": "It snowed yesterday."
+   }
+  ],
+  "note": ""
+ },
+ "d15w11": {
+  "ex": [
+   {
+    "ru": "Сего́дня све́тит со́лнце.",
+    "en": "The sun is shining today."
+   }
+  ],
+  "note": "The first л is silent: SON-tse."
+ },
+ "d15w12": {
+  "ex": [
+   {
+    "ru": "Сего́дня си́льный ве́тер.",
+    "en": "There's a strong wind today."
+   }
+  ],
+  "note": "The е disappears: ве́тер → ве́тра, ве́тром."
+ },
+ "d16w1": {
+  "ex": [
+   {
+    "ru": "За́втра я бу́ду рабо́тать.",
+    "en": "Tomorrow I'll be working."
+   },
+   {
+    "ru": "Ты бу́дешь до́ма?",
+    "en": "Will you be at home?"
+   },
+   {
+    "ru": "Что ты бу́дешь де́лать?",
+    "en": "What will you do?"
+   }
+  ],
+  "note": "Future of imperfective verbs = бу́ду + infinitive: бу́ду чита́ть (I'll be reading)."
+ },
+ "d16w2": {
+  "ex": [
+   {
+    "ru": "Каки́е у тебя́ пла́ны на выходны́е?",
+    "en": "What are your plans for the weekend?"
+   },
+   {
+    "ru": "У меня́ нет пла́нов.",
+    "en": "I have no plans."
+   }
+  ],
+  "note": ""
+ },
+ "d16w3": {
+  "ex": [
+   {
+    "ru": "На выходны́х я отдыха́ю.",
+    "en": "At the weekend I rest."
+   },
+   {
+    "ru": "Хоро́ших выходны́х!",
+    "en": "Have a good weekend!"
+   }
+  ],
+  "note": ""
+ },
+ "d16w4": {
+  "ex": [
+   {
+    "ru": "Хорошо́ отдохни́!",
+    "en": "Have a good rest!"
+   },
+   {
+    "ru": "Я хочу́ отдохну́ть.",
+    "en": "I want to have a rest."
+   }
+  ],
+  "note": ""
+ },
+ "d16w5": {
+  "ex": [
+   {
+    "ru": "Дава́й встре́тимся в суббо́ту.",
+    "en": "Let's meet on Saturday."
+   },
+   {
+    "ru": "Где встреча́емся?",
+    "en": "Where are we meeting?"
+   }
+  ],
+  "note": "\"Дава́й встре́тимся…\" = let's meet… — a very common pattern."
+ },
+ "d16w6": {
+  "ex": [
+   {
+    "ru": "Я гото́влю у́жин.",
+    "en": "I'm cooking dinner."
+   },
+   {
+    "ru": "Ма́ма хорошо́ гото́вит.",
+    "en": "Mum cooks well."
+   },
+   {
+    "ru": "Я гото́влюсь к экза́мену.",
+    "en": "I'm preparing for the exam."
+   }
+  ],
+  "note": "гото́виться к… = to prepare for (an exam, a trip)."
+ },
+ "d16w7": {
+  "ex": [
+   {
+    "ru": "Я убира́ю кварти́ру.",
+    "en": "I'm cleaning the flat."
+   },
+   {
+    "ru": "Убери́ в ко́мнате!",
+    "en": "Tidy your room!"
+   }
+  ],
+  "note": ""
+ },
+ "d16w8": {
+  "ex": [
+   {
+    "ru": "Ско́ро зима́.",
+    "en": "Winter is coming soon."
+   },
+   {
+    "ru": "До ско́рого!",
+    "en": "See you soon!"
+   }
+  ],
+  "note": ""
+ },
+ "d16w9": {
+  "ex": [
+   {
+    "ru": "Снача́ла у́жин, пото́м позвоню́.",
+    "en": "Dinner first, then I'll call."
+   },
+   {
+    "ru": "Пото́м!",
+    "en": "Later!"
+   }
+  ],
+  "note": ""
+ },
+ "d16w10": {
+  "ex": [
+   {
+    "ru": "Я верну́сь че́рез час.",
+    "en": "I'll be back in an hour."
+   },
+   {
+    "ru": "Че́рез неде́лю экза́мен.",
+    "en": "The exam is in a week."
+   }
+  ],
+  "note": "че́рез + time = \"in … from now\". Also \"through / across\": че́рез у́лицу."
+ },
+ "d16w11": {
+  "ex": [
+   {
+    "ru": "На каникулах я пое́ду домо́й.",
+    "en": "In the holidays I'll go home."
+   }
+  ],
+  "note": "Always plural: каникулы (school or university holidays). Work holiday is о́тпуск."
+ },
+ "d16w12": {
+  "ex": [
+   {
+    "ru": "Как прошла́ пое́здка?",
+    "en": "How did the trip go?"
+   },
+   {
+    "ru": "Хоро́шей пое́здки!",
+    "en": "Have a good trip!"
+   }
+  ],
+  "note": ""
+ },
+ "d17w1": {
+  "ex": [
+   {
+    "ru": "У меня́ боли́т голова́.",
+    "en": "I have a headache."
+   },
+   {
+    "ru": "Голова́ кру́жится.",
+    "en": "I feel dizzy."
+   }
+  ],
+  "note": ""
+ },
+ "d17w2": {
+  "ex": [
+   {
+    "ru": "У него́ боли́т живо́т.",
+    "en": "He has a stomach ache."
+   }
+  ],
+  "note": ""
+ },
+ "d17w3": {
+  "ex": [
+   {
+    "ru": "У меня́ боли́т зуб.",
+    "en": "I have toothache."
+   },
+   {
+    "ru": "Я чи́щу зу́бы.",
+    "en": "I brush my teeth."
+   }
+  ],
+  "note": ""
+ },
+ "d17w4": {
+  "ex": [
+   {
+    "ru": "У меня́ боли́т го́рло.",
+    "en": "I have a sore throat."
+   }
+  ],
+  "note": ""
+ },
+ "d17w5": {
+  "ex": [
+   {
+    "ru": "Мой ру́ки пе́ред едо́й.",
+    "en": "Wash your hands before eating."
+   },
+   {
+    "ru": "У меня́ боля́т ру́ки.",
+    "en": "My arms hurt."
+   }
+  ],
+  "note": "One word for hand and arm. Stress moves: рука́ → ру́ку → ру́ки."
+ },
+ "d17w6": {
+  "ex": [
+   {
+    "ru": "У меня́ боли́т нога́.",
+    "en": "My leg hurts."
+   }
+  ],
+  "note": "One word for leg and foot. Stress moves: нога́ → но́гу → но́ги."
+ },
+ "d17w7": {
+  "ex": [
+   {
+    "ru": "Что у вас боли́т?",
+    "en": "What hurts? (doctor's question)"
+   },
+   {
+    "ru": "Я боле́ю уже́ три дня.",
+    "en": "I've been ill for three days."
+   }
+  ],
+  "note": "Two verbs that look alike: боли́т / боля́т (something hurts) and боле́ю (I'm ill)."
+ },
+ "d17w8": {
+  "ex": [
+   {
+    "ru": "Мне ну́жно к врачу́.",
+    "en": "I need to see a doctor."
+   },
+   {
+    "ru": "Врач сказа́л пить во́ду.",
+    "en": "The doctor said to drink water."
+   }
+  ],
+  "note": ""
+ },
+ "d17w9": {
+  "ex": [
+   {
+    "ru": "Принима́йте лека́рство три ра́за в день.",
+    "en": "Take the medicine three times a day."
+   }
+  ],
+  "note": "\"take medicine\" = принима́ть лека́рство (not брать)."
+ },
+ "d17w10": {
+  "ex": [
+   {
+    "ru": "Я бо́лен, не пойду́ на рабо́ту.",
+    "en": "I'm ill, I won't go to work."
+   },
+   {
+    "ru": "Больно́й ребёнок.",
+    "en": "A sick child."
+   }
+  ],
+  "note": "\"I am ill\" usually uses the short form: я бо́лен (m) / я больна́ (f)."
+ },
+ "d17w11": {
+  "ex": [
+   {
+    "ru": "У меня́ высо́кая температу́ра.",
+    "en": "I have a high temperature."
+   }
+  ],
+  "note": ""
+ },
+ "d17w12": {
+  "ex": [
+   {
+    "ru": "Спорт — э́то здоро́во!",
+    "en": "Sport is healthy!"
+   },
+   {
+    "ru": "Будь здоро́в!",
+    "en": "Bless you! (lit. be healthy)"
+   }
+  ],
+  "note": "\"Будь здоро́в!\" is what you say when someone sneezes."
+ },
+ "d18w1": {
+  "ex": [
+   {
+    "ru": "Я учу́сь в РТУ.",
+    "en": "I study at RTU."
+   },
+   {
+    "ru": "Университе́т недалеко́.",
+    "en": "The university isn't far."
+   }
+  ],
+  "note": ""
+ },
+ "d18w2": {
+  "ex": [
+   {
+    "ru": "Ле́кция в де́вять.",
+    "en": "The lecture is at nine."
+   },
+   {
+    "ru": "Я был на ле́кции.",
+    "en": "I was at the lecture."
+   }
+  ],
+  "note": "\"at a lecture\" = на ле́кции (not в)."
+ },
+ "d18w3": {
+  "ex": [
+   {
+    "ru": "За́втра у нас экза́мен.",
+    "en": "We have an exam tomorrow."
+   },
+   {
+    "ru": "Я сдал экза́мен!",
+    "en": "I passed the exam!"
+   }
+  ],
+  "note": ""
+ },
+ "d18w4": {
+  "ex": [
+   {
+    "ru": "Преподава́тель говори́т бы́стро.",
+    "en": "The lecturer speaks fast."
+   },
+   {
+    "ru": "Мо́жно спроси́ть преподава́теля?",
+    "en": "Can I ask the lecturer?"
+   }
+  ],
+  "note": "At university: преподава́тель. At school: учи́тель."
+ },
+ "d18w5": {
+  "ex": [
+   {
+    "ru": "Я учу́ ру́сские слова́ ка́ждый день.",
+    "en": "I learn Russian words every day."
+   },
+   {
+    "ru": "Я вы́учил все слова́!",
+    "en": "I've learned all the words!"
+   }
+  ],
+  "note": "учи́ть + what you learn (слова́, ру́сский). учи́ться = to be a student."
+ },
+ "d18w6": {
+  "ex": [
+   {
+    "ru": "Когда́ ты сдаёшь экза́мен?",
+    "en": "When are you taking the exam?"
+   },
+   {
+    "ru": "Я сдал!",
+    "en": "I passed!"
+   }
+  ],
+  "note": "Careful: сдава́ть = to take an exam, сдать = to pass it. \"I failed\" = я не сдал."
+ },
+ "d18w7": {
+  "ex": [
+   {
+    "ru": "Я сде́лал зада́ние.",
+    "en": "I did the assignment."
+   }
+  ],
+  "note": ""
+ },
+ "d18w8": {
+  "ex": [
+   {
+    "ru": "Я живу́ в общежи́тии.",
+    "en": "I live in a dormitory."
+   }
+  ],
+  "note": ""
+ },
+ "d18w9": {
+  "ex": [
+   {
+    "ru": "По́сле ле́кций я иду́ в библиоте́ку.",
+    "en": "After lectures I go to the library."
+   },
+   {
+    "ru": "В библиоте́ке ти́хо.",
+    "en": "It's quiet in the library."
+   }
+  ],
+  "note": ""
+ },
+ "d18w10": {
+  "ex": [
+   {
+    "ru": "Како́й твой люби́мый предме́т?",
+    "en": "What's your favourite subject?"
+   }
+  ],
+  "note": ""
+ },
+ "d18w11": {
+  "ex": [
+   {
+    "ru": "Я пишу́ програ́мму на компью́тере.",
+    "en": "I'm writing a program on the computer."
+   }
+  ],
+  "note": ""
+ },
+ "d18w12": {
+  "ex": [
+   {
+    "ru": "Ру́сский язы́к тру́дный, но интере́сный.",
+    "en": "Russian is difficult but interesting."
+   },
+   {
+    "ru": "Мне тру́дно понима́ть бы́струю речь.",
+    "en": "It's hard for me to understand fast speech."
+   }
+  ],
+  "note": "\"It's hard for me…\" = Мне тру́дно…"
+ },
+ "d19w1": {
+  "ex": [
+   {
+    "ru": "Мы игра́ем в волейбо́л.",
+    "en": "We play volleyball."
+   },
+   {
+    "ru": "Ты игра́ешь на гита́ре?",
+    "en": "Do you play the guitar?"
+   }
+  ],
+  "note": "Sports: игра́ть в + accusative (в футбо́л). Instruments: игра́ть на + prepositional (на гита́ре)."
+ },
+ "d19w2": {
+  "ex": [
+   {
+    "ru": "Я люблю́ спорт.",
+    "en": "I love sport."
+   },
+   {
+    "ru": "Мой брат занима́ется спо́ртом.",
+    "en": "My brother does sport."
+   }
+  ],
+  "note": "\"to do sport\" = занима́ться спо́ртом."
+ },
+ "d19w3": {
+  "ex": [
+   {
+    "ru": "Я игра́ю в футбо́л.",
+    "en": "I play football."
+   },
+   {
+    "ru": "Мы смо́трим футбо́л.",
+    "en": "We're watching football."
+   }
+  ],
+  "note": ""
+ },
+ "d19w4": {
+  "ex": [
+   {
+    "ru": "Волейбо́л — моё хо́бби.",
+    "en": "Volleyball is my hobby."
+   }
+  ],
+  "note": ""
+ },
+ "d19w5": {
+  "ex": [
+   {
+    "ru": "Я пла́ваю в бассе́йне.",
+    "en": "I swim in the pool."
+   },
+   {
+    "ru": "Ты уме́ешь пла́вать?",
+    "en": "Can you swim?"
+   }
+  ],
+  "note": "\"Can you swim?\" (know how) = Ты уме́ешь пла́вать?"
+ },
+ "d19w6": {
+  "ex": [
+   {
+    "ru": "У́тром я бе́гаю в па́рке.",
+    "en": "In the morning I run in the park."
+   }
+  ],
+  "note": ""
+ },
+ "d19w7": {
+  "ex": [
+   {
+    "ru": "Моя́ сестра́ хорошо́ рису́ет.",
+    "en": "My sister draws well."
+   }
+  ],
+  "note": "рису́ю, рису́ешь (-ова- becomes -у-)."
+ },
+ "d19w8": {
+  "ex": [
+   {
+    "ru": "Он игра́ет на гита́ре.",
+    "en": "He plays the guitar."
+   }
+  ],
+  "note": ""
+ },
+ "d19w9": {
+  "ex": [
+   {
+    "ru": "Каку́ю му́зыку ты слу́шаешь?",
+    "en": "What music do you listen to?"
+   }
+  ],
+  "note": ""
+ },
+ "d19w10": {
+  "ex": [
+   {
+    "ru": "Како́е у тебя́ хо́бби?",
+    "en": "What's your hobby?"
+   }
+  ],
+  "note": "хо́бби never changes its ending."
+ },
+ "d19w11": {
+  "ex": [
+   {
+    "ru": "Что ты де́лаешь в свобо́дное вре́мя?",
+    "en": "What do you do in your free time?"
+   }
+  ],
+  "note": ""
+ },
+ "d19w12": {
+  "ex": [
+   {
+    "ru": "Пойдём погуля́ем!",
+    "en": "Let's go for a walk!"
+   },
+   {
+    "ru": "Мы до́лго гуля́ли по го́роду.",
+    "en": "We walked around the city for a long time."
+   }
+  ],
+  "note": ""
+ },
+ "d20w1": {
+  "ex": [
+   {
+    "ru": "Снача́ла за́втрак, пото́м университе́т.",
+    "en": "First breakfast, then university."
+   },
+   {
+    "ru": "Начнём снача́ла.",
+    "en": "Let's start from the beginning."
+   }
+  ],
+  "note": ""
+ },
+ "d20w2": {
+  "ex": [
+   {
+    "ru": "Когда́ ты прие́дешь?",
+    "en": "When will you come?"
+   },
+   {
+    "ru": "Когда́ я пришёл, ма́ма гото́вила.",
+    "en": "When I came, mum was cooking."
+   }
+  ],
+  "note": ""
+ },
+ "d20w3": {
+  "ex": [
+   {
+    "ru": "Я учу́ ру́сский, потому́ что живу́ в Ри́ге.",
+    "en": "I learn Russian because I live in Riga."
+   },
+   {
+    "ru": "— Почему́? — Потому́ что…",
+    "en": "— Why? — Because…"
+   }
+  ],
+  "note": "Said as one word: pa-ta-MU-shta."
+ },
+ "d20w4": {
+  "ex": [
+   {
+    "ru": "Шёл дождь, поэ́тому мы бы́ли до́ма.",
+    "en": "It was raining, so we stayed home."
+   }
+  ],
+  "note": "потому́ что gives the reason; поэ́тому gives the result."
+ },
+ "d20w5": {
+  "ex": [
+   {
+    "ru": "Я хочу́, но у меня́ нет вре́мени.",
+    "en": "I want to, but I have no time."
+   }
+  ],
+  "note": "A comma always comes before но."
+ },
+ "d20w6": {
+  "ex": [
+   {
+    "ru": "Чай и́ли ко́фе?",
+    "en": "Tea or coffee?"
+   }
+  ],
+  "note": ""
+ },
+ "d20w7": {
+  "ex": [
+   {
+    "ru": "Е́сли бу́дет хоро́шая пого́да, пойдём в парк.",
+    "en": "If the weather is good, we'll go to the park."
+   },
+   {
+    "ru": "Е́сли хо́чешь, я помогу́.",
+    "en": "If you want, I'll help."
+   }
+  ],
+  "note": "About the future, Russian uses the future after е́сли too: е́сли бу́дет (lit. if it will be)."
+ },
+ "d20w8": {
+  "ex": [
+   {
+    "ru": "У́тром я всегда́ пью ко́фе.",
+    "en": "I always drink coffee in the morning."
+   }
+  ],
+  "note": ""
+ },
+ "d20w9": {
+  "ex": [
+   {
+    "ru": "Иногда́ я гото́влю сам.",
+    "en": "Sometimes I cook myself."
+   }
+  ],
+  "note": ""
+ },
+ "d20w10": {
+  "ex": [
+   {
+    "ru": "Я никогда́ не был в Москве́.",
+    "en": "I've never been to Moscow."
+   }
+  ],
+  "note": "Needs не with the verb: никогда́ не… (double negative is correct in Russian)."
+ },
+ "d21w1": {
+  "ex": [
+   {
+    "ru": "Как дое́хать до аэропо́рта?",
+    "en": "How do I get to the airport?"
+   },
+   {
+    "ru": "Я жду тебя́ в аэропорту́.",
+    "en": "I'm waiting for you at the airport."
+   }
+  ],
+  "note": "\"at the airport\" = в аэропорту́ (special ending -у́)."
+ },
+ "d21w2": {
+  "ex": [
+   {
+    "ru": "За́втра я лечу́ в Стамбу́л.",
+    "en": "Tomorrow I'm flying to Istanbul."
+   },
+   {
+    "ru": "Ско́лько лете́ть до Три́поли?",
+    "en": "How long is the flight to Tripoli?"
+   }
+  ],
+  "note": "лечу́, лети́шь (т → ч in the \"I\" form)."
+ },
+ "d21w3": {
+  "ex": [
+   {
+    "ru": "Мой чемода́н сли́шком тяжёлый.",
+    "en": "My suitcase is too heavy."
+   }
+  ],
+  "note": ""
+ },
+ "d21w4": {
+  "ex": [
+   {
+    "ru": "Ваш па́спорт, пожа́луйста.",
+    "en": "Your passport, please."
+   },
+   {
+    "ru": "Я забы́л па́спорт до́ма.",
+    "en": "I forgot my passport at home."
+   }
+  ],
+  "note": ""
+ },
+ "d21w5": {
+  "ex": [
+   {
+    "ru": "Я люблю́ путеше́ствовать.",
+    "en": "I love travelling."
+   },
+   {
+    "ru": "Ле́том мы путеше́ствовали по Евро́пе.",
+    "en": "In summer we travelled around Europe."
+   }
+  ],
+  "note": "путеше́ствую, путеше́ствуешь (-ова- becomes -у-)."
+ },
+ "d21w6": {
+  "ex": [
+   {
+    "ru": "Я заброни́ровал гости́ницу в це́нтре.",
+    "en": "I booked a hotel in the centre."
+   }
+  ],
+  "note": ""
+ },
+ "d21w7": {
+  "ex": [
+   {
+    "ru": "Извини́те, я опозда́л.",
+    "en": "Sorry, I'm late."
+   },
+   {
+    "ru": "Мы опозда́ли на по́езд.",
+    "en": "We missed the train."
+   }
+  ],
+  "note": "\"Sorry I'm late\" uses the past: я опозда́л (lit. I was late)."
+ },
+ "d21w8": {
+  "ex": [
+   {
+    "ru": "Где мо́жно посмотре́ть расписа́ние?",
+    "en": "Where can I see the timetable?"
+   }
+  ],
+  "note": ""
+ },
+ "d21w9": {
+  "ex": [
+   {
+    "ru": "Ле́том мы пое́дем на мо́ре.",
+    "en": "In summer we'll go to the seaside."
+   },
+   {
+    "ru": "Мо́ре споко́йное.",
+    "en": "The sea is calm."
+   }
+  ],
+  "note": "\"to the seaside\" = на мо́ре."
+ },
+ "d21w10": {
+  "ex": [
+   {
+    "ru": "В каки́х стра́нах ты был?",
+    "en": "Which countries have you been to?"
+   }
+  ],
+  "note": ""
+ },
+ "d21w11": {
+  "ex": [
+   {
+    "ru": "Самолёт прилета́ет в пять.",
+    "en": "The plane arrives at five."
+   }
+  ],
+  "note": ""
+ },
+ "d21w12": {
+  "ex": [
+   {
+    "ru": "Счастли́вого пути́!",
+    "en": "Have a good trip!"
+   },
+   {
+    "ru": "Я зна́ю доро́гу.",
+    "en": "I know the way."
+   }
+  ],
+  "note": "\"Счастли́вого пути́!\" (lit. happy way) = bon voyage."
+ },
+ "d22w1": {
+  "ex": [
+   {
+    "ru": "Москва́ бо́льше, чем Ри́га.",
+    "en": "Moscow is bigger than Riga."
+   },
+   {
+    "ru": "Я хочу́ зараба́тывать бо́льше.",
+    "en": "I want to earn more."
+   }
+  ],
+  "note": ""
+ },
+ "d22w2": {
+  "ex": [
+   {
+    "ru": "Моя́ ко́мната ме́ньше.",
+    "en": "My room is smaller."
+   }
+  ],
+  "note": ""
+ },
+ "d22w3": {
+  "ex": [
+   {
+    "ru": "Сего́дня мне лу́чше.",
+    "en": "I feel better today."
+   },
+   {
+    "ru": "Лу́чше по́здно, чем никогда́.",
+    "en": "Better late than never."
+   }
+  ],
+  "note": ""
+ },
+ "d22w4": {
+  "ex": [
+   {
+    "ru": "Пого́да сего́дня ху́же.",
+    "en": "The weather is worse today."
+   }
+  ],
+  "note": ""
+ },
+ "d22w5": {
+  "ex": [
+   {
+    "ru": "Я люблю́ чай бо́льше, чем ко́фе.",
+    "en": "I like tea more than coffee."
+   }
+  ],
+  "note": "Shorter way without чем: Москва́ бо́льше Ри́ги (the second thing goes into the genitive)."
+ },
+ "d22w6": {
+  "ex": [
+   {
+    "ru": "Ри́га — са́мый большо́й го́род Ла́твии.",
+    "en": "Riga is the biggest city in Latvia."
+   },
+   {
+    "ru": "Э́то са́мая краси́вая у́лица.",
+    "en": "This is the most beautiful street."
+   }
+  ],
+  "note": ""
+ },
+ "d22w7": {
+  "ex": [
+   {
+    "ru": "Такси́ доро́же, чем авто́бус.",
+    "en": "A taxi is more expensive than the bus."
+   }
+  ],
+  "note": ""
+ },
+ "d22w8": {
+  "ex": [
+   {
+    "ru": "На ры́нке фру́кты деше́вле.",
+    "en": "Fruit is cheaper at the market."
+   }
+  ],
+  "note": ""
+ },
+ "d22w9": {
+  "ex": [
+   {
+    "ru": "По́езд быстре́е, чем авто́бус.",
+    "en": "The train is faster than the bus."
+   },
+   {
+    "ru": "Быстре́е!",
+    "en": "Faster! / Hurry up!"
+   }
+  ],
+  "note": ""
+ },
+ "d22w10": {
+  "ex": [
+   {
+    "ru": "Кни́га интере́снее, чем фильм.",
+    "en": "The book is more interesting than the film."
+   }
+  ],
+  "note": ""
+ },
+ "d22w11": {
+  "ex": [
+   {
+    "ru": "Моя́ сестра́ ста́рше меня́ на два го́да.",
+    "en": "My sister is two years older than me."
+   }
+  ],
+  "note": "\"by two years\" = на два го́да."
+ },
+ "d22w12": {
+  "ex": [
+   {
+    "ru": "Ты моло́же, чем я ду́мал.",
+    "en": "You're younger than I thought."
+   }
+  ],
+  "note": ""
+ },
+ "d23w1": {
+  "ex": [
+   {
+    "ru": "Когда́ ты придёшь?",
+    "en": "When will you come?"
+   },
+   {
+    "ru": "Он пришёл домо́й в семь.",
+    "en": "He came home at seven."
+   }
+  ],
+  "note": "Past: пришёл, пришла́, пришли́."
+ },
+ "d23w2": {
+  "ex": [
+   {
+    "ru": "Мне пора́ уходи́ть.",
+    "en": "It's time for me to go."
+   },
+   {
+    "ru": "Па́па уже́ ушёл на рабо́ту.",
+    "en": "Dad has already left for work."
+   }
+  ],
+  "note": ""
+ },
+ "d23w3": {
+  "ex": [
+   {
+    "ru": "Вы выхо́дите на сле́дующей?",
+    "en": "Are you getting off at the next stop?"
+   },
+   {
+    "ru": "Я вы́шел из до́ма в во́семь.",
+    "en": "I left the house at eight."
+   }
+  ],
+  "note": "Stress in the perfective is always on вы́-: вы́йти, вы́шел."
+ },
+ "d23w4": {
+  "ex": [
+   {
+    "ru": "Мо́жно войти́?",
+    "en": "May I come in?"
+   },
+   {
+    "ru": "Входи́те!",
+    "en": "Come in!"
+   }
+  ],
+  "note": ""
+ },
+ "d23w5": {
+  "ex": [
+   {
+    "ru": "Переходи́те у́лицу осторо́жно.",
+    "en": "Cross the street carefully."
+   }
+  ],
+  "note": ""
+ },
+ "d23w6": {
+  "ex": [
+   {
+    "ru": "Мой брат прие́дет в пя́тницу.",
+    "en": "My brother will arrive on Friday."
+   },
+   {
+    "ru": "Я прие́хал в Ри́гу в сентябре́.",
+    "en": "I came to Riga in September."
+   }
+  ],
+  "note": ""
+ },
+ "d23w7": {
+  "ex": [
+   {
+    "ru": "За́втра мой друг уезжа́ет в Ли́вию.",
+    "en": "Tomorrow my friend is leaving for Libya."
+   }
+  ],
+  "note": ""
+ },
+ "d23w8": {
+  "ex": [
+   {
+    "ru": "Заходи́ ко мне ве́чером!",
+    "en": "Drop by this evening!"
+   },
+   {
+    "ru": "По доро́ге домо́й я зашёл в магази́н.",
+    "en": "On the way home I popped into the shop."
+   }
+  ],
+  "note": ""
+ },
+ "d23w9": {
+  "ex": [
+   {
+    "ru": "Как дойти́ до вокза́ла?",
+    "en": "How do I get to the station on foot?"
+   }
+  ],
+  "note": ""
+ },
+ "d24w1": {
+  "ex": [
+   {
+    "ru": "Пойдём со мной!",
+    "en": "Come with me!"
+   },
+   {
+    "ru": "Чай с молоко́м.",
+    "en": "Tea with milk."
+   },
+   {
+    "ru": "Я живу́ с бра́том.",
+    "en": "I live with my brother."
+   }
+  ],
+  "note": "Before some consonant clusters с becomes со: со мной."
+ },
+ "d24w2": {
+  "ex": [
+   {
+    "ru": "Я занима́юсь ру́сским ка́ждый день.",
+    "en": "I study Russian every day."
+   },
+   {
+    "ru": "Он занима́ется спо́ртом.",
+    "en": "He does sport."
+   }
+  ],
+  "note": "Always followed by the instrumental: занима́ться спо́ртом, му́зыкой."
+ },
+ "d24w3": {
+  "ex": [
+   {
+    "ru": "Я интересу́юсь иску́сственным интелле́ктом.",
+    "en": "I'm interested in artificial intelligence."
+   },
+   {
+    "ru": "Чем ты интересу́ешься?",
+    "en": "What are you interested in?"
+   }
+  ],
+  "note": ""
+ },
+ "d24w4": {
+  "ex": [
+   {
+    "ru": "Я хочу́ стать программи́стом.",
+    "en": "I want to become a programmer."
+   },
+   {
+    "ru": "Стано́вится хо́лодно.",
+    "en": "It's getting cold."
+   }
+  ],
+  "note": "стать + instrumental: стать врачо́м."
+ },
+ "d24w5": {
+  "ex": [
+   {
+    "ru": "Кем вы рабо́таете?",
+    "en": "What do you do (for work)?"
+   },
+   {
+    "ru": "Мой оте́ц рабо́тает инжене́ром.",
+    "en": "My father works as an engineer."
+   }
+  ],
+  "note": "The job goes into the instrumental: рабо́тать врачо́м, учи́телем."
+ },
+ "d24w6": {
+  "ex": [
+   {
+    "ru": "Мой оте́ц — инжене́р.",
+    "en": "My father is an engineer."
+   }
+  ],
+  "note": ""
+ },
+ "d24w7": {
+  "ex": [
+   {
+    "ru": "Мой друг — программи́ст.",
+    "en": "My friend is a programmer."
+   }
+  ],
+  "note": ""
+ },
+ "d24w8": {
+  "ex": [
+   {
+    "ru": "Моя́ ма́ма была́ учи́тельницей.",
+    "en": "My mother was a teacher."
+   }
+  ],
+  "note": "A female teacher: учи́тельница."
+ },
+ "d24w9": {
+  "ex": [
+   {
+    "ru": "Мой дя́дя рабо́тает по́варом.",
+    "en": "My uncle works as a chef."
+   }
+  ],
+  "note": ""
+ },
+ "d24w10": {
+  "ex": [
+   {
+    "ru": "Мо́жет быть, я ста́ну электри́ком.",
+    "en": "Maybe I'll become an electrician."
+   }
+  ],
+  "note": ""
+ },
+ "d24w11": {
+  "ex": [
+   {
+    "ru": "Ты уме́ешь по́льзоваться э́той програ́ммой?",
+    "en": "Do you know how to use this program?"
+   }
+  ],
+  "note": "Followed by the instrumental: по́льзоваться телефо́ном."
+ },
+ "d25w1": {
+  "ex": [
+   {
+    "ru": "Я роди́лся в Мисура́те.",
+    "en": "I was born in Misrata."
+   },
+   {
+    "ru": "Когда́ ты роди́лся?",
+    "en": "When were you born?"
+   }
+  ],
+  "note": "Woman: я родила́сь."
+ },
+ "d25w2": {
+  "ex": [
+   {
+    "ru": "Я на́чал учи́ть ру́сский три ме́сяца наза́д.",
+    "en": "I started learning Russian three months ago."
+   },
+   {
+    "ru": "Уро́к начина́ется в де́вять.",
+    "en": "The lesson starts at nine."
+   }
+  ],
+  "note": "With a thing as subject add -ся: уро́к начина́ется."
+ },
+ "d25w3": {
+  "ex": [
+   {
+    "ru": "Я зако́нчил шко́лу в 2024 году́.",
+    "en": "I finished school in 2024."
+   }
+  ],
+  "note": ""
+ },
+ "d25w4": {
+  "ex": [
+   {
+    "ru": "Я до́лго ждал авто́бус.",
+    "en": "I waited for the bus for a long time."
+   }
+  ],
+  "note": ""
+ },
+ "d25w5": {
+  "ex": [
+   {
+    "ru": "Я неда́вно перее́хал.",
+    "en": "I moved recently."
+   }
+  ],
+  "note": ""
+ },
+ "d25w6": {
+  "ex": [
+   {
+    "ru": "В про́шлом году́ я был в Ли́вии.",
+    "en": "Last year I was in Libya."
+   },
+   {
+    "ru": "На про́шлой неде́ле шёл снег.",
+    "en": "Last week it snowed."
+   }
+  ],
+  "note": ""
+ },
+ "d25w7": {
+  "ex": [
+   {
+    "ru": "Я здесь уже́ четы́ре ме́сяца.",
+    "en": "I've been here for four months already."
+   }
+  ],
+  "note": ""
+ },
+ "d25w8": {
+  "ex": [
+   {
+    "ru": "Я впервы́е ви́жу снег.",
+    "en": "I'm seeing snow for the first time."
+   }
+  ],
+  "note": ""
+ },
+ "d25w9": {
+  "ex": [
+   {
+    "ru": "Я рабо́таю с девяти́ до пяти́.",
+    "en": "I work from nine to five."
+   }
+  ],
+  "note": "Both numbers go into the genitive: с девяти́ до пяти́."
+ },
+ "d25w10": {
+  "ex": [
+   {
+    "ru": "В де́тстве я жил у мо́ря.",
+    "en": "As a child I lived by the sea."
+   }
+  ],
+  "note": ""
+ }
+}

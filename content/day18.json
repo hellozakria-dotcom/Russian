@@ -16,7 +16,19 @@
    "photo": {
     "id": "1576495199011-eb94736d05d6",
     "by": "Wonderlane"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я учу́сь в РТУ.",
+     "en": "I study at RTU.",
+     "audio": "7e90571fb7.mp3"
+    },
+    {
+     "ru": "Университе́т недалеко́.",
+     "en": "The university isn't far.",
+     "audio": "c77223eca9.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -31,7 +43,20 @@
    "photo": {
     "id": "1792594801419-7ffdcdd28a88",
     "by": "muhammed almuhammed"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ле́кция в де́вять.",
+     "en": "The lecture is at nine.",
+     "audio": "4565c01f44.mp3"
+    },
+    {
+     "ru": "Я был на ле́кции.",
+     "en": "I was at the lecture.",
+     "audio": "ae94f9e87b.mp3"
+    }
+   ],
+   "tip": "\"at a lecture\" = на ле́кции (not в)."
   },
   {
    "kind": "noun",
@@ -46,7 +71,19 @@
    "photo": {
     "id": "1665979738276-e41e815df1e1",
     "by": "Billy Albert"
-   }
+   },
+   "use": [
+    {
+     "ru": "За́втра у нас экза́мен.",
+     "en": "We have an exam tomorrow.",
+     "audio": "15f60ad34a.mp3"
+    },
+    {
+     "ru": "Я сдал экза́мен!",
+     "en": "I passed the exam!",
+     "audio": "a99db5483a.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -60,7 +97,20 @@
    "photo": {
     "id": "1712215544003-af10130f8eb3",
     "by": "mohamad azaam"
-   }
+   },
+   "use": [
+    {
+     "ru": "Преподава́тель говори́т бы́стро.",
+     "en": "The lecturer speaks fast.",
+     "audio": "996a8907f9.mp3"
+    },
+    {
+     "ru": "Мо́жно спроси́ть преподава́теля?",
+     "en": "Can I ask the lecturer?",
+     "audio": "f937d4308c.mp3"
+    }
+   ],
+   "tip": "At university: преподава́тель. At school: учи́тель."
   },
   {
    "kind": "verb",
@@ -114,6 +164,33 @@
    "photo": {
     "id": "1788247835203-6f2e9694ad14",
     "by": "Declan Sun"
+   },
+   "use": [
+    {
+     "ru": "Я учу́ ру́сские слова́ ка́ждый день.",
+     "en": "I learn Russian words every day.",
+     "audio": "bc6c0115e7.mp3"
+    },
+    {
+     "ru": "Я вы́учил все слова́!",
+     "en": "I've learned all the words!",
+     "audio": "63f9673270.mp3"
+    }
+   ],
+   "tip": "учи́ть + what you learn (слова́, ру́сский). учи́ться = to be a student.",
+   "formAudio": {
+    "учу́": "8cf66c95b5.mp3",
+    "вы́учу": "3079e065c9.mp3",
+    "у́чишь": "4a2b9670b7.mp3",
+    "вы́учишь": "3557faabc3.mp3",
+    "у́чит": "53988f505c.mp3",
+    "вы́учит": "defceb6948.mp3",
+    "у́чим": "31cf2b177b.mp3",
+    "вы́учим": "c92df60a06.mp3",
+    "у́чите": "3620a7d8a9.mp3",
+    "вы́учите": "3490a8b1a0.mp3",
+    "у́чат": "78ea8f9c81.mp3",
+    "вы́учат": "43422b101b.mp3"
    }
   },
   {
@@ -129,7 +206,20 @@
    "photo": {
     "id": "1758685848895-e724272475d2",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Когда́ ты сдаёшь экза́мен?",
+     "en": "When are you taking the exam?",
+     "audio": "07a11705ad.mp3"
+    },
+    {
+     "ru": "Я сдал!",
+     "en": "I passed!",
+     "audio": "a374032a04.mp3"
+    }
+   ],
+   "tip": "Careful: сдава́ть = to take an exam, сдать = to pass it. \"I failed\" = я не сдал."
   },
   {
    "kind": "noun",
@@ -144,7 +234,14 @@
    "photo": {
     "id": "1758685733800-bc2a64fa8017",
     "by": "Vitaly Gariev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я сде́лал зада́ние.",
+     "en": "I did the assignment.",
+     "audio": "79c5582322.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -158,7 +255,14 @@
    "photo": {
     "id": "1734599505101-66d53bd36927",
     "by": "Iglucraft"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я живу́ в общежи́тии.",
+     "en": "I live in a dormitory.",
+     "audio": "ecc866ce7a.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -172,7 +276,19 @@
    "photo": {
     "id": "1758885698366-47d44c6ec6ba",
     "by": "Jim Petkiewicz"
-   }
+   },
+   "use": [
+    {
+     "ru": "По́сле ле́кций я иду́ в библиоте́ку.",
+     "en": "After lectures I go to the library.",
+     "audio": "6349b1f1f9.mp3"
+    },
+    {
+     "ru": "В библиоте́ке ти́хо.",
+     "en": "It's quiet in the library.",
+     "audio": "04529c1341.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -186,7 +302,14 @@
    "photo": {
     "id": "1497633762265-9d179a990aa6",
     "by": "Kimberly Farmer"
-   }
+   },
+   "use": [
+    {
+     "ru": "Како́й твой люби́мый предме́т?",
+     "en": "What's your favourite subject?",
+     "audio": "35577c56bc.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -201,7 +324,14 @@
    "photo": {
     "id": "1486304873000-235643847519",
     "by": "Norbert Levajsics"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я пишу́ програ́мму на компью́тере.",
+     "en": "I'm writing a program on the computer.",
+     "audio": "c8c5f0fd21.mp3"
+    }
+   ]
   },
   {
    "kind": "adj",
@@ -212,7 +342,20 @@
    "note": "Opposite: лёгкий (easy). Adverb: тру́дно.",
    "id": "d18w12",
    "pr": "TRUD-nih",
-   "audio": "b548719f77.mp3"
+   "audio": "b548719f77.mp3",
+   "use": [
+    {
+     "ru": "Ру́сский язы́к тру́дный, но интере́сный.",
+     "en": "Russian is difficult but interesting.",
+     "audio": "ce93a88ef1.mp3"
+    },
+    {
+     "ru": "Мне тру́дно понима́ть бы́струю речь.",
+     "en": "It's hard for me to understand fast speech.",
+     "audio": "e44ece1305.mp3"
+    }
+   ],
+   "tip": "\"It's hard for me…\" = Мне тру́дно…"
   }
  ],
  "notes": [

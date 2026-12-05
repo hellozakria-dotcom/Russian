@@ -36,6 +36,29 @@
    "photo": {
     "id": "1509048191080-d2984bad6ae5",
     "by": "Andrik Langfield"
+   },
+   "use": [
+    {
+     "ru": "Кото́рый час?",
+     "en": "What time is it?",
+     "audio": "99cb609909.mp3"
+    },
+    {
+     "ru": "Сейча́с три часа́.",
+     "en": "It's three o'clock now.",
+     "audio": "c7d6c2a1fd.mp3"
+    },
+    {
+     "ru": "Я рабо́таю во́семь часо́в.",
+     "en": "I work eight hours.",
+     "audio": "1e7fee16b9.mp3"
+    }
+   ],
+   "tip": "1 час, 2–4 часа́, 5+ часо́в.",
+   "formAudio": {
+    "час": "61d4fce86e.mp3",
+    "два часа́": "67e8e2af0a.mp3",
+    "пять часо́в": "a1ee8f41b2.mp3"
    }
   },
   {
@@ -51,7 +74,19 @@
    "photo": {
     "id": "1704265586142-db3e17d0dea0",
     "by": "William Warby"
-   }
+   },
+   "use": [
+    {
+     "ru": "Подожди́те мину́ту!",
+     "en": "Wait a minute!",
+     "audio": "999f9cf556.mp3"
+    },
+    {
+     "ru": "Ещё пять мину́т!",
+     "en": "Five more minutes!",
+     "audio": "f529edd520.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -62,7 +97,15 @@
    "note": "Said si-VOD-nya: the г sounds like в.",
    "id": "d8w3",
    "audio": "8ba366c9b4.mp3",
-   "pr": "si-VOD-nya"
+   "pr": "si-VOD-nya",
+   "use": [
+    {
+     "ru": "Что ты де́лаешь сего́дня?",
+     "en": "What are you doing today?",
+     "audio": "194b96c1a0.mp3"
+    }
+   ],
+   "tip": "Said se-VOD-nya: the г sounds like в."
   },
   {
    "kind": "word",
@@ -72,7 +115,19 @@
    "pic": "sunrise.png",
    "id": "d8w4",
    "audio": "6c634bcac4.mp3",
-   "pr": "ZAVT-ra"
+   "pr": "ZAVT-ra",
+   "use": [
+    {
+     "ru": "До за́втра!",
+     "en": "See you tomorrow!",
+     "audio": "0e862b7eb6.mp3"
+    },
+    {
+     "ru": "За́втра я рабо́таю.",
+     "en": "Tomorrow I'm working.",
+     "audio": "313fec3179.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -82,7 +137,14 @@
    "pic": "hourglass_done.png",
    "id": "d8w5",
    "audio": "ec39fec5da.mp3",
-   "pr": "fchi-RA"
+   "pr": "fchi-RA",
+   "use": [
+    {
+     "ru": "Вчера́ я был до́ма.",
+     "en": "Yesterday I was at home.",
+     "audio": "5cb0491453.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -93,7 +155,14 @@
    "note": "у́тро (morning) → у́тром; день → днём; ве́чер → ве́чером; ночь → но́чью.",
    "id": "d8w6",
    "audio": "419c72d04f.mp3",
-   "pr": "UT-ram"
+   "pr": "UT-ram",
+   "use": [
+    {
+     "ru": "У́тром я пью ко́фе.",
+     "en": "In the morning I drink coffee.",
+     "audio": "1c7969c490.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -103,7 +172,19 @@
    "pic": "crescent_moon.png",
    "id": "d8w7",
    "audio": "e51f071c20.mp3",
-   "pr": "VYE-chi-ram"
+   "pr": "VYE-chi-ram",
+   "use": [
+    {
+     "ru": "Ве́чером я чита́ю.",
+     "en": "In the evening I read.",
+     "audio": "8b28e0b9d2.mp3"
+    },
+    {
+     "ru": "Что ты де́лаешь сего́дня ве́чером?",
+     "en": "What are you doing tonight?",
+     "audio": "bbd4bee21a.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -118,7 +199,20 @@
    "photo": {
     "id": "1578625155481-7bc40a6481b6",
     "by": "Nathan Dumlao"
-   }
+   },
+   "use": [
+    {
+     "ru": "В неде́ле семь дней.",
+     "en": "There are seven days in a week.",
+     "audio": "9a98f198cb.mp3"
+    },
+    {
+     "ru": "На сле́дующей неде́ле.",
+     "en": "Next week.",
+     "audio": "9cfef36047.mp3"
+    }
+   ],
+   "tip": "\"next week\" = на сле́дующей неде́ле."
   },
   {
    "kind": "noun",
@@ -129,7 +223,15 @@
    "say": "понеде́льник. в понеде́льник.",
    "id": "d8w9",
    "audio": "6534304472.mp3",
-   "pr": "pa-ni-DYEL'-nik"
+   "pr": "pa-ni-DYEL'-nik",
+   "use": [
+    {
+     "ru": "В понеде́льник у меня́ уро́к.",
+     "en": "On Monday I have a lesson.",
+     "audio": "5f2ec87e19.mp3"
+    }
+   ],
+   "tip": "\"on Monday\" = в понеде́льник. Days are not capitalised."
   },
   {
    "kind": "noun",
@@ -140,7 +242,15 @@
    "say": "вто́рник. во вто́рник.",
    "id": "d8w10",
    "audio": "46e6f4f729.mp3",
-   "pr": "VTOR-nik"
+   "pr": "VTOR-nik",
+   "use": [
+    {
+     "ru": "Во вто́рник я рабо́таю.",
+     "en": "On Tuesday I work.",
+     "audio": "92f6c65fd3.mp3"
+    }
+   ],
+   "tip": "Note the extra о: во вто́рник (easier to say)."
   },
   {
    "kind": "noun",
@@ -151,7 +261,20 @@
    "say": "среда́. в сре́ду.",
    "id": "d8w11",
    "audio": "0d774dbd2b.mp3",
-   "pr": "sri-DA"
+   "pr": "sri-DA",
+   "use": [
+    {
+     "ru": "Сего́дня среда́.",
+     "en": "Today is Wednesday.",
+     "audio": "80da88c6a0.mp3"
+    },
+    {
+     "ru": "Встре́тимся в сре́ду?",
+     "en": "Shall we meet on Wednesday?",
+     "audio": "a3ce303a5c.mp3"
+    }
+   ],
+   "tip": "\"on Wednesday\" = в сре́ду (а → у, stress moves)."
   },
   {
    "kind": "noun",
@@ -162,7 +285,14 @@
    "say": "четве́рг. в четве́рг.",
    "id": "d8w12",
    "audio": "8309de4cdb.mp3",
-   "pr": "chit-VYERK"
+   "pr": "chit-VYERK",
+   "use": [
+    {
+     "ru": "В четве́рг мы игра́ем в волейбо́л.",
+     "en": "On Thursday we play volleyball.",
+     "audio": "e2f5a5300a.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -173,7 +303,15 @@
    "say": "пя́тница. в пя́тницу.",
    "id": "d8w13",
    "audio": "e727bea8a1.mp3",
-   "pr": "PYAT-ni-tsa"
+   "pr": "PYAT-ni-tsa",
+   "use": [
+    {
+     "ru": "В пя́тницу я хожу́ в мече́ть.",
+     "en": "On Friday I go to the mosque.",
+     "audio": "79105651ca.mp3"
+    }
+   ],
+   "tip": "в пя́тницу (а → у)."
   },
   {
    "kind": "noun",
@@ -184,7 +322,15 @@
    "say": "суббо́та. в суббо́ту.",
    "id": "d8w14",
    "audio": "b90f597c5b.mp3",
-   "pr": "su-BO-ta"
+   "pr": "su-BO-ta",
+   "use": [
+    {
+     "ru": "В суббо́ту я свобо́ден.",
+     "en": "On Saturday I'm free.",
+     "audio": "e334180f11.mp3"
+    }
+   ],
+   "tip": "в суббо́ту (а → у)."
   },
   {
    "kind": "noun",
@@ -195,7 +341,14 @@
    "say": "воскресе́нье. в воскресе́нье.",
    "id": "d8w15",
    "audio": "c8421cde06.mp3",
-   "pr": "vask-ri-SYE-nye"
+   "pr": "vask-ri-SYE-nye",
+   "use": [
+    {
+     "ru": "В воскресе́нье магази́н закры́т.",
+     "en": "On Sunday the shop is closed.",
+     "audio": "5c29172d10.mp3"
+    }
+   ]
   }
  ],
  "sentences": [

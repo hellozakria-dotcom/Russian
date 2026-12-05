@@ -11,7 +11,19 @@
    "pic": "keycap_1.png",
    "id": "d20w1",
    "pr": "sna-CHA-la",
-   "audio": "68eb4fbc2d.mp3"
+   "audio": "68eb4fbc2d.mp3",
+   "use": [
+    {
+     "ru": "Снача́ла за́втрак, пото́м университе́т.",
+     "en": "First breakfast, then university.",
+     "audio": "77563add0b.mp3"
+    },
+    {
+     "ru": "Начнём снача́ла.",
+     "en": "Let's start from the beginning.",
+     "audio": "576c7d601c.mp3"
+    }
+   ]
   },
   {
    "kind": "conj",
@@ -22,7 +34,19 @@
    "note": "Question: Когда́? Linking: Когда́ я пришёл, …",
    "id": "d20w2",
    "pr": "kag-DA",
-   "audio": "bc00ebae16.mp3"
+   "audio": "bc00ebae16.mp3",
+   "use": [
+    {
+     "ru": "Когда́ ты прие́дешь?",
+     "en": "When will you come?",
+     "audio": "b6c1a996e6.mp3"
+    },
+    {
+     "ru": "Когда́ я пришёл, ма́ма гото́вила.",
+     "en": "When I came, mum was cooking.",
+     "audio": "7e9b1b33fa.mp3"
+    }
+   ]
   },
   {
    "kind": "conj",
@@ -35,7 +59,20 @@
    "pic": "light_bulb.png",
    "id": "d20w3",
    "pr": "pa-ta-MU CH-ta",
-   "audio": "b6fa8391aa.mp3"
+   "audio": "b6fa8391aa.mp3",
+   "use": [
+    {
+     "ru": "Я учу́ ру́сский, потому́ что живу́ в Ри́ге.",
+     "en": "I learn Russian because I live in Riga.",
+     "audio": "f341d44702.mp3"
+    },
+    {
+     "ru": "— Почему́? — Потому́ что…",
+     "en": "— Why? — Because…",
+     "audio": "b0dcb41747.mp3"
+    }
+   ],
+   "tip": "Said as one word: pa-ta-MU-shta."
   },
   {
    "kind": "conj",
@@ -45,7 +82,15 @@
    "pic": "right_arrow.png",
    "id": "d20w4",
    "pr": "pa-E-ta-mu",
-   "audio": "d96e7b7d2f.mp3"
+   "audio": "d96e7b7d2f.mp3",
+   "use": [
+    {
+     "ru": "Шёл дождь, поэ́тому мы бы́ли до́ма.",
+     "en": "It was raining, so we stayed home.",
+     "audio": "fd9988db78.mp3"
+    }
+   ],
+   "tip": "потому́ что gives the reason; поэ́тому gives the result."
   },
   {
    "kind": "conj",
@@ -55,7 +100,15 @@
    "pic": "left-right_arrow.png",
    "id": "d20w5",
    "pr": "no",
-   "audio": "3a21ab695d.mp3"
+   "audio": "3a21ab695d.mp3",
+   "use": [
+    {
+     "ru": "Я хочу́, но у меня́ нет вре́мени.",
+     "en": "I want to, but I have no time.",
+     "audio": "8c9350fa01.mp3"
+    }
+   ],
+   "tip": "A comma always comes before но."
   },
   {
    "kind": "conj",
@@ -65,7 +118,14 @@
    "pic": "thinking_face.png",
    "id": "d20w6",
    "pr": "I-li",
-   "audio": "1e4cac0399.mp3"
+   "audio": "1e4cac0399.mp3",
+   "use": [
+    {
+     "ru": "Чай и́ли ко́фе?",
+     "en": "Tea or coffee?",
+     "audio": "0f0a134b33.mp3"
+    }
+   ]
   },
   {
    "kind": "conj",
@@ -76,7 +136,20 @@
    "note": "Future after е́сли: Е́сли бу́дет дождь, … (Russian uses the future, English the present).",
    "id": "d20w7",
    "pr": "YES-li",
-   "audio": "87549d68d2.mp3"
+   "audio": "87549d68d2.mp3",
+   "use": [
+    {
+     "ru": "Е́сли бу́дет хоро́шая пого́да, пойдём в парк.",
+     "en": "If the weather is good, we'll go to the park.",
+     "audio": "c0361b1d93.mp3"
+    },
+    {
+     "ru": "Е́сли хо́чешь, я помогу́.",
+     "en": "If you want, I'll help.",
+     "audio": "f5467bf009.mp3"
+    }
+   ],
+   "tip": "About the future, Russian uses the future after е́сли too: е́сли бу́дет (lit. if it will be)."
   },
   {
    "kind": "adv",
@@ -86,7 +159,14 @@
    "pic": "infinity.png",
    "id": "d20w8",
    "pr": "vsig-DA",
-   "audio": "35bbc12c9a.mp3"
+   "audio": "35bbc12c9a.mp3",
+   "use": [
+    {
+     "ru": "У́тром я всегда́ пью ко́фе.",
+     "en": "I always drink coffee in the morning.",
+     "audio": "a54ffe439b.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -96,7 +176,14 @@
    "pic": "shuffle_tracks_button.png",
    "id": "d20w9",
    "pr": "i-nag-DA",
-   "audio": "a4d498abcb.mp3"
+   "audio": "a4d498abcb.mp3",
+   "use": [
+    {
+     "ru": "Иногда́ я гото́влю сам.",
+     "en": "Sometimes I cook myself.",
+     "audio": "9b55f6503a.mp3"
+    }
+   ]
   },
   {
    "kind": "adv",
@@ -107,7 +194,15 @@
    "note": "Double negative is normal: Я никогда́ не был в Москве́.",
    "id": "d20w10",
    "pr": "ni-kag-DA",
-   "audio": "698d6f6398.mp3"
+   "audio": "698d6f6398.mp3",
+   "use": [
+    {
+     "ru": "Я никогда́ не был в Москве́.",
+     "en": "I've never been to Moscow.",
+     "audio": "9f628f527c.mp3"
+    }
+   ],
+   "tip": "Needs не with the verb: никогда́ не… (double negative is correct in Russian)."
   }
  ],
  "notes": [

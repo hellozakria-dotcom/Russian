@@ -36,7 +36,31 @@
    },
    "id": "d12w1",
    "pr": "biht'",
-   "audio": "76abf25790.mp3"
+   "audio": "76abf25790.mp3",
+   "use": [
+    {
+     "ru": "Вчера́ я был в Ри́ге.",
+     "en": "Yesterday I was in Riga.",
+     "audio": "ccca171327.mp3"
+    },
+    {
+     "ru": "Где ты была́?",
+     "en": "Where were you? (to a woman)",
+     "audio": "4267cf9b05.mp3"
+    },
+    {
+     "ru": "Бы́ло хо́лодно.",
+     "en": "It was cold.",
+     "audio": "e3613fd7d1.mp3"
+    }
+   ],
+   "tip": "Past: был (he), была́ (she), бы́ло (it), бы́ли (they). In the present it disappears: Я студе́нт = I am a student.",
+   "formAudio": {
+    "был": "2cd39919f9.mp3",
+    "была́": "a63226bfeb.mp3",
+    "бы́ло": "0e6daa776e.mp3",
+    "бы́ли": "d2fcd5f7e2.mp3"
+   }
   },
   {
    "kind": "verb",
@@ -74,6 +98,32 @@
    "photo": {
     "id": "1566492031773-4f4e44671857",
     "by": "Leilani Angel"
+   },
+   "use": [
+    {
+     "ru": "Я ду́маю о тебе́.",
+     "en": "I'm thinking about you.",
+     "audio": "f3e6463996.mp3"
+    },
+    {
+     "ru": "Я ду́маю, что ты прав.",
+     "en": "I think you're right.",
+     "audio": "9da5c598a0.mp3"
+    },
+    {
+     "ru": "Я поду́маю.",
+     "en": "I'll think about it.",
+     "audio": "6bd0f309a2.mp3"
+    }
+   ],
+   "tip": "\"think about\" = ду́мать о + prepositional.",
+   "formAudio": {
+    "ду́мал": "6009bcc015.mp3",
+    "поду́мал": "4d155c414c.mp3",
+    "ду́мала": "147a4fee53.mp3",
+    "поду́мала": "d16d512382.mp3",
+    "ду́мали": "f97d54f79f.mp3",
+    "поду́мали": "d44f7b5985.mp3"
    }
   },
   {
@@ -113,6 +163,27 @@
    "photo": {
     "id": "1663743629961-c6134ef1afc9",
     "by": "Sincerely Media"
+   },
+   "use": [
+    {
+     "ru": "Позвони́ мне за́втра!",
+     "en": "Call me tomorrow!",
+     "audio": "7808e2ff55.mp3"
+    },
+    {
+     "ru": "Я звоню́ ма́ме.",
+     "en": "I'm calling mum.",
+     "audio": "21c1255bae.mp3"
+    }
+   ],
+   "tip": "You call TO someone: звони́ть + dative (ма́ме, дру́гу).",
+   "formAudio": {
+    "звони́л": "eee454548d.mp3",
+    "позвони́л": "a5b9eeb67f.mp3",
+    "звони́ла": "82bf297534.mp3",
+    "позвони́ла": "e6b9f885e0.mp3",
+    "звони́ли": "be8f21e12f.mp3",
+    "позвони́ли": "448f90fac5.mp3"
    }
   },
   {
@@ -128,7 +199,25 @@
    "photo": {
     "id": "1603136324205-01cdebce04ab",
     "by": "abdullah ali"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ты ви́дел мой телефо́н?",
+     "en": "Have you seen my phone?",
+     "audio": "5ebfd03e2f.mp3"
+    },
+    {
+     "ru": "Я тебя́ не ви́жу.",
+     "en": "I can't see you.",
+     "audio": "d550d13059.mp3"
+    },
+    {
+     "ru": "Уви́димся!",
+     "en": "See you!",
+     "audio": "aa88cc455a.mp3"
+    }
+   ],
+   "tip": "ви́жу (д → ж in the \"I\" form). \"Уви́димся!\" = see you!"
   },
   {
    "kind": "verb",
@@ -143,7 +232,19 @@
    "photo": {
     "id": "1663472885403-52056145f4a7",
     "by": "Kostiantyn Vierkieiev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я забы́л ключи́!",
+     "en": "I forgot the keys!",
+     "audio": "797392e6a0.mp3"
+    },
+    {
+     "ru": "Не забу́дь!",
+     "en": "Don't forget!",
+     "audio": "de6d92cb65.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -158,7 +259,20 @@
    "note": "Past of идти́ is irregular: шёл, шла, шло, шли. (пойти́ → пошёл, пошла́, пошли́.)",
    "id": "d12w6",
    "pr": "id-TI → -shol",
-   "audio": "4f5d199d12.mp3"
+   "audio": "4f5d199d12.mp3",
+   "use": [
+    {
+     "ru": "Я шёл домо́й.",
+     "en": "I was walking home.",
+     "audio": "20fa566b90.mp3"
+    },
+    {
+     "ru": "Она́ шла в магази́н.",
+     "en": "She was walking to the shop.",
+     "audio": "fdce74c24d.mp3"
+    }
+   ],
+   "tip": "Irregular past of идти́: шёл, шла, шло, шли."
   },
   {
    "kind": "word",
@@ -168,7 +282,19 @@
    "pic": "check_mark_button.png",
    "id": "d12w7",
    "pr": "u-ZHE",
-   "audio": "e6d590be02.mp3"
+   "audio": "e6d590be02.mp3",
+   "use": [
+    {
+     "ru": "Я уже́ сде́лал дома́шнее зада́ние.",
+     "en": "I've already done my homework.",
+     "audio": "d7a9e1c178.mp3"
+    },
+    {
+     "ru": "Уже́ по́здно.",
+     "en": "It's already late.",
+     "audio": "ccc60884b8.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -183,7 +309,19 @@
    "note": "Я ещё не ел = I haven't eaten yet.",
    "id": "d12w8",
    "pr": "ye-SHCHO -nye",
-   "audio": "6a8740280e.mp3"
+   "audio": "6a8740280e.mp3",
+   "use": [
+    {
+     "ru": "Я ещё не ел.",
+     "en": "I haven't eaten yet.",
+     "audio": "7b9d40af26.mp3"
+    },
+    {
+     "ru": "Ещё нет.",
+     "en": "Not yet.",
+     "audio": "95f70d0c6f.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -194,7 +332,15 @@
    "note": "Comes after the time: два го́да наза́д = two years ago.",
    "id": "d12w9",
    "pr": "na-ZAT",
-   "audio": "9867290978.mp3"
+   "audio": "9867290978.mp3",
+   "use": [
+    {
+     "ru": "Я прие́хал в Ри́гу три ме́сяца наза́д.",
+     "en": "I came to Riga three months ago.",
+     "audio": "c4be65624e.mp3"
+    }
+   ],
+   "tip": "Goes after the time: два дня наза́д (two days ago)."
   },
   {
    "kind": "word",
@@ -205,7 +351,19 @@
    "note": "Ра́ньше я жил в Ли́вии = I used to live in Libya.",
    "id": "d12w10",
    "pr": "RAN'-she",
-   "audio": "3d34047c94.mp3"
+   "audio": "3d34047c94.mp3",
+   "use": [
+    {
+     "ru": "Ра́ньше я жил в Ли́вии.",
+     "en": "I used to live in Libya.",
+     "audio": "3c2c1a712d.mp3"
+    },
+    {
+     "ru": "Приходи́ ра́ньше.",
+     "en": "Come earlier.",
+     "audio": "5a5d22f3c3.mp3"
+    }
+   ]
   },
   {
    "kind": "word",
@@ -216,7 +374,19 @@
    "note": "Я давно́ здесь = I've been here for a long time.",
    "id": "d12w11",
    "pr": "dav-NO",
-   "audio": "81ef2359e9.mp3"
+   "audio": "81ef2359e9.mp3",
+   "use": [
+    {
+     "ru": "Давно́ не ви́делись!",
+     "en": "Long time no see!",
+     "audio": "e083fdef21.mp3"
+    },
+    {
+     "ru": "Я давно́ живу́ здесь.",
+     "en": "I've lived here for a long time.",
+     "audio": "bf15239894.mp3"
+    }
+   ]
   }
  ],
  "notes": [

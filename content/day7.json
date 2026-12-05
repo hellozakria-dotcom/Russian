@@ -48,6 +48,32 @@
    "photo": {
     "id": "1711206663049-32476dbc6b59",
     "by": "Kristīne Kozaka"
+   },
+   "use": [
+    {
+     "ru": "Где ты живёшь?",
+     "en": "Where do you live?",
+     "audio": "211321928b.mp3"
+    },
+    {
+     "ru": "Я живу́ в Ри́ге.",
+     "en": "I live in Riga.",
+     "audio": "b67efaf1f5.mp3"
+    },
+    {
+     "ru": "Мы живём в це́нтре.",
+     "en": "We live in the centre.",
+     "audio": "3ec984b56d.mp3"
+    }
+   ],
+   "tip": "Present: живу́, живёшь, живёт, живём, живёте, живу́т (a hidden в).",
+   "formAudio": {
+    "живу́": "b4925e7447.mp3",
+    "живёшь": "a4734f578f.mp3",
+    "живёт": "ef5485d4a1.mp3",
+    "живём": "4b68a74fde.mp3",
+    "живёте": "2fc776b7c8.mp3",
+    "живу́т": "46934221ca.mp3"
    }
   },
   {
@@ -95,6 +121,26 @@
    "photo": {
     "id": "1758691737278-3af15b37af48",
     "by": "Vitaly Gariev"
+   },
+   "use": [
+    {
+     "ru": "Где вы рабо́таете?",
+     "en": "Where do you work?",
+     "audio": "2fb1b74381.mp3"
+    },
+    {
+     "ru": "Я рабо́таю до шести́.",
+     "en": "I work until six.",
+     "audio": "8cb6b66c34.mp3"
+    }
+   ],
+   "formAudio": {
+    "рабо́таю": "f1196a2468.mp3",
+    "рабо́таешь": "232fe73bc8.mp3",
+    "рабо́тает": "a9536a9ded.mp3",
+    "рабо́таем": "e831ec9108.mp3",
+    "рабо́таете": "a509b20546.mp3",
+    "рабо́тают": "09fb5cfb80.mp3"
    }
   },
   {
@@ -110,7 +156,20 @@
    "photo": {
     "id": "1632516160994-b4463d4e19d2",
     "by": "Mathias Reding"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я на рабо́те.",
+     "en": "I'm at work.",
+     "audio": "2f60133d60.mp3"
+    },
+    {
+     "ru": "У меня́ хоро́шая рабо́та.",
+     "en": "I have a good job.",
+     "audio": "fd2ed1095a.mp3"
+    }
+   ],
+   "tip": "\"at work\" = на рабо́те (not в)."
   },
   {
    "kind": "verb",
@@ -157,6 +216,27 @@
    "photo": {
     "id": "1617721926586-4eecce739745",
     "by": "urusy"
+   },
+   "use": [
+    {
+     "ru": "Я учу́сь в университе́те.",
+     "en": "I study at university.",
+     "audio": "e0dd2c5710.mp3"
+    },
+    {
+     "ru": "Где ты у́чишься?",
+     "en": "Where do you study?",
+     "audio": "622642d974.mp3"
+    }
+   ],
+   "tip": "учи́ться = to be a student somewhere. To learn a subject or words is учи́ть (Unit 18).",
+   "formAudio": {
+    "учу́сь": "32bd6ec82b.mp3",
+    "у́чишься": "f03ffa7373.mp3",
+    "у́чится": "20e9218409.mp3",
+    "у́чимся": "c754ce68ee.mp3",
+    "у́читесь": "80f5d86505.mp3",
+    "у́чатся": "3c523f2e55.mp3"
    }
   },
   {
@@ -211,6 +291,38 @@
    "photo": {
     "id": "1544486927-c903fcc7dcc3",
     "by": "Ben Moreland"
+   },
+   "use": [
+    {
+     "ru": "Вы говори́те по-ру́сски?",
+     "en": "Do you speak Russian?",
+     "audio": "deed39615b.mp3"
+    },
+    {
+     "ru": "Скажи́те, пожа́луйста, где метро́?",
+     "en": "Tell me please, where is the metro?",
+     "audio": "9e0eddef31.mp3"
+    },
+    {
+     "ru": "Говори́те ме́дленнее, пожа́луйста.",
+     "en": "Please speak more slowly.",
+     "audio": "aa559bc8fa.mp3"
+    }
+   ],
+   "tip": "\"Скажи́те, пожа́луйста…\" is the polite way to start a question to a stranger.",
+   "formAudio": {
+    "говорю́": "e34f261541.mp3",
+    "скажу́": "b29fba4853.mp3",
+    "говори́шь": "a7ac7a5cdd.mp3",
+    "ска́жешь": "43e979999c.mp3",
+    "говори́т": "8d40d3e182.mp3",
+    "ска́жет": "8975e52232.mp3",
+    "говори́м": "ed285b3413.mp3",
+    "ска́жем": "d5bebe146b.mp3",
+    "говори́те": "352e9cae58.mp3",
+    "ска́жете": "09b76eeba0.mp3",
+    "говоря́т": "9d07d64dd3.mp3",
+    "ска́жут": "d3526af668.mp3"
    }
   },
   {
@@ -254,7 +366,28 @@
    },
    "id": "d7w6",
    "audio": "7be2ebe29d.mp3",
-   "pr": "znat'"
+   "pr": "znat'",
+   "use": [
+    {
+     "ru": "Я не зна́ю.",
+     "en": "I don't know.",
+     "audio": "f47fcc7768.mp3"
+    },
+    {
+     "ru": "Ты зна́ешь, где апте́ка?",
+     "en": "Do you know where the pharmacy is?",
+     "audio": "7478208221.mp3"
+    }
+   ],
+   "tip": "знать = to know a fact. To know how to do something use уме́ть.",
+   "formAudio": {
+    "зна́ю": "b2457cf9b3.mp3",
+    "зна́ешь": "e2c5e7cc96.mp3",
+    "зна́ет": "28e4b4c1cf.mp3",
+    "зна́ем": "6eac38cb45.mp3",
+    "зна́ете": "4c532acf0d.mp3",
+    "зна́ют": "1f3c3ef9f7.mp3"
+   }
   },
   {
    "kind": "verb",
@@ -301,6 +434,27 @@
    "photo": {
     "id": "1579208570378-8c970854bc23",
     "by": "Kelly Sikkema"
+   },
+   "use": [
+    {
+     "ru": "Я люблю́ волейбо́л.",
+     "en": "I love volleyball.",
+     "audio": "06bbc525f0.mp3"
+    },
+    {
+     "ru": "Я люблю́ чита́ть.",
+     "en": "I like reading.",
+     "audio": "2af1333633.mp3"
+    }
+   ],
+   "tip": "Stress jumps: люблю́, but лю́бишь, лю́бит. Also л appears: люблю́ (not любю).",
+   "formAudio": {
+    "люблю́": "3102aed85d.mp3",
+    "лю́бишь": "8c71dc18b6.mp3",
+    "лю́бит": "cdf519104b.mp3",
+    "лю́бим": "1165c44d9a.mp3",
+    "лю́бите": "4c38cb7ecc.mp3",
+    "лю́бят": "ddf8470207.mp3"
    }
   },
   {
@@ -348,6 +502,32 @@
    "photo": {
     "id": "1503481766315-7a586b20f66d",
     "by": "Jason W"
+   },
+   "use": [
+    {
+     "ru": "Я хочу́ ко́фе.",
+     "en": "I want a coffee.",
+     "audio": "8974ec2621.mp3"
+    },
+    {
+     "ru": "Что ты хо́чешь?",
+     "en": "What do you want?",
+     "audio": "de2d34a058.mp3"
+    },
+    {
+     "ru": "Мы хоти́м пое́сть.",
+     "en": "We want to eat.",
+     "audio": "78c9e3dfa2.mp3"
+    }
+   ],
+   "tip": "Irregular: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т. Politer: я бы хоте́л… (I would like…)",
+   "formAudio": {
+    "хочу́": "ae54dad714.mp3",
+    "хо́чешь": "957188db17.mp3",
+    "хо́чет": "318ee179bb.mp3",
+    "хоти́м": "2b1297cf92.mp3",
+    "хоти́те": "a5f923b7bc.mp3",
+    "хотя́т": "ba21e66a9b.mp3"
    }
   },
   {
@@ -391,7 +571,28 @@
    },
    "id": "d7w9",
    "audio": "75db1d60df.mp3",
-   "pr": "moch'"
+   "pr": "moch'",
+   "use": [
+    {
+     "ru": "Я могу́ помо́чь.",
+     "en": "I can help.",
+     "audio": "7d1b10a027.mp3"
+    },
+    {
+     "ru": "Мо́жете повтори́ть?",
+     "en": "Could you repeat that?",
+     "audio": "5c8ec8811f.mp3"
+    }
+   ],
+   "tip": "могу́, мо́жешь, мо́жет, мо́жем, мо́жете, мо́гут (г ↔ ж).",
+   "formAudio": {
+    "могу́": "2e27ce5ecb.mp3",
+    "мо́жешь": "8cb9346ea5.mp3",
+    "мо́жет": "c2e98bf36d.mp3",
+    "мо́жем": "fcadd1a62f.mp3",
+    "мо́жете": "59beb1a66f.mp3",
+    "мо́гут": "71e9120b7b.mp3"
+   }
   },
   {
    "kind": "word",
@@ -402,7 +603,15 @@
    "note": "по- + language + -ски: по-ру́сски, по-англи́йски, по-ара́бски, по-латы́шски.",
    "id": "d7w10",
    "audio": "dd5dfaffd6.mp3",
-   "pr": "pa-ang-LIIS-ki"
+   "pr": "pa-ang-LIIS-ki",
+   "use": [
+    {
+     "ru": "Вы говори́те по-англи́йски?",
+     "en": "Do you speak English?",
+     "audio": "1034a2da53.mp3"
+    }
+   ],
+   "tip": "Written with a hyphen and never capitalised."
   },
   {
    "kind": "word",
@@ -412,7 +621,14 @@
    "pic": "globe_showing_europe-africa.png",
    "id": "d7w11",
    "audio": "50a4f7c9a6.mp3",
-   "pr": "pa-a-RABS-ki"
+   "pr": "pa-a-RABS-ki",
+   "use": [
+    {
+     "ru": "Ма́ма говори́т то́лько по-ара́бски.",
+     "en": "Mum only speaks Arabic.",
+     "audio": "322bdcdeca.mp3"
+    }
+   ]
   }
  ],
  "sentences": [

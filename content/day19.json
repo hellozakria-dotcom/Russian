@@ -16,7 +16,20 @@
    "photo": {
     "id": "1606925797300-0b35e9d1794e",
     "by": "Md Mahdi"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мы игра́ем в волейбо́л.",
+     "en": "We play volleyball.",
+     "audio": "259c996e64.mp3"
+    },
+    {
+     "ru": "Ты игра́ешь на гита́ре?",
+     "en": "Do you play the guitar?",
+     "audio": "4750c502d0.mp3"
+    }
+   ],
+   "tip": "Sports: игра́ть в + accusative (в футбо́л). Instruments: игра́ть на + prepositional (на гита́ре)."
   },
   {
    "kind": "noun",
@@ -31,7 +44,20 @@
    "photo": {
     "id": "1646643508957-088fe0eac722",
     "by": "Gregorio Cavana"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я люблю́ спорт.",
+     "en": "I love sport.",
+     "audio": "55e2e133fe.mp3"
+    },
+    {
+     "ru": "Мой брат занима́ется спо́ртом.",
+     "en": "My brother does sport.",
+     "audio": "5323f908d6.mp3"
+    }
+   ],
+   "tip": "\"to do sport\" = занима́ться спо́ртом."
   },
   {
    "kind": "noun",
@@ -45,7 +71,19 @@
    "photo": {
     "id": "1727334291228-188f30b43f1f",
     "by": "Luciano Oliveira"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я игра́ю в футбо́л.",
+     "en": "I play football.",
+     "audio": "f5a86653b4.mp3"
+    },
+    {
+     "ru": "Мы смо́трим футбо́л.",
+     "en": "We're watching football.",
+     "audio": "f2bac7d90e.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -59,7 +97,14 @@
    "photo": {
     "id": "1588492069485-d05b56b2831d",
     "by": "Chandan Chaurasia"
-   }
+   },
+   "use": [
+    {
+     "ru": "Волейбо́л — моё хо́бби.",
+     "en": "Volleyball is my hobby.",
+     "audio": "43114308f3.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -74,7 +119,20 @@
    "photo": {
     "id": "1603980399352-18a3b0cdf1e0",
     "by": "João Marcelo Martins"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я пла́ваю в бассе́йне.",
+     "en": "I swim in the pool.",
+     "audio": "13796b1943.mp3"
+    },
+    {
+     "ru": "Ты уме́ешь пла́вать?",
+     "en": "Can you swim?",
+     "audio": "b56cc60ef1.mp3"
+    }
+   ],
+   "tip": "\"Can you swim?\" (know how) = Ты уме́ешь пла́вать?"
   },
   {
    "kind": "verb",
@@ -89,7 +147,14 @@
    "photo": {
     "id": "1729280924877-4750c0dba51e",
     "by": "Gard Pro"
-   }
+   },
+   "use": [
+    {
+     "ru": "У́тром я бе́гаю в па́рке.",
+     "en": "In the morning I run in the park.",
+     "audio": "ee09a7b652.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -104,7 +169,15 @@
    "photo": {
     "id": "1658078874992-ac23fa54cae9",
     "by": "pure julia"
-   }
+   },
+   "use": [
+    {
+     "ru": "Моя́ сестра́ хорошо́ рису́ет.",
+     "en": "My sister draws well.",
+     "audio": "52de0fedab.mp3"
+    }
+   ],
+   "tip": "рису́ю, рису́ешь (-ова- becomes -у-)."
   },
   {
    "kind": "noun",
@@ -118,7 +191,14 @@
    "photo": {
     "id": "1541689592655-f5f52825a3b8",
     "by": "Annie Spratt"
-   }
+   },
+   "use": [
+    {
+     "ru": "Он игра́ет на гита́ре.",
+     "en": "He plays the guitar.",
+     "audio": "e848bce958.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -132,7 +212,14 @@
    "photo": {
     "id": "1613520761713-762ab9689cde",
     "by": "Nubelson Fernandes"
-   }
+   },
+   "use": [
+    {
+     "ru": "Каку́ю му́зыку ты слу́шаешь?",
+     "en": "What music do you listen to?",
+     "audio": "8c7662c962.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -147,7 +234,15 @@
    "photo": {
     "id": "1528819622765-d6bcf132f793",
     "by": "Felix Mittermeier"
-   }
+   },
+   "use": [
+    {
+     "ru": "Како́е у тебя́ хо́бби?",
+     "en": "What's your hobby?",
+     "audio": "ed21ae96cb.mp3"
+    }
+   ],
+   "tip": "хо́бби never changes its ending."
   },
   {
    "kind": "noun",
@@ -166,7 +261,14 @@
    "photo": {
     "id": "1540280369237-dea08361593a",
     "by": "Sidhra Ibrahim"
-   }
+   },
+   "use": [
+    {
+     "ru": "Что ты де́лаешь в свобо́дное вре́мя?",
+     "en": "What do you do in your free time?",
+     "audio": "f01e99118d.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -180,7 +282,19 @@
    "photo": {
     "id": "1758795293687-fa3089ec12c2",
     "by": "Arlind Photography"
-   }
+   },
+   "use": [
+    {
+     "ru": "Пойдём погуля́ем!",
+     "en": "Let's go for a walk!",
+     "audio": "0cf3cd2596.mp3"
+    },
+    {
+     "ru": "Мы до́лго гуля́ли по го́роду.",
+     "en": "We walked around the city for a long time.",
+     "audio": "9888b0a229.mp3"
+    }
+   ]
   }
  ],
  "notes": [

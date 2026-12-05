@@ -16,7 +16,20 @@
    "photo": {
     "id": "1579846704347-39fcfab0994d",
     "by": "Markus Spiske"
-   }
+   },
+   "use": [
+    {
+     "ru": "У меня́ нет де́нег.",
+     "en": "I have no money.",
+     "audio": "cde094e2ba.mp3"
+    },
+    {
+     "ru": "Ско́лько у тебя́ де́нег?",
+     "en": "How much money do you have?",
+     "audio": "e2b1a0617f.mp3"
+    }
+   ],
+   "tip": "Always plural: де́ньги, де́нег (no money)."
   },
   {
    "kind": "verb",
@@ -70,6 +83,38 @@
    "photo": {
     "id": "1760565030346-4b947220fe3a",
     "by": "Iuliia Pilipeichenko"
+   },
+   "use": [
+    {
+     "ru": "Я куплю́ хлеб.",
+     "en": "I'll buy bread.",
+     "audio": "e782f86f68.mp3"
+    },
+    {
+     "ru": "Что ты купи́л?",
+     "en": "What did you buy?",
+     "audio": "a67b16966c.mp3"
+    },
+    {
+     "ru": "Где мо́жно купи́ть биле́т?",
+     "en": "Where can I buy a ticket?",
+     "audio": "924b43d80f.mp3"
+    }
+   ],
+   "tip": "купи́ть: куплю́, ку́пишь (an extra л in the \"I\" form).",
+   "formAudio": {
+    "покупа́ю": "038a8d3cfa.mp3",
+    "куплю́": "af004f835b.mp3",
+    "покупа́ешь": "c61a6a99c5.mp3",
+    "ку́пишь": "3d01f2e423.mp3",
+    "покупа́ет": "1cbef2d925.mp3",
+    "ку́пит": "077b3235c7.mp3",
+    "покупа́ем": "67e666c194.mp3",
+    "ку́пим": "8d108564d3.mp3",
+    "покупа́ете": "358fcc4fa0.mp3",
+    "ку́пите": "d8d8d6336c.mp3",
+    "покупа́ют": "49df931155.mp3",
+    "ку́пят": "17b1d5bca6.mp3"
    }
   },
   {
@@ -85,7 +130,20 @@
    "photo": {
     "id": "1654263937079-f63a3ea4d48b",
     "by": "Nathana Rebouças"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мо́жно заплати́ть ка́ртой?",
+     "en": "Can I pay by card?",
+     "audio": "4e88c3cee8.mp3"
+    },
+    {
+     "ru": "Я заплачу́ нали́чными.",
+     "en": "I'll pay cash.",
+     "audio": "b0a835c079.mp3"
+    }
+   ],
+   "tip": "плачу́, пла́тишь (т → ч). \"by card\" = ка́ртой, \"cash\" = нали́чными."
   },
   {
    "kind": "adj",
@@ -100,7 +158,25 @@
    "photo": {
     "id": "1547996160-81dfa63595aa",
     "by": "Ryan Waring"
-   }
+   },
+   "use": [
+    {
+     "ru": "Э́та ку́ртка о́чень дорога́я.",
+     "en": "This jacket is very expensive.",
+     "audio": "3c0b7a4766.mp3"
+    },
+    {
+     "ru": "Сли́шком до́рого.",
+     "en": "Too expensive.",
+     "audio": "930ff2c535.mp3"
+    },
+    {
+     "ru": "Дорого́й друг!",
+     "en": "Dear friend!",
+     "audio": "32ee841d60.mp3"
+    }
+   ],
+   "tip": "Also means \"dear\" at the start of a letter."
   },
   {
    "kind": "adj",
@@ -115,7 +191,19 @@
    "photo": {
     "id": "1787422757796-5c8a62323739",
     "by": "PJ Wallace"
-   }
+   },
+   "use": [
+    {
+     "ru": "На ры́нке всё дешёвое.",
+     "en": "Everything is cheap at the market.",
+     "audio": "1ea7b47981.mp3"
+    },
+    {
+     "ru": "Э́то дёшево.",
+     "en": "That's cheap.",
+     "audio": "409e7683f4.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -130,7 +218,20 @@
    "photo": {
     "id": "1567130538731-d510fa214fdc",
     "by": "Joshua Freake"
-   }
+   },
+   "use": [
+    {
+     "ru": "Нали́чные и́ли ка́рта?",
+     "en": "Cash or card?",
+     "audio": "352156b91a.mp3"
+    },
+    {
+     "ru": "У тебя́ есть ка́рта Ри́ги?",
+     "en": "Do you have a map of Riga?",
+     "audio": "e4398dea72.mp3"
+    }
+   ],
+   "tip": "One word for a bank card and a map."
   },
   {
    "kind": "noun",
@@ -145,7 +246,15 @@
    "photo": {
     "id": "1579846703786-afbf4b377f7e",
     "by": "Markus Spiske"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я плачу́ нали́чными.",
+     "en": "I'm paying cash.",
+     "audio": "3c6816e967.mp3"
+    }
+   ],
+   "tip": "Always plural: нали́чные. \"in cash\" = нали́чными."
   },
   {
    "kind": "noun",
@@ -159,7 +268,19 @@
    "photo": {
     "id": "1577538928305-3807c3993047",
     "by": "Claudio Schwarz"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ски́дка пятьдеся́т проце́нтов!",
+     "en": "50% off!",
+     "audio": "54309bea51.mp3"
+    },
+    {
+     "ru": "У вас есть ски́дка для студе́нтов?",
+     "en": "Do you have a student discount?",
+     "audio": "1c6f9b9668.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -173,7 +294,19 @@
    "photo": {
     "id": "1698932646779-916299619ad2",
     "by": "Anastasiya Doicheva"
-   }
+   },
+   "use": [
+    {
+     "ru": "Како́й у вас разме́р?",
+     "en": "What size are you?",
+     "audio": "6138df0e1a.mp3"
+    },
+    {
+     "ru": "Э́тот разме́р мне мал.",
+     "en": "This size is too small for me.",
+     "audio": "3ac0f49ab4.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -187,7 +320,19 @@
    "photo": {
     "id": "1731686602391-7484df33a03c",
     "by": "Annie Spratt"
-   }
+   },
+   "use": [
+    {
+     "ru": "Чек, пожа́луйста.",
+     "en": "The receipt, please.",
+     "audio": "27c5d6a078.mp3"
+    },
+    {
+     "ru": "Вам ну́жен чек?",
+     "en": "Do you need a receipt?",
+     "audio": "a91355e86f.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -198,7 +343,14 @@
    "note": "Feminine noun: две ты́сячи, пять ты́сяч.",
    "id": "d14w11",
    "pr": "TIH-sya-cha",
-   "audio": "f31ed4058d.mp3"
+   "audio": "f31ed4058d.mp3",
+   "use": [
+    {
+     "ru": "Э́то сто́ит ты́сячу е́вро.",
+     "en": "It costs a thousand euros.",
+     "audio": "ed61ac3b41.mp3"
+    }
+   ]
   },
   {
    "kind": "num",
@@ -213,7 +365,19 @@
    "note": "Hundreds: сто, две́сти, три́ста, четы́реста, пятьсо́т, шестьсо́т, семьсо́т, восемьсо́т, девятьсо́т.",
    "id": "d14w12",
    "pr": "DVYES-ti / pya-TSOT",
-   "audio": "20ec992d55.mp3"
+   "audio": "20ec992d55.mp3",
+   "use": [
+    {
+     "ru": "Биле́т сто́ит две́сти е́вро.",
+     "en": "The ticket costs two hundred euros.",
+     "audio": "54d9e54af6.mp3"
+    },
+    {
+     "ru": "Пятьсо́т рубле́й.",
+     "en": "Five hundred roubles.",
+     "audio": "1827c2b37e.mp3"
+    }
+   ]
   }
  ],
  "notes": [

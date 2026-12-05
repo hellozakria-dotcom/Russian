@@ -55,6 +55,33 @@
    "photo": {
     "id": "1559871753-75a00941f6b2",
     "by": "Adam Kring"
+   },
+   "use": [
+    {
+     "ru": "Когда́ ты придёшь?",
+     "en": "When will you come?",
+     "audio": "a8bdaa50e4.mp3"
+    },
+    {
+     "ru": "Он пришёл домо́й в семь.",
+     "en": "He came home at seven.",
+     "audio": "3172f74296.mp3"
+    }
+   ],
+   "tip": "Past: пришёл, пришла́, пришли́.",
+   "formAudio": {
+    "прихожу́": "b6fc7c4151.mp3",
+    "приду́": "d0d92eac17.mp3",
+    "прихо́дишь": "a0cce89963.mp3",
+    "придёшь": "2c10afbe55.mp3",
+    "прихо́дит": "a705905f60.mp3",
+    "придёт": "148a79f304.mp3",
+    "прихо́дим": "0c945b26f5.mp3",
+    "придём": "fdbd4f4b22.mp3",
+    "прихо́дите": "9fd7a0596f.mp3",
+    "придёте": "38de26fe1b.mp3",
+    "прихо́дят": "093b9d1b85.mp3",
+    "приду́т": "c8b1747351.mp3"
    }
   },
   {
@@ -70,7 +97,19 @@
    "photo": {
     "id": "1793586711494-004bd093b32f",
     "by": "Will Haddock"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мне пора́ уходи́ть.",
+     "en": "It's time for me to go.",
+     "audio": "c48a7e691b.mp3"
+    },
+    {
+     "ru": "Па́па уже́ ушёл на рабо́ту.",
+     "en": "Dad has already left for work.",
+     "audio": "02f59c6bc3.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -85,7 +124,20 @@
    "photo": {
     "id": "1611072233346-ee92ae6ed64b",
     "by": "Jun Huang"
-   }
+   },
+   "use": [
+    {
+     "ru": "Вы выхо́дите на сле́дующей?",
+     "en": "Are you getting off at the next stop?",
+     "audio": "54a55c9586.mp3"
+    },
+    {
+     "ru": "Я вы́шел из до́ма в во́семь.",
+     "en": "I left the house at eight.",
+     "audio": "d2901b85d4.mp3"
+    }
+   ],
+   "tip": "Stress in the perfective is always on вы́-: вы́йти, вы́шел."
   },
   {
    "kind": "verb",
@@ -100,7 +152,19 @@
    "photo": {
     "id": "1607710533910-d7cdffd9e593",
     "by": "Sneaky Head"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мо́жно войти́?",
+     "en": "May I come in?",
+     "audio": "f613104ee3.mp3"
+    },
+    {
+     "ru": "Входи́те!",
+     "en": "Come in!",
+     "audio": "d75c684e6a.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -115,7 +179,14 @@
    "photo": {
     "id": "1541580696095-f37f93131a92",
     "by": "青 晨"
-   }
+   },
+   "use": [
+    {
+     "ru": "Переходи́те у́лицу осторо́жно.",
+     "en": "Cross the street carefully.",
+     "audio": "589a4ebab6.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -130,7 +201,19 @@
    "photo": {
     "id": "1776118998205-44600bdd6c73",
     "by": "Peaky_82"
-   }
+   },
+   "use": [
+    {
+     "ru": "Мой брат прие́дет в пя́тницу.",
+     "en": "My brother will arrive on Friday.",
+     "audio": "213c87b52a.mp3"
+    },
+    {
+     "ru": "Я прие́хал в Ри́гу в сентябре́.",
+     "en": "I came to Riga in September.",
+     "audio": "0a941c9ab4.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -145,7 +228,14 @@
    "photo": {
     "id": "1523667071851-4fda8c8a8dd5",
     "by": "Ryan Lu"
-   }
+   },
+   "use": [
+    {
+     "ru": "За́втра мой друг уезжа́ет в Ли́вию.",
+     "en": "Tomorrow my friend is leaving for Libya.",
+     "audio": "cbe69aae8f.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -160,7 +250,19 @@
    "photo": {
     "id": "1538766017398-415434a31a5b",
     "by": "Jan Tinneberg"
-   }
+   },
+   "use": [
+    {
+     "ru": "Заходи́ ко мне ве́чером!",
+     "en": "Drop by this evening!",
+     "audio": "e7257fba60.mp3"
+    },
+    {
+     "ru": "По доро́ге домо́й я зашёл в магази́н.",
+     "en": "On the way home I popped into the shop.",
+     "audio": "c5e4215328.mp3"
+    }
+   ]
   },
   {
    "kind": "verb",
@@ -171,7 +273,14 @@
    "note": "дойти́ до + genitive: дойти́ до па́рка.",
    "id": "d23w9",
    "pr": "da-kha-DIT' / dai-TI",
-   "audio": "5dea56799e.mp3"
+   "audio": "5dea56799e.mp3",
+   "use": [
+    {
+     "ru": "Как дойти́ до вокза́ла?",
+     "en": "How do I get to the station on foot?",
+     "audio": "fdac776714.mp3"
+    }
+   ]
   }
  ],
  "notes": [

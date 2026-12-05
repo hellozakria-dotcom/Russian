@@ -52,6 +52,32 @@
    "photo": {
     "id": "1528699633788-424224dc89b5",
     "by": "João Marcelo Martins"
+   },
+   "use": [
+    {
+     "ru": "Что ты ешь на за́втрак?",
+     "en": "What do you eat for breakfast?",
+     "audio": "0e48d73ea6.mp3"
+    },
+    {
+     "ru": "Я не ем свини́ну.",
+     "en": "I don't eat pork.",
+     "audio": "07ed723b18.mp3"
+    },
+    {
+     "ru": "Хо́чешь есть?",
+     "en": "Are you hungry?",
+     "audio": "7e84d332d2.mp3"
+    }
+   ],
+   "tip": "Irregular: ем, ешь, ест, еди́м, еди́те, едя́т. Same spelling as есть \"there is\", different word.",
+   "formAudio": {
+    "ем": "dfefb738b7.mp3",
+    "ешь": "cdf7f7165b.mp3",
+    "ест": "5cb546d39b.mp3",
+    "еди́м": "9f5e2ded1a.mp3",
+    "еди́те": "8909a264ab.mp3",
+    "едя́т": "8d0b7d867d.mp3"
    }
   },
   {
@@ -99,6 +125,27 @@
    "photo": {
     "id": "1607503917231-585d3d7408f4",
     "by": "Miruna Conţ"
+   },
+   "use": [
+    {
+     "ru": "Я пью чай без са́хара.",
+     "en": "I drink tea without sugar.",
+     "audio": "4de6f70972.mp3"
+    },
+    {
+     "ru": "Что вы бу́дете пить?",
+     "en": "What will you have to drink?",
+     "audio": "4f7dfcf429.mp3"
+    }
+   ],
+   "tip": "пью, пьёшь, пьёт, пьём, пьёте, пьют.",
+   "formAudio": {
+    "пью": "0857e3f040.mp3",
+    "пьёшь": "cb9c7c0989.mp3",
+    "пьёт": "2847711788.mp3",
+    "пьём": "bc56da7bec.mp3",
+    "пьёте": "4e2cd1b1ea.mp3",
+    "пьют": "6b3c1ff1fa.mp3"
    }
   },
   {
@@ -110,7 +157,25 @@
    "note": "Мо́жно + accusative = Can I have…? Мо́жно во́ду? Мо́жно + infinitive = May I…? Мо́жно сесть?",
    "id": "d9w3",
    "audio": "62d93baab7.mp3",
-   "pr": "MOZH-na"
+   "pr": "MOZH-na",
+   "use": [
+    {
+     "ru": "Мо́жно меню́?",
+     "en": "Can I have the menu?",
+     "audio": "d099d436df.mp3"
+    },
+    {
+     "ru": "Мо́жно сесть здесь?",
+     "en": "May I sit here?",
+     "audio": "6e78c5ca22.mp3"
+    },
+    {
+     "ru": "Здесь нельзя́ кури́ть.",
+     "en": "You can't smoke here.",
+     "audio": "00902a9049.mp3"
+    }
+   ],
+   "tip": "The opposite is нельзя́ (not allowed / impossible)."
   },
   {
    "kind": "noun",
@@ -124,7 +189,19 @@
    "photo": {
     "id": "1578922794541-c0c62f737ba3",
     "by": "Robert Anderson"
-   }
+   },
+   "use": [
+    {
+     "ru": "Чай с молоко́м, пожа́луйста.",
+     "en": "Tea with milk, please.",
+     "audio": "cb0d44e718.mp3"
+    },
+    {
+     "ru": "Хо́чешь ча́ю?",
+     "en": "Would you like some tea?",
+     "audio": "9a2e4837b0.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -138,7 +215,19 @@
    "photo": {
     "id": "1550583724-b2692b85b150",
     "by": "Eiliv Aceron"
-   }
+   },
+   "use": [
+    {
+     "ru": "Молоко́ в холоди́льнике.",
+     "en": "The milk is in the fridge.",
+     "audio": "b1c1955284.mp3"
+    },
+    {
+     "ru": "Ко́фе без молока́.",
+     "en": "Coffee without milk.",
+     "audio": "923fe294f5.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -152,7 +241,14 @@
    "photo": {
     "id": "1613478223719-2ab802602423",
     "by": "Mateusz Feliksik"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я хочу́ апельси́новый сок.",
+     "en": "I want orange juice.",
+     "audio": "69b0d8fb8a.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -166,7 +262,19 @@
    "photo": {
     "id": "1608198093002-ad4e005484ec",
     "by": "mohamed hassouna"
-   }
+   },
+   "use": [
+    {
+     "ru": "Хлеб свежий.",
+     "en": "The bread is fresh.",
+     "audio": "a474d22dd6.mp3"
+    },
+    {
+     "ru": "Купи́ хле́ба, пожа́луйста.",
+     "en": "Buy some bread, please.",
+     "audio": "799eed37be.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -180,7 +288,20 @@
    "photo": {
     "id": "1648726445011-9fbf3a5ddb90",
     "by": "Rasmus Gundorff Sæderup"
-   }
+   },
+   "use": [
+    {
+     "ru": "Суп о́чень вку́сный.",
+     "en": "The soup is very tasty.",
+     "audio": "c5b08944e4.mp3"
+    },
+    {
+     "ru": "Суп дня.",
+     "en": "Soup of the day.",
+     "audio": "0d4c03e536.mp3"
+    }
+   ],
+   "tip": "In Russian you \"eat\" soup: я ем суп."
   },
   {
    "kind": "noun",
@@ -195,7 +316,19 @@
    "photo": {
     "id": "1690983325551-b922137727be",
     "by": "Sergey Kotenev"
-   }
+   },
+   "use": [
+    {
+     "ru": "Э́то мя́со хала́льное?",
+     "en": "Is this meat halal?",
+     "audio": "d15bf1fce3.mp3"
+    },
+    {
+     "ru": "Я не ем мя́со.",
+     "en": "I don't eat meat.",
+     "audio": "47bf83b0f3.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -209,7 +342,19 @@
    "photo": {
     "id": "1665401015549-712c0dc5ef85",
     "by": "Keesha's Kitchen"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я люблю́ ры́бу.",
+     "en": "I love fish.",
+     "audio": "1675b6bd38.mp3"
+    },
+    {
+     "ru": "Ры́ба с ри́сом.",
+     "en": "Fish with rice.",
+     "audio": "056c2b06c3.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -223,7 +368,19 @@
    "photo": {
     "id": "1536304993881-ff6e9eefa2a6",
     "by": "Pille R. Priske"
-   }
+   },
+   "use": [
+    {
+     "ru": "Ри́са нет.",
+     "en": "There's no rice.",
+     "audio": "3df2eb7bb9.mp3"
+    },
+    {
+     "ru": "Ку́рица с ри́сом.",
+     "en": "Chicken with rice.",
+     "audio": "d8b697c4dd.mp3"
+    }
+   ]
   },
   {
    "kind": "noun",
@@ -238,7 +395,15 @@
    "photo": {
     "id": "1560806887-1e4cd0b6cbd6",
     "by": "Matheus Cenali"
-   }
+   },
+   "use": [
+    {
+     "ru": "Я ем одно́ я́блоко в день.",
+     "en": "I eat one apple a day.",
+     "audio": "d6bd554f97.mp3"
+    }
+   ],
+   "tip": "Plural: я́блоки."
   },
   {
    "kind": "adj",
@@ -253,7 +418,20 @@
    "photo": {
     "id": "1765265432607-cdc1060294ba",
     "by": "Abhijit Biswas"
-   }
+   },
+   "use": [
+    {
+     "ru": "Бы́ло о́чень вку́сно, спаси́бо!",
+     "en": "It was very tasty, thank you!",
+     "audio": "7f65bef241.mp3"
+    },
+    {
+     "ru": "Вку́сный суп!",
+     "en": "Tasty soup!",
+     "audio": "3e38be39b1.mp3"
+    }
+   ],
+   "tip": "вку́сно (tasty, as a comment) is what you say most: Вку́сно!"
   },
   {
    "kind": "noun",
@@ -268,7 +446,20 @@
    "photo": {
     "id": "1556740720-776b84291f8e",
     "by": "Blake Wisz"
-   }
+   },
+   "use": [
+    {
+     "ru": "Счёт, пожа́луйста!",
+     "en": "The bill, please!",
+     "audio": "cfb60e0944.mp3"
+    },
+    {
+     "ru": "Мо́жно счёт?",
+     "en": "Can I have the bill?",
+     "audio": "2539ba1d06.mp3"
+    }
+   ],
+   "tip": "In a restaurant you can also say: Рассчита́йте нас, пожа́луйста."
   }
  ],
  "sentences": [

@@ -12,7 +12,20 @@
    "note": "Polite or plural: вы.",
    "id": "d5w1",
    "audio": "6421a53c53.mp3",
-   "pr": "tih"
+   "pr": "tih",
+   "use": [
+    {
+     "ru": "Ты где?",
+     "en": "Where are you?",
+     "audio": "89e6df8a8e.mp3"
+    },
+    {
+     "ru": "Ты говори́шь по-ру́сски?",
+     "en": "Do you speak Russian?",
+     "audio": "fa5c01d566.mp3"
+    }
+   ],
+   "tip": "ты is for one friend, family or a child. To a stranger or a teacher use вы."
   },
   {
    "kind": "pron",
@@ -23,7 +36,20 @@
    "note": "он also means “it” for masculine things: Где дом? — Он там.",
    "id": "d5w2",
    "audio": "e7e72986e0.mp3",
-   "pr": "on"
+   "pr": "on",
+   "use": [
+    {
+     "ru": "Он мой брат.",
+     "en": "He is my brother.",
+     "audio": "ffb770f448.mp3"
+    },
+    {
+     "ru": "— Где телефо́н? — Он здесь.",
+     "en": "— Where's the phone? — It's here.",
+     "audio": "f858ea4b82.mp3"
+    }
+   ],
+   "tip": "Masculine things are also он: телефо́н, дом, стол."
   },
   {
    "kind": "pron",
@@ -34,7 +60,20 @@
    "note": "Где кни́га? — Она́ здесь. (It is here.)",
    "id": "d5w3",
    "audio": "05a1a8210f.mp3",
-   "pr": "a-NA"
+   "pr": "a-NA",
+   "use": [
+    {
+     "ru": "Она́ студе́нтка.",
+     "en": "She is a student.",
+     "audio": "79bfa265e9.mp3"
+    },
+    {
+     "ru": "— Где кни́га? — Она́ на столе́.",
+     "en": "— Where's the book? — It's on the table.",
+     "audio": "8e508099c5.mp3"
+    }
+   ],
+   "tip": "Feminine things are она́: кни́га, маши́на."
   },
   {
    "kind": "pron",
@@ -45,7 +84,14 @@
    "note": "For neuter nouns: окно́, письмо́ → оно́.",
    "id": "d5w4",
    "audio": "4d4aa364e9.mp3",
-   "pr": "a-NO"
+   "pr": "a-NO",
+   "use": [
+    {
+     "ru": "— Где письмо́? — Оно́ здесь.",
+     "en": "— Where's the letter? — It's here.",
+     "audio": "98409fbf14.mp3"
+    }
+   ]
   },
   {
    "kind": "pron",
@@ -55,7 +101,19 @@
    "pic": "people_hugging.png",
    "id": "d5w5",
    "audio": "78ee86abec.mp3",
-   "pr": "mih"
+   "pr": "mih",
+   "use": [
+    {
+     "ru": "Мы друзья́.",
+     "en": "We are friends.",
+     "audio": "4b43d86b9c.mp3"
+    },
+    {
+     "ru": "Мы живём в Ри́ге.",
+     "en": "We live in Riga.",
+     "audio": "e36e521431.mp3"
+    }
+   ]
   },
   {
    "kind": "pron",
@@ -65,7 +123,20 @@
    "pic": "busts_in_silhouette.png",
    "id": "d5w6",
    "audio": "5ddf8ec8a4.mp3",
-   "pr": "vih"
+   "pr": "vih",
+   "use": [
+    {
+     "ru": "Вы говори́те по-англи́йски?",
+     "en": "Do you speak English?",
+     "audio": "1034a2da53.mp3"
+    },
+    {
+     "ru": "Как вас зову́т?",
+     "en": "What's your name? (polite)",
+     "audio": "5a2718625f.mp3"
+    }
+   ],
+   "tip": "вы is polite (one person) or plural (several people). Verbs always take the plural form."
   },
   {
    "kind": "pron",
@@ -75,7 +146,19 @@
    "pic": "houses.png",
    "id": "d5w7",
    "audio": "0f47b9d266.mp3",
-   "pr": "a-NI"
+   "pr": "a-NI",
+   "use": [
+    {
+     "ru": "Они́ из Ла́твии.",
+     "en": "They are from Latvia.",
+     "audio": "1c661c9fe6.mp3"
+    },
+    {
+     "ru": "Они́ до́ма.",
+     "en": "They are at home.",
+     "audio": "cea937ca73.mp3"
+    }
+   ]
   },
   {
    "kind": "poss",
@@ -112,7 +195,31 @@
    },
    "id": "d5w8",
    "audio": "578a09191a.mp3",
-   "pr": "moi / ma-YA / ma-YO / ma-I"
+   "pr": "moi / ma-YA / ma-YO / ma-I",
+   "use": [
+    {
+     "ru": "Э́то мой телефо́н.",
+     "en": "This is my phone.",
+     "audio": "cfa53351e5.mp3"
+    },
+    {
+     "ru": "Моя́ сестра́ — студе́нтка.",
+     "en": "My sister is a student.",
+     "audio": "5752da0a1c.mp3"
+    },
+    {
+     "ru": "Мои́ друзья́.",
+     "en": "My friends.",
+     "audio": "eec343c3ab.mp3"
+    }
+   ],
+   "tip": "мой (m), моя́ (f), моё (n), мои́ (plural) — it agrees with the thing, not with you.",
+   "formAudio": {
+    "мой брат": "8c787e6069.mp3",
+    "моя́ сестра́": "fa746b5599.mp3",
+    "моё окно́": "1bc78eca91.mp3",
+    "мои́ друзья́": "84b3609edf.mp3"
+   }
   },
   {
    "kind": "poss",
@@ -125,7 +232,19 @@
    "pic": "index_pointing_at_the_viewer.png",
    "id": "d5w9",
    "audio": "2678b335ee.mp3",
-   "pr": "tvoi / tva-YA / tva-YO / tva-I"
+   "pr": "tvoi / tva-YA / tva-YO / tva-I",
+   "use": [
+    {
+     "ru": "Э́то твоя́ маши́на?",
+     "en": "Is this your car?",
+     "audio": "009ca7fee1.mp3"
+    },
+    {
+     "ru": "Как твои́ дела́?",
+     "en": "How are things with you?",
+     "audio": "d22834507b.mp3"
+    }
+   ]
   },
   {
    "kind": "poss",
@@ -138,7 +257,19 @@
    "pic": "house.png",
    "id": "d5w10",
    "audio": "29b5a495a8.mp3",
-   "pr": "nash / NA-sha / NA-she / NA-shi"
+   "pr": "nash / NA-sha / NA-she / NA-shi",
+   "use": [
+    {
+     "ru": "На́ша кварти́ра ма́ленькая.",
+     "en": "Our flat is small.",
+     "audio": "4852c71680.mp3"
+    },
+    {
+     "ru": "Э́то наш дом.",
+     "en": "This is our house.",
+     "audio": "4896afc26a.mp3"
+    }
+   ]
   },
   {
    "kind": "poss",
@@ -151,7 +282,19 @@
    "pic": "briefcase.png",
    "id": "d5w11",
    "audio": "23f426e100.mp3",
-   "pr": "vash / VA-sha / VA-she / VA-shi"
+   "pr": "vash / VA-sha / VA-she / VA-shi",
+   "use": [
+    {
+     "ru": "Э́то ва́ше ме́сто?",
+     "en": "Is this your seat?",
+     "audio": "ab58b58f1e.mp3"
+    },
+    {
+     "ru": "Ваш па́спорт, пожа́луйста.",
+     "en": "Your passport, please.",
+     "audio": "093a06566e.mp3"
+    }
+   ]
   },
   {
    "kind": "poss",
@@ -167,7 +310,25 @@
    "note": "These never change: его́ брат, его́ сестра́, его́ друзья́. Said yi-VO, yi-YO, ikh.",
    "id": "d5w12",
    "audio": "660675c51d.mp3",
-   "pr": "yi-VO / ye-YO / ikh"
+   "pr": "yi-VO / ye-YO / ikh",
+   "use": [
+    {
+     "ru": "Э́то его́ кот.",
+     "en": "This is his cat.",
+     "audio": "b9f5b5a631.mp3"
+    },
+    {
+     "ru": "Её сестра́ — врач.",
+     "en": "Her sister is a doctor.",
+     "audio": "74bd0a2725.mp3"
+    },
+    {
+     "ru": "Их дом бли́зко.",
+     "en": "Their house is close.",
+     "audio": "d58d76b83d.mp3"
+    }
+   ],
+   "tip": "его́ / её / их never change their ending. Note: in его́ the г sounds like в (yi-VO)."
   },
   {
    "kind": "word",
@@ -178,7 +339,20 @@
    "note": "У меня́ есть… = I have… (literally: by me there is…).",
    "id": "d5w13",
    "audio": "12fe235616.mp3",
-   "pr": "yest'"
+   "pr": "yest'",
+   "use": [
+    {
+     "ru": "У меня́ есть маши́на.",
+     "en": "I have a car.",
+     "audio": "1d25ec8642.mp3"
+    },
+    {
+     "ru": "У тебя́ есть вре́мя?",
+     "en": "Do you have time?",
+     "audio": "b2bc133402.mp3"
+    }
+   ],
+   "tip": "\"I have\" = у меня́ есть (lit. \"at me there is\")."
   },
   {
    "kind": "word",
@@ -189,7 +363,25 @@
    "note": "У меня́ нет + genitive: нет маши́ны, нет бра́та.",
    "id": "d5w14",
    "audio": "53cb3ac6a1.mp3",
-   "pr": "nyet"
+   "pr": "nyet",
+   "use": [
+    {
+     "ru": "Нет, спаси́бо.",
+     "en": "No, thank you.",
+     "audio": "b2b812c374.mp3"
+    },
+    {
+     "ru": "У меня́ нет вре́мени.",
+     "en": "I don't have time.",
+     "audio": "6532350e8a.mp3"
+    },
+    {
+     "ru": "Хле́ба нет.",
+     "en": "There's no bread.",
+     "audio": "9117f26cc5.mp3"
+    }
+   ],
+   "tip": "After нет (there is no) the noun goes into the genitive: нет вре́мени, нет хле́ба."
   }
  ],
  "sentences": [
