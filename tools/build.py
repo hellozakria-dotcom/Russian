@@ -129,13 +129,18 @@ for path in sorted(glob.glob("content/day*.json"), key=lambda p: int(re.findall(
         if u:
             w["use"] = [dict(e, audio=audio(e["ru"])) for e in u.get("ex", [])]
             if u.get("note"): w["tip"] = u["note"]
+        a = w.get("aspect")
+        if a and a.get("ie"):
+            for k in ("ie", "pe"): a[k]["audio"] = audio(a[k]["ru"])
+            w.setdefault("formAudio", {})
+            for v in a["pair"]: w["formAudio"][v] = audio(v + ".")
         if w.get("table"):
             fa = {}
             for r in w["table"]["rows"]:
                 for cell in r[1:]:
                     for f in table_forms(cell):
                         fa[f] = audio(f + ".")
-            w["formAudio"] = fa
+            w["formAudio"] = {**w.get("formAudio", {}), **fa}
     for i, s in enumerate(d["sentences"], 1):
         s.setdefault("id", f"d{n}s{i}")
         if s.get("mk"): s["ru"] = plain(s["mk"])

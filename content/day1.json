@@ -116,7 +116,27 @@
     "чита́й": "de1bcc9725.mp3",
     "чита́йте": "c416668f58.mp3",
     "прочита́й": "7b212e19da.mp3",
-    "прочита́йте": "224aec93c7.mp3"
+    "прочита́йте": "224aec93c7.mp3",
+    "чита́ть": "353a401bc8.mp3",
+    "прочита́ть": "6d85427150.mp3"
+   },
+   "aspect": {
+    "impf": "reading in progress, or often",
+    "pf": "read it to the end (one result)",
+    "ie": {
+     "ru": "Вчера́ я чита́л весь ве́чер.",
+     "en": "Yesterday I was reading all evening.",
+     "audio": "d857e480e0.mp3"
+    },
+    "pe": {
+     "ru": "Я прочита́л кни́гу за два дня.",
+     "en": "I read (finished) the book in two days.",
+     "audio": "b6e0dd48cf.mp3"
+    },
+    "pair": [
+     "чита́ть",
+     "прочита́ть"
+    ]
    }
   },
   {
@@ -231,7 +251,27 @@
     "пиши́": "e3bca27dc2.mp3",
     "пиши́те": "703208b8a8.mp3",
     "напиши́": "83cc17f0f1.mp3",
-    "напиши́те": "331b5a8a44.mp3"
+    "напиши́те": "331b5a8a44.mp3",
+    "писа́ть": "65e42face7.mp3",
+    "написа́ть": "8ef21e70cf.mp3"
+   },
+   "aspect": {
+    "impf": "writing, in general or often",
+    "pf": "write it and finish",
+    "ie": {
+     "ru": "Я пишу́ письмо́.",
+     "en": "I'm writing a letter.",
+     "audio": "3c923e8e52.mp3"
+    },
+    "pe": {
+     "ru": "Напиши́ мне!",
+     "en": "Write to me! (one message)",
+     "audio": "09c8005a93.mp3"
+    },
+    "pair": [
+     "писа́ть",
+     "написа́ть"
+    ]
    }
   },
   {
@@ -346,7 +386,27 @@
     "де́лай": "3b62a3ed09.mp3",
     "де́лайте": "c4d7335dc6.mp3",
     "сде́лай": "065ee15053.mp3",
-    "сде́лайте": "2f3e6dbcde.mp3"
+    "сде́лайте": "2f3e6dbcde.mp3",
+    "де́лать": "0b2db24242.mp3",
+    "сде́лать": "c22b063c6a.mp3"
+   },
+   "aspect": {
+    "impf": "doing, process or habit",
+    "pf": "get it done",
+    "ie": {
+     "ru": "Что ты де́лаешь?",
+     "en": "What are you doing?",
+     "audio": "f5f9b9277c.mp3"
+    },
+    "pe": {
+     "ru": "Я сде́лал дома́шнее зада́ние.",
+     "en": "I've done my homework.",
+     "audio": "fe0751fbd2.mp3"
+    },
+    "pair": [
+     "де́лать",
+     "сде́лать"
+    ]
    }
   },
   {
@@ -461,7 +521,27 @@
     "смотри́": "f8ab94e387.mp3",
     "смотри́те": "500dead576.mp3",
     "посмотри́": "5f66c5bb10.mp3",
-    "посмотри́те": "89020e61c7.mp3"
+    "посмотри́те": "89020e61c7.mp3",
+    "смотре́ть": "ce0a580000.mp3",
+    "посмотре́ть": "24bae0b0b1.mp3"
+   },
+   "aspect": {
+    "impf": "watching, looking for a while",
+    "pf": "take a look (once)",
+    "ie": {
+     "ru": "Мы смо́трим фильм.",
+     "en": "We're watching a film.",
+     "audio": "061ef0b138.mp3"
+    },
+    "pe": {
+     "ru": "Посмотри́ сюда́!",
+     "en": "Look here! (once)",
+     "audio": "ef5a51d9f8.mp3"
+    },
+    "pair": [
+     "смотре́ть",
+     "посмотре́ть"
+    ]
    }
   },
   {
@@ -576,7 +656,27 @@
     "понима́й": "ec60bf0117.mp3",
     "понима́йте": "bdfe56209e.mp3",
     "пойми́": "8b2fa224cb.mp3",
-    "пойми́те": "6aab9171fd.mp3"
+    "пойми́те": "6aab9171fd.mp3",
+    "понима́ть": "df7448585c.mp3",
+    "поня́ть": "98dbe351a8.mp3"
+   },
+   "aspect": {
+    "impf": "understand (state, ongoing)",
+    "pf": "get it, grasp it (moment)",
+    "ie": {
+     "ru": "Я не понима́ю.",
+     "en": "I don't understand.",
+     "audio": "2e311bf5e3.mp3"
+    },
+    "pe": {
+     "ru": "Тепе́рь я по́нял!",
+     "en": "Now I get it!",
+     "audio": "d4baa1857b.mp3"
+    },
+    "pair": [
+     "понима́ть",
+     "поня́ть"
+    ]
    }
   },
   {

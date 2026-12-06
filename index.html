@@ -295,6 +295,16 @@ details ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)} details li{margi
 .ai-set{padding:14px 16px;overflow:auto;flex:1}
 .ru-say{cursor:pointer;color:var(--blue-d);border-bottom:2px dotted var(--blue)} .ru-say:hover,.ru-say:active{background:var(--blue-soft);border-radius:3px}
 .ru-say.fs{border-bottom-width:1px;color:inherit} .ru-say.fs::after{font-size:9px}
+.asp{margin-top:12px;padding:12px;border-radius:16px;border:2px solid var(--line,#e5e5e5);background:#fff}
+.asp.one{background:#f2f7ff;border-color:#cfe3ff;font-size:14px;line-height:1.45}
+.asp .ah{font-weight:900;margin-bottom:8px}
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ac{border-radius:12px;padding:10px}.ac.ai{background:#e8f6ff}.ac.ap{background:#eafbe0}
+.al{font-size:10px;font-weight:900;letter-spacing:.04em;color:#5a6b7a}
+.av{font:800 18px/1.3 var(--font);display:inline-block;margin:4px 0 2px}
+.aw{font-size:13px;color:#46525e;margin-bottom:8px}
+.ae{display:flex;gap:8px;align-items:flex-start;font-size:13px}.ae .spk,.ae button{flex:none}
+@media (max-width:420px){.agrid{grid-template-columns:1fr}}
 .tip{margin-top:12px;padding:10px 12px;border-radius:14px;background:#fff6d9;border:2px solid #f3dd8f;font-size:14px;line-height:1.45}
 .popforms{margin-top:12px} .popforms summary{font-weight:800;cursor:pointer;color:var(--blue-d)} .popforms table{font-size:14px}
 .ru-say::after{content:"🔊";font-size:10px;margin-left:2px;vertical-align:2px;opacity:.6}
@@ -866,6 +876,13 @@ function sayForm(v) { // one table cell -> each Russian form is tappable and pla
 function tableHTML(t) {
   return `<div style="overflow-x:auto"><table><thead><tr>${t.cols.map(c => `<th>${stress(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((v, i) => i ? `<td>${sayForm(v)}<div class="pr" style="font-size:11px;font-weight:500">${esc(v.split(' · ').map(x => x.replace(/[()*]/g, '').split('/').map(y => trText(y.trim())).join(' / ')).join(' · '))}</div></td>` : `<th>${stress(v)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
+function aspectHTML(w) { // imperfective vs perfective, side by side
+  const a = w && w.aspect; if (!a) return '';
+  if (a.one) return `<div class="asp one"><b>One form to learn</b><br>${stress(a.one)}</div>`;
+  const col = (cls, lab, verb, what, e) => `<div class="ac ${cls}"><div class="al">${lab}</div><div class="av ru-say" data-say="${esc(verb)}">${stress(verb)}</div><div class="aw">${esc(what)}</div>
+    <div class="ae">${spk(e.audio, e.ru, 1)}<div><div style="font-weight:700">${stress(e.ru)}</div><div class="small muted">${esc(e.en)}</div></div></div></div>`;
+  return `<div class="asp"><div class="ah">Imperfective vs perfective</div><div class="agrid">${col('ai', 'IMPERFECTIVE · process / often', a.pair[0], a.impf, a.ie)}${col('ap', 'PERFECTIVE · once, done', a.pair[1], a.pf, a.pe)}</div>${a.extra ? `<div class="small" style="margin-top:8px">${stress(a.extra)}</div>` : ''}</div>`;
+}
 function useHTML(w, open) { // most-used phrases + the one thing worth knowing
   if (!w || (!(w.use || []).length && !w.tip)) return '';
   const ex = (w.use || []).map(e => `<div class="ex">${spk(e.audio, e.ru, 1)}<div class="grow"><div style="font-weight:600">${stress(e.ru)}</div><div class="small muted">${esc(e.en)}</div></div></div>`).join('');
@@ -881,6 +898,7 @@ function wordRow(w) {
   return `<div class="item" style="flex-wrap:wrap">${w.photo ? photo(w.photo, 'wordimg', w.pic ? [w.pic] : [], 220, 220) : w.pic ? `<div class="wordtile"><img src="pics/${esc(w.pic)}" alt=""></div>` : ''}
    <div class="grow"><div class="word">${stress(w.ru)}</div><div class="pr">${esc(w.pr)}</div><div class="small muted">${esc(w.en)} ${w.g ? `<span class="tag t-${esc(w.g)}">${esc(GN[w.g] || w.g)}</span>` : ''}</div></div>
    <span class="pill ${s}" style="cursor:default">${s}</span>${spk(w.audio, w.ru, 1)}
+   ${w.aspect ? `<div style="width:100%">${aspectHTML(w)}</div>` : ''}
    ${w.table ? `<details style="width:100%"><summary class="small">Forms · tap to hear</summary>${tableHTML(w.table)}</details>` : ''}
    ${w.note ? `<div class="note" style="width:100%">${stress(w.note)}</div>` : ''}
    ${(w.use || []).length || w.tip ? `<details style="width:100%"><summary class="small">Most used phrases${w.tip ? ' · 💡 tip' : ''}</summary>${useHTML(w)}</details>` : ''}</div>`;
@@ -999,6 +1017,7 @@ function showPop(el, pin) {
    <div class="mean">${esc(g.en)}</div>
    ${nk(g.lemma) !== nk(g.w) ? `<div class="small" style="margin-top:4px">Dictionary form: <b>${stress(g.lemma)}</b>${e && e.en ? ` <span class="muted">· ${esc(e.en)}</span>` : ''}</div>` : ''}
    ${g.info ? `<div class="note">${stress(g.info)}</div>` : ''}
+   ${aspectHTML(lw)}
    ${lw && lw.table ? `<details class="popforms"${lw.kind === 'verb' ? ' open' : ''}><summary>${lw.kind === 'verb' ? 'Conjugation' : 'Forms'} · tap to hear</summary>${tableHTML(lw.table)}</details>` : ''}
    ${useHTML(lw)}
    ${exs.length ? `<div class="sec" style="margin:14px 0 2px">${lw && (lw.use || []).length ? 'In your lessons' : 'Used like this'}</div>${exs.map(c => `<div class="ex">${spk(c.audio, c.ru, 1)}<div class="grow"><div style="font-weight:600">${highlightForm(c.ru, k)}</div><div class="small muted">${esc(c.en)}</div><div class="src">${esc(c.src)}</div></div></div>`).join('')}` : ''}
