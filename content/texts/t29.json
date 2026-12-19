@@ -1,0 +1,255 @@
+{
+ "id": 29,
+ "kind": "story",
+ "title": "Мои́ но́вые друзья́",
+ "en": "My new friends",
+ "level": "A2",
+ "after": 29,
+ "pic": "People hugging",
+ "sentences": [
+  {
+   "ru": "В Ри́ге у меня́ появи́лись но́вые друзья́.",
+   "en": "In Riga I've made new friends.",
+   "photo": {
+    "id": "1686074097830-1ba6fb35406d",
+    "by": "Krists Luhaers"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ма́рк — весёлый и споко́йный челове́к.",
+   "en": "Mark is a cheerful and calm person.",
+   "photo": {
+    "id": "1592234789031-94bf65f630ed",
+    "by": "sergey mikheev"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "У него́ тёмные во́лосы и ка́рие глаза́.",
+   "en": "He has dark hair and brown eyes.",
+   "photo": {
+    "id": "1583123810408-23e7b5d1af9f",
+    "by": "Marcos Paulo Prado"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Он о́чень си́льный, потому́ что ка́ждый день занима́ется спо́ртом.",
+   "en": "He's very strong because he does sport every day.",
+   "photo": {
+    "id": "1774719194893-a8e7f20363b1",
+    "by": "Venti Views"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мой друг Ахме́д — серьёзный и че́стный.",
+   "en": "My friend Ahmed is serious and honest.",
+   "photo": {
+    "id": "1607378119679-1b10e82b3704",
+    "by": "Amir Esrafili"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Он молодо́й, но у него́ уже́ хоро́шая рабо́та.",
+   "en": "He's young, but he already has a good job.",
+   "photo": {
+    "id": "1758598497414-3ddd779e2611",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я ча́сто разгова́риваю с мои́ми но́выми друзья́ми по-ру́сски.",
+   "en": "I often speak Russian with my new friends.",
+   "photo": {
+    "id": "1753351055246-a7efae066eef",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Иногда́ мне гру́стно без семьи́, но с ни́ми я не скуча́ю.",
+   "en": "Sometimes I feel sad without my family, but with them I'm never bored.",
+   "photo": {
+    "id": "1765620860570-55aeaf643e76",
+    "by": "Liana S"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я рад, что у меня́ таки́е ве́жливые и до́брые друзья́.",
+   "en": "I'm glad I have such polite and kind friends.",
+   "photo": {
+    "id": "1777904257369-941975eb2c57",
+    "by": "Zheng Yijun"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "него": {
+   "w": "него́",
+   "lemma": "он",
+   "en": "him",
+   "info": "у него́ = he has"
+  },
+  "разговариваю": {
+   "w": "разгова́риваю",
+   "lemma": "разгова́ривать",
+   "en": "(I) talk"
+  },
+  "человек": {
+   "w": "челове́к",
+   "lemma": "челове́к",
+   "en": "person"
+  },
+  "появились": {
+   "w": "появи́лись",
+   "lemma": "появи́ться",
+   "en": "appeared",
+   "info": "у меня́ появи́лись друзья́ = I've made friends"
+  },
+  "веселый": {
+   "w": "весёлый",
+   "lemma": "весёлый",
+   "en": "cheerful"
+  },
+  "спокойный": {
+   "w": "споко́йный",
+   "lemma": "споко́йный",
+   "en": "calm"
+  },
+  "темные": {
+   "w": "тёмные",
+   "lemma": "тёмный",
+   "en": "dark"
+  },
+  "волосы": {
+   "w": "во́лосы",
+   "lemma": "во́лосы",
+   "en": "hair",
+   "info": "plural in Russian"
+  },
+  "карие": {
+   "w": "ка́рие",
+   "lemma": "ка́рий",
+   "en": "brown (eyes only)"
+  },
+  "глаза": {
+   "w": "глаза́",
+   "lemma": "глаз",
+   "en": "eyes",
+   "info": "irregular plural"
+  },
+  "сильный": {
+   "w": "си́льный",
+   "lemma": "си́льный",
+   "en": "strong"
+  },
+  "занимается": {
+   "w": "занима́ется",
+   "lemma": "занима́ться",
+   "en": "does (sport)",
+   "info": "+ instrumental"
+  },
+  "спортом": {
+   "w": "спо́ртом",
+   "lemma": "спорт",
+   "en": "sport",
+   "info": "instrumental"
+  },
+  "ахмед": {
+   "w": "Ахме́д",
+   "lemma": "Ахме́д",
+   "en": "Ahmed"
+  },
+  "серьезный": {
+   "w": "серьёзный",
+   "lemma": "серьёзный",
+   "en": "serious"
+  },
+  "честный": {
+   "w": "че́стный",
+   "lemma": "че́стный",
+   "en": "honest"
+  },
+  "молодой": {
+   "w": "молодо́й",
+   "lemma": "молодо́й",
+   "en": "young"
+  },
+  "моими": {
+   "w": "мои́ми",
+   "lemma": "мой",
+   "en": "my",
+   "info": "instrumental plural"
+  },
+  "новыми": {
+   "w": "но́выми",
+   "lemma": "но́вый",
+   "en": "new",
+   "info": "instrumental plural -ыми"
+  },
+  "друзьями": {
+   "w": "друзья́ми",
+   "lemma": "друг",
+   "en": "friends",
+   "info": "с + instrumental plural"
+  },
+  "грустно": {
+   "w": "гру́стно",
+   "lemma": "гру́стно",
+   "en": "sad (I feel)",
+   "info": "мне гру́стно"
+  },
+  "семьи": {
+   "w": "семьи́",
+   "lemma": "семья́",
+   "en": "family",
+   "info": "без + genitive"
+  },
+  "ними": {
+   "w": "ни́ми",
+   "lemma": "они́",
+   "en": "them",
+   "info": "с ни́ми = with them"
+  },
+  "скучаю": {
+   "w": "скуча́ю",
+   "lemma": "скуча́ть",
+   "en": "(I) am bored · miss"
+  },
+  "рад": {
+   "w": "рад",
+   "lemma": "рад",
+   "en": "glad"
+  },
+  "такие": {
+   "w": "таки́е",
+   "lemma": "тако́й",
+   "en": "such"
+  },
+  "вежливые": {
+   "w": "ве́жливые",
+   "lemma": "ве́жливый",
+   "en": "polite"
+  },
+  "добрые": {
+   "w": "до́брые",
+   "lemma": "до́брый",
+   "en": "kind"
+  },
+  "марк": {
+   "w": "Ма́рк",
+   "lemma": "Марк",
+   "en": "Mark"
+  }
+ },
+ "cover": {
+  "id": "1686074097830-1ba6fb35406d",
+  "by": "Krists Luhaers"
+ }
+}

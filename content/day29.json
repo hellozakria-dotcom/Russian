@@ -1,0 +1,983 @@
+{
+ "id": 29,
+ "title": "Day 29",
+ "topic": "Adjectives and pronouns in every case · describing people",
+ "words": [
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "молодо́й",
+   "en": "young",
+   "pic": "boy.png",
+   "note": "Stress on the ending in every form: молодо́й, молодо́го, молоды́е.",
+   "id": "d29w1",
+   "pr": "ma-la-DOI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Он ещё молодо́й.",
+     "en": "He's still young.",
+     "audio": null
+    },
+    {
+     "ru": "Молоды́е лю́ди лю́бят спорт.",
+     "en": "Young people love sport.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1536548665027-b96d34a005ae",
+    "by": "Daniel Capelani"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "весёлый",
+   "en": "cheerful · fun",
+   "pic": "grinning_face.png",
+   "note": "Also about events: весёлый пра́здник (a fun party). Adverb: ве́село.",
+   "id": "d29w2",
+   "pr": "vi-SYO-lih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Бы́ло о́чень ве́село!",
+     "en": "It was a lot of fun!",
+     "audio": null
+    },
+    {
+     "ru": "Он весёлый челове́к.",
+     "en": "He's a cheerful person.",
+     "audio": null
+    }
+   ],
+   "tip": "\"It was fun\" = Бы́ло ве́село (adverb), not \"был весёлый\".",
+   "photo": {
+    "id": "1562124638-724e13052daf",
+    "by": "Christian Buehner"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "гру́стный",
+   "en": "sad",
+   "pic": "pensive_face.png",
+   "note": "The т is silent: GRUS-ny. Adverb: гру́стно (Мне гру́стно = I feel sad).",
+   "id": "d29w3",
+   "pr": "GRUS-nih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Мне гру́стно.",
+     "en": "I feel sad.",
+     "audio": null
+    },
+    {
+     "ru": "Не грусти́!",
+     "en": "Don't be sad!",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1761393255459-862745aa7c31",
+    "by": "Alicia Christin Gerald"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "серьёзный",
+   "en": "serious",
+   "pic": "neutral_face.png",
+   "note": "Ты серьёзно? = Are you serious?",
+   "id": "d29w4",
+   "pr": "si-RYOZ-nih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты серьёзно?",
+     "en": "Are you serious?",
+     "audio": null
+    },
+    {
+     "ru": "Э́то серьёзный вопро́с.",
+     "en": "This is a serious question.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1634551053528-d50092733600",
+    "by": "Lucas Calloch"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "споко́йный",
+   "en": "calm · quiet",
+   "pic": "relieved_face.png",
+   "note": "Споко́йной но́чи! = Good night! (genitive).",
+   "id": "d29w5",
+   "pr": "spa-KOI-nih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Споко́йной но́чи!",
+     "en": "Good night!",
+     "audio": null
+    },
+    {
+     "ru": "Успоко́йся!",
+     "en": "Calm down!",
+     "audio": null
+    }
+   ],
+   "tip": "\"Good night\" is in the genitive (споко́йной но́чи) because it means \"I wish you a calm night\".",
+   "photo": {
+    "id": "1515523592004-96338c887fb4",
+    "by": "Jannis Brandt"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "ве́жливый",
+   "en": "polite",
+   "pic": "handshake.png",
+   "note": "Opposite: неве́жливый (rude).",
+   "id": "d29w6",
+   "pr": "VYEZH-li-vih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Будь ве́жливым.",
+     "en": "Be polite.",
+     "audio": null
+    },
+    {
+     "ru": "Он о́чень ве́жливый.",
+     "en": "He's very polite.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1758686253859-8ef7e940096e",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "че́стный",
+   "en": "honest",
+   "pic": "check_mark_button.png",
+   "note": "The т is silent: CHES-ny. Че́стно! = Honestly!",
+   "id": "d29w7",
+   "pr": "CHYES-nih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Че́стно говоря́, я уста́л.",
+     "en": "To be honest, I'm tired.",
+     "audio": null
+    },
+    {
+     "ru": "Че́стное сло́во!",
+     "en": "Honestly! (word of honour)",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "си́льный",
+   "en": "strong",
+   "pic": "flexed_biceps.png",
+   "note": "Also weather: си́льный ве́тер, си́льный дождь. Opposite: сла́бый.",
+   "id": "d29w8",
+   "pr": "SIL'-nih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Он си́льный, как оте́ц.",
+     "en": "He's strong like his father.",
+     "audio": null
+    },
+    {
+     "ru": "Идёт си́льный дождь.",
+     "en": "It's raining hard.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1532384661798-58b53a4fbe37",
+    "by": "Alora Griffiths"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "хара́ктер",
+   "en": "character · personality",
+   "pic": "thinking_face.png",
+   "note": "У него́ хоро́ший хара́ктер = he's a nice person.",
+   "id": "d29w9",
+   "pr": "kha-RAK-tir",
+   "audio": null,
+   "use": [
+    {
+     "ru": "У неё хоро́ший хара́ктер.",
+     "en": "She's a nice person.",
+     "audio": null
+    },
+    {
+     "ru": "У него́ тру́дный хара́ктер.",
+     "en": "He's difficult to deal with.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1697634203747-5282f52a8585",
+    "by": "Alex Sheldon"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "n",
+   "ru": "лицо́",
+   "en": "face",
+   "pic": "smiling_face.png",
+   "note": "Plural: ли́ца. Stress moves: лицо́ → ли́ца.",
+   "id": "d29w10",
+   "pr": "li-TSO",
+   "audio": null,
+   "use": [
+    {
+     "ru": "У тебя́ гря́зное лицо́.",
+     "en": "You have a dirty face.",
+     "audio": null
+    },
+    {
+     "ru": "Я по́мню его́ лицо́.",
+     "en": "I remember his face.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1658797505545-9c7b6be1ab9d",
+    "by": "Sharon Manuel joy"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "pl",
+   "ru": "во́лосы",
+   "en": "hair",
+   "pic": "barber_pole.png",
+   "note": "Plural in Russian! У него́ чёрные во́лосы = he has black hair.",
+   "id": "d29w11",
+   "pr": "VO-la-sih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "У него́ тёмные во́лосы.",
+     "en": "He has dark hair.",
+     "audio": null
+    },
+    {
+     "ru": "Я хочу́ подстри́чься.",
+     "en": "I want to get a haircut.",
+     "audio": null
+    }
+   ],
+   "tip": "во́лосы is plural: \"his hair is black\" = у него́ чёрные во́лосы.",
+   "photo": {
+    "id": "1503951914875-452162b0f3f1",
+    "by": "Allef Vinicius"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "глаз",
+   "en": "eye",
+   "pic": "eye.png",
+   "note": "Irregular plural: глаза́; genitive plural глаз. в глаза́х = in the eyes.",
+   "id": "d29w12",
+   "pr": "glas",
+   "audio": null,
+   "use": [
+    {
+     "ru": "У меня́ боля́т глаза́.",
+     "en": "My eyes hurt.",
+     "audio": null
+    },
+    {
+     "ru": "Посмотри́ мне в глаза́.",
+     "en": "Look me in the eyes.",
+     "audio": null
+    }
+   ],
+   "tip": "Irregular plural: глаза́; \"eyes\" after a number 5+: пять глаз.",
+   "photo": {
+    "id": "1483519173755-be893fab1f46",
+    "by": "v2osk"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "h": "Adjectives in every case (singular)",
+   "lines": [
+    "Masculine and neuter: -ый/-ой (nom.), -ого (gen.), -ому (dat.), -ым (instr.), -ом (prep.). The г in -ого sounds like в: но́вого = NO-va-va.",
+    "Feminine: -ая (nom.), -ой (gen., dat., instr., prep.), -ую (acc.). Four cases share -ой!",
+    "Accusative masculine: a thing = nominative (но́вый дом), a person = genitive (но́вого дру́га)."
+   ]
+  },
+  {
+   "h": "Adjectives in every case (plural)",
+   "lines": [
+    "One set for all genders: -ые (nom.), -ых (gen., prep.), -ым (dat.), -ыми (instr.).",
+    "Accusative plural: things = nominative (но́вые дома́), people = genitive (но́вых друзе́й)."
+   ]
+  },
+  {
+   "h": "Pronouns follow the same pattern",
+   "lines": [
+    "мой: моего́, моему́, мои́м, моём · моя́: мое́й, мою́.",
+    "наш: на́шего, на́шему, на́шим, на́шем · на́ша: на́шей, на́шу.",
+    "э́тот: э́того, э́тому, э́тим, э́том · э́та: э́той, э́ту.",
+    "его́, её, их never change."
+   ]
+  },
+  {
+   "h": "Soft / spelling rule",
+   "lines": [
+    "After г, к, х, ж, ч, ш, щ write -ие, -их, -им: ру́сские, хоро́ших, ма́леньким.",
+    "Adjectives with a soft н (си́ний, после́дний) use -ий, -его, -ему, -ее: в си́нем пальто́."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Adjective endings — every case",
+   "cols": [
+    "",
+    "masc. / neuter",
+    "feminine",
+    "plural"
+   ],
+   "rows": [
+    [
+     "nominative",
+     "но́вый / но́вое",
+     "но́вая",
+     "но́вые"
+    ],
+    [
+     "genitive",
+     "но́вого",
+     "но́вой",
+     "но́вых"
+    ],
+    [
+     "dative",
+     "но́вому",
+     "но́вой",
+     "но́вым"
+    ],
+    [
+     "accusative",
+     "= nom. / gen.",
+     "но́вую",
+     "= nom. / gen."
+    ],
+    [
+     "instrumental",
+     "но́вым",
+     "но́вой",
+     "но́выми"
+    ],
+    [
+     "prepositional",
+     "(о) но́вом",
+     "(о) но́вой",
+     "(о) но́вых"
+    ]
+   ]
+  },
+  {
+   "title": "мой / э́тот — every case",
+   "cols": [
+    "",
+    "masc.",
+    "fem.",
+    "plural"
+   ],
+   "rows": [
+    [
+     "nom.",
+     "мой · э́тот",
+     "моя́ · э́та",
+     "мои́ · э́ти"
+    ],
+    [
+     "gen.",
+     "моего́ · э́того",
+     "мое́й · э́той",
+     "мои́х · э́тих"
+    ],
+    [
+     "dat.",
+     "моему́ · э́тому",
+     "мое́й · э́той",
+     "мои́м · э́тим"
+    ],
+    [
+     "acc.",
+     "= nom./gen.",
+     "мою́ · э́ту",
+     "= nom./gen."
+    ],
+    [
+     "instr.",
+     "мои́м · э́тим",
+     "мое́й · э́той",
+     "мои́ми · э́тими"
+    ],
+    [
+     "prep.",
+     "моём · э́том",
+     "мое́й · э́той",
+     "мои́х · э́тих"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d29w1",
+   "ru": "Мой брат ещё молодо́й.",
+   "en": "My brother is still young.",
+   "pics": [
+    "boy.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "молодо́й — the ending is stressed."
+   ],
+   "id": "d29s1",
+   "pr": "moi brat ye-SHCHO ma-la-DOI",
+   "audio": null,
+   "photo": {
+    "id": "1623366302587-b38b1ddaefd9",
+    "by": "Mostafa KordZangeneh"
+   }
+  },
+  {
+   "word": "d29w1",
+   "ru": "Я разгова́ривал с молоды́м преподава́телем.",
+   "en": "I talked with a young lecturer.",
+   "pics": [
+    "boy.png",
+    "speech_balloon.png"
+   ],
+   "why": [
+    "с молоды́м — adjective instrumental masculine: -ым."
+   ],
+   "id": "d29s2",
+   "pr": "ya raz-ga-VA-ri-val s ma-la-DIHM pri-pa-da-VA-ti-lim",
+   "audio": null,
+   "photo": {
+    "id": "1698795354036-84c8199d67da",
+    "by": "Alex Sheldon"
+   }
+  },
+  {
+   "word": "d29w2",
+   "ru": "У меня́ весёлый друг.",
+   "en": "I have a cheerful friend.",
+   "pics": [
+    "grinning_face.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "весёлый — nominative masculine."
+   ],
+   "id": "d29s3",
+   "pr": "u mi-NYA vi-SYO-lih druk",
+   "audio": null,
+   "photo": {
+    "id": "1758598307313-bae7b2d84255",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d29w2",
+   "ru": "Мы бы́ли на весёлом пра́зднике.",
+   "en": "We were at a fun party.",
+   "pics": [
+    "grinning_face.png",
+    "party_popper.png"
+   ],
+   "why": [
+    "на весёлом — adjective prepositional masculine: -ом."
+   ],
+   "id": "d29s4",
+   "pr": "mih BIH-li na vi-SYO-lam PRAZD-ni-kye",
+   "audio": null,
+   "photo": {
+    "id": "1758523419095-05be98e08818",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d29w3",
+   "ru": "Почему́ ты тако́й гру́стный?",
+   "en": "Why are you so sad?",
+   "pics": [
+    "pensive_face.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "тако́й + adjective = so …"
+   ],
+   "id": "d29s5",
+   "pr": "pa-chi-MU tih ta-KOI GRUS-nih",
+   "audio": null,
+   "photo": {
+    "id": "1776434333036-02c2865774e8",
+    "by": "Gabriel Cox"
+   }
+  },
+  {
+   "word": "d29w3",
+   "ru": "Мне гру́стно без семьи́.",
+   "en": "I feel sad without my family.",
+   "pics": [
+    "pensive_face.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "Мне гру́стно — “I feel sad” uses мне + adverb."
+   ],
+   "id": "d29s6",
+   "pr": "mnye GRUS-na byez si-MI",
+   "audio": null,
+   "photo": {
+    "id": "1695893155131-5edd46be086c",
+    "by": "Satyam Pathak"
+   }
+  },
+  {
+   "word": "d29w4",
+   "ru": "Он о́чень серьёзный челове́к.",
+   "en": "He is a very serious person.",
+   "pics": [
+    "neutral_face.png",
+    "man.png"
+   ],
+   "why": [
+    "серьёзный — agrees with челове́к (masculine)."
+   ],
+   "id": "d29s7",
+   "pr": "on O-chin' si-RYOZ-nih chi-la-VYEK",
+   "audio": null,
+   "photo": {
+    "id": "1587397845856-e6cf49176c70",
+    "by": "Alyona Grishina"
+   }
+  },
+  {
+   "word": "d29w4",
+   "ru": "Ты серьёзно?",
+   "en": "Are you serious?",
+   "pics": [
+    "neutral_face.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "серьёзно — adverb from серьёзный."
+   ],
+   "id": "d29s8",
+   "pr": "tih si-RYOZ-na",
+   "audio": null,
+   "photo": {
+    "id": "1577202214328-c04b77cefb5d",
+    "by": "Denis Agati"
+   }
+  },
+  {
+   "word": "d29w5",
+   "ru": "Мне нра́вятся споко́йные лю́ди.",
+   "en": "I like calm people.",
+   "pics": [
+    "relieved_face.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "споко́йные — nominative plural -ые."
+   ],
+   "id": "d29s9",
+   "pr": "mnye NRA-vya-tsya spa-KOI-nih-ye LYU-di",
+   "audio": null,
+   "photo": {
+    "id": "1526779259212-939e64788e3c",
+    "by": "Keegan Houser"
+   }
+  },
+  {
+   "word": "d29w5",
+   "ru": "Споко́йной но́чи!",
+   "en": "Good night!",
+   "pics": [
+    "relieved_face.png",
+    "crescent_moon.png"
+   ],
+   "why": [
+    "Genitive feminine: (I wish you) a calm night."
+   ],
+   "id": "d29s10",
+   "pr": "spa-KOI-nai NO-chi",
+   "audio": null,
+   "photo": {
+    "id": "1527842891421-42eec6e703ea",
+    "by": "Luke Stackpoole"
+   }
+  },
+  {
+   "word": "d29w6",
+   "ru": "Она́ всегда́ ве́жливая.",
+   "en": "She is always polite.",
+   "pics": [
+    "handshake.png",
+    "smiling_face.png"
+   ],
+   "why": [
+    "ве́жливая — feminine -ая."
+   ],
+   "id": "d29s11",
+   "pr": "a-NA vsig-DA VYEZH-li-va-ya",
+   "audio": null,
+   "photo": {
+    "id": "1729355796906-10a9809e0864",
+    "by": "Abdulkadir Hirabe"
+   }
+  },
+  {
+   "word": "d29w6",
+   "ru": "Я написа́л ве́жливое письмо́.",
+   "en": "I wrote a polite email.",
+   "pics": [
+    "handshake.png",
+    "envelope.png"
+   ],
+   "why": [
+    "ве́жливое — neuter accusative = nominative."
+   ],
+   "id": "d29s12",
+   "pr": "ya na-pi-SAL VYEZH-li-va-ye pis'-MO",
+   "audio": null,
+   "photo": {
+    "id": "1516387938699-a93567ec168e",
+    "by": "Burst"
+   }
+  },
+  {
+   "word": "d29w7",
+   "ru": "Мне ну́жен че́стный отве́т.",
+   "en": "I need an honest answer.",
+   "pics": [
+    "check_mark_button.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "ну́жен — short adjective (Unit 31): I need."
+   ],
+   "id": "d29s13",
+   "pr": "mnye NU-zhen CHYES-nih at-VYET",
+   "audio": null,
+   "photo": {
+    "id": "1599508704512-2f19efd1e35f",
+    "by": "Simone Secci"
+   }
+  },
+  {
+   "word": "d29w7",
+   "ru": "Че́стно, я не зна́ю.",
+   "en": "Honestly, I don't know.",
+   "pics": [
+    "check_mark_button.png",
+    "man_shrugging.png"
+   ],
+   "why": [
+    "че́стно — adverb."
+   ],
+   "id": "d29s14",
+   "pr": "CHYES-na ya ni ZNA-yu",
+   "audio": null,
+   "photo": {
+    "id": "1511551203524-9a24350a5771",
+    "by": "Jeremy McKnight"
+   }
+  },
+  {
+   "word": "d29w8",
+   "ru": "Мой оте́ц о́чень си́льный.",
+   "en": "My father is very strong.",
+   "pics": [
+    "flexed_biceps.png",
+    "man.png"
+   ],
+   "why": [
+    "си́льный — masculine nominative."
+   ],
+   "id": "d29s15",
+   "pr": "moi a-TYETS O-chin' SIL'-nih",
+   "audio": null,
+   "photo": {
+    "id": "1559166631-ef208440c75a",
+    "by": "Florian Kurrasch"
+   }
+  },
+  {
+   "word": "d29w8",
+   "ru": "Сего́дня си́льный ве́тер.",
+   "en": "There's a strong wind today.",
+   "pics": [
+    "flexed_biceps.png",
+    "wind_face.png"
+   ],
+   "why": [
+    "си́льный also describes weather."
+   ],
+   "id": "d29s16",
+   "pr": "si-VOD-nya SIL'-nih VYE-tir",
+   "audio": "0fec865e2f.mp3",
+   "photo": {
+    "id": "1562881223-9ba9b969166d",
+    "by": "LucasVphotos"
+   }
+  },
+  {
+   "word": "d29w9",
+   "ru": "У моего́ дру́га тру́дный хара́ктер.",
+   "en": "My friend has a difficult personality.",
+   "pics": [
+    "thinking_face.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "у моего́ дру́га — у + genitive: pronoun -его́, noun -а."
+   ],
+   "id": "d29s17",
+   "pr": "u ma-ye-VO DRU-ga TRUD-nih kha-RAK-tir",
+   "audio": null,
+   "photo": {
+    "id": "1697811614091-426210be3695",
+    "by": "Alex Sheldon"
+   }
+  },
+  {
+   "word": "d29w10",
+   "ru": "У него́ до́брое лицо́.",
+   "en": "He has a kind face.",
+   "pics": [
+    "smiling_face.png",
+    "man.png"
+   ],
+   "why": [
+    "до́брое — neuter (лицо́ is neuter)."
+   ],
+   "id": "d29s18",
+   "pr": "u ni-GO DOB-ra-ye li-TSO",
+   "audio": null,
+   "photo": {
+    "id": "1758612897972-dba54225048a",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d29w10",
+   "ru": "Я по́мню её лицо́.",
+   "en": "I remember her face.",
+   "pics": [
+    "smiling_face.png",
+    "thinking_face.png"
+   ],
+   "why": [
+    "её — never changes."
+   ],
+   "id": "d29s19",
+   "pr": "ya POM-nyu ye-YO li-TSO",
+   "audio": null,
+   "photo": {
+    "id": "1528569937393-ee892b976859",
+    "by": "Laura Fuhrman"
+   }
+  },
+  {
+   "word": "d29w11",
+   "ru": "У него́ чёрные во́лосы.",
+   "en": "He has black hair.",
+   "pics": [
+    "barber_pole.png",
+    "man.png"
+   ],
+   "why": [
+    "во́лосы is plural, so the adjective is plural: чёрные."
+   ],
+   "id": "d29s20",
+   "pr": "u ni-GO CHOR-nih-ye VO-la-sih",
+   "audio": null,
+   "photo": {
+    "id": "1613419441661-6a5af1751d30",
+    "by": "Fabian Centeno"
+   }
+  },
+  {
+   "word": "d29w11",
+   "ru": "Мне ну́жно подстри́чь во́лосы.",
+   "en": "I need to get my hair cut.",
+   "pics": [
+    "barber_pole.png",
+    "scissors.png"
+   ],
+   "why": [
+    "подстри́чь во́лосы = to cut hair."
+   ],
+   "id": "d29s21",
+   "pr": "mnye NUZH-na padst-RICH' VO-la-sih",
+   "audio": null,
+   "photo": {
+    "id": "1647140655214-e4a2d914971f",
+    "by": "Nate Johnston"
+   }
+  },
+  {
+   "word": "d29w12",
+   "ru": "У неё ка́рие глаза́.",
+   "en": "She has brown eyes.",
+   "pics": [
+    "eye.png",
+    "smiling_face.png"
+   ],
+   "why": [
+    "ка́рие — brown (only for eyes!). глаза́ — irregular plural."
+   ],
+   "id": "d29s22",
+   "pr": "u ni-YO KA-ri-ye gla-ZA",
+   "audio": null,
+   "photo": {
+    "id": "1627502208346-b835b72c0f05",
+    "by": "Venti Views"
+   }
+  },
+  {
+   "word": "d29w12",
+   "ru": "Закро́й глаза́!",
+   "en": "Close your eyes!",
+   "pics": [
+    "eye.png",
+    "sleeping_face.png"
+   ],
+   "why": [
+    "глаза́ — accusative plural (thing) = nominative."
+   ],
+   "id": "d29s23",
+   "pr": "zak-ROI gla-ZA",
+   "audio": null,
+   "photo": {
+    "id": "1472066719480-ecc7314ed065",
+    "by": "JD Mason"
+   }
+  },
+  {
+   "mk": "Я живу́ в {ста́р|ом} до́ме.",
+   "g": "x",
+   "case": "adjective prepositional -ом",
+   "en": "I live in an old house.",
+   "pics": [
+    "house.png",
+    "check_mark_button.png"
+   ],
+   "why": [
+    "Adjective prepositional masc./neuter: -ом / -ем."
+   ],
+   "id": "d29s24",
+   "ru": "Я живу́ в ста́ром до́ме.",
+   "pr": "ya zhi-VU v STA-ram DO-mye",
+   "audio": null,
+   "photo": {
+    "id": "1588014041949-bd1199d3e4d5",
+    "by": "Artis Kančs"
+   }
+  },
+  {
+   "mk": "Я звоню́ {мо|ему́} {ста́ршему} бра́ту.",
+   "g": "x",
+   "case": "pronoun + adjective dative -ому",
+   "en": "I call my older brother.",
+   "pics": [
+    "telephone_receiver.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "Dative masculine: мой → моему́, adjective -ому / -ему."
+   ],
+   "id": "d29s25",
+   "ru": "Я звоню́ моему́ ста́ршему бра́ту.",
+   "pr": "ya zva-NYU ma-ye-MU STAR-she-mu BRA-tu",
+   "audio": null,
+   "photo": {
+    "id": "1555421689-43cad7100750",
+    "by": "Austin Distel"
+   }
+  },
+  {
+   "mk": "Я была́ у {мо|е́й} {но́в|ой} подру́ги.",
+   "g": "x",
+   "case": "feminine genitive -ой",
+   "en": "I was at my new friend's (f).",
+   "pics": [
+    "door.png",
+    "smiling_face.png"
+   ],
+   "why": [
+    "Genitive feminine: мое́й, adjective -ой."
+   ],
+   "id": "d29s26",
+   "ru": "Я была́ у мое́й но́вой подру́ги.",
+   "pr": "ya bih-LA u ma-YEI NO-vai pad-RU-gi",
+   "audio": null,
+   "photo": {
+    "id": "1561111283-8eff0e921cf6",
+    "by": "Vienna Reyes"
+   }
+  },
+  {
+   "mk": "Я ви́жу {ва́ш|его} {молод|о́го} преподава́теля.",
+   "g": "x",
+   "case": "animate accusative = genitive",
+   "en": "I see your young lecturer.",
+   "pics": [
+    "eye.png",
+    "graduation_cap.png"
+   ],
+   "why": [
+    "People (animate) in the accusative masculine = genitive: -его / -ого."
+   ],
+   "id": "d29s27",
+   "ru": "Я ви́жу ва́шего молодо́го преподава́теля.",
+   "pr": "ya VI-zhu VA-she-va ma-la-DO-va pri-pa-da-VA-ti-lya",
+   "audio": null,
+   "photo": {
+    "id": "1699266699785-d527c33c037e",
+    "by": "Alex Sheldon"
+   }
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": 31,
+ "kind": "story",
+ "title": "Тру́дная неде́ля",
+ "en": "A busy week",
+ "level": "A2",
+ "after": 31,
+ "pic": "Spiral calendar",
+ "sentences": [
+  {
+   "ru": "На э́той неде́ле я о́чень за́нят.",
+   "en": "This week I'm very busy.",
+   "photo": {
+    "id": "1536300099515-6c61b290b654",
+    "by": "Joseph Frank"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В понеде́льник у меня́ встре́ча с преподава́телем.",
+   "en": "On Monday I have a meeting with my lecturer.",
+   "photo": {
+    "id": "1765371514743-45bd8e6c0a28",
+    "by": "Caroline Badran"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я до́лжен быть гото́в к экза́мену в сре́ду.",
+   "en": "I have to be ready for the exam on Wednesday.",
+   "photo": {
+    "id": "1665979738279-bd2441290e02",
+    "by": "Billy Albert"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мне ну́жен но́вый уче́бник и нужна́ по́мощь дру́га.",
+   "en": "I need a new textbook and I need a friend's help.",
+   "photo": {
+    "id": "1532348374062-fee19177e98f",
+    "by": "Annie Spratt"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мой друг обеща́л мне помо́чь.",
+   "en": "My friend promised to help me.",
+   "photo": {
+    "id": "1525616188-ccf49fddc5cf",
+    "by": "Juri Gianfrancesco"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Он сказа́л: «Не волну́йся, ты сдашь!»",
+   "en": "He said: \"Don't worry, you'll pass!\"",
+   "photo": {
+    "id": "1527525591638-6fa607ae2f39",
+    "by": "Shane Rounce"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я ду́маю, он прав.",
+   "en": "I think he's right.",
+   "photo": {
+    "id": "1528892952291-009c663ce843",
+    "by": "Jack Finnigan"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В пя́тницу я бу́ду свобо́ден.",
+   "en": "On Friday I'll be free.",
+   "photo": {
+    "id": "1777734748789-7d1cbfe22c9a",
+    "by": "Declan Sun"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я собира́юсь пойти́ в мече́ть, а пото́м отдохну́ть.",
+   "en": "I'm going to go to the mosque and then rest.",
+   "photo": {
+    "id": "1600814832809-579119f47045",
+    "by": "Sinan Toy"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "этой": {
+   "w": "э́той",
+   "lemma": "э́тот",
+   "en": "this",
+   "info": "на э́той неде́ле"
+  },
+  "неделе": {
+   "w": "неде́ле",
+   "lemma": "неде́ля",
+   "en": "week"
+  },
+  "занят": {
+   "w": "за́нят",
+   "lemma": "за́нят",
+   "en": "busy"
+  },
+  "встреча": {
+   "w": "встре́ча",
+   "lemma": "встре́ча",
+   "en": "meeting"
+  },
+  "преподавателем": {
+   "w": "преподава́телем",
+   "lemma": "преподава́тель",
+   "en": "lecturer",
+   "info": "с + instrumental"
+  },
+  "должен": {
+   "w": "до́лжен",
+   "lemma": "до́лжен",
+   "en": "must"
+  },
+  "готов": {
+   "w": "гото́в",
+   "lemma": "гото́в",
+   "en": "ready"
+  },
+  "экзамену": {
+   "w": "экза́мену",
+   "lemma": "экза́мен",
+   "en": "exam",
+   "info": "к + dative"
+  },
+  "среду": {
+   "w": "сре́ду",
+   "lemma": "среда́",
+   "en": "Wednesday",
+   "info": "в сре́ду"
+  },
+  "нужен": {
+   "w": "ну́жен",
+   "lemma": "ну́жен",
+   "en": "needed"
+  },
+  "учебник": {
+   "w": "уче́бник",
+   "lemma": "уче́бник",
+   "en": "textbook"
+  },
+  "нужна": {
+   "w": "нужна́",
+   "lemma": "ну́жен",
+   "en": "needed",
+   "info": "feminine (по́мощь)"
+  },
+  "помощь": {
+   "w": "по́мощь",
+   "lemma": "по́мощь",
+   "en": "help"
+  },
+  "друга": {
+   "w": "дру́га",
+   "lemma": "друг",
+   "en": "friend",
+   "info": "genitive"
+  },
+  "обещал": {
+   "w": "обеща́л",
+   "lemma": "обеща́ть",
+   "en": "promised"
+  },
+  "помочь": {
+   "w": "помо́чь",
+   "lemma": "помо́чь",
+   "en": "to help"
+  },
+  "волнуйся": {
+   "w": "волну́йся",
+   "lemma": "волнова́ться",
+   "en": "worry",
+   "info": "не волну́йся = don't worry"
+  },
+  "сдашь": {
+   "w": "сдашь",
+   "lemma": "сдать",
+   "en": "(you) will pass"
+  },
+  "прав": {
+   "w": "прав",
+   "lemma": "прав",
+   "en": "right"
+  },
+  "свободен": {
+   "w": "свобо́ден",
+   "lemma": "свобо́ден",
+   "en": "free"
+  },
+  "собираюсь": {
+   "w": "собира́юсь",
+   "lemma": "собира́ться",
+   "en": "(I) am going to"
+  },
+  "мечеть": {
+   "w": "мече́ть",
+   "lemma": "мече́ть",
+   "en": "mosque",
+   "info": "в + accusative"
+  },
+  "отдохнуть": {
+   "w": "отдохну́ть",
+   "lemma": "отдохну́ть",
+   "en": "to rest"
+  }
+ },
+ "cover": {
+  "id": "1536300099515-6c61b290b654",
+  "by": "Joseph Frank"
+ }
+}

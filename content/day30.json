@@ -1,0 +1,1813 @@
+{
+ "id": 30,
+ "title": "Day 30",
+ "topic": "сам, весь, свой · my daily routine (reflexive -ся verbs)",
+ "words": [
+  {
+   "kind": "pron",
+   "g": "x",
+   "ru": "сам / сама́ / са́ми",
+   "lemmas": [
+    "сам"
+   ],
+   "en": "(my)self · on my own",
+   "pic": "person_standing.png",
+   "note": "Agrees with the person: он сам, она́ сама́, они́ са́ми. Я сам = I (did it) myself.",
+   "id": "d30w1",
+   "pr": "sam / sa-MA / SA-mi",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я сам!",
+     "en": "I can do it myself!",
+     "audio": null
+    },
+    {
+     "ru": "Сде́лай э́то сам.",
+     "en": "Do it yourself.",
+     "audio": null
+    }
+   ],
+   "tip": "Agrees with the person: сам (m), сама́ (f), са́ми (pl)."
+  },
+  {
+   "kind": "pron",
+   "g": "x",
+   "ru": "весь / вся / всё / все",
+   "lemmas": [
+    "весь"
+   ],
+   "en": "all · the whole",
+   "pic": "globe_showing_europe-africa.png",
+   "note": "весь день = the whole day; всё = everything; все = everybody.",
+   "id": "d30w2",
+   "pr": "vyes' / vsya / vsyo / vsye",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Всё хорошо́.",
+     "en": "Everything's fine.",
+     "audio": null
+    },
+    {
+     "ru": "Спаси́бо за всё!",
+     "en": "Thanks for everything!",
+     "audio": null
+    },
+    {
+     "ru": "Все здесь?",
+     "en": "Is everybody here?",
+     "audio": null
+    }
+   ],
+   "tip": "всё (with ё) = everything; все (with е) = everybody."
+  },
+  {
+   "kind": "pron",
+   "g": "x",
+   "ru": "свой",
+   "en": "one's own (my / your / his…)",
+   "pic": "house.png",
+   "note": "Used when the owner is the subject of the sentence: Он лю́бит свою́ семью́ (his own family).",
+   "id": "d30w3",
+   "pr": "svoi",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ка́ждый мо́жет сде́лать свой вы́бор.",
+     "en": "Everyone can make their own choice.",
+     "audio": null
+    },
+    {
+     "ru": "Я забы́л свои́ ключи́.",
+     "en": "I forgot my keys.",
+     "audio": null
+    }
+   ],
+   "tip": "свой replaces мой/твой/его́… when the owner is the subject of the sentence."
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "просыпа́ться / просну́ться",
+   "en": "to wake up",
+   "pic": "alarm_clock.png",
+   "note": "просну́ться: просну́сь, проснёшься… Past: просну́лся.",
+   "id": "d30w4",
+   "table": {
+    "cols": [
+     "",
+     "просыпа́ться (now)",
+     "просну́ться (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "просыпа́юсь",
+      "просну́сь"
+     ],
+     [
+      "ты",
+      "просыпа́ешься",
+      "проснёшься"
+     ],
+     [
+      "он / она́",
+      "просыпа́ется",
+      "проснётся"
+     ],
+     [
+      "мы",
+      "просыпа́емся",
+      "проснёмся"
+     ],
+     [
+      "вы",
+      "просыпа́етесь",
+      "проснётесь"
+     ],
+     [
+      "они́",
+      "просыпа́ются",
+      "просну́тся"
+     ],
+     [
+      "past: он",
+      "просыпа́лся",
+      "просну́лся"
+     ],
+     [
+      "past: она́",
+      "просыпа́лась",
+      "просну́лась"
+     ],
+     [
+      "past: они́",
+      "просыпа́лись",
+      "просну́лись"
+     ],
+     [
+      "command",
+      "просыпа́йся / просыпа́йтесь",
+      "просни́сь / просни́тесь"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "wake up (every day, habit)",
+    "pf": "wake up (once, today)",
+    "ie": {
+     "ru": "Я обы́чно просыпа́юсь в семь.",
+     "en": "I usually wake up at seven.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Сего́дня я просну́лся в де́вять.",
+     "en": "Today I woke up at nine.",
+     "audio": null
+    },
+    "pair": [
+     "просыпа́ться",
+     "просну́ться"
+    ]
+   },
+   "pr": "pra-sih-PA-tsya / pras-NU-tsya",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я просну́лся в шесть.",
+     "en": "I woke up at six.",
+     "audio": null
+    },
+    {
+     "ru": "Просыпа́йся!",
+     "en": "Wake up!",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "просыпа́ться": null,
+    "просну́ться": null,
+    "просыпа́юсь": null,
+    "просну́сь": null,
+    "просыпа́ешься": null,
+    "проснёшься": null,
+    "просыпа́ется": null,
+    "проснётся": null,
+    "просыпа́емся": null,
+    "проснёмся": null,
+    "просыпа́етесь": null,
+    "проснётесь": null,
+    "просыпа́ются": null,
+    "просну́тся": null,
+    "просыпа́лся": null,
+    "просну́лся": null,
+    "просыпа́лась": null,
+    "просну́лась": null,
+    "просыпа́лись": null,
+    "просну́лись": null,
+    "просыпа́йся": null,
+    "просыпа́йтесь": null,
+    "просни́сь": null,
+    "просни́тесь": null
+   },
+   "photo": {
+    "id": "1758611970242-0500758596a8",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "встава́ть / встать",
+   "en": "to get up · to stand up",
+   "pic": "sunrise.png",
+   "note": "встава́ть: встаю́, встаёшь (no -ва- in the present!). встать: вста́ну, вста́нешь.",
+   "id": "d30w5",
+   "table": {
+    "cols": [
+     "",
+     "встава́ть (now)",
+     "встать (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "встаю́",
+      "вста́ну"
+     ],
+     [
+      "ты",
+      "встаёшь",
+      "вста́нешь"
+     ],
+     [
+      "он / она́",
+      "встаёт",
+      "вста́нет"
+     ],
+     [
+      "мы",
+      "встаём",
+      "вста́нем"
+     ],
+     [
+      "вы",
+      "встаёте",
+      "вста́нете"
+     ],
+     [
+      "они́",
+      "встаю́т",
+      "вста́нут"
+     ],
+     [
+      "past: он",
+      "встава́л",
+      "встал"
+     ],
+     [
+      "past: она́",
+      "встава́ла",
+      "вста́ла"
+     ],
+     [
+      "past: они́",
+      "встава́ли",
+      "вста́ли"
+     ],
+     [
+      "command",
+      "встава́й(те)",
+      "встань(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "get up (habit)",
+    "pf": "get up / stand up (once)",
+    "ie": {
+     "ru": "Я встаю́ ра́но.",
+     "en": "I get up early.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Вста́ньте, пожа́луйста.",
+     "en": "Please stand up.",
+     "audio": null
+    },
+    "pair": [
+     "встава́ть",
+     "встать"
+    ]
+   },
+   "pr": "vsta-VAT' / vstat'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я встаю́ в семь.",
+     "en": "I get up at seven.",
+     "audio": null
+    },
+    {
+     "ru": "Пора́ встава́ть!",
+     "en": "Time to get up!",
+     "audio": null
+    }
+   ],
+   "tip": "Present has no -ва-: встаю́, встаёшь, встаёт. Same with дава́ть (даю́) and узнава́ть (узнаю́).",
+   "formAudio": {
+    "встава́ть": null,
+    "встать": null,
+    "встаю́": null,
+    "вста́ну": null,
+    "встаёшь": null,
+    "вста́нешь": null,
+    "встаёт": null,
+    "вста́нет": null,
+    "встаём": null,
+    "вста́нем": null,
+    "встаёте": null,
+    "вста́нете": null,
+    "встаю́т": null,
+    "вста́нут": null,
+    "встава́л": null,
+    "встал": null,
+    "встава́ла": null,
+    "вста́ла": null,
+    "встава́ли": null,
+    "вста́ли": null,
+    "встава́й": null,
+    "встава́йте": null,
+    "встань": null,
+    "встаньте": null
+   },
+   "photo": {
+    "id": "1741202138198-b3d676656f7c",
+    "by": "Bobby Thapa"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "умыва́ться / умы́ться",
+   "en": "to wash (face and hands)",
+   "pic": "droplet.png",
+   "note": "умы́ться: умо́юсь, умо́ешься…",
+   "id": "d30w6",
+   "table": {
+    "cols": [
+     "",
+     "умыва́ться (now)",
+     "умы́ться (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "умыва́юсь",
+      "умо́юсь"
+     ],
+     [
+      "ты",
+      "умыва́ешься",
+      "умо́ешься"
+     ],
+     [
+      "он / она́",
+      "умыва́ется",
+      "умо́ется"
+     ],
+     [
+      "мы",
+      "умыва́емся",
+      "умо́емся"
+     ],
+     [
+      "вы",
+      "умыва́етесь",
+      "умо́етесь"
+     ],
+     [
+      "они́",
+      "умыва́ются",
+      "умо́ются"
+     ],
+     [
+      "past: он",
+      "умыва́лся",
+      "умы́лся"
+     ],
+     [
+      "past: она́",
+      "умыва́лась",
+      "умы́лась"
+     ],
+     [
+      "past: они́",
+      "умыва́лись",
+      "умы́лись"
+     ],
+     [
+      "command",
+      "умыва́йся / умыва́йтесь",
+      "умо́йся / умо́йтесь"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "wash (habit, process)",
+    "pf": "have a wash (done)",
+    "ie": {
+     "ru": "У́тром я умыва́юсь.",
+     "en": "In the morning I wash.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Умо́йся и иди́ за́втракать!",
+     "en": "Have a wash and come to breakfast!",
+     "audio": null
+    },
+    "pair": [
+     "умыва́ться",
+     "умы́ться"
+    ]
+   },
+   "pr": "u-mih-VA-tsya / u-MIH-tsya",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я умыва́юсь холо́дной водо́й.",
+     "en": "I wash with cold water.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "умыва́ться": null,
+    "умы́ться": null,
+    "умыва́юсь": null,
+    "умо́юсь": null,
+    "умыва́ешься": null,
+    "умо́ешься": null,
+    "умыва́ется": null,
+    "умо́ется": null,
+    "умыва́емся": null,
+    "умо́емся": null,
+    "умыва́етесь": null,
+    "умо́етесь": null,
+    "умыва́ются": null,
+    "умо́ются": null,
+    "умыва́лся": null,
+    "умы́лся": null,
+    "умыва́лась": null,
+    "умы́лась": null,
+    "умыва́лись": null,
+    "умы́лись": null,
+    "умыва́йся": null,
+    "умыва́йтесь": null,
+    "умо́йся": null,
+    "умо́йтесь": null
+   },
+   "photo": {
+    "id": "1536098624746-8b23d2a11cd3",
+    "by": "Tadeusz Lakota"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "одева́ться / оде́ться",
+   "en": "to get dressed",
+   "pic": "t-shirt.png",
+   "note": "оде́ться: оде́нусь, оде́нешься… Compare наде́ть (put ON a thing): наде́ть ку́ртку.",
+   "id": "d30w7",
+   "table": {
+    "cols": [
+     "",
+     "одева́ться (now)",
+     "оде́ться (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "одева́юсь",
+      "оде́нусь"
+     ],
+     [
+      "ты",
+      "одева́ешься",
+      "оде́нешься"
+     ],
+     [
+      "он / она́",
+      "одева́ется",
+      "оде́нется"
+     ],
+     [
+      "мы",
+      "одева́емся",
+      "оде́немся"
+     ],
+     [
+      "вы",
+      "одева́етесь",
+      "оде́нетесь"
+     ],
+     [
+      "они́",
+      "одева́ются",
+      "оде́нутся"
+     ],
+     [
+      "past: он",
+      "одева́лся",
+      "оде́лся"
+     ],
+     [
+      "past: она́",
+      "одева́лась",
+      "оде́лась"
+     ],
+     [
+      "past: они́",
+      "одева́лись",
+      "оде́лись"
+     ],
+     [
+      "command",
+      "одева́йся / одева́йтесь",
+      "оде́нься / оде́ньтесь"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "get dressed (habit, process)",
+    "pf": "get dressed (done)",
+    "ie": {
+     "ru": "Я бы́стро одева́юсь.",
+     "en": "I get dressed quickly.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Оде́нься тепло́!",
+     "en": "Get dressed warmly!",
+     "audio": null
+    },
+    "pair": [
+     "одева́ться",
+     "оде́ться"
+    ]
+   },
+   "pr": "a-di-VA-tsya / a-DYE-tsya",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Оде́нься тепле́е!",
+     "en": "Dress warmer!",
+     "audio": null
+    },
+    {
+     "ru": "Я оде́лся и вы́шел.",
+     "en": "I got dressed and went out.",
+     "audio": null
+    }
+   ],
+   "tip": "оде́ться = dress yourself; наде́ть = put something on (наде́ть ша́пку).",
+   "formAudio": {
+    "одева́ться": null,
+    "оде́ться": null,
+    "одева́юсь": null,
+    "оде́нусь": null,
+    "одева́ешься": null,
+    "оде́нешься": null,
+    "одева́ется": null,
+    "оде́нется": null,
+    "одева́емся": null,
+    "оде́немся": null,
+    "одева́етесь": null,
+    "оде́нетесь": null,
+    "одева́ются": null,
+    "оде́нутся": null,
+    "одева́лся": null,
+    "оде́лся": null,
+    "одева́лась": null,
+    "оде́лась": null,
+    "одева́лись": null,
+    "оде́лись": null,
+    "одева́йся": null,
+    "одева́йтесь": null,
+    "оде́нься": null,
+    "оде́ньтесь": null
+   },
+   "photo": {
+    "id": "1766763845383-8b774c8869ce",
+    "by": "Sushanta Rokka"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "за́втракать / поза́втракать",
+   "en": "to have breakfast",
+   "pic": "pancakes.png",
+   "note": "Regular, like чита́ть: за́втракаю, за́втракаешь.",
+   "id": "d30w8",
+   "table": {
+    "cols": [
+     "",
+     "за́втракать (now)",
+     "поза́втракать (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "за́втракаю",
+      "поза́втракаю"
+     ],
+     [
+      "ты",
+      "за́втракаешь",
+      "поза́втракаешь"
+     ],
+     [
+      "он / она́",
+      "за́втракает",
+      "поза́втракает"
+     ],
+     [
+      "мы",
+      "за́втракаем",
+      "поза́втракаем"
+     ],
+     [
+      "вы",
+      "за́втракаете",
+      "поза́втракаете"
+     ],
+     [
+      "они́",
+      "за́втракают",
+      "поза́втракают"
+     ],
+     [
+      "past: он",
+      "за́втракал",
+      "поза́втракал"
+     ],
+     [
+      "past: она́",
+      "за́втракала",
+      "поза́втракала"
+     ],
+     [
+      "past: они́",
+      "за́втракали",
+      "поза́втракали"
+     ],
+     [
+      "command",
+      "за́втракай(те)",
+      "поза́втракай(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "have breakfast (habit)",
+    "pf": "have had breakfast (done)",
+    "ie": {
+     "ru": "Я за́втракаю в во́семь.",
+     "en": "I have breakfast at eight.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Ты уже́ поза́втракал?",
+     "en": "Have you had breakfast yet?",
+     "audio": null
+    },
+    "pair": [
+     "за́втракать",
+     "поза́втракать"
+    ]
+   },
+   "pr": "ZAVT-ra-kat' / pa-ZAVT-ra-kat'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты уже́ поза́втракал?",
+     "en": "Have you had breakfast yet?",
+     "audio": null
+    },
+    {
+     "ru": "Я не за́втракаю.",
+     "en": "I don't eat breakfast.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "за́втракать": null,
+    "поза́втракать": null,
+    "за́втракаю": null,
+    "поза́втракаю": null,
+    "за́втракаешь": null,
+    "поза́втракаешь": null,
+    "за́втракает": null,
+    "поза́втракает": null,
+    "за́втракаем": null,
+    "поза́втракаем": null,
+    "за́втракаете": null,
+    "поза́втракаете": null,
+    "за́втракают": null,
+    "поза́втракают": null,
+    "за́втракал": null,
+    "поза́втракал": null,
+    "за́втракала": null,
+    "поза́втракала": null,
+    "за́втракали": null,
+    "поза́втракали": null,
+    "за́втракай": null,
+    "за́втракайте": null,
+    "поза́втракай": null,
+    "поза́втракайте": null
+   },
+   "photo": {
+    "id": "1504754524776-8f4f37790ca0",
+    "by": "Rachel Park"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "обе́дать / пообе́дать",
+   "en": "to have lunch",
+   "pic": "fork_and_knife_with_plate.png",
+   "note": "обе́д = lunch (the main midday meal).",
+   "id": "d30w9",
+   "table": {
+    "cols": [
+     "",
+     "обе́дать (now)",
+     "пообе́дать (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "обе́даю",
+      "пообе́даю"
+     ],
+     [
+      "ты",
+      "обе́даешь",
+      "пообе́даешь"
+     ],
+     [
+      "он / она́",
+      "обе́дает",
+      "пообе́дает"
+     ],
+     [
+      "мы",
+      "обе́даем",
+      "пообе́даем"
+     ],
+     [
+      "вы",
+      "обе́даете",
+      "пообе́даете"
+     ],
+     [
+      "они́",
+      "обе́дают",
+      "пообе́дают"
+     ],
+     [
+      "past: он",
+      "обе́дал",
+      "пообе́дал"
+     ],
+     [
+      "past: она́",
+      "обе́дала",
+      "пообе́дала"
+     ],
+     [
+      "past: они́",
+      "обе́дали",
+      "пообе́дали"
+     ],
+     [
+      "command",
+      "обе́дай(те)",
+      "пообе́дай(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "have lunch (habit)",
+    "pf": "have lunch (once, done)",
+    "ie": {
+     "ru": "Я обе́даю в университе́те.",
+     "en": "I have lunch at the university.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Пойдём пообе́даем!",
+     "en": "Let's go and have lunch!",
+     "audio": null
+    },
+    "pair": [
+     "обе́дать",
+     "пообе́дать"
+    ]
+   },
+   "pr": "a-BYE-dat' / pa-a-BYE-dat'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Где ты обе́даешь?",
+     "en": "Where do you have lunch?",
+     "audio": null
+    },
+    {
+     "ru": "Дава́й пообе́даем вме́сте.",
+     "en": "Let's have lunch together.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "обе́дать": null,
+    "пообе́дать": null,
+    "обе́даю": null,
+    "пообе́даю": null,
+    "обе́даешь": null,
+    "пообе́даешь": null,
+    "обе́дает": null,
+    "пообе́дает": null,
+    "обе́даем": null,
+    "пообе́даем": null,
+    "обе́даете": null,
+    "пообе́даете": null,
+    "обе́дают": null,
+    "пообе́дают": null,
+    "обе́дал": null,
+    "пообе́дал": null,
+    "обе́дала": null,
+    "пообе́дала": null,
+    "обе́дали": null,
+    "пообе́дали": null,
+    "обе́дай": null,
+    "обе́дайте": null,
+    "пообе́дай": null,
+    "пообе́дайте": null
+   },
+   "photo": {
+    "id": "1424847651672-bf20a4b0982b",
+    "by": "Ali Inay"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "у́жинать / поу́жинать",
+   "en": "to have dinner",
+   "pic": "spaghetti.png",
+   "note": "у́жин = dinner (evening meal).",
+   "id": "d30w10",
+   "table": {
+    "cols": [
+     "",
+     "у́жинать (now)",
+     "поу́жинать (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "у́жинаю",
+      "поу́жинаю"
+     ],
+     [
+      "ты",
+      "у́жинаешь",
+      "поу́жинаешь"
+     ],
+     [
+      "он / она́",
+      "у́жинает",
+      "поу́жинает"
+     ],
+     [
+      "мы",
+      "у́жинаем",
+      "поу́жинаем"
+     ],
+     [
+      "вы",
+      "у́жинаете",
+      "поу́жинаете"
+     ],
+     [
+      "они́",
+      "у́жинают",
+      "поу́жинают"
+     ],
+     [
+      "past: он",
+      "у́жинал",
+      "поу́жинал"
+     ],
+     [
+      "past: она́",
+      "у́жинала",
+      "поу́жинала"
+     ],
+     [
+      "past: они́",
+      "у́жинали",
+      "поу́жинали"
+     ],
+     [
+      "command",
+      "у́жинай(те)",
+      "поу́жинай(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "have dinner (habit)",
+    "pf": "have dinner (once, done)",
+    "ie": {
+     "ru": "Мы у́жинаем в семь.",
+     "en": "We have dinner at seven.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Мы уже́ поу́жинали.",
+     "en": "We've already had dinner.",
+     "audio": null
+    },
+    "pair": [
+     "у́жинать",
+     "поу́жинать"
+    ]
+   },
+   "pr": "U-zhi-nat' / pa-U-zhi-nat'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Что на у́жин?",
+     "en": "What's for dinner?",
+     "audio": null
+    },
+    {
+     "ru": "Мы поу́жинали в кафе́.",
+     "en": "We had dinner in a café.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "у́жинать": null,
+    "поу́жинать": null,
+    "у́жинаю": null,
+    "поу́жинаю": null,
+    "у́жинаешь": null,
+    "поу́жинаешь": null,
+    "у́жинает": null,
+    "поу́жинает": null,
+    "у́жинаем": null,
+    "поу́жинаем": null,
+    "у́жинаете": null,
+    "поу́жинаете": null,
+    "у́жинают": null,
+    "поу́жинают": null,
+    "у́жинал": null,
+    "поу́жинал": null,
+    "у́жинала": null,
+    "поу́жинала": null,
+    "у́жинали": null,
+    "поу́жинали": null,
+    "у́жинай": null,
+    "у́жинайте": null,
+    "поу́жинай": null,
+    "поу́жинайте": null
+   },
+   "photo": {
+    "id": "1630527152680-500b5453fb04",
+    "by": "Karen Sewell"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "ложи́ться / лечь",
+   "en": "to lie down · to go to bed",
+   "pic": "bed.png",
+   "note": "ложи́ться спать = go to bed. лечь: ля́гу, ля́жешь… Past: лёг, легла́.",
+   "id": "d30w11",
+   "table": {
+    "cols": [
+     "",
+     "ложи́ться (now)",
+     "лечь (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "ложу́сь",
+      "ля́гу"
+     ],
+     [
+      "ты",
+      "ложи́шься",
+      "ля́жешь"
+     ],
+     [
+      "он / она́",
+      "ложи́тся",
+      "ля́жет"
+     ],
+     [
+      "мы",
+      "ложи́мся",
+      "ля́жем"
+     ],
+     [
+      "вы",
+      "ложи́тесь",
+      "ля́жете"
+     ],
+     [
+      "они́",
+      "ложа́тся",
+      "ля́гут"
+     ],
+     [
+      "past: он",
+      "ложи́лся",
+      "лёг"
+     ],
+     [
+      "past: она́",
+      "ложи́лась",
+      "легла́"
+     ],
+     [
+      "past: они́",
+      "ложи́лись",
+      "легли́"
+     ],
+     [
+      "command",
+      "ложи́сь / ложи́тесь",
+      "ляг(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "go to bed / lie down (habit)",
+    "pf": "go to bed (once)",
+    "ie": {
+     "ru": "Я ложу́сь спать в оди́ннадцать.",
+     "en": "I go to bed at eleven.",
+     "audio": "a650c58a6e.mp3"
+    },
+    "pe": {
+     "ru": "Вчера́ я лёг по́здно.",
+     "en": "Yesterday I went to bed late.",
+     "audio": null
+    },
+    "pair": [
+     "ложи́ться",
+     "лечь"
+    ]
+   },
+   "pr": "la-ZHI-tsya / lyech'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я ложу́сь спать в оди́ннадцать.",
+     "en": "I go to bed at eleven.",
+     "audio": "a650c58a6e.mp3"
+    },
+    {
+     "ru": "Ложи́сь спать, уже́ по́здно.",
+     "en": "Go to bed, it's already late.",
+     "audio": null
+    }
+   ],
+   "tip": "лечь has an irregular past: лёг, легла́, легли́.",
+   "formAudio": {
+    "ложи́ться": null,
+    "лечь": null,
+    "ложу́сь": null,
+    "ля́гу": null,
+    "ложи́шься": null,
+    "ля́жешь": null,
+    "ложи́тся": null,
+    "ля́жет": null,
+    "ложи́мся": null,
+    "ля́жем": null,
+    "ложи́тесь": null,
+    "ля́жете": null,
+    "ложа́тся": null,
+    "ля́гут": null,
+    "ложи́лся": null,
+    "лёг": null,
+    "ложи́лась": null,
+    "легла́": null,
+    "ложи́лись": null,
+    "легли́": null,
+    "ложи́сь": null,
+    "ляг": null,
+    "лягте": null
+   },
+   "photo": {
+    "id": "1637095149475-1b5b1e1b3571",
+    "by": "Alvaro Palacios"
+   }
+  },
+  {
+   "kind": "adv",
+   "g": "x",
+   "ru": "обы́чно",
+   "en": "usually",
+   "pic": "repeat_button.png",
+   "note": "Goes with imperfective verbs: Я обы́чно встаю́ в семь.",
+   "id": "d30w12",
+   "pr": "a-BIHCH-na",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я обы́чно встаю́ ра́но.",
+     "en": "I usually get up early.",
+     "audio": null
+    },
+    {
+     "ru": "Как обы́чно!",
+     "en": "As usual!",
+     "audio": null
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "h": "-ся verbs: doing it to yourself",
+   "lines": [
+    "умыва́ться = wash yourself, одева́ться = dress yourself, просыпа́ться = wake (yourself) up.",
+    "-ся after a consonant, -сь after a vowel: одева́юсь, одева́ешься, одева́ется, одева́емся, одева́етесь, одева́ются.",
+    "Without -ся the verb takes an object: одева́ть ребёнка (dress a child)."
+   ]
+  },
+  {
+   "h": "сам and весь",
+   "lines": [
+    "сам = by myself / in person: Я сам. Она́ сама́. Они́ са́ми.",
+    "весь day / year: весь день, всю неде́лю, всё у́тро, все дни.",
+    "всё = everything; все = everyone. Всё в поря́дке = everything is OK."
+   ]
+  },
+  {
+   "h": "свой — my own, his own…",
+   "lines": [
+    "Use свой when the owner is the subject of the same sentence: Я люблю́ свою́ семью́. Он звони́т своему́ дру́гу.",
+    "In the nominative (the subject itself) don't use свой: Моя́ семья́ больша́я (not своя́)."
+   ]
+  },
+  {
+   "h": "Habit vs one time",
+   "lines": [
+    "Every day / usually / often → imperfective: Я обы́чно встаю́ в семь.",
+    "Today / once / a result → perfective: Сего́дня я встал в де́вять."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "весь — every case",
+   "cols": [
+    "",
+    "masc.",
+    "fem.",
+    "neuter",
+    "plural"
+   ],
+   "rows": [
+    [
+     "nom.",
+     "весь",
+     "вся",
+     "всё",
+     "все"
+    ],
+    [
+     "gen.",
+     "всего́",
+     "всей",
+     "всего́",
+     "всех"
+    ],
+    [
+     "dat.",
+     "всему́",
+     "всей",
+     "всему́",
+     "всем"
+    ],
+    [
+     "acc.",
+     "весь / всего́",
+     "всю",
+     "всё",
+     "все / всех"
+    ],
+    [
+     "instr.",
+     "всем",
+     "всей",
+     "всем",
+     "все́ми"
+    ],
+    [
+     "prep.",
+     "(обо) всём",
+     "всей",
+     "всём",
+     "всех"
+    ]
+   ]
+  },
+  {
+   "title": "Reflexive verb: одева́ться",
+   "cols": [
+    "",
+    "present"
+   ],
+   "rows": [
+    [
+     "я",
+     "одева́юсь"
+    ],
+    [
+     "ты",
+     "одева́ешься"
+    ],
+    [
+     "он / она́",
+     "одева́ется"
+    ],
+    [
+     "мы",
+     "одева́емся"
+    ],
+    [
+     "вы",
+     "одева́етесь"
+    ],
+    [
+     "они́",
+     "одева́ются"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d30w1",
+   "ru": "Я сам пригото́вил у́жин.",
+   "en": "I cooked dinner myself.",
+   "pics": [
+    "person_standing.png",
+    "spaghetti.png"
+   ],
+   "why": [
+    "сам — agrees with я (a man). A woman: сама́."
+   ],
+   "id": "d30s1",
+   "pr": "ya sam pri-ga-TO-vil U-zhin",
+   "audio": null,
+   "photo": {
+    "id": "1556908153-1055164fe2df",
+    "by": "Le Creuset"
+   }
+  },
+  {
+   "word": "d30w1",
+   "ru": "Она́ сама́ сде́лала э́то.",
+   "en": "She did it herself.",
+   "pics": [
+    "person_standing.png",
+    "check_mark_button.png"
+   ],
+   "why": [
+    "сама́ — feminine."
+   ],
+   "id": "d30s2",
+   "pr": "a-NA sa-MA ZDYE-la-la E-ta",
+   "audio": null,
+   "photo": {
+    "id": "1592837613828-4b65deb44f15",
+    "by": "Loes Klinker"
+   }
+  },
+  {
+   "word": "d30w1",
+   "ru": "Мы са́ми не зна́ем.",
+   "en": "We don't know ourselves.",
+   "pics": [
+    "person_standing.png",
+    "man_shrugging.png"
+   ],
+   "why": [
+    "са́ми — plural."
+   ],
+   "id": "d30s3",
+   "pr": "mih SA-mi ni ZNA-yem",
+   "audio": null,
+   "photo": {
+    "id": "1780967877230-db74fabf382b",
+    "by": "Jameson Berrios"
+   }
+  },
+  {
+   "word": "d30w2",
+   "ru": "Я рабо́тал весь день.",
+   "en": "I worked the whole day.",
+   "pics": [
+    "globe_showing_europe-africa.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "весь день — accusative of time: how long."
+   ],
+   "id": "d30s4",
+   "pr": "ya ra-BO-tal vyes' dyen'",
+   "audio": null,
+   "photo": {
+    "id": "1758520145147-c30bc656f314",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d30w2",
+   "ru": "Я прочита́л всю кни́гу.",
+   "en": "I read the whole book.",
+   "pics": [
+    "globe_showing_europe-africa.png",
+    "open_book.png"
+   ],
+   "why": [
+    "всю — feminine accusative of весь."
+   ],
+   "id": "d30s5",
+   "pr": "ya pra-chi-TAL vsyu KNI-gu",
+   "audio": null,
+   "photo": {
+    "id": "1519764340700-3db40311f21e",
+    "by": "Thought Catalog"
+   }
+  },
+  {
+   "word": "d30w2",
+   "ru": "Всё хорошо́!",
+   "en": "Everything is fine!",
+   "pics": [
+    "globe_showing_europe-africa.png",
+    "thumbs_up.png"
+   ],
+   "why": [
+    "всё — everything (neuter)."
+   ],
+   "id": "d30s6",
+   "pr": "vsyo kha-ra-SHO",
+   "audio": null,
+   "photo": {
+    "id": "1520853504280-249b72dc947c",
+    "by": "Aziz Acharki"
+   }
+  },
+  {
+   "word": "d30w2",
+   "ru": "Все студе́нты здесь.",
+   "en": "All the students are here.",
+   "pics": [
+    "globe_showing_europe-africa.png",
+    "graduation_cap.png"
+   ],
+   "why": [
+    "все — plural: everybody / all."
+   ],
+   "id": "d30s7",
+   "pr": "vsye stu-DYEN-tih zdyes'",
+   "audio": null,
+   "photo": {
+    "id": "1778877035014-98c41b7c1460",
+    "by": "Ufoma Ojo"
+   }
+  },
+  {
+   "word": "d30w3",
+   "ru": "Он звони́т свое́й ма́ме ка́ждый день.",
+   "en": "He calls his (own) mum every day.",
+   "pics": [
+    "house.png",
+    "telephone_receiver.png"
+   ],
+   "why": [
+    "свое́й ма́ме — his OWN mum. его́ ма́ме could mean someone else's."
+   ],
+   "id": "d30s8",
+   "pr": "on zva-NIT sva-YEI MA-mye KAZH-dih dyen'",
+   "audio": null,
+   "photo": {
+    "id": "1707139051019-dee0b357f9dd",
+    "by": "Kiril Krsteski"
+   }
+  },
+  {
+   "word": "d30w3",
+   "ru": "Я забы́л свой телефо́н.",
+   "en": "I forgot my phone.",
+   "pics": [
+    "house.png",
+    "mobile_phone.png"
+   ],
+   "why": [
+    "свой — the owner is the subject (я)."
+   ],
+   "id": "d30s9",
+   "pr": "ya za-BIHL svoi ti-li-FON",
+   "audio": null,
+   "photo": {
+    "id": "1546027658-7aa750153465",
+    "by": "Claudio Schwarz"
+   }
+  },
+  {
+   "word": "d30w4",
+   "ru": "Я обы́чно просыпа́юсь в семь.",
+   "en": "I usually wake up at seven.",
+   "pics": [
+    "alarm_clock.png",
+    "num_7.png"
+   ],
+   "why": [
+    "просыпа́юсь — imperfective: a habit."
+   ],
+   "id": "d30s10",
+   "pr": "ya a-BIHCH-na pra-sih-PA-yus' v syem'",
+   "audio": null,
+   "photo": {
+    "id": "1609775436218-78e51e5e61dd",
+    "by": "mostafa mahmoudi"
+   }
+  },
+  {
+   "word": "d30w4",
+   "ru": "Сего́дня я просну́лся по́здно.",
+   "en": "Today I woke up late.",
+   "pics": [
+    "alarm_clock.png",
+    "sleeping_face.png"
+   ],
+   "why": [
+    "просну́лся — perfective: one time."
+   ],
+   "id": "d30s11",
+   "pr": "si-VOD-nya ya pras-NUL-sya POZD-na",
+   "audio": null,
+   "photo": {
+    "id": "1721815714586-73849a2a163b",
+    "by": "Solving Healthcare"
+   }
+  },
+  {
+   "word": "d30w5",
+   "ru": "Я встаю́ ра́но.",
+   "en": "I get up early.",
+   "pics": [
+    "sunrise.png",
+    "alarm_clock.png"
+   ],
+   "why": [
+    "встаю́ — no -ва- in the present."
+   ],
+   "id": "d30s12",
+   "pr": "ya vsta-YU RA-na",
+   "audio": null,
+   "photo": {
+    "id": "1534432189786-f47e376dc8c7",
+    "by": "Safa"
+   }
+  },
+  {
+   "word": "d30w5",
+   "ru": "Вста́ньте, пожа́луйста!",
+   "en": "Please stand up!",
+   "pics": [
+    "sunrise.png",
+    "person_standing.png"
+   ],
+   "why": [
+    "Вста́ньте — command of встать."
+   ],
+   "id": "d30s13",
+   "pr": "VSTAN'-tye pa-ZHA-lus-ta",
+   "audio": null,
+   "photo": {
+    "id": "1760121788536-9797394e210e",
+    "by": "Zsófia Hajnal"
+   }
+  },
+  {
+   "word": "d30w6",
+   "ru": "Пото́м я умыва́юсь.",
+   "en": "Then I wash.",
+   "pics": [
+    "droplet.png",
+    "bathtub.png"
+   ],
+   "why": [
+    "-ся verbs: the action is done to yourself."
+   ],
+   "id": "d30s14",
+   "pr": "pa-TOM ya u-mih-VA-yus'",
+   "audio": null,
+   "photo": {
+    "id": "1566812868134-e2a791e14129",
+    "by": "Trần Toàn"
+   }
+  },
+  {
+   "word": "d30w7",
+   "ru": "Я бы́стро одева́юсь.",
+   "en": "I get dressed quickly.",
+   "pics": [
+    "t-shirt.png",
+    "high_voltage.png"
+   ],
+   "why": [
+    "одева́ться — dress yourself."
+   ],
+   "id": "d30s15",
+   "pr": "ya BIHST-ra a-di-VA-yus'",
+   "audio": null,
+   "photo": {
+    "id": "1764269714788-13a6f45c6272",
+    "by": "Fotógrafo Samuel Cruz"
+   }
+  },
+  {
+   "word": "d30w7",
+   "ru": "Оде́нься тепло́, на у́лице хо́лодно.",
+   "en": "Dress warmly, it's cold outside.",
+   "pics": [
+    "coat.png",
+    "snowflake.png"
+   ],
+   "why": [
+    "Оде́нься — command (ты) of оде́ться."
+   ],
+   "id": "d30s16",
+   "pr": "a-DYEN'-sya tip-LO na U-li-tse KHO-lad-na",
+   "audio": null,
+   "photo": {
+    "id": "1768016288075-5f9dcf7759f0",
+    "by": "Vikram Vicky"
+   }
+  },
+  {
+   "word": "d30w8",
+   "ru": "Я за́втракаю на ку́хне.",
+   "en": "I have breakfast in the kitchen.",
+   "pics": [
+    "pancakes.png",
+    "cooking.png"
+   ],
+   "why": [
+    "за́втракать — a regular verb."
+   ],
+   "id": "d30s17",
+   "pr": "ya ZAVT-ra-ka-yu na KUKH-nye",
+   "audio": null,
+   "photo": {
+    "id": "1779905329048-bfee07e73f3f",
+    "by": "Gennady Zakharin"
+   }
+  },
+  {
+   "word": "d30w8",
+   "ru": "Ты уже́ поза́втракал?",
+   "en": "Have you had breakfast already?",
+   "pics": [
+    "pancakes.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "поза́втракал — perfective: is it done?"
+   ],
+   "id": "d30s18",
+   "pr": "tih u-ZHE pa-ZAVT-ra-kal",
+   "audio": null,
+   "photo": {
+    "id": "1621523132966-19f711d565d1",
+    "by": "Colin Michel"
+   }
+  },
+  {
+   "word": "d30w9",
+   "ru": "Я обе́даю в университе́те.",
+   "en": "I have lunch at the university.",
+   "pics": [
+    "fork_and_knife_with_plate.png",
+    "school.png"
+   ],
+   "why": [
+    "обе́дать — imperfective: usually."
+   ],
+   "id": "d30s19",
+   "pr": "ya a-BYE-da-yu v u-ni-vir-si-TYE-tye",
+   "audio": null,
+   "photo": {
+    "id": "1670348060135-d4c6662b4138",
+    "by": "Andres Gavino"
+   }
+  },
+  {
+   "word": "d30w9",
+   "ru": "Пойдём пообе́даем!",
+   "en": "Let's go and have lunch!",
+   "pics": [
+    "fork_and_knife_with_plate.png",
+    "person_walking.png"
+   ],
+   "why": [
+    "Пойдём + perfective we-form = let's (go and) …"
+   ],
+   "id": "d30s20",
+   "pr": "pai-DYOM pa-a-BYE-da-yem",
+   "audio": null,
+   "photo": {
+    "id": "1685879226944-30c32b186aa7",
+    "by": "Anastasiya Badun"
+   }
+  },
+  {
+   "word": "d30w10",
+   "ru": "Мы у́жинаем в семь.",
+   "en": "We have dinner at seven.",
+   "pics": [
+    "spaghetti.png",
+    "num_7.png"
+   ],
+   "why": [
+    "у́жинаем — we-form."
+   ],
+   "id": "d30s21",
+   "pr": "mih U-zhi-na-yem v syem'",
+   "audio": null,
+   "photo": {
+    "id": "1760594308930-06b631dd916b",
+    "by": "Andrey Ilkevich"
+   }
+  },
+  {
+   "word": "d30w11",
+   "ru": "Я ложу́сь спать в оди́ннадцать.",
+   "en": "I go to bed at eleven.",
+   "pics": [
+    "bed.png",
+    "crescent_moon.png"
+   ],
+   "why": [
+    "ложи́ться спать = to go to bed."
+   ],
+   "id": "d30s22",
+   "pr": "ya la-ZHUS' spat' v a-DI-na-tsat'",
+   "audio": "a650c58a6e.mp3",
+   "photo": {
+    "id": "1595516239376-c777c32a72a4",
+    "by": "Catherine Hughes"
+   }
+  },
+  {
+   "word": "d30w11",
+   "ru": "Вчера́ я лёг по́здно.",
+   "en": "Yesterday I went to bed late.",
+   "pics": [
+    "bed.png",
+    "owl.png"
+   ],
+   "why": [
+    "лёг — irregular past of лечь (no л at the end!)."
+   ],
+   "id": "d30s23",
+   "pr": "fchi-RA ya lyok POZD-na",
+   "audio": null,
+   "photo": {
+    "id": "1617299263454-3f1b584c89f3",
+    "by": "Abdul Artega"
+   }
+  },
+  {
+   "word": "d30w12",
+   "ru": "Что ты обы́чно де́лаешь ве́чером?",
+   "en": "What do you usually do in the evening?",
+   "pics": [
+    "repeat_button.png",
+    "crescent_moon.png"
+   ],
+   "why": [
+    "обы́чно + imperfective."
+   ],
+   "id": "d30s24",
+   "pr": "shto tih a-BIHCH-na DYE-la-yesh' VYE-chi-ram",
+   "audio": null,
+   "photo": {
+    "id": "1639300505533-9921527d6a50",
+    "by": "Kevin Yudhistira Alloni"
+   }
+  },
+  {
+   "mk": "Он {сам} всё сде́лал.",
+   "g": "x",
+   "case": "сам / сама́ / са́ми",
+   "en": "He did everything himself.",
+   "pics": [
+    "person_standing.png",
+    "check_mark_button.png"
+   ],
+   "why": [
+    "сам agrees with он."
+   ],
+   "id": "d30s25",
+   "ru": "Он сам всё сде́лал.",
+   "pr": "on sam vsyo ZDYE-lal",
+   "audio": null,
+   "photo": {
+    "id": "1671725501835-afb7bd1f21ed",
+    "by": "Windows"
+   }
+  },
+  {
+   "mk": "Я учу́ ру́сский {весь} год.",
+   "g": "x",
+   "case": "весь / вся / всё / все",
+   "en": "I've been learning Russian the whole year.",
+   "pics": [
+    "globe_showing_europe-africa.png",
+    "spiral_calendar.png"
+   ],
+   "why": [
+    "весь with a masculine noun (год)."
+   ],
+   "id": "d30s26",
+   "ru": "Я учу́ ру́сский весь год.",
+   "pr": "ya u-CHU RUS-kiy vyes' got",
+   "audio": null,
+   "photo": {
+    "id": "1573848855919-9abecc93e456",
+    "by": "Brando Makes Branding"
+   }
+  },
+  {
+   "mk": "Она́ лю́бит {сво|ю́} рабо́ту.",
+   "g": "x",
+   "case": "свой → своего́, свою́…",
+   "en": "She loves her (own) work.",
+   "pics": [
+    "house.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "свой agrees with the thing (рабо́ту, feminine accusative): свою́."
+   ],
+   "id": "d30s27",
+   "ru": "Она́ лю́бит свою́ рабо́ту.",
+   "pr": "a-NA LYU-bit sva-YU ra-BO-tu",
+   "audio": null,
+   "photo": {
+    "id": "1633279309534-f761427548b6",
+    "by": "Umar ben"
+   }
+  },
+  {
+   "mk": "Я {встаю́} в семь, а сего́дня {встал} в де́вять.",
+   "g": "x",
+   "case": "habit vs one time",
+   "en": "I get up at seven, but today I got up at nine.",
+   "pics": [
+    "sunrise.png",
+    "alarm_clock.png"
+   ],
+   "why": [
+    "Habit → imperfective (встаю́), one time → perfective (встал)."
+   ],
+   "id": "d30s28",
+   "ru": "Я встаю́ в семь, а сего́дня встал в де́вять.",
+   "pr": "ya vsta-YU v syem' a si-VOD-nya vstal v DYE-vyat'",
+   "audio": null,
+   "photo": {
+    "id": "1549675584-c22bde15df72",
+    "by": "CHUTTERSNAP"
+   }
+  }
+ ]
+}

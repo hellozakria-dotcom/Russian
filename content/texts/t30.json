@@ -1,0 +1,285 @@
+{
+ "id": 30,
+ "kind": "story",
+ "title": "Мой обы́чный день",
+ "en": "My usual day",
+ "level": "A2",
+ "after": 30,
+ "pic": "Alarm clock",
+ "sentences": [
+  {
+   "ru": "Обы́чно я просыпа́юсь в шесть часо́в.",
+   "en": "I usually wake up at six o'clock.",
+   "photo": {
+    "id": "1698502574196-6df6636782c0",
+    "by": "Indra Projects"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я встаю́, умыва́юсь и молю́сь.",
+   "en": "I get up, wash and pray.",
+   "photo": {
+    "id": "1761958150507-7bcc80840cf9",
+    "by": "Ahmed Nishaath"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Пото́м я одева́юсь и за́втракаю на ку́хне.",
+   "en": "Then I get dressed and have breakfast in the kitchen.",
+   "photo": {
+    "id": "1769437238251-cd3517d8d97a",
+    "by": "Alan Jiang"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В во́семь я е́ду в университе́т на трамва́е.",
+   "en": "At eight I go to the university by tram.",
+   "photo": {
+    "id": "1755628338066-991f724a18bd",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я обе́даю с друзья́ми в столо́вой.",
+   "en": "I have lunch with friends in the canteen.",
+   "photo": {
+    "id": "1687709645238-0470ff08a6bf",
+    "by": "Shashank Raghuvanshi"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "По́сле ле́кций я сам гото́влю у́жин.",
+   "en": "After lectures I cook dinner myself.",
+   "photo": {
+    "id": "1527034010651-8dcf514bd147",
+    "by": "Aaron Thomas"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ве́чером я весь час учу́ ру́сские слова́.",
+   "en": "In the evening I spend a whole hour learning Russian words.",
+   "photo": {
+    "id": "1591195852468-03a01d1375d6",
+    "by": "engin akyurt"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я звоню́ свое́й ма́ме и расска́зываю ей обо всём.",
+   "en": "I call my mum and tell her about everything.",
+   "photo": {
+    "id": "1758598304704-8dc72fe16003",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В оди́ннадцать я ложу́сь спать.",
+   "en": "At eleven I go to bed.",
+   "photo": {
+    "id": "1559575478-195bd74b0a57",
+    "by": "Maks Styazhkin"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Но вчера́ я лёг в час но́чи, потому́ что смотре́л футбо́л!",
+   "en": "But yesterday I went to bed at one in the morning because I was watching football!",
+   "photo": {
+    "id": "1671368913134-c211bc02487f",
+    "by": "Amit Lahav"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "одиннадцать": {
+   "w": "оди́ннадцать",
+   "lemma": "оди́ннадцать",
+   "en": "eleven"
+  },
+  "русские": {
+   "w": "ру́сские",
+   "lemma": "ру́сский",
+   "en": "Russian",
+   "info": "accusative plural"
+  },
+  "спать": {
+   "w": "спать",
+   "lemma": "спать",
+   "en": "to sleep",
+   "info": "ложи́ться спать = go to bed"
+  },
+  "обычно": {
+   "w": "обы́чно",
+   "lemma": "обы́чно",
+   "en": "usually"
+  },
+  "просыпаюсь": {
+   "w": "просыпа́юсь",
+   "lemma": "просыпа́ться",
+   "en": "(I) wake up"
+  },
+  "часов": {
+   "w": "часо́в",
+   "lemma": "час",
+   "en": "o'clock · hours",
+   "info": "5+ → genitive plural"
+  },
+  "встаю": {
+   "w": "встаю́",
+   "lemma": "встава́ть",
+   "en": "(I) get up"
+  },
+  "умываюсь": {
+   "w": "умыва́юсь",
+   "lemma": "умыва́ться",
+   "en": "(I) wash"
+  },
+  "молюсь": {
+   "w": "молю́сь",
+   "lemma": "моли́ться",
+   "en": "(I) pray"
+  },
+  "одеваюсь": {
+   "w": "одева́юсь",
+   "lemma": "одева́ться",
+   "en": "(I) get dressed"
+  },
+  "завтракаю": {
+   "w": "за́втракаю",
+   "lemma": "за́втракать",
+   "en": "(I) have breakfast"
+  },
+  "кухне": {
+   "w": "ку́хне",
+   "lemma": "ку́хня",
+   "en": "kitchen",
+   "info": "на ку́хне"
+  },
+  "трамвае": {
+   "w": "трамва́е",
+   "lemma": "трамва́й",
+   "en": "tram",
+   "info": "на + prepositional"
+  },
+  "обедаю": {
+   "w": "обе́даю",
+   "lemma": "обе́дать",
+   "en": "(I) have lunch"
+  },
+  "друзьями": {
+   "w": "друзья́ми",
+   "lemma": "друг",
+   "en": "friends",
+   "info": "с + instrumental plural"
+  },
+  "столовой": {
+   "w": "столо́вой",
+   "lemma": "столо́вая",
+   "en": "canteen",
+   "info": "в + prepositional"
+  },
+  "лекций": {
+   "w": "ле́кций",
+   "lemma": "ле́кция",
+   "en": "lectures",
+   "info": "по́сле + genitive plural"
+  },
+  "сам": {
+   "w": "сам",
+   "lemma": "сам",
+   "en": "myself"
+  },
+  "готовлю": {
+   "w": "гото́влю",
+   "lemma": "гото́вить",
+   "en": "(I) cook"
+  },
+  "ужин": {
+   "w": "у́жин",
+   "lemma": "у́жин",
+   "en": "dinner"
+  },
+  "весь": {
+   "w": "весь",
+   "lemma": "весь",
+   "en": "the whole"
+  },
+  "учу": {
+   "w": "учу́",
+   "lemma": "учи́ть",
+   "en": "(I) learn"
+  },
+  "слова": {
+   "w": "слова́",
+   "lemma": "сло́во",
+   "en": "words"
+  },
+  "своей": {
+   "w": "свое́й",
+   "lemma": "свой",
+   "en": "my (own)",
+   "info": "dative feminine"
+  },
+  "рассказываю": {
+   "w": "расска́зываю",
+   "lemma": "расска́зывать",
+   "en": "(I) tell"
+  },
+  "ей": {
+   "w": "ей",
+   "lemma": "она́",
+   "en": "(to) her",
+   "info": "dative"
+  },
+  "обо": {
+   "w": "обо",
+   "lemma": "о",
+   "en": "about",
+   "info": "обо всём"
+  },
+  "всем": {
+   "w": "всём",
+   "lemma": "всё",
+   "en": "everything",
+   "info": "prepositional"
+  },
+  "ложусь": {
+   "w": "ложу́сь",
+   "lemma": "ложи́ться",
+   "en": "(I) go to bed"
+  },
+  "лег": {
+   "w": "лёг",
+   "lemma": "лечь",
+   "en": "went to bed"
+  },
+  "ночи": {
+   "w": "но́чи",
+   "lemma": "ночь",
+   "en": "night",
+   "info": "в час но́чи = at 1 a.m."
+  },
+  "смотрел": {
+   "w": "смотре́л",
+   "lemma": "смотре́ть",
+   "en": "was watching"
+  },
+  "футбол": {
+   "w": "футбо́л",
+   "lemma": "футбо́л",
+   "en": "football"
+  }
+ },
+ "cover": {
+  "id": "1698502574196-6df6636782c0",
+  "by": "Indra Projects"
+ }
+}

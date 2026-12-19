@@ -4050,5 +4050,481 @@
    }
   ],
   "note": ""
+ },
+ "d29w1": {
+  "ex": [
+   {
+    "ru": "Он ещё молодо́й.",
+    "en": "He's still young."
+   },
+   {
+    "ru": "Молоды́е лю́ди лю́бят спорт.",
+    "en": "Young people love sport."
+   }
+  ],
+  "note": ""
+ },
+ "d29w2": {
+  "ex": [
+   {
+    "ru": "Бы́ло о́чень ве́село!",
+    "en": "It was a lot of fun!"
+   },
+   {
+    "ru": "Он весёлый челове́к.",
+    "en": "He's a cheerful person."
+   }
+  ],
+  "note": "\"It was fun\" = Бы́ло ве́село (adverb), not \"был весёлый\"."
+ },
+ "d29w3": {
+  "ex": [
+   {
+    "ru": "Мне гру́стно.",
+    "en": "I feel sad."
+   },
+   {
+    "ru": "Не грусти́!",
+    "en": "Don't be sad!"
+   }
+  ],
+  "note": ""
+ },
+ "d29w4": {
+  "ex": [
+   {
+    "ru": "Ты серьёзно?",
+    "en": "Are you serious?"
+   },
+   {
+    "ru": "Э́то серьёзный вопро́с.",
+    "en": "This is a serious question."
+   }
+  ],
+  "note": ""
+ },
+ "d29w5": {
+  "ex": [
+   {
+    "ru": "Споко́йной но́чи!",
+    "en": "Good night!"
+   },
+   {
+    "ru": "Успоко́йся!",
+    "en": "Calm down!"
+   }
+  ],
+  "note": "\"Good night\" is in the genitive (споко́йной но́чи) because it means \"I wish you a calm night\"."
+ },
+ "d29w6": {
+  "ex": [
+   {
+    "ru": "Будь ве́жливым.",
+    "en": "Be polite."
+   },
+   {
+    "ru": "Он о́чень ве́жливый.",
+    "en": "He's very polite."
+   }
+  ],
+  "note": ""
+ },
+ "d29w7": {
+  "ex": [
+   {
+    "ru": "Че́стно говоря́, я уста́л.",
+    "en": "To be honest, I'm tired."
+   },
+   {
+    "ru": "Че́стное сло́во!",
+    "en": "Honestly! (word of honour)"
+   }
+  ],
+  "note": ""
+ },
+ "d29w8": {
+  "ex": [
+   {
+    "ru": "Он си́льный, как оте́ц.",
+    "en": "He's strong like his father."
+   },
+   {
+    "ru": "Идёт си́льный дождь.",
+    "en": "It's raining hard."
+   }
+  ],
+  "note": ""
+ },
+ "d29w9": {
+  "ex": [
+   {
+    "ru": "У неё хоро́ший хара́ктер.",
+    "en": "She's a nice person."
+   },
+   {
+    "ru": "У него́ тру́дный хара́ктер.",
+    "en": "He's difficult to deal with."
+   }
+  ],
+  "note": ""
+ },
+ "d29w10": {
+  "ex": [
+   {
+    "ru": "У тебя́ гря́зное лицо́.",
+    "en": "You have a dirty face."
+   },
+   {
+    "ru": "Я по́мню его́ лицо́.",
+    "en": "I remember his face."
+   }
+  ],
+  "note": ""
+ },
+ "d29w11": {
+  "ex": [
+   {
+    "ru": "У него́ тёмные во́лосы.",
+    "en": "He has dark hair."
+   },
+   {
+    "ru": "Я хочу́ подстри́чься.",
+    "en": "I want to get a haircut."
+   }
+  ],
+  "note": "во́лосы is plural: \"his hair is black\" = у него́ чёрные во́лосы."
+ },
+ "d29w12": {
+  "ex": [
+   {
+    "ru": "У меня́ боля́т глаза́.",
+    "en": "My eyes hurt."
+   },
+   {
+    "ru": "Посмотри́ мне в глаза́.",
+    "en": "Look me in the eyes."
+   }
+  ],
+  "note": "Irregular plural: глаза́; \"eyes\" after a number 5+: пять глаз."
+ },
+ "d30w1": {
+  "ex": [
+   {
+    "ru": "Я сам!",
+    "en": "I can do it myself!"
+   },
+   {
+    "ru": "Сде́лай э́то сам.",
+    "en": "Do it yourself."
+   }
+  ],
+  "note": "Agrees with the person: сам (m), сама́ (f), са́ми (pl)."
+ },
+ "d30w2": {
+  "ex": [
+   {
+    "ru": "Всё хорошо́.",
+    "en": "Everything's fine."
+   },
+   {
+    "ru": "Спаси́бо за всё!",
+    "en": "Thanks for everything!"
+   },
+   {
+    "ru": "Все здесь?",
+    "en": "Is everybody here?"
+   }
+  ],
+  "note": "всё (with ё) = everything; все (with е) = everybody."
+ },
+ "d30w3": {
+  "ex": [
+   {
+    "ru": "Ка́ждый мо́жет сде́лать свой вы́бор.",
+    "en": "Everyone can make their own choice."
+   },
+   {
+    "ru": "Я забы́л свои́ ключи́.",
+    "en": "I forgot my keys."
+   }
+  ],
+  "note": "свой replaces мой/твой/его́… when the owner is the subject of the sentence."
+ },
+ "d30w4": {
+  "ex": [
+   {
+    "ru": "Я просну́лся в шесть.",
+    "en": "I woke up at six."
+   },
+   {
+    "ru": "Просыпа́йся!",
+    "en": "Wake up!"
+   }
+  ],
+  "note": ""
+ },
+ "d30w5": {
+  "ex": [
+   {
+    "ru": "Я встаю́ в семь.",
+    "en": "I get up at seven."
+   },
+   {
+    "ru": "Пора́ встава́ть!",
+    "en": "Time to get up!"
+   }
+  ],
+  "note": "Present has no -ва-: встаю́, встаёшь, встаёт. Same with дава́ть (даю́) and узнава́ть (узнаю́)."
+ },
+ "d30w6": {
+  "ex": [
+   {
+    "ru": "Я умыва́юсь холо́дной водо́й.",
+    "en": "I wash with cold water."
+   }
+  ],
+  "note": ""
+ },
+ "d30w7": {
+  "ex": [
+   {
+    "ru": "Оде́нься тепле́е!",
+    "en": "Dress warmer!"
+   },
+   {
+    "ru": "Я оде́лся и вы́шел.",
+    "en": "I got dressed and went out."
+   }
+  ],
+  "note": "оде́ться = dress yourself; наде́ть = put something on (наде́ть ша́пку)."
+ },
+ "d30w8": {
+  "ex": [
+   {
+    "ru": "Ты уже́ поза́втракал?",
+    "en": "Have you had breakfast yet?"
+   },
+   {
+    "ru": "Я не за́втракаю.",
+    "en": "I don't eat breakfast."
+   }
+  ],
+  "note": ""
+ },
+ "d30w9": {
+  "ex": [
+   {
+    "ru": "Где ты обе́даешь?",
+    "en": "Where do you have lunch?"
+   },
+   {
+    "ru": "Дава́й пообе́даем вме́сте.",
+    "en": "Let's have lunch together."
+   }
+  ],
+  "note": ""
+ },
+ "d30w10": {
+  "ex": [
+   {
+    "ru": "Что на у́жин?",
+    "en": "What's for dinner?"
+   },
+   {
+    "ru": "Мы поу́жинали в кафе́.",
+    "en": "We had dinner in a café."
+   }
+  ],
+  "note": ""
+ },
+ "d30w11": {
+  "ex": [
+   {
+    "ru": "Я ложу́сь спать в оди́ннадцать.",
+    "en": "I go to bed at eleven."
+   },
+   {
+    "ru": "Ложи́сь спать, уже́ по́здно.",
+    "en": "Go to bed, it's already late."
+   }
+  ],
+  "note": "лечь has an irregular past: лёг, легла́, легли́."
+ },
+ "d30w12": {
+  "ex": [
+   {
+    "ru": "Я обы́чно встаю́ ра́но.",
+    "en": "I usually get up early."
+   },
+   {
+    "ru": "Как обы́чно!",
+    "en": "As usual!"
+   }
+  ],
+  "note": ""
+ },
+ "d31w1": {
+  "ex": [
+   {
+    "ru": "Обе́д гото́в!",
+    "en": "Lunch is ready!"
+   },
+   {
+    "ru": "Я гото́в!",
+    "en": "I'm ready!"
+   },
+   {
+    "ru": "Ты гото́ва?",
+    "en": "Are you ready? (to a woman)"
+   }
+  ],
+  "note": ""
+ },
+ "d31w2": {
+  "ex": [
+   {
+    "ru": "Я сейча́с за́нят.",
+    "en": "I'm busy right now."
+   },
+   {
+    "ru": "Здесь за́нято?",
+    "en": "Is this seat taken?"
+   }
+  ],
+  "note": "Stress jumps: за́нят, but занята́ (f)."
+ },
+ "d31w3": {
+  "ex": [
+   {
+    "ru": "Ты свобо́ден ве́чером?",
+    "en": "Are you free this evening?"
+   },
+   {
+    "ru": "Здесь свобо́дно?",
+    "en": "Is this seat free?"
+   }
+  ],
+  "note": ""
+ },
+ "d31w4": {
+  "ex": [
+   {
+    "ru": "Я до́лжен идти́.",
+    "en": "I have to go."
+   },
+   {
+    "ru": "Ты не до́лжен извиня́ться.",
+    "en": "You don't have to apologise."
+   }
+  ],
+  "note": "до́лжен agrees with the person: до́лжен (m), должна́ (f), должны́ (pl)."
+ },
+ "d31w5": {
+  "ex": [
+   {
+    "ru": "Мне ну́жна по́мощь.",
+    "en": "I need help."
+   },
+   {
+    "ru": "Что тебе́ ну́жно?",
+    "en": "What do you need?"
+   },
+   {
+    "ru": "Мне ну́жно идти́.",
+    "en": "I need to go."
+   }
+  ],
+  "note": "ну́жен agrees with the thing, not with you: мне ну́жен ключ, нужна́ ру́чка, нужны́ де́ньги."
+ },
+ "d31w6": {
+  "ex": [
+   {
+    "ru": "Ты прав.",
+    "en": "You're right."
+   },
+   {
+    "ru": "Ты не права́.",
+    "en": "You're wrong. (to a woman)"
+   }
+  ],
+  "note": ""
+ },
+ "d31w7": {
+  "ex": [
+   {
+    "ru": "Я согла́сен.",
+    "en": "I agree."
+   },
+   {
+    "ru": "Ты согла́сна?",
+    "en": "Do you agree? (to a woman)"
+   }
+  ],
+  "note": ""
+ },
+ "d31w8": {
+  "ex": [
+   {
+    "ru": "Ты уве́рен?",
+    "en": "Are you sure?"
+   },
+   {
+    "ru": "Я не уве́рен.",
+    "en": "I'm not sure."
+   }
+  ],
+  "note": ""
+ },
+ "d31w9": {
+  "ex": [
+   {
+    "ru": "Ты похо́ж на ма́му.",
+    "en": "You look like your mum."
+   },
+   {
+    "ru": "Э́то похо́же на пра́вду.",
+    "en": "That sounds true."
+   }
+  ],
+  "note": "похо́ж на + accusative: похо́ж на отца́."
+ },
+ "d31w10": {
+  "ex": [
+   {
+    "ru": "У меня́ встре́ча.",
+    "en": "I have a meeting."
+   },
+   {
+    "ru": "Встре́ча в де́сять.",
+    "en": "The meeting is at ten."
+   }
+  ],
+  "note": ""
+ },
+ "d31w11": {
+  "ex": [
+   {
+    "ru": "Обеща́ю!",
+    "en": "I promise!"
+   },
+   {
+    "ru": "Ты обеща́л!",
+    "en": "You promised!"
+   }
+  ],
+  "note": ""
+ },
+ "d31w12": {
+  "ex": [
+   {
+    "ru": "Что ты собира́ешься де́лать?",
+    "en": "What are you going to do?"
+   },
+   {
+    "ru": "Я собира́юсь купи́ть маши́ну.",
+    "en": "I'm going to buy a car."
+   }
+  ],
+  "note": "собира́ться + infinitive = to plan to. Without an infinitive it means \"to get ready\": Я собира́юсь (I'm getting ready)."
  }
 }

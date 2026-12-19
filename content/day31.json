@@ -1,0 +1,1069 @@
+{
+ "id": 31,
+ "title": "Day 31",
+ "topic": "Short adjectives: рад, гото́в, за́нят, до́лжен, ну́жен · plans and duties",
+ "words": [
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "гото́в",
+   "en": "ready",
+   "pic": "check_mark_button.png",
+   "note": "Short form: гото́в (m), гото́ва (f), гото́вы (pl). Обе́д гото́в! = Lunch is ready!",
+   "id": "d31w1",
+   "pr": "ga-TOF",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Обе́д гото́в!",
+     "en": "Lunch is ready!",
+     "audio": null
+    },
+    {
+     "ru": "Я гото́в!",
+     "en": "I'm ready!",
+     "audio": null
+    },
+    {
+     "ru": "Ты гото́ва?",
+     "en": "Are you ready? (to a woman)",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1586197157952-2e600858f4bb",
+    "by": "Kristine Tumanyan"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "за́нят",
+   "en": "busy · taken",
+   "pic": "no_entry.png",
+   "note": "за́нят, занята́, за́няты. Also a seat: Здесь за́нято? = Is this seat taken?",
+   "id": "d31w2",
+   "pr": "ZA-nyat",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я сейча́с за́нят.",
+     "en": "I'm busy right now.",
+     "audio": null
+    },
+    {
+     "ru": "Здесь за́нято?",
+     "en": "Is this seat taken?",
+     "audio": null
+    }
+   ],
+   "tip": "Stress jumps: за́нят, but занята́ (f).",
+   "photo": {
+    "id": "1790597037814-10d0cc001bd2",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "свобо́ден",
+   "en": "free · available",
+   "pic": "bird.png",
+   "note": "свобо́ден, свобо́дна, свобо́дны. Long form: свобо́дное вре́мя.",
+   "id": "d31w3",
+   "pr": "sva-BO-din",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты свобо́ден ве́чером?",
+     "en": "Are you free this evening?",
+     "audio": "6427bb14d6.mp3"
+    },
+    {
+     "ru": "Здесь свобо́дно?",
+     "en": "Is this seat free?",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1503023345310-bd7c1de61c7d",
+    "by": "Lachlan Dempsey"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "до́лжен",
+   "en": "must · have to · should",
+   "pic": "spiral_notepad.png",
+   "note": "до́лжен (m), должна́ (f), должны́ (pl) + infinitive: Я до́лжен рабо́тать.",
+   "id": "d31w4",
+   "pr": "DOL-zhen",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я до́лжен идти́.",
+     "en": "I have to go.",
+     "audio": null
+    },
+    {
+     "ru": "Ты не до́лжен извиня́ться.",
+     "en": "You don't have to apologise.",
+     "audio": null
+    }
+   ],
+   "tip": "до́лжен agrees with the person: до́лжен (m), должна́ (f), должны́ (pl)."
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "ну́жен",
+   "en": "needed (I need…)",
+   "pic": "toolbox.png",
+   "note": "Agrees with the THING you need: Мне ну́жен телефо́н, нужна́ ру́чка, ну́жно ме́сто, нужны́ де́ньги.",
+   "id": "d31w5",
+   "pr": "NU-zhen",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Мне ну́жна по́мощь.",
+     "en": "I need help.",
+     "audio": null
+    },
+    {
+     "ru": "Что тебе́ ну́жно?",
+     "en": "What do you need?",
+     "audio": null
+    },
+    {
+     "ru": "Мне ну́жно идти́.",
+     "en": "I need to go.",
+     "audio": null
+    }
+   ],
+   "tip": "ну́жен agrees with the thing, not with you: мне ну́жен ключ, нужна́ ру́чка, нужны́ де́ньги."
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "прав",
+   "en": "right (correct)",
+   "pic": "check_mark.png",
+   "note": "Ты прав (m) / права́ (f). Вы пра́вы.",
+   "id": "d31w6",
+   "pr": "praf",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты прав.",
+     "en": "You're right.",
+     "audio": null
+    },
+    {
+     "ru": "Ты не права́.",
+     "en": "You're wrong. (to a woman)",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "согла́сен",
+   "en": "agree(d)",
+   "pic": "thumbs_up.png",
+   "note": "Я согла́сен (m) / согла́сна (f) с тобо́й = I agree with you.",
+   "id": "d31w7",
+   "pr": "sag-LA-sin",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я согла́сен.",
+     "en": "I agree.",
+     "audio": null
+    },
+    {
+     "ru": "Ты согла́сна?",
+     "en": "Do you agree? (to a woman)",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "уве́рен",
+   "en": "sure · confident",
+   "pic": "flexed_biceps.png",
+   "note": "Я уве́рен (m) / уве́рена (f), что… = I'm sure that…",
+   "id": "d31w8",
+   "pr": "u-VYE-rin",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты уве́рен?",
+     "en": "Are you sure?",
+     "audio": null
+    },
+    {
+     "ru": "Я не уве́рен.",
+     "en": "I'm not sure.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "похо́ж",
+   "en": "looks like · similar",
+   "pic": "mirror.png",
+   "note": "похо́ж на + accusative: Он похо́ж на отца́ = He looks like his father.",
+   "id": "d31w9",
+   "pr": "pa-KHOSH",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты похо́ж на ма́му.",
+     "en": "You look like your mum.",
+     "audio": null
+    },
+    {
+     "ru": "Э́то похо́же на пра́вду.",
+     "en": "That sounds true.",
+     "audio": null
+    }
+   ],
+   "tip": "похо́ж на + accusative: похо́ж на отца́.",
+   "photo": {
+    "id": "1564415051543-cb73a7468103",
+    "by": "Kylo"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "встре́ча",
+   "en": "meeting · appointment",
+   "pic": "calendar.png",
+   "note": "У меня́ встре́ча в три = I have a meeting at three.",
+   "id": "d31w10",
+   "pr": "VSTRYE-cha",
+   "audio": null,
+   "use": [
+    {
+     "ru": "У меня́ встре́ча.",
+     "en": "I have a meeting.",
+     "audio": null
+    },
+    {
+     "ru": "Встре́ча в де́сять.",
+     "en": "The meeting is at ten.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1764810815228-b7f9432eec5c",
+    "by": "john renzzel"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "обеща́ть / пообеща́ть",
+   "en": "to promise",
+   "pic": "handshake.png",
+   "note": "+ dative (to whom): Я обеща́л ма́ме позвони́ть.",
+   "id": "d31w11",
+   "table": {
+    "cols": [
+     "",
+     "обеща́ть (now)",
+     "пообеща́ть (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "обеща́ю",
+      "пообеща́ю"
+     ],
+     [
+      "ты",
+      "обеща́ешь",
+      "пообеща́ешь"
+     ],
+     [
+      "он / она́",
+      "обеща́ет",
+      "пообеща́ет"
+     ],
+     [
+      "мы",
+      "обеща́ем",
+      "пообеща́ем"
+     ],
+     [
+      "вы",
+      "обеща́ете",
+      "пообеща́ете"
+     ],
+     [
+      "они́",
+      "обеща́ют",
+      "пообеща́ют"
+     ],
+     [
+      "past: он",
+      "обеща́л",
+      "пообеща́л"
+     ],
+     [
+      "past: она́",
+      "обеща́ла",
+      "пообеща́ла"
+     ],
+     [
+      "past: они́",
+      "обеща́ли",
+      "пообеща́ли"
+     ],
+     [
+      "command",
+      "обеща́й(те)",
+      "пообеща́й(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "promise (often, in general)",
+    "pf": "promise (once)",
+    "ie": {
+     "ru": "Он всегда́ обеща́ет и не де́лает.",
+     "en": "He always promises and doesn't do it.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Я пообеща́л ма́ме позвони́ть.",
+     "en": "I promised mum I'd call.",
+     "audio": null
+    },
+    "pair": [
+     "обеща́ть",
+     "пообеща́ть"
+    ]
+   },
+   "pr": "a-bi-SHCHAT' / pa-a-bi-SHCHAT'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Обеща́ю!",
+     "en": "I promise!",
+     "audio": null
+    },
+    {
+     "ru": "Ты обеща́л!",
+     "en": "You promised!",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "обеща́ть": null,
+    "пообеща́ть": null,
+    "обеща́ю": null,
+    "пообеща́ю": null,
+    "обеща́ешь": null,
+    "пообеща́ешь": null,
+    "обеща́ет": null,
+    "пообеща́ет": null,
+    "обеща́ем": null,
+    "пообеща́ем": null,
+    "обеща́ете": null,
+    "пообеща́ете": null,
+    "обеща́ют": null,
+    "пообеща́ют": null,
+    "обеща́л": null,
+    "пообеща́л": null,
+    "обеща́ла": null,
+    "пообеща́ла": null,
+    "обеща́ли": null,
+    "пообеща́ли": null,
+    "обеща́й": null,
+    "обеща́йте": null,
+    "пообеща́й": null,
+    "пообеща́йте": null
+   },
+   "photo": {
+    "id": "1582703193182-f52bdbc477b0",
+    "by": "Markus Spiske"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "собира́ться",
+   "en": "to be going to · to plan to",
+   "pic": "spiral_calendar.png",
+   "note": "+ infinitive: Я собира́юсь пое́хать в Ли́вию = I'm going to go to Libya.",
+   "id": "d31w12",
+   "aspect": {
+    "one": "Use this form for plans: собира́ться + infinitive. The perfective собра́ться means \"to get ready\" or \"to finally decide\"."
+   },
+   "pr": "sa-bi-RA-tsya",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Что ты собира́ешься де́лать?",
+     "en": "What are you going to do?",
+     "audio": null
+    },
+    {
+     "ru": "Я собира́юсь купи́ть маши́ну.",
+     "en": "I'm going to buy a car.",
+     "audio": null
+    }
+   ],
+   "tip": "собира́ться + infinitive = to plan to. Without an infinitive it means \"to get ready\": Я собира́юсь (I'm getting ready).",
+   "photo": {
+    "id": "1779364815233-84ec09c6d6d5",
+    "by": "Jens Riesenberg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "h": "What is a short adjective?",
+   "lines": [
+    "A few adjectives have a short form used after the subject, as the 'state' right now: Я гото́в, она́ занята́, мы свобо́дны.",
+    "Endings: -∅ (m), -а (f), -о (n), -ы (pl): гото́в, гото́ва, гото́во, гото́вы.",
+    "Some are used ONLY in the short form: рад, до́лжен, прав, согла́сен."
+   ]
+  },
+  {
+   "h": "до́лжен and ну́жен",
+   "lines": [
+    "до́лжен = must, have to; it agrees with the PERSON (subject): Я до́лжен / должна́, мы должны́ + infinitive.",
+    "ну́жен = needed; it agrees with the THING, and the person is in the dative: Мне ну́жен телефо́н, Ему́ нужна́ маши́на, Нам нужны́ биле́ты.",
+    "With a verb use ну́жно / на́до: Мне ну́жно рабо́тать."
+   ]
+  },
+  {
+   "h": "Past and future",
+   "lines": [
+    "Add был / бу́ду: Я был за́нят (I was busy), Она́ была́ гото́ва, Я бу́ду свобо́ден за́втра.",
+    "ну́жен agrees with the thing in the past too: Мне ну́жен был… / нужна́ была́ ру́чка."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Short adjectives",
+   "cols": [
+    "",
+    "он",
+    "она́",
+    "оно́",
+    "они́ / вы"
+   ],
+   "rows": [
+    [
+     "ready",
+     "гото́в",
+     "гото́ва",
+     "гото́во",
+     "гото́вы"
+    ],
+    [
+     "busy",
+     "за́нят",
+     "занята́",
+     "за́нято",
+     "за́няты"
+    ],
+    [
+     "free",
+     "свобо́ден",
+     "свобо́дна",
+     "свобо́дно",
+     "свобо́дны"
+    ],
+    [
+     "must",
+     "до́лжен",
+     "должна́",
+     "должно́",
+     "должны́"
+    ],
+    [
+     "needed",
+     "ну́жен",
+     "нужна́",
+     "ну́жно",
+     "нужны́"
+    ],
+    [
+     "right",
+     "прав",
+     "права́",
+     "—",
+     "пра́вы"
+    ],
+    [
+     "glad",
+     "рад",
+     "ра́да",
+     "—",
+     "ра́ды"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d31w1",
+   "ru": "У́жин гото́в!",
+   "en": "Dinner is ready!",
+   "pics": [
+    "check_mark_button.png",
+    "spaghetti.png"
+   ],
+   "why": [
+    "гото́в — short form, masculine (у́жин)."
+   ],
+   "id": "d31s1",
+   "pr": "U-zhin ga-TOF",
+   "audio": null,
+   "photo": {
+    "id": "1586032340364-03f75289e661",
+    "by": "micheile henderson"
+   }
+  },
+  {
+   "word": "d31w1",
+   "ru": "Ты гото́в к экза́мену?",
+   "en": "Are you ready for the exam?",
+   "pics": [
+    "check_mark_button.png",
+    "memo.png"
+   ],
+   "why": [
+    "гото́в к + dative: ready for."
+   ],
+   "id": "d31s2",
+   "pr": "tih ga-TOF k ek-ZA-mi-nu",
+   "audio": null,
+   "photo": {
+    "id": "1610050731641-f855ccdaf3f6",
+    "by": "Fa Barboza"
+   }
+  },
+  {
+   "word": "d31w1",
+   "ru": "Мы гото́вы!",
+   "en": "We're ready!",
+   "pics": [
+    "check_mark_button.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "гото́вы — plural."
+   ],
+   "id": "d31s3",
+   "pr": "mih ga-TO-vih",
+   "audio": null,
+   "photo": {
+    "id": "1780882288816-30b106ad944b",
+    "by": "Matheus Protzen"
+   }
+  },
+  {
+   "word": "d31w2",
+   "ru": "Извини́, я сейча́с за́нят.",
+   "en": "Sorry, I'm busy right now.",
+   "pics": [
+    "no_entry.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "за́нят — a man; a woman: занята́."
+   ],
+   "id": "d31s4",
+   "pr": "iz-vi-NI ya sii-CHAS ZA-nyat",
+   "audio": null,
+   "photo": {
+    "id": "1790596685124-0aa23fef5036",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d31w2",
+   "ru": "Здесь за́нято?",
+   "en": "Is this seat taken?",
+   "pics": [
+    "no_entry.png",
+    "chair.png"
+   ],
+   "why": [
+    "за́нято — neuter: (the place) is taken."
+   ],
+   "id": "d31s5",
+   "pr": "zdyes' ZA-nya-ta",
+   "audio": null,
+   "photo": {
+    "id": "1779533085628-f9798a09f811",
+    "by": "Mustafi Numann"
+   }
+  },
+  {
+   "word": "d31w3",
+   "ru": "Ты свобо́ден в суббо́ту?",
+   "en": "Are you free on Saturday?",
+   "pics": [
+    "bird.png",
+    "spiral_calendar.png"
+   ],
+   "why": [
+    "свобо́ден — short form (masc.)."
+   ],
+   "id": "d31s6",
+   "pr": "tih sva-BO-din v su-BO-tu",
+   "audio": null,
+   "photo": {
+    "id": "1473172707857-f9e276582ab6",
+    "by": "Joshua Earle"
+   }
+  },
+  {
+   "word": "d31w3",
+   "ru": "Э́то ме́сто свобо́дно?",
+   "en": "Is this seat free?",
+   "pics": [
+    "bird.png",
+    "chair.png"
+   ],
+   "why": [
+    "свобо́дно — neuter (ме́сто)."
+   ],
+   "id": "d31s7",
+   "pr": "E-ta MYES-ta sva-BOD-na",
+   "audio": null,
+   "photo": {
+    "id": "1762715020147-9820679a6fdd",
+    "by": "Yuichi"
+   }
+  },
+  {
+   "word": "d31w4",
+   "ru": "Я до́лжен зако́нчить рабо́ту.",
+   "en": "I have to finish the work.",
+   "pics": [
+    "spiral_notepad.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "до́лжен + infinitive."
+   ],
+   "id": "d31s8",
+   "pr": "ya DOL-zhen za-KON-chit' ra-BO-tu",
+   "audio": null,
+   "photo": {
+    "id": "1758519291945-889a9c13b6a5",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d31w4",
+   "ru": "Ты должна́ отдохну́ть.",
+   "en": "You (f) should rest.",
+   "pics": [
+    "spiral_notepad.png",
+    "bed.png"
+   ],
+   "why": [
+    "должна́ — feminine."
+   ],
+   "id": "d31s9",
+   "pr": "tih dalzh-NA at-dakh-NUT'",
+   "audio": null,
+   "photo": {
+    "id": "1615227875116-ae28a77814fb",
+    "by": "Luke Oslizlo"
+   }
+  },
+  {
+   "word": "d31w4",
+   "ru": "Мы должны́ быть там в де́вять.",
+   "en": "We must be there at nine.",
+   "pics": [
+    "spiral_notepad.png",
+    "num_9.png"
+   ],
+   "why": [
+    "должны́ — plural."
+   ],
+   "id": "d31s10",
+   "pr": "mih dalzh-NIH biht' tam v DYE-vyat'",
+   "audio": null,
+   "photo": {
+    "id": "1601914757958-84916c07e4c0",
+    "by": "Joan Tran"
+   }
+  },
+  {
+   "word": "d31w5",
+   "ru": "Мне ну́жен но́вый телефо́н.",
+   "en": "I need a new phone.",
+   "pics": [
+    "toolbox.png",
+    "mobile_phone.png"
+   ],
+   "why": [
+    "ну́жен — agrees with телефо́н (masc.). The person is in the dative: мне."
+   ],
+   "id": "d31s11",
+   "pr": "mnye NU-zhen NO-vih ti-li-FON",
+   "audio": null,
+   "photo": {
+    "id": "1746006084492-24a8fd02710a",
+    "by": "Fotografia Lui Vlad"
+   }
+  },
+  {
+   "word": "d31w5",
+   "ru": "Тебе́ нужна́ по́мощь?",
+   "en": "Do you need help?",
+   "pics": [
+    "toolbox.png",
+    "handshake.png"
+   ],
+   "why": [
+    "нужна́ — agrees with по́мощь (fem.)."
+   ],
+   "id": "d31s12",
+   "pr": "ti-BYE nuzh-NA PO-mashch'",
+   "audio": null,
+   "photo": {
+    "id": "1688334080376-23ee3c4c6634",
+    "by": "Gabino De Oro"
+   }
+  },
+  {
+   "word": "d31w5",
+   "ru": "Нам нужны́ де́ньги.",
+   "en": "We need money.",
+   "pics": [
+    "toolbox.png",
+    "money_bag.png"
+   ],
+   "why": [
+    "нужны́ — plural (де́ньги)."
+   ],
+   "id": "d31s13",
+   "pr": "nam nuzh-NIH DYEN'-gi",
+   "audio": null
+  },
+  {
+   "word": "d31w6",
+   "ru": "Ты прав!",
+   "en": "You're right!",
+   "pics": [
+    "check_mark.png",
+    "thumbs_up.png"
+   ],
+   "why": [
+    "прав — a man; a woman: права́."
+   ],
+   "id": "d31s14",
+   "pr": "tih praf",
+   "audio": null,
+   "photo": {
+    "id": "1764173039313-1422b53003a2",
+    "by": "Centre for Ageing Better"
+   }
+  },
+  {
+   "word": "d31w6",
+   "ru": "Мо́жет быть, вы пра́вы.",
+   "en": "Maybe you're right.",
+   "pics": [
+    "check_mark.png",
+    "thinking_face.png"
+   ],
+   "why": [
+    "пра́вы — plural / polite."
+   ],
+   "id": "d31s15",
+   "pr": "MO-zhet biht' vih PRA-vih",
+   "audio": null,
+   "photo": {
+    "id": "1600486913747-55e5470d6f40",
+    "by": "Jeffrey Keenan"
+   }
+  },
+  {
+   "word": "d31w7",
+   "ru": "Я согла́сен с тобо́й.",
+   "en": "I agree with you.",
+   "pics": [
+    "thumbs_up.png",
+    "handshake.png"
+   ],
+   "why": [
+    "согла́сен с + instrumental."
+   ],
+   "id": "d31s16",
+   "pr": "ya sag-LA-sin s ta-BOI",
+   "audio": null
+  },
+  {
+   "word": "d31w8",
+   "ru": "Я уве́рен, что всё бу́дет хорошо́.",
+   "en": "I'm sure everything will be fine.",
+   "pics": [
+    "flexed_biceps.png",
+    "sparkles.png"
+   ],
+   "why": [
+    "уве́рен, что… = sure that…"
+   ],
+   "id": "d31s17",
+   "pr": "ya u-VYE-rin shto vsyo BU-dit kha-ra-SHO",
+   "audio": null,
+   "photo": {
+    "id": "1491554150239-a9062e24de5c",
+    "by": "Joshua Earle"
+   }
+  },
+  {
+   "word": "d31w8",
+   "ru": "Ты уве́рен?",
+   "en": "Are you sure?",
+   "pics": [
+    "flexed_biceps.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "A very common short question."
+   ],
+   "id": "d31s18",
+   "pr": "tih u-VYE-rin",
+   "audio": null,
+   "photo": {
+    "id": "1615455189174-4e7b01ffa068",
+    "by": "Jonas Schindler"
+   }
+  },
+  {
+   "word": "d31w9",
+   "ru": "Ты о́чень похо́ж на бра́та.",
+   "en": "You look a lot like your brother.",
+   "pics": [
+    "mirror.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "похо́ж на + accusative (animate): на бра́та."
+   ],
+   "id": "d31s19",
+   "pr": "tih O-chin' pa-KHOSH na BRA-ta",
+   "audio": null,
+   "photo": {
+    "id": "1502143135356-dcdb8a9a3da6",
+    "by": "juan pablo rodriguez"
+   }
+  },
+  {
+   "word": "d31w10",
+   "ru": "У меня́ встре́ча в три часа́.",
+   "en": "I have a meeting at three o'clock.",
+   "pics": [
+    "calendar.png",
+    "num_3.png"
+   ],
+   "why": [
+    "встре́ча — a meeting or an appointment."
+   ],
+   "id": "d31s20",
+   "pr": "u mi-NYA VSTRYE-cha v tri cha-SA",
+   "audio": null,
+   "photo": {
+    "id": "1777264935754-aa53096c2d68",
+    "by": "Aakriti Raina"
+   }
+  },
+  {
+   "word": "d31w10",
+   "ru": "Встре́ча начина́ется в де́сять.",
+   "en": "The meeting starts at ten.",
+   "pics": [
+    "calendar.png",
+    "num_10.png"
+   ],
+   "why": [
+    "начина́ться — starts (by itself)."
+   ],
+   "id": "d31s21",
+   "pr": "VSTRYE-cha na-chi-NA-ye-tsya v DYE-syat'",
+   "audio": null,
+   "photo": {
+    "id": "1628062699790-7c45262b82b4",
+    "by": "Michael Fousert"
+   }
+  },
+  {
+   "word": "d31w11",
+   "ru": "Я обеща́л ма́ме позвони́ть.",
+   "en": "I promised mum I'd call.",
+   "pics": [
+    "handshake.png",
+    "telephone_receiver.png"
+   ],
+   "why": [
+    "обеща́ть + dative + infinitive."
+   ],
+   "id": "d31s22",
+   "pr": "ya a-bi-SHCHAL MA-mye paz-va-NIT'",
+   "audio": null,
+   "photo": {
+    "id": "1758525747606-9e2676af8234",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d31w11",
+   "ru": "Обеща́ю!",
+   "en": "I promise!",
+   "pics": [
+    "handshake.png",
+    "smiling_face.png"
+   ],
+   "why": [
+    "Short and very common."
+   ],
+   "id": "d31s23",
+   "pr": "a-bi-SHCHA-yu",
+   "audio": null
+  },
+  {
+   "word": "d31w12",
+   "ru": "Я собира́юсь пое́хать домо́й ле́том.",
+   "en": "I'm going to go home in summer.",
+   "pics": [
+    "spiral_calendar.png",
+    "airplane.png"
+   ],
+   "why": [
+    "собира́ться + infinitive = to plan to."
+   ],
+   "id": "d31s24",
+   "pr": "ya sa-bi-RA-yus' pa-YE-khat' da-MOI LYE-tam",
+   "audio": null,
+   "photo": {
+    "id": "1473625247510-8ceb1760943f",
+    "by": "Mantas Hesthaven"
+   }
+  },
+  {
+   "word": "d31w12",
+   "ru": "Что ты собира́ешься де́лать?",
+   "en": "What are you going to do?",
+   "pics": [
+    "spiral_calendar.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "собира́ешься — ты form of a -ся verb."
+   ],
+   "id": "d31s25",
+   "pr": "shto tih sa-bi-RA-yesh'-sya DYE-lat'",
+   "audio": null,
+   "photo": {
+    "id": "1502301197179-65228ab57f78",
+    "by": "Marissa Grootes"
+   }
+  },
+  {
+   "mk": "Она́ {занят|а́}.",
+   "g": "f",
+   "case": "short adjective endings",
+   "en": "She is busy.",
+   "pics": [
+    "no_entry.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "Short adjectives: -∅ (m), -а (f), -о (n), -ы (pl)."
+   ],
+   "id": "d31s26",
+   "ru": "Она́ занята́.",
+   "pr": "a-NA za-nya-TA",
+   "audio": null,
+   "photo": {
+    "id": "1648779008391-2ce21253bb31",
+    "by": "Umar ben"
+   }
+  },
+  {
+   "mk": "Мне {нужн|а́} ру́чка.",
+   "g": "f",
+   "case": "ну́жен agrees with the thing",
+   "en": "I need a pen.",
+   "pics": [
+    "toolbox.png",
+    "pen.png"
+   ],
+   "why": [
+    "ну́жен agrees with the thing: ру́чка is feminine → нужна́."
+   ],
+   "id": "d31s27",
+   "ru": "Мне нужна́ ру́чка.",
+   "pr": "mnye nuzh-NA RUCH-ka",
+   "audio": null,
+   "photo": {
+    "id": "1501618669935-18b6ecb13d6d",
+    "by": "Mike Tinnion"
+   }
+  },
+  {
+   "mk": "Мы {должн|ы́} рабо́тать.",
+   "g": "x",
+   "case": "до́лжен + infinitive",
+   "en": "We must work.",
+   "pics": [
+    "spiral_notepad.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "до́лжен / должна́ / должны́."
+   ],
+   "id": "d31s28",
+   "ru": "Мы должны́ рабо́тать.",
+   "pr": "mih dalzh-NIH ra-BO-tat'",
+   "audio": null,
+   "photo": {
+    "id": "1623685463648-1fa0d86f6b73",
+    "by": "May Gauthier"
+   }
+  },
+  {
+   "mk": "Вы {пра́в|ы}.",
+   "g": "x",
+   "case": "short adjective endings",
+   "en": "You are right.",
+   "pics": [
+    "check_mark.png",
+    "thumbs_up.png"
+   ],
+   "why": [
+    "вы (polite) → plural short form."
+   ],
+   "id": "d31s29",
+   "ru": "Вы пра́вы.",
+   "pr": "vih PRA-vih",
+   "audio": null,
+   "photo": {
+    "id": "1757620765404-a1ee66df5e27",
+    "by": "Christoph Aigner"
+   }
+  }
+ ]
+}
