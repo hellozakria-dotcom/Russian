@@ -12,22 +12,22 @@
    "note": "Short form: гото́в (m), гото́ва (f), гото́вы (pl). Обе́д гото́в! = Lunch is ready!",
    "id": "d31w1",
    "pr": "ga-TOF",
-   "audio": null,
+   "audio": "25c9406bfd.mp3",
    "use": [
     {
      "ru": "Обе́д гото́в!",
      "en": "Lunch is ready!",
-     "audio": null
+     "audio": "588442c45e.mp3"
     },
     {
      "ru": "Я гото́в!",
      "en": "I'm ready!",
-     "audio": null
+     "audio": "19bb6c13f1.mp3"
     },
     {
      "ru": "Ты гото́ва?",
      "en": "Are you ready? (to a woman)",
-     "audio": null
+     "audio": "efb7b9313f.mp3"
     }
    ],
    "photo": {
@@ -44,17 +44,17 @@
    "note": "за́нят, занята́, за́няты. Also a seat: Здесь за́нято? = Is this seat taken?",
    "id": "d31w2",
    "pr": "ZA-nyat",
-   "audio": null,
+   "audio": "a6ab85f7a5.mp3",
    "use": [
     {
      "ru": "Я сейча́с за́нят.",
      "en": "I'm busy right now.",
-     "audio": null
+     "audio": "a3d99ceb97.mp3"
     },
     {
      "ru": "Здесь за́нято?",
      "en": "Is this seat taken?",
-     "audio": null
+     "audio": "5b272c1f54.mp3"
     }
    ],
    "tip": "Stress jumps: за́нят, but занята́ (f).",
@@ -72,7 +72,7 @@
    "note": "свобо́ден, свобо́дна, свобо́дны. Long form: свобо́дное вре́мя.",
    "id": "d31w3",
    "pr": "sva-BO-din",
-   "audio": null,
+   "audio": "ec2c538f47.mp3",
    "use": [
     {
      "ru": "Ты свобо́ден ве́чером?",
@@ -82,7 +82,7 @@
     {
      "ru": "Здесь свобо́дно?",
      "en": "Is this seat free?",
-     "audio": null
+     "audio": "dca97337a8.mp3"
     }
    ],
    "photo": {
@@ -99,17 +99,17 @@
    "note": "до́лжен (m), должна́ (f), должны́ (pl) + infinitive: Я до́лжен рабо́тать.",
    "id": "d31w4",
    "pr": "DOL-zhen",
-   "audio": null,
+   "audio": "7333a07093.mp3",
    "use": [
     {
      "ru": "Я до́лжен идти́.",
      "en": "I have to go.",
-     "audio": null
+     "audio": "a6db133583.mp3"
     },
     {
      "ru": "Ты не до́лжен извиня́ться.",
      "en": "You don't have to apologise.",
-     "audio": null
+     "audio": "d1ed66e72b.mp3"
     }
    ],
    "tip": "до́лжен agrees with the person: до́лжен (m), должна́ (f), должны́ (pl)."
@@ -123,22 +123,22 @@
    "note": "Agrees with the THING you need: Мне ну́жен телефо́н, нужна́ ру́чка, ну́жно ме́сто, нужны́ де́ньги.",
    "id": "d31w5",
    "pr": "NU-zhen",
-   "audio": null,
+   "audio": "0302612614.mp3",
    "use": [
     {
      "ru": "Мне ну́жна по́мощь.",
      "en": "I need help.",
-     "audio": null
+     "audio": "959f9173c8.mp3"
     },
     {
      "ru": "Что тебе́ ну́жно?",
      "en": "What do you need?",
-     "audio": null
+     "audio": "da6bca9232.mp3"
     },
     {
      "ru": "Мне ну́жно идти́.",
      "en": "I need to go.",
-     "audio": null
+     "audio": "c075226fe4.mp3"
     }
    ],
    "tip": "ну́жен agrees with the thing, not with you: мне ну́жен ключ, нужна́ ру́чка, нужны́ де́ньги."
@@ -152,17 +152,17 @@
    "note": "Ты прав (m) / права́ (f). Вы пра́вы.",
    "id": "d31w6",
    "pr": "praf",
-   "audio": null,
+   "audio": "2b322e8700.mp3",
    "use": [
     {
      "ru": "Ты прав.",
      "en": "You're right.",
-     "audio": null
+     "audio": "f2d031ceda.mp3"
     },
     {
      "ru": "Ты не права́.",
      "en": "You're wrong. (to a woman)",
-     "audio": null
+     "audio": "19472df3fa.mp3"
     }
    ]
   },
@@ -175,17 +175,17 @@
    "note": "Я согла́сен (m) / согла́сна (f) с тобо́й = I agree with you.",
    "id": "d31w7",
    "pr": "sag-LA-sin",
-   "audio": null,
+   "audio": "e17b129203.mp3",
    "use": [
     {
      "ru": "Я согла́сен.",
      "en": "I agree.",
-     "audio": null
+     "audio": "6f74ecfff7.mp3"
     },
     {
      "ru": "Ты согла́сна?",
      "en": "Do you agree? (to a woman)",
-     "audio": null
+     "audio": "95fdacc88a.mp3"
     }
    ]
   },
@@ -198,17 +198,17 @@
    "note": "Я уве́рен (m) / уве́рена (f), что… = I'm sure that…",
    "id": "d31w8",
    "pr": "u-VYE-rin",
-   "audio": null,
+   "audio": "ace1439d79.mp3",
    "use": [
     {
      "ru": "Ты уве́рен?",
      "en": "Are you sure?",
-     "audio": null
+     "audio": "a00bf3921f.mp3"
     },
     {
      "ru": "Я не уве́рен.",
      "en": "I'm not sure.",
-     "audio": null
+     "audio": "896c799d55.mp3"
     }
    ]
   },
@@ -221,17 +221,17 @@
    "note": "похо́ж на + accusative: Он похо́ж на отца́ = He looks like his father.",
    "id": "d31w9",
    "pr": "pa-KHOSH",
-   "audio": null,
+   "audio": "b59a88ec98.mp3",
    "use": [
     {
      "ru": "Ты похо́ж на ма́му.",
      "en": "You look like your mum.",
-     "audio": null
+     "audio": "8068892697.mp3"
     },
     {
      "ru": "Э́то похо́же на пра́вду.",
      "en": "That sounds true.",
-     "audio": null
+     "audio": "8ac573cbf4.mp3"
     }
    ],
    "tip": "похо́ж на + accusative: похо́ж на отца́.",
@@ -249,17 +249,17 @@
    "note": "У меня́ встре́ча в три = I have a meeting at three.",
    "id": "d31w10",
    "pr": "VSTRYE-cha",
-   "audio": null,
+   "audio": "0ed750309d.mp3",
    "use": [
     {
      "ru": "У меня́ встре́ча.",
      "en": "I have a meeting.",
-     "audio": null
+     "audio": "d7fd1240d4.mp3"
     },
     {
      "ru": "Встре́ча в де́сять.",
      "en": "The meeting is at ten.",
-     "audio": null
+     "audio": "ca08151773.mp3"
     }
    ],
    "photo": {
@@ -340,12 +340,12 @@
     "ie": {
      "ru": "Он всегда́ обеща́ет и не де́лает.",
      "en": "He always promises and doesn't do it.",
-     "audio": null
+     "audio": "3c91751c8a.mp3"
     },
     "pe": {
      "ru": "Я пообеща́л ма́ме позвони́ть.",
      "en": "I promised mum I'd call.",
-     "audio": null
+     "audio": "52ebe62543.mp3"
     },
     "pair": [
      "обеща́ть",
@@ -353,44 +353,44 @@
     ]
    },
    "pr": "a-bi-SHCHAT' / pa-a-bi-SHCHAT'",
-   "audio": null,
+   "audio": "ab744e1d06.mp3",
    "use": [
     {
      "ru": "Обеща́ю!",
      "en": "I promise!",
-     "audio": null
+     "audio": "7fe8db0234.mp3"
     },
     {
      "ru": "Ты обеща́л!",
      "en": "You promised!",
-     "audio": null
+     "audio": "59b68139e4.mp3"
     }
    ],
    "formAudio": {
-    "обеща́ть": null,
-    "пообеща́ть": null,
-    "обеща́ю": null,
-    "пообеща́ю": null,
-    "обеща́ешь": null,
-    "пообеща́ешь": null,
-    "обеща́ет": null,
-    "пообеща́ет": null,
-    "обеща́ем": null,
-    "пообеща́ем": null,
-    "обеща́ете": null,
-    "пообеща́ете": null,
-    "обеща́ют": null,
-    "пообеща́ют": null,
-    "обеща́л": null,
-    "пообеща́л": null,
-    "обеща́ла": null,
-    "пообеща́ла": null,
-    "обеща́ли": null,
-    "пообеща́ли": null,
-    "обеща́й": null,
-    "обеща́йте": null,
-    "пообеща́й": null,
-    "пообеща́йте": null
+    "обеща́ть": "463a177582.mp3",
+    "пообеща́ть": "7e485f8783.mp3",
+    "обеща́ю": "f4970b356d.mp3",
+    "пообеща́ю": "2afb18c70e.mp3",
+    "обеща́ешь": "612c62726b.mp3",
+    "пообеща́ешь": "ae3d5acc4a.mp3",
+    "обеща́ет": "1a6ddbc739.mp3",
+    "пообеща́ет": "9bb424b8b2.mp3",
+    "обеща́ем": "6b528cc9dd.mp3",
+    "пообеща́ем": "7d0197250d.mp3",
+    "обеща́ете": "ba5dbecdba.mp3",
+    "пообеща́ете": "8c79f600d3.mp3",
+    "обеща́ют": "a146af4d0c.mp3",
+    "пообеща́ют": "f8fe5e8c3e.mp3",
+    "обеща́л": "89d3e4b4a1.mp3",
+    "пообеща́л": "c417df68e8.mp3",
+    "обеща́ла": "2c567b9952.mp3",
+    "пообеща́ла": "a761237e01.mp3",
+    "обеща́ли": "8486c062ce.mp3",
+    "пообеща́ли": "157ac3c39a.mp3",
+    "обеща́й": "b1fbfdbcc9.mp3",
+    "обеща́йте": "0200137e4c.mp3",
+    "пообеща́й": "de8707e5d8.mp3",
+    "пообеща́йте": "7557e7e755.mp3"
    },
    "photo": {
     "id": "1582703193182-f52bdbc477b0",
@@ -409,17 +409,17 @@
     "one": "Use this form for plans: собира́ться + infinitive. The perfective собра́ться means \"to get ready\" or \"to finally decide\"."
    },
    "pr": "sa-bi-RA-tsya",
-   "audio": null,
+   "audio": "38d65b0e1e.mp3",
    "use": [
     {
      "ru": "Что ты собира́ешься де́лать?",
      "en": "What are you going to do?",
-     "audio": null
+     "audio": "c191e0dfef.mp3"
     },
     {
      "ru": "Я собира́юсь купи́ть маши́ну.",
      "en": "I'm going to buy a car.",
-     "audio": null
+     "audio": "3365135485.mp3"
     }
    ],
    "tip": "собира́ться + infinitive = to plan to. Without an infinitive it means \"to get ready\": Я собира́юсь (I'm getting ready).",
@@ -531,7 +531,7 @@
    ],
    "id": "d31s1",
    "pr": "U-zhin ga-TOF",
-   "audio": null,
+   "audio": "ac54283273.mp3",
    "photo": {
     "id": "1586032340364-03f75289e661",
     "by": "micheile henderson"
@@ -550,7 +550,7 @@
    ],
    "id": "d31s2",
    "pr": "tih ga-TOF k ek-ZA-mi-nu",
-   "audio": null,
+   "audio": "e6cd719559.mp3",
    "photo": {
     "id": "1610050731641-f855ccdaf3f6",
     "by": "Fa Barboza"
@@ -569,7 +569,7 @@
    ],
    "id": "d31s3",
    "pr": "mih ga-TO-vih",
-   "audio": null,
+   "audio": "cc92e68531.mp3",
    "photo": {
     "id": "1780882288816-30b106ad944b",
     "by": "Matheus Protzen"
@@ -588,7 +588,7 @@
    ],
    "id": "d31s4",
    "pr": "iz-vi-NI ya sii-CHAS ZA-nyat",
-   "audio": null,
+   "audio": "3cb41b3543.mp3",
    "photo": {
     "id": "1790596685124-0aa23fef5036",
     "by": "Vitaly Gariev"
@@ -607,7 +607,7 @@
    ],
    "id": "d31s5",
    "pr": "zdyes' ZA-nya-ta",
-   "audio": null,
+   "audio": "5b272c1f54.mp3",
    "photo": {
     "id": "1779533085628-f9798a09f811",
     "by": "Mustafi Numann"
@@ -626,7 +626,7 @@
    ],
    "id": "d31s6",
    "pr": "tih sva-BO-din v su-BO-tu",
-   "audio": null,
+   "audio": "1508501c9e.mp3",
    "photo": {
     "id": "1473172707857-f9e276582ab6",
     "by": "Joshua Earle"
@@ -645,7 +645,7 @@
    ],
    "id": "d31s7",
    "pr": "E-ta MYES-ta sva-BOD-na",
-   "audio": null,
+   "audio": "4c8f7df5fd.mp3",
    "photo": {
     "id": "1762715020147-9820679a6fdd",
     "by": "Yuichi"
@@ -664,7 +664,7 @@
    ],
    "id": "d31s8",
    "pr": "ya DOL-zhen za-KON-chit' ra-BO-tu",
-   "audio": null,
+   "audio": "1ef6225e1d.mp3",
    "photo": {
     "id": "1758519291945-889a9c13b6a5",
     "by": "Vitaly Gariev"
@@ -683,7 +683,7 @@
    ],
    "id": "d31s9",
    "pr": "tih dalzh-NA at-dakh-NUT'",
-   "audio": null,
+   "audio": "9cce07b1ed.mp3",
    "photo": {
     "id": "1573784540576-21ddeff9479b",
     "by": "Igor Lifar"
@@ -702,7 +702,7 @@
    ],
    "id": "d31s10",
    "pr": "mih dalzh-NIH biht' tam v DYE-vyat'",
-   "audio": null,
+   "audio": "01a5bdc434.mp3",
    "photo": {
     "id": "1601914757958-84916c07e4c0",
     "by": "Joan Tran"
@@ -721,7 +721,7 @@
    ],
    "id": "d31s11",
    "pr": "mnye NU-zhen NO-vih ti-li-FON",
-   "audio": null,
+   "audio": "2156cbf949.mp3",
    "photo": {
     "id": "1746006084492-24a8fd02710a",
     "by": "Fotografia Lui Vlad"
@@ -740,7 +740,7 @@
    ],
    "id": "d31s12",
    "pr": "ti-BYE nuzh-NA PO-mashch'",
-   "audio": null,
+   "audio": "3362587650.mp3",
    "photo": {
     "id": "1688334080376-23ee3c4c6634",
     "by": "Gabino De Oro"
@@ -759,7 +759,7 @@
    ],
    "id": "d31s13",
    "pr": "nam nuzh-NIH DYEN'-gi",
-   "audio": null
+   "audio": "267ca15840.mp3"
   },
   {
    "word": "d31w6",
@@ -774,7 +774,7 @@
    ],
    "id": "d31s14",
    "pr": "tih praf",
-   "audio": null,
+   "audio": "8eacef73e5.mp3",
    "photo": {
     "id": "1764173039313-1422b53003a2",
     "by": "Centre for Ageing Better"
@@ -793,7 +793,7 @@
    ],
    "id": "d31s15",
    "pr": "MO-zhet biht' vih PRA-vih",
-   "audio": null,
+   "audio": "f58a8d9f9c.mp3",
    "photo": {
     "id": "1600486913747-55e5470d6f40",
     "by": "Jeffrey Keenan"
@@ -812,7 +812,7 @@
    ],
    "id": "d31s16",
    "pr": "ya sag-LA-sin s ta-BOI",
-   "audio": null
+   "audio": "d767f57119.mp3"
   },
   {
    "word": "d31w8",
@@ -827,7 +827,7 @@
    ],
    "id": "d31s17",
    "pr": "ya u-VYE-rin shto vsyo BU-dit kha-ra-SHO",
-   "audio": null,
+   "audio": "8a6dc4d22b.mp3",
    "photo": {
     "id": "1491554150239-a9062e24de5c",
     "by": "Joshua Earle"
@@ -846,7 +846,7 @@
    ],
    "id": "d31s18",
    "pr": "tih u-VYE-rin",
-   "audio": null,
+   "audio": "a00bf3921f.mp3",
    "photo": {
     "id": "1615455189174-4e7b01ffa068",
     "by": "Jonas Schindler"
@@ -865,7 +865,7 @@
    ],
    "id": "d31s19",
    "pr": "tih O-chin' pa-KHOSH na BRA-ta",
-   "audio": null,
+   "audio": "acc893f3b7.mp3",
    "photo": {
     "id": "1502143135356-dcdb8a9a3da6",
     "by": "juan pablo rodriguez"
@@ -884,7 +884,7 @@
    ],
    "id": "d31s20",
    "pr": "u mi-NYA VSTRYE-cha v tri cha-SA",
-   "audio": null,
+   "audio": "0727231aa1.mp3",
    "photo": {
     "id": "1777264935754-aa53096c2d68",
     "by": "Aakriti Raina"
@@ -903,7 +903,7 @@
    ],
    "id": "d31s21",
    "pr": "VSTRYE-cha na-chi-NA-ye-tsya v DYE-syat'",
-   "audio": null,
+   "audio": "04f86773e5.mp3",
    "photo": {
     "id": "1628062699790-7c45262b82b4",
     "by": "Michael Fousert"
@@ -922,7 +922,7 @@
    ],
    "id": "d31s22",
    "pr": "ya a-bi-SHCHAL MA-mye paz-va-NIT'",
-   "audio": null,
+   "audio": "8ca648c3a6.mp3",
    "photo": {
     "id": "1758525747606-9e2676af8234",
     "by": "Vitaly Gariev"
@@ -941,7 +941,7 @@
    ],
    "id": "d31s23",
    "pr": "a-bi-SHCHA-yu",
-   "audio": null
+   "audio": "7fe8db0234.mp3"
   },
   {
    "word": "d31w12",
@@ -956,7 +956,7 @@
    ],
    "id": "d31s24",
    "pr": "ya sa-bi-RA-yus' pa-YE-khat' da-MOI LYE-tam",
-   "audio": null,
+   "audio": "16e2eb171d.mp3",
    "photo": {
     "id": "1473625247510-8ceb1760943f",
     "by": "Mantas Hesthaven"
@@ -975,7 +975,7 @@
    ],
    "id": "d31s25",
    "pr": "shto tih sa-bi-RA-yesh'-sya DYE-lat'",
-   "audio": null,
+   "audio": "c191e0dfef.mp3",
    "photo": {
     "id": "1502301197179-65228ab57f78",
     "by": "Marissa Grootes"
@@ -996,7 +996,7 @@
    "id": "d31s26",
    "ru": "Она́ занята́.",
    "pr": "a-NA za-nya-TA",
-   "audio": null,
+   "audio": "bd29470989.mp3",
    "photo": {
     "id": "1649298173603-9c95aa950879",
     "by": "Road Ahead"
@@ -1017,7 +1017,7 @@
    "id": "d31s27",
    "ru": "Мне нужна́ ру́чка.",
    "pr": "mnye nuzh-NA RUCH-ka",
-   "audio": null,
+   "audio": "fbb2e21bae.mp3",
    "photo": {
     "id": "1501618669935-18b6ecb13d6d",
     "by": "Mike Tinnion"
@@ -1038,7 +1038,7 @@
    "id": "d31s28",
    "ru": "Мы должны́ рабо́тать.",
    "pr": "mih dalzh-NIH ra-BO-tat'",
-   "audio": null,
+   "audio": "0183e2eacd.mp3",
    "photo": {
     "id": "1623685463648-1fa0d86f6b73",
     "by": "May Gauthier"
@@ -1059,7 +1059,7 @@
    "id": "d31s29",
    "ru": "Вы пра́вы.",
    "pr": "vih PRA-vih",
-   "audio": null,
+   "audio": "289ac1df97.mp3",
    "photo": {
     "id": "1757620765404-a1ee66df5e27",
     "by": "Christoph Aigner"

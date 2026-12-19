@@ -15,17 +15,17 @@
    "note": "Agrees with the person: он сам, она́ сама́, они́ са́ми. Я сам = I (did it) myself.",
    "id": "d30w1",
    "pr": "sam / sa-MA / SA-mi",
-   "audio": null,
+   "audio": "6e72ef8a0c.mp3",
    "use": [
     {
      "ru": "Я сам!",
      "en": "I can do it myself!",
-     "audio": null
+     "audio": "89cbb83516.mp3"
     },
     {
      "ru": "Сде́лай э́то сам.",
      "en": "Do it yourself.",
-     "audio": null
+     "audio": "2c9cb850d6.mp3"
     }
    ],
    "tip": "Agrees with the person: сам (m), сама́ (f), са́ми (pl)."
@@ -42,22 +42,22 @@
    "note": "весь день = the whole day; всё = everything; все = everybody.",
    "id": "d30w2",
    "pr": "vyes' / vsya / vsyo / vsye",
-   "audio": null,
+   "audio": "8727440670.mp3",
    "use": [
     {
      "ru": "Всё хорошо́.",
      "en": "Everything's fine.",
-     "audio": null
+     "audio": "40d24b9cd4.mp3"
     },
     {
      "ru": "Спаси́бо за всё!",
      "en": "Thanks for everything!",
-     "audio": null
+     "audio": "301a6841b0.mp3"
     },
     {
      "ru": "Все здесь?",
      "en": "Is everybody here?",
-     "audio": null
+     "audio": "4aac887373.mp3"
     }
    ],
    "tip": "всё (with ё) = everything; все (with е) = everybody."
@@ -71,17 +71,17 @@
    "note": "Used when the owner is the subject of the sentence: Он лю́бит свою́ семью́ (his own family).",
    "id": "d30w3",
    "pr": "svoi",
-   "audio": null,
+   "audio": "b3c910a27d.mp3",
    "use": [
     {
      "ru": "Ка́ждый мо́жет сде́лать свой вы́бор.",
      "en": "Everyone can make their own choice.",
-     "audio": null
+     "audio": "f686d2509f.mp3"
     },
     {
      "ru": "Я забы́л свои́ ключи́.",
      "en": "I forgot my keys.",
-     "audio": null
+     "audio": "88d024bea1.mp3"
     }
    ],
    "tip": "свой replaces мой/твой/его́… when the owner is the subject of the sentence."
@@ -159,12 +159,12 @@
     "ie": {
      "ru": "Я обы́чно просыпа́юсь в семь.",
      "en": "I usually wake up at seven.",
-     "audio": null
+     "audio": "bf1e017ba4.mp3"
     },
     "pe": {
      "ru": "Сего́дня я просну́лся в де́вять.",
      "en": "Today I woke up at nine.",
-     "audio": null
+     "audio": "f3de6607fd.mp3"
     },
     "pair": [
      "просыпа́ться",
@@ -172,44 +172,44 @@
     ]
    },
    "pr": "pra-sih-PA-tsya / pras-NU-tsya",
-   "audio": null,
+   "audio": "da3f702f8f.mp3",
    "use": [
     {
      "ru": "Я просну́лся в шесть.",
      "en": "I woke up at six.",
-     "audio": null
+     "audio": "70b83b9569.mp3"
     },
     {
      "ru": "Просыпа́йся!",
      "en": "Wake up!",
-     "audio": null
+     "audio": "9de347ad14.mp3"
     }
    ],
    "formAudio": {
-    "просыпа́ться": null,
-    "просну́ться": null,
-    "просыпа́юсь": null,
-    "просну́сь": null,
-    "просыпа́ешься": null,
-    "проснёшься": null,
-    "просыпа́ется": null,
-    "проснётся": null,
-    "просыпа́емся": null,
-    "проснёмся": null,
-    "просыпа́етесь": null,
-    "проснётесь": null,
-    "просыпа́ются": null,
-    "просну́тся": null,
-    "просыпа́лся": null,
-    "просну́лся": null,
-    "просыпа́лась": null,
-    "просну́лась": null,
-    "просыпа́лись": null,
-    "просну́лись": null,
-    "просыпа́йся": null,
-    "просыпа́йтесь": null,
-    "просни́сь": null,
-    "просни́тесь": null
+    "просыпа́ться": "6605143245.mp3",
+    "просну́ться": "11061b44fb.mp3",
+    "просыпа́юсь": "c96851edb3.mp3",
+    "просну́сь": "a3a7248345.mp3",
+    "просыпа́ешься": "0e4a56b133.mp3",
+    "проснёшься": "0d9eb80e02.mp3",
+    "просыпа́ется": "bb2af84786.mp3",
+    "проснётся": "b515bd6b55.mp3",
+    "просыпа́емся": "e66516b4df.mp3",
+    "проснёмся": "13befb555f.mp3",
+    "просыпа́етесь": "d101c5e753.mp3",
+    "проснётесь": "a8a37e98df.mp3",
+    "просыпа́ются": "4caf499413.mp3",
+    "просну́тся": "46e5162af1.mp3",
+    "просыпа́лся": "de8ec5f5c4.mp3",
+    "просну́лся": "fb697c318e.mp3",
+    "просыпа́лась": "9d1f87cf1a.mp3",
+    "просну́лась": "b49b70854e.mp3",
+    "просыпа́лись": "f28e85a61f.mp3",
+    "просну́лись": "3ae909e34a.mp3",
+    "просыпа́йся": "38e363edc7.mp3",
+    "просыпа́йтесь": "c7e2d2ff43.mp3",
+    "просни́сь": "aa126da1a8.mp3",
+    "просни́тесь": "34c7313f78.mp3"
    },
    "photo": {
     "id": "1758611970242-0500758596a8",
@@ -289,12 +289,12 @@
     "ie": {
      "ru": "Я встаю́ ра́но.",
      "en": "I get up early.",
-     "audio": null
+     "audio": "03fb41b6c1.mp3"
     },
     "pe": {
      "ru": "Вста́ньте, пожа́луйста.",
      "en": "Please stand up.",
-     "audio": null
+     "audio": "2f82c91576.mp3"
     },
     "pair": [
      "встава́ть",
@@ -302,45 +302,45 @@
     ]
    },
    "pr": "vsta-VAT' / vstat'",
-   "audio": null,
+   "audio": "c0224434a5.mp3",
    "use": [
     {
      "ru": "Я встаю́ в семь.",
      "en": "I get up at seven.",
-     "audio": null
+     "audio": "e7b4eb58d6.mp3"
     },
     {
      "ru": "Пора́ встава́ть!",
      "en": "Time to get up!",
-     "audio": null
+     "audio": "c3b1904131.mp3"
     }
    ],
    "tip": "Present has no -ва-: встаю́, встаёшь, встаёт. Same with дава́ть (даю́) and узнава́ть (узнаю́).",
    "formAudio": {
-    "встава́ть": null,
-    "встать": null,
-    "встаю́": null,
-    "вста́ну": null,
-    "встаёшь": null,
-    "вста́нешь": null,
-    "встаёт": null,
-    "вста́нет": null,
-    "встаём": null,
-    "вста́нем": null,
-    "встаёте": null,
-    "вста́нете": null,
-    "встаю́т": null,
-    "вста́нут": null,
-    "встава́л": null,
-    "встал": null,
-    "встава́ла": null,
-    "вста́ла": null,
-    "встава́ли": null,
-    "вста́ли": null,
-    "встава́й": null,
-    "встава́йте": null,
-    "встань": null,
-    "встаньте": null
+    "встава́ть": "9058aaab7e.mp3",
+    "встать": "333b0852ba.mp3",
+    "встаю́": "90c35999b1.mp3",
+    "вста́ну": "b71e85c0c4.mp3",
+    "встаёшь": "f595951aa9.mp3",
+    "вста́нешь": "f0f2678d3b.mp3",
+    "встаёт": "3936c69f41.mp3",
+    "вста́нет": "13c85070a4.mp3",
+    "встаём": "21c0ef8920.mp3",
+    "вста́нем": "16226498ae.mp3",
+    "встаёте": "685148081d.mp3",
+    "вста́нете": "6030f7ebba.mp3",
+    "встаю́т": "a3886e97bf.mp3",
+    "вста́нут": "94636a0e52.mp3",
+    "встава́л": "7cdcb4739d.mp3",
+    "встал": "6d2485d341.mp3",
+    "встава́ла": "532f13fce8.mp3",
+    "вста́ла": "262210fa60.mp3",
+    "встава́ли": "a4f756b0fd.mp3",
+    "вста́ли": "c6db94aa06.mp3",
+    "встава́й": "9fba3786aa.mp3",
+    "встава́йте": "6749520e4f.mp3",
+    "встань": "2ed7d8a0f2.mp3",
+    "встаньте": "2df15f4ec6.mp3"
    },
    "photo": {
     "id": "1741202138198-b3d676656f7c",
@@ -420,12 +420,12 @@
     "ie": {
      "ru": "У́тром я умыва́юсь.",
      "en": "In the morning I wash.",
-     "audio": null
+     "audio": "f9816a0ecb.mp3"
     },
     "pe": {
      "ru": "Умо́йся и иди́ за́втракать!",
      "en": "Have a wash and come to breakfast!",
-     "audio": null
+     "audio": "59d16177c4.mp3"
     },
     "pair": [
      "умыва́ться",
@@ -433,39 +433,39 @@
     ]
    },
    "pr": "u-mih-VA-tsya / u-MIH-tsya",
-   "audio": null,
+   "audio": "435aa34826.mp3",
    "use": [
     {
      "ru": "Я умыва́юсь холо́дной водо́й.",
      "en": "I wash with cold water.",
-     "audio": null
+     "audio": "b2f14d524b.mp3"
     }
    ],
    "formAudio": {
-    "умыва́ться": null,
-    "умы́ться": null,
-    "умыва́юсь": null,
-    "умо́юсь": null,
-    "умыва́ешься": null,
-    "умо́ешься": null,
-    "умыва́ется": null,
-    "умо́ется": null,
-    "умыва́емся": null,
-    "умо́емся": null,
-    "умыва́етесь": null,
-    "умо́етесь": null,
-    "умыва́ются": null,
-    "умо́ются": null,
-    "умыва́лся": null,
-    "умы́лся": null,
-    "умыва́лась": null,
-    "умы́лась": null,
-    "умыва́лись": null,
-    "умы́лись": null,
-    "умыва́йся": null,
-    "умыва́йтесь": null,
-    "умо́йся": null,
-    "умо́йтесь": null
+    "умыва́ться": "c75c0a97fe.mp3",
+    "умы́ться": "694cfb18a4.mp3",
+    "умыва́юсь": "cab6302603.mp3",
+    "умо́юсь": "008d577b8d.mp3",
+    "умыва́ешься": "a9823cc474.mp3",
+    "умо́ешься": "9a2abd2b65.mp3",
+    "умыва́ется": "08a7fb8d7a.mp3",
+    "умо́ется": "757d6870bb.mp3",
+    "умыва́емся": "c7ba9f96b9.mp3",
+    "умо́емся": "993d5679ca.mp3",
+    "умыва́етесь": "47426ced82.mp3",
+    "умо́етесь": "0f897a5301.mp3",
+    "умыва́ются": "4ca35262e8.mp3",
+    "умо́ются": "3bf57a8c57.mp3",
+    "умыва́лся": "3fdf2715f9.mp3",
+    "умы́лся": "54094e81c2.mp3",
+    "умыва́лась": "86dcaddb5e.mp3",
+    "умы́лась": "d6420aed68.mp3",
+    "умыва́лись": "f93f529603.mp3",
+    "умы́лись": "950841f5cb.mp3",
+    "умыва́йся": "be49601829.mp3",
+    "умыва́йтесь": "48aedca2e6.mp3",
+    "умо́йся": "0f4e58a581.mp3",
+    "умо́йтесь": "c69c4e972a.mp3"
    },
    "photo": {
     "id": "1536098624746-8b23d2a11cd3",
@@ -545,12 +545,12 @@
     "ie": {
      "ru": "Я бы́стро одева́юсь.",
      "en": "I get dressed quickly.",
-     "audio": null
+     "audio": "523fb15507.mp3"
     },
     "pe": {
      "ru": "Оде́нься тепло́!",
      "en": "Get dressed warmly!",
-     "audio": null
+     "audio": "d33bd271ce.mp3"
     },
     "pair": [
      "одева́ться",
@@ -558,45 +558,45 @@
     ]
    },
    "pr": "a-di-VA-tsya / a-DYE-tsya",
-   "audio": null,
+   "audio": "7b8a3afd7c.mp3",
    "use": [
     {
      "ru": "Оде́нься тепле́е!",
      "en": "Dress warmer!",
-     "audio": null
+     "audio": "e2ea087e6a.mp3"
     },
     {
      "ru": "Я оде́лся и вы́шел.",
      "en": "I got dressed and went out.",
-     "audio": null
+     "audio": "38603ce3de.mp3"
     }
    ],
    "tip": "оде́ться = dress yourself; наде́ть = put something on (наде́ть ша́пку).",
    "formAudio": {
-    "одева́ться": null,
-    "оде́ться": null,
-    "одева́юсь": null,
-    "оде́нусь": null,
-    "одева́ешься": null,
-    "оде́нешься": null,
-    "одева́ется": null,
-    "оде́нется": null,
-    "одева́емся": null,
-    "оде́немся": null,
-    "одева́етесь": null,
-    "оде́нетесь": null,
-    "одева́ются": null,
-    "оде́нутся": null,
-    "одева́лся": null,
-    "оде́лся": null,
-    "одева́лась": null,
-    "оде́лась": null,
-    "одева́лись": null,
-    "оде́лись": null,
-    "одева́йся": null,
-    "одева́йтесь": null,
-    "оде́нься": null,
-    "оде́ньтесь": null
+    "одева́ться": "2b4cf1db38.mp3",
+    "оде́ться": "0928c00be8.mp3",
+    "одева́юсь": "8152e5127b.mp3",
+    "оде́нусь": "19783bb3fa.mp3",
+    "одева́ешься": "376915f477.mp3",
+    "оде́нешься": "090a7e72eb.mp3",
+    "одева́ется": "bcf8c529de.mp3",
+    "оде́нется": "f17e79c0ff.mp3",
+    "одева́емся": "d611aa6be1.mp3",
+    "оде́немся": "f634f89ac8.mp3",
+    "одева́етесь": "cfe7d3b792.mp3",
+    "оде́нетесь": "d5f791bda0.mp3",
+    "одева́ются": "a153f0af17.mp3",
+    "оде́нутся": "b19556cac9.mp3",
+    "одева́лся": "bc562bb187.mp3",
+    "оде́лся": "663aca4f32.mp3",
+    "одева́лась": "87c061e4be.mp3",
+    "оде́лась": "a9895d0c26.mp3",
+    "одева́лись": "559f83e0f2.mp3",
+    "оде́лись": "79ae6964ef.mp3",
+    "одева́йся": "5437a9d6b6.mp3",
+    "одева́йтесь": "79decd367c.mp3",
+    "оде́нься": "5fd4ff3a68.mp3",
+    "оде́ньтесь": "bc815715ec.mp3"
    },
    "photo": {
     "id": "1766763845383-8b774c8869ce",
@@ -676,12 +676,12 @@
     "ie": {
      "ru": "Я за́втракаю в во́семь.",
      "en": "I have breakfast at eight.",
-     "audio": null
+     "audio": "29af392b57.mp3"
     },
     "pe": {
      "ru": "Ты уже́ поза́втракал?",
      "en": "Have you had breakfast yet?",
-     "audio": null
+     "audio": "1ab39d3ba9.mp3"
     },
     "pair": [
      "за́втракать",
@@ -689,44 +689,44 @@
     ]
    },
    "pr": "ZAVT-ra-kat' / pa-ZAVT-ra-kat'",
-   "audio": null,
+   "audio": "7f59244516.mp3",
    "use": [
     {
      "ru": "Ты уже́ поза́втракал?",
      "en": "Have you had breakfast yet?",
-     "audio": null
+     "audio": "1ab39d3ba9.mp3"
     },
     {
      "ru": "Я не за́втракаю.",
      "en": "I don't eat breakfast.",
-     "audio": null
+     "audio": "af890499e4.mp3"
     }
    ],
    "formAudio": {
-    "за́втракать": null,
-    "поза́втракать": null,
-    "за́втракаю": null,
-    "поза́втракаю": null,
-    "за́втракаешь": null,
-    "поза́втракаешь": null,
-    "за́втракает": null,
-    "поза́втракает": null,
-    "за́втракаем": null,
-    "поза́втракаем": null,
-    "за́втракаете": null,
-    "поза́втракаете": null,
-    "за́втракают": null,
-    "поза́втракают": null,
-    "за́втракал": null,
-    "поза́втракал": null,
-    "за́втракала": null,
-    "поза́втракала": null,
-    "за́втракали": null,
-    "поза́втракали": null,
-    "за́втракай": null,
-    "за́втракайте": null,
-    "поза́втракай": null,
-    "поза́втракайте": null
+    "за́втракать": "050bf67e51.mp3",
+    "поза́втракать": "3dcca846ef.mp3",
+    "за́втракаю": "b5fca1fe8c.mp3",
+    "поза́втракаю": "1c34dabad2.mp3",
+    "за́втракаешь": "2a09acb23e.mp3",
+    "поза́втракаешь": "e5836406e7.mp3",
+    "за́втракает": "cb612cde88.mp3",
+    "поза́втракает": "7ad622bb5a.mp3",
+    "за́втракаем": "b3b6ef9321.mp3",
+    "поза́втракаем": "909c746454.mp3",
+    "за́втракаете": "232c67a7d0.mp3",
+    "поза́втракаете": "688c6bd42c.mp3",
+    "за́втракают": "33956ce650.mp3",
+    "поза́втракают": "fa4dcd9fe4.mp3",
+    "за́втракал": "a10ea1e8c3.mp3",
+    "поза́втракал": "8ed979a660.mp3",
+    "за́втракала": "86df7bdbe2.mp3",
+    "поза́втракала": "a7e67b3ed3.mp3",
+    "за́втракали": "f253e8bf68.mp3",
+    "поза́втракали": "419530af76.mp3",
+    "за́втракай": "247ba50952.mp3",
+    "за́втракайте": "6276687303.mp3",
+    "поза́втракай": "f2df6bc273.mp3",
+    "поза́втракайте": "5409e255ab.mp3"
    },
    "photo": {
     "id": "1504754524776-8f4f37790ca0",
@@ -806,12 +806,12 @@
     "ie": {
      "ru": "Я обе́даю в университе́те.",
      "en": "I have lunch at the university.",
-     "audio": null
+     "audio": "22ac2fef97.mp3"
     },
     "pe": {
      "ru": "Пойдём пообе́даем!",
      "en": "Let's go and have lunch!",
-     "audio": null
+     "audio": "2b4f99301c.mp3"
     },
     "pair": [
      "обе́дать",
@@ -819,44 +819,44 @@
     ]
    },
    "pr": "a-BYE-dat' / pa-a-BYE-dat'",
-   "audio": null,
+   "audio": "b4fee53092.mp3",
    "use": [
     {
      "ru": "Где ты обе́даешь?",
      "en": "Where do you have lunch?",
-     "audio": null
+     "audio": "5bae7d5686.mp3"
     },
     {
      "ru": "Дава́й пообе́даем вме́сте.",
      "en": "Let's have lunch together.",
-     "audio": null
+     "audio": "cdc7179fe5.mp3"
     }
    ],
    "formAudio": {
-    "обе́дать": null,
-    "пообе́дать": null,
-    "обе́даю": null,
-    "пообе́даю": null,
-    "обе́даешь": null,
-    "пообе́даешь": null,
-    "обе́дает": null,
-    "пообе́дает": null,
-    "обе́даем": null,
-    "пообе́даем": null,
-    "обе́даете": null,
-    "пообе́даете": null,
-    "обе́дают": null,
-    "пообе́дают": null,
-    "обе́дал": null,
-    "пообе́дал": null,
-    "обе́дала": null,
-    "пообе́дала": null,
-    "обе́дали": null,
-    "пообе́дали": null,
-    "обе́дай": null,
-    "обе́дайте": null,
-    "пообе́дай": null,
-    "пообе́дайте": null
+    "обе́дать": "40087fbfd1.mp3",
+    "пообе́дать": "d8131a4698.mp3",
+    "обе́даю": "a90eae1452.mp3",
+    "пообе́даю": "8f6d8a879f.mp3",
+    "обе́даешь": "b5972c368a.mp3",
+    "пообе́даешь": "bc2cd66c7e.mp3",
+    "обе́дает": "d621e24eec.mp3",
+    "пообе́дает": "8c3dcf453b.mp3",
+    "обе́даем": "344a5843c6.mp3",
+    "пообе́даем": "f278c57a48.mp3",
+    "обе́даете": "420991e348.mp3",
+    "пообе́даете": "12a22a4e9c.mp3",
+    "обе́дают": "f6cd16f7f2.mp3",
+    "пообе́дают": "eaa9ff7288.mp3",
+    "обе́дал": "d56a1e24bf.mp3",
+    "пообе́дал": "5cc6a7ebc4.mp3",
+    "обе́дала": "88ae62d887.mp3",
+    "пообе́дала": "f04f2b1445.mp3",
+    "обе́дали": "9bae82b18f.mp3",
+    "пообе́дали": "80599d7d42.mp3",
+    "обе́дай": "3115c2de2e.mp3",
+    "обе́дайте": "bd457c54ad.mp3",
+    "пообе́дай": "07a7c4426c.mp3",
+    "пообе́дайте": "7230888ede.mp3"
    },
    "photo": {
     "id": "1424847651672-bf20a4b0982b",
@@ -936,12 +936,12 @@
     "ie": {
      "ru": "Мы у́жинаем в семь.",
      "en": "We have dinner at seven.",
-     "audio": null
+     "audio": "b3803ec0c9.mp3"
     },
     "pe": {
      "ru": "Мы уже́ поу́жинали.",
      "en": "We've already had dinner.",
-     "audio": null
+     "audio": "b746223d6e.mp3"
     },
     "pair": [
      "у́жинать",
@@ -949,44 +949,44 @@
     ]
    },
    "pr": "U-zhi-nat' / pa-U-zhi-nat'",
-   "audio": null,
+   "audio": "6bd21fec5b.mp3",
    "use": [
     {
      "ru": "Что на у́жин?",
      "en": "What's for dinner?",
-     "audio": null
+     "audio": "22d8371a84.mp3"
     },
     {
      "ru": "Мы поу́жинали в кафе́.",
      "en": "We had dinner in a café.",
-     "audio": null
+     "audio": "c00ac26a01.mp3"
     }
    ],
    "formAudio": {
-    "у́жинать": null,
-    "поу́жинать": null,
-    "у́жинаю": null,
-    "поу́жинаю": null,
-    "у́жинаешь": null,
-    "поу́жинаешь": null,
-    "у́жинает": null,
-    "поу́жинает": null,
-    "у́жинаем": null,
-    "поу́жинаем": null,
-    "у́жинаете": null,
-    "поу́жинаете": null,
-    "у́жинают": null,
-    "поу́жинают": null,
-    "у́жинал": null,
-    "поу́жинал": null,
-    "у́жинала": null,
-    "поу́жинала": null,
-    "у́жинали": null,
-    "поу́жинали": null,
-    "у́жинай": null,
-    "у́жинайте": null,
-    "поу́жинай": null,
-    "поу́жинайте": null
+    "у́жинать": "a857124d84.mp3",
+    "поу́жинать": "19d34deeb4.mp3",
+    "у́жинаю": "20c442bdac.mp3",
+    "поу́жинаю": "183b7933a7.mp3",
+    "у́жинаешь": "d6d2ae17e8.mp3",
+    "поу́жинаешь": "fb5c6d6f8d.mp3",
+    "у́жинает": "c2868b763c.mp3",
+    "поу́жинает": "b5358974a4.mp3",
+    "у́жинаем": "60d160954c.mp3",
+    "поу́жинаем": "6776ad2f62.mp3",
+    "у́жинаете": "2a7f45054e.mp3",
+    "поу́жинаете": "75e5a3c3b9.mp3",
+    "у́жинают": "c9167218eb.mp3",
+    "поу́жинают": "34d2bdfef2.mp3",
+    "у́жинал": "5330b73132.mp3",
+    "поу́жинал": "ca9b877bb1.mp3",
+    "у́жинала": "9bcdae863b.mp3",
+    "поу́жинала": "a12f8f8418.mp3",
+    "у́жинали": "38fba52eb6.mp3",
+    "поу́жинали": "9c0423b70d.mp3",
+    "у́жинай": "49ac4be6f3.mp3",
+    "у́жинайте": "add4f8bcef.mp3",
+    "поу́жинай": "72cf0880a2.mp3",
+    "поу́жинайте": "dc8519db77.mp3"
    },
    "photo": {
     "id": "1630527152680-500b5453fb04",
@@ -1071,7 +1071,7 @@
     "pe": {
      "ru": "Вчера́ я лёг по́здно.",
      "en": "Yesterday I went to bed late.",
-     "audio": null
+     "audio": "f543de6f72.mp3"
     },
     "pair": [
      "ложи́ться",
@@ -1079,7 +1079,7 @@
     ]
    },
    "pr": "la-ZHI-tsya / lyech'",
-   "audio": null,
+   "audio": "52f9f2efdb.mp3",
    "use": [
     {
      "ru": "Я ложу́сь спать в оди́ннадцать.",
@@ -1089,34 +1089,34 @@
     {
      "ru": "Ложи́сь спать, уже́ по́здно.",
      "en": "Go to bed, it's already late.",
-     "audio": null
+     "audio": "4c8fe012cb.mp3"
     }
    ],
    "tip": "лечь has an irregular past: лёг, легла́, легли́.",
    "formAudio": {
-    "ложи́ться": null,
-    "лечь": null,
-    "ложу́сь": null,
-    "ля́гу": null,
-    "ложи́шься": null,
-    "ля́жешь": null,
-    "ложи́тся": null,
-    "ля́жет": null,
-    "ложи́мся": null,
-    "ля́жем": null,
-    "ложи́тесь": null,
-    "ля́жете": null,
-    "ложа́тся": null,
-    "ля́гут": null,
-    "ложи́лся": null,
-    "лёг": null,
-    "ложи́лась": null,
-    "легла́": null,
-    "ложи́лись": null,
-    "легли́": null,
-    "ложи́сь": null,
-    "ляг": null,
-    "лягте": null
+    "ложи́ться": "d32c191025.mp3",
+    "лечь": "787f173882.mp3",
+    "ложу́сь": "4c0c2ac60f.mp3",
+    "ля́гу": "ee41e08ab8.mp3",
+    "ложи́шься": "76faba830a.mp3",
+    "ля́жешь": "8f7a2e9136.mp3",
+    "ложи́тся": "40e43cd025.mp3",
+    "ля́жет": "3afda6b6f4.mp3",
+    "ложи́мся": "40d748a873.mp3",
+    "ля́жем": "7474960273.mp3",
+    "ложи́тесь": "a06a13d084.mp3",
+    "ля́жете": "8920e16033.mp3",
+    "ложа́тся": "3bf96bc090.mp3",
+    "ля́гут": "5537dcecab.mp3",
+    "ложи́лся": "47dd568689.mp3",
+    "лёг": "2274212525.mp3",
+    "ложи́лась": "b558f309fc.mp3",
+    "легла́": "b5582ba077.mp3",
+    "ложи́лись": "90df42ccec.mp3",
+    "легли́": "bcfac609bf.mp3",
+    "ложи́сь": "c959124135.mp3",
+    "ляг": "bc73f35b1e.mp3",
+    "лягте": "ec58e4f749.mp3"
    },
    "photo": {
     "id": "1638878468165-a974415fed4f",
@@ -1132,17 +1132,17 @@
    "note": "Goes with imperfective verbs: Я обы́чно встаю́ в семь.",
    "id": "d30w12",
    "pr": "a-BIHCH-na",
-   "audio": null,
+   "audio": "7fdb8073d4.mp3",
    "use": [
     {
      "ru": "Я обы́чно встаю́ ра́но.",
      "en": "I usually get up early.",
-     "audio": null
+     "audio": "accf5b8f40.mp3"
     },
     {
      "ru": "Как обы́чно!",
      "en": "As usual!",
-     "audio": null
+     "audio": "267677b491.mp3"
     }
    ]
   }
@@ -1282,7 +1282,7 @@
    ],
    "id": "d30s1",
    "pr": "ya sam pri-ga-TO-vil U-zhin",
-   "audio": null,
+   "audio": "39bd3a6379.mp3",
    "photo": {
     "id": "1556908153-1055164fe2df",
     "by": "Le Creuset"
@@ -1301,7 +1301,7 @@
    ],
    "id": "d30s2",
    "pr": "a-NA sa-MA ZDYE-la-la E-ta",
-   "audio": null,
+   "audio": "6de657b782.mp3",
    "photo": {
     "id": "1592837613828-4b65deb44f15",
     "by": "Loes Klinker"
@@ -1320,7 +1320,7 @@
    ],
    "id": "d30s3",
    "pr": "mih SA-mi ni ZNA-yem",
-   "audio": null,
+   "audio": "5c372743c3.mp3",
    "photo": {
     "id": "1780967877230-db74fabf382b",
     "by": "Jameson Berrios"
@@ -1339,7 +1339,7 @@
    ],
    "id": "d30s4",
    "pr": "ya ra-BO-tal vyes' dyen'",
-   "audio": null,
+   "audio": "aefc2f891f.mp3",
    "photo": {
     "id": "1758520145147-c30bc656f314",
     "by": "Vitaly Gariev"
@@ -1358,7 +1358,7 @@
    ],
    "id": "d30s5",
    "pr": "ya pra-chi-TAL vsyu KNI-gu",
-   "audio": null,
+   "audio": "8a1fba2935.mp3",
    "photo": {
     "id": "1519764340700-3db40311f21e",
     "by": "Thought Catalog"
@@ -1377,7 +1377,7 @@
    ],
    "id": "d30s6",
    "pr": "vsyo kha-ra-SHO",
-   "audio": null,
+   "audio": "6524225c03.mp3",
    "photo": {
     "id": "1520853504280-249b72dc947c",
     "by": "Aziz Acharki"
@@ -1396,7 +1396,7 @@
    ],
    "id": "d30s7",
    "pr": "vsye stu-DYEN-tih zdyes'",
-   "audio": null,
+   "audio": "f02822be59.mp3",
    "photo": {
     "id": "1778877035014-98c41b7c1460",
     "by": "Ufoma Ojo"
@@ -1415,7 +1415,7 @@
    ],
    "id": "d30s8",
    "pr": "on zva-NIT sva-YEI MA-mye KAZH-dih dyen'",
-   "audio": null,
+   "audio": "71af88d97f.mp3",
    "photo": {
     "id": "1707139051019-dee0b357f9dd",
     "by": "Kiril Krsteski"
@@ -1434,7 +1434,7 @@
    ],
    "id": "d30s9",
    "pr": "ya za-BIHL svoi ti-li-FON",
-   "audio": null,
+   "audio": "b89772a22f.mp3",
    "photo": {
     "id": "1546027658-7aa750153465",
     "by": "Claudio Schwarz"
@@ -1453,7 +1453,7 @@
    ],
    "id": "d30s10",
    "pr": "ya a-BIHCH-na pra-sih-PA-yus' v syem'",
-   "audio": null,
+   "audio": "bf1e017ba4.mp3",
    "photo": {
     "id": "1609775436218-78e51e5e61dd",
     "by": "mostafa mahmoudi"
@@ -1472,7 +1472,7 @@
    ],
    "id": "d30s11",
    "pr": "si-VOD-nya ya pras-NUL-sya POZD-na",
-   "audio": null,
+   "audio": "6a48ff62df.mp3",
    "photo": {
     "id": "1721815714586-73849a2a163b",
     "by": "Solving Healthcare"
@@ -1491,7 +1491,7 @@
    ],
    "id": "d30s12",
    "pr": "ya vsta-YU RA-na",
-   "audio": null,
+   "audio": "03fb41b6c1.mp3",
    "photo": {
     "id": "1534432189786-f47e376dc8c7",
     "by": "Safa"
@@ -1510,7 +1510,7 @@
    ],
    "id": "d30s13",
    "pr": "VSTAN'-tye pa-ZHA-lus-ta",
-   "audio": null,
+   "audio": "72bbd5cbf4.mp3",
    "photo": {
     "id": "1760121788536-9797394e210e",
     "by": "Zsófia Hajnal"
@@ -1529,7 +1529,7 @@
    ],
    "id": "d30s14",
    "pr": "pa-TOM ya u-mih-VA-yus'",
-   "audio": null,
+   "audio": "6c4b25e0d2.mp3",
    "photo": {
     "id": "1566812868134-e2a791e14129",
     "by": "Trần Toàn"
@@ -1548,7 +1548,7 @@
    ],
    "id": "d30s15",
    "pr": "ya BIHST-ra a-di-VA-yus'",
-   "audio": null,
+   "audio": "523fb15507.mp3",
    "photo": {
     "id": "1764269714788-13a6f45c6272",
     "by": "Fotógrafo Samuel Cruz"
@@ -1567,7 +1567,7 @@
    ],
    "id": "d30s16",
    "pr": "a-DYEN'-sya tip-LO na U-li-tse KHO-lad-na",
-   "audio": null,
+   "audio": "c044a1f371.mp3",
    "photo": {
     "id": "1768016288075-5f9dcf7759f0",
     "by": "Vikram Vicky"
@@ -1586,7 +1586,7 @@
    ],
    "id": "d30s17",
    "pr": "ya ZAVT-ra-ka-yu na KUKH-nye",
-   "audio": null,
+   "audio": "9149733596.mp3",
    "photo": {
     "id": "1779905329048-bfee07e73f3f",
     "by": "Gennady Zakharin"
@@ -1605,7 +1605,7 @@
    ],
    "id": "d30s18",
    "pr": "tih u-ZHE pa-ZAVT-ra-kal",
-   "audio": null,
+   "audio": "1ab39d3ba9.mp3",
    "photo": {
     "id": "1621523132966-19f711d565d1",
     "by": "Colin Michel"
@@ -1624,7 +1624,7 @@
    ],
    "id": "d30s19",
    "pr": "ya a-BYE-da-yu v u-ni-vir-si-TYE-tye",
-   "audio": null,
+   "audio": "22ac2fef97.mp3",
    "photo": {
     "id": "1670348060135-d4c6662b4138",
     "by": "Andres Gavino"
@@ -1643,7 +1643,7 @@
    ],
    "id": "d30s20",
    "pr": "pai-DYOM pa-a-BYE-da-yem",
-   "audio": null,
+   "audio": "2b4f99301c.mp3",
    "photo": {
     "id": "1685879226944-30c32b186aa7",
     "by": "Anastasiya Badun"
@@ -1662,7 +1662,7 @@
    ],
    "id": "d30s21",
    "pr": "mih U-zhi-na-yem v syem'",
-   "audio": null,
+   "audio": "b3803ec0c9.mp3",
    "photo": {
     "id": "1760594308930-06b631dd916b",
     "by": "Andrey Ilkevich"
@@ -1700,7 +1700,7 @@
    ],
    "id": "d30s23",
    "pr": "fchi-RA ya lyok POZD-na",
-   "audio": null,
+   "audio": "f543de6f72.mp3",
    "photo": {
     "id": "1617299263454-3f1b584c89f3",
     "by": "Abdul Artega"
@@ -1719,7 +1719,7 @@
    ],
    "id": "d30s24",
    "pr": "shto tih a-BIHCH-na DYE-la-yesh' VYE-chi-ram",
-   "audio": null,
+   "audio": "3541755685.mp3",
    "photo": {
     "id": "1639300505533-9921527d6a50",
     "by": "Kevin Yudhistira Alloni"
@@ -1740,7 +1740,7 @@
    "id": "d30s25",
    "ru": "Он сам всё сде́лал.",
    "pr": "on sam vsyo ZDYE-lal",
-   "audio": null,
+   "audio": "fe8fddbf60.mp3",
    "photo": {
     "id": "1671725501835-afb7bd1f21ed",
     "by": "Windows"
@@ -1761,7 +1761,7 @@
    "id": "d30s26",
    "ru": "Я учу́ ру́сский весь год.",
    "pr": "ya u-CHU RUS-kiy vyes' got",
-   "audio": null,
+   "audio": "f8c3f6762f.mp3",
    "photo": {
     "id": "1573848855919-9abecc93e456",
     "by": "Brando Makes Branding"
@@ -1782,7 +1782,7 @@
    "id": "d30s27",
    "ru": "Она́ лю́бит свою́ рабо́ту.",
    "pr": "a-NA LYU-bit sva-YU ra-BO-tu",
-   "audio": null,
+   "audio": "b8b8492885.mp3",
    "photo": {
     "id": "1633279309534-f761427548b6",
     "by": "Umar ben"
@@ -1803,7 +1803,7 @@
    "id": "d30s28",
    "ru": "Я встаю́ в семь, а сего́дня встал в де́вять.",
    "pr": "ya vsta-YU v syem' a si-VOD-nya vstal v DYE-vyat'",
-   "audio": null,
+   "audio": "3912c38c64.mp3",
    "photo": {
     "id": "1549675584-c22bde15df72",
     "by": "CHUTTERSNAP"
