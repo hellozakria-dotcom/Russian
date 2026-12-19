@@ -12,17 +12,17 @@
    "note": "Ordinals are adjectives: пе́рвый уро́к, пе́рвая неде́ля, пе́рвое ма́я.",
    "id": "d34w1",
    "pr": "PYER-vih",
-   "audio": null,
+   "audio": "d1365ff6be.mp3",
    "use": [
     {
      "ru": "В пе́рвый раз.",
      "en": "For the first time.",
-     "audio": null
+     "audio": "8f74ca61fb.mp3"
     },
     {
      "ru": "Во-пе́рвых…",
      "en": "Firstly…",
-     "audio": null
+     "audio": "448f8f497e.mp3"
     }
    ]
   },
@@ -35,17 +35,17 @@
    "note": "Stress on the end: второ́й, втора́я, второ́е.",
    "id": "d34w2",
    "pr": "vta-ROI",
-   "audio": null,
+   "audio": "9307f8253f.mp3",
    "use": [
     {
      "ru": "Во-вторы́х…",
      "en": "Secondly…",
-     "audio": null
+     "audio": "1dc7700e49.mp3"
     },
     {
      "ru": "Второ́й эта́ж.",
      "en": "Second floor.",
-     "audio": null
+     "audio": "efdad79518.mp3"
     }
    ]
   },
@@ -58,17 +58,17 @@
    "note": "Special endings: тре́тий, тре́тья, тре́тье, тре́тьи.",
    "id": "d34w3",
    "pr": "TRYE-tiy",
-   "audio": null,
+   "audio": "9f22102380.mp3",
    "use": [
     {
      "ru": "Тре́тий раз.",
      "en": "The third time.",
-     "audio": null
+     "audio": "9759e12ce7.mp3"
     },
     {
      "ru": "Ка́ждый тре́тий студе́нт.",
      "en": "Every third student.",
-     "audio": null
+     "audio": "1cd2b49594.mp3"
     }
    ],
    "tip": "тре́тий has its own endings: тре́тья (f), тре́тье (n), тре́тьего, тре́тьем."
@@ -82,17 +82,17 @@
    "note": "четы́ре → четвёртый.",
    "id": "d34w4",
    "pr": "chit-VYOR-tih",
-   "audio": null,
+   "audio": "ab738a6c8e.mp3",
    "use": [
     {
      "ru": "На четвёртом этаже́.",
      "en": "On the fourth floor.",
-     "audio": null
+     "audio": "e634d58fae.mp3"
     },
     {
      "ru": "Четвёртое ию́ля.",
      "en": "The fourth of July.",
-     "audio": null
+     "audio": "9e3a88f2a1.mp3"
     }
    ]
   },
@@ -105,17 +105,17 @@
    "note": "Then: шесто́й, седьмо́й, восьмо́й, девя́тый.",
    "id": "d34w5",
    "pr": "PYA-tih",
-   "audio": null,
+   "audio": "4b55ebe7b1.mp3",
    "use": [
     {
      "ru": "Пя́тый эта́ж.",
      "en": "Fifth floor.",
-     "audio": null
+     "audio": "9bbc127a5a.mp3"
     },
     {
      "ru": "Уже́ пя́тый час.",
      "en": "It's already past four. (the fifth hour)",
-     "audio": null
+     "audio": "dd78b356c4.mp3"
     }
    ],
    "tip": "пя́тый час = \"the 5th hour\" = between 4 and 5 o'clock. Russians really say this."
@@ -129,17 +129,17 @@
    "note": "11th–19th: оди́ннадцатый, двена́дцатый… девятна́дцатый.",
    "id": "d34w6",
    "pr": "di-SYA-tih",
-   "audio": null,
+   "audio": "f8850f72e2.mp3",
    "use": [
     {
      "ru": "Деся́тый класс.",
      "en": "Tenth grade.",
-     "audio": null
+     "audio": "37469a5a79.mp3"
     },
     {
      "ru": "Деся́того числа́.",
      "en": "On the tenth.",
-     "audio": null
+     "audio": "a4f6c8f4b3.mp3"
     }
    ]
   },
@@ -152,17 +152,17 @@
    "note": "21st: два́дцать пе́рвый — only the LAST word is an ordinal.",
    "id": "d34w7",
    "pr": "dva-TSA-tih",
-   "audio": null,
+   "audio": "ee01be9714.mp3",
    "use": [
     {
      "ru": "В двадца́том ве́ке.",
      "en": "In the twentieth century.",
-     "audio": null
+     "audio": "8125cdd7b3.mp3"
     },
     {
      "ru": "Двадца́тое января́.",
      "en": "The twentieth of January.",
-     "audio": null
+     "audio": "281595ad21.mp3"
     }
    ]
   },
@@ -175,17 +175,17 @@
    "note": "Како́е сего́дня число́? = What's the date today?",
    "id": "d34w8",
    "pr": "chis-LO",
-   "audio": null,
+   "audio": "8b7ce54024.mp3",
    "use": [
     {
      "ru": "Како́е сего́дня число́?",
      "en": "What's the date today?",
-     "audio": null
+     "audio": "a2f3e6a4c1.mp3"
     },
     {
      "ru": "Како́го числа́?",
      "en": "On what date?",
-     "audio": null
+     "audio": "274eb5acaf.mp3"
     }
    ],
    "tip": "The answer to Како́е сего́дня число́? uses a neuter ordinal: Сего́дня пя́тое.",
@@ -203,17 +203,17 @@
    "note": "янва́рь, февра́ль, март, апре́ль, май, ию́нь, ию́ль, а́вгуст, сентя́брь, октя́брь, ноя́брь, дека́брь — all masculine, small letter.",
    "id": "d34w9",
    "pr": "yan-VAR'",
-   "audio": null,
+   "audio": "70a253bd08.mp3",
    "use": [
     {
      "ru": "В ма́е.",
      "en": "In May.",
-     "audio": null
+     "audio": "05b41a2cfe.mp3"
     },
     {
      "ru": "Пе́рвого января́.",
      "en": "On the first of January.",
-     "audio": null
+     "audio": "a4f2b53a07.mp3"
     }
    ],
    "tip": "Months are written with a small letter: 5 ма́я, not Мая.",
@@ -231,17 +231,17 @@
    "note": "У меня́ день рожде́ния пя́того ма́я. С днём рожде́ния! = Happy birthday!",
    "id": "d34w10",
    "pr": "din' -razh-DYE-ni-ya",
-   "audio": null,
+   "audio": "92498f3af6.mp3",
    "use": [
     {
      "ru": "С днём рожде́ния!",
      "en": "Happy birthday!",
-     "audio": null
+     "audio": "acb2280172.mp3"
     },
     {
      "ru": "Когда́ у тебя́ день рожде́ния?",
      "en": "When is your birthday?",
-     "audio": null
+     "audio": "aca53b3612.mp3"
     }
    ],
    "photo": {
@@ -258,17 +258,17 @@
    "note": "Soft adjective: после́дний, после́дняя, после́днее. после́дний авто́бус = the last bus.",
    "id": "d34w11",
    "pr": "pas-LYED-niy",
-   "audio": null,
+   "audio": "cf3ab96bc7.mp3",
    "use": [
     {
      "ru": "После́дний раз.",
      "en": "The last time.",
-     "audio": null
+     "audio": "19577ccebd.mp3"
     },
     {
      "ru": "В после́днее вре́мя.",
      "en": "Lately.",
-     "audio": null
+     "audio": "6a527d2545.mp3"
     }
    ],
    "tip": "после́дний = the final one. \"Last week\" (= the past one) is на про́шлой неде́ле, not после́дней.",
@@ -286,17 +286,17 @@
    "note": "сле́дующая остано́вка = next stop. на сле́дующей неде́ле = next week.",
    "id": "d34w12",
    "pr": "SLYE-du-yu-shchiy",
-   "audio": null,
+   "audio": "7e0b6a937d.mp3",
    "use": [
     {
      "ru": "Сле́дующая остано́вка.",
      "en": "The next stop.",
-     "audio": null
+     "audio": "ca1609d436.mp3"
     },
     {
      "ru": "В сле́дующий раз.",
      "en": "Next time.",
-     "audio": null
+     "audio": "363a71cb9d.mp3"
     }
    ],
    "photo": {
@@ -495,7 +495,7 @@
    ],
    "id": "d34s1",
    "pr": "E-ta moi PYER-vih dyen' v RI-gye",
-   "audio": null,
+   "audio": "73223f5596.mp3",
    "photo": {
     "id": "1701079622951-a10d3b76e5e1",
     "by": "Kristīne Kozaka"
@@ -514,7 +514,7 @@
    ],
    "id": "d34s2",
    "pr": "on pri-SHOL PYER-vihm",
-   "audio": null,
+   "audio": "b6c3d299f3.mp3",
    "photo": {
     "id": "1766970096331-78c8af007a3b",
     "by": "Felix yu"
@@ -533,7 +533,7 @@
    ],
    "id": "d34s3",
    "pr": "si-VOD-nya PYER-va-ye MA-ya",
-   "audio": null,
+   "audio": "ae4895ff57.mp3",
    "photo": {
     "id": "1763559865685-27704b8e0ea5",
     "by": "Nguyen Giang Ngan Lê"
@@ -571,7 +571,7 @@
    ],
    "id": "d34s5",
    "pr": "E-ta ma-YA vta-RA-ya CHASH-ka CHA-ya",
-   "audio": null,
+   "audio": "d5028f1aa5.mp3",
    "photo": {
     "id": "1531551255020-4e26564ad8aa",
     "by": "五玄土 ORIENTO"
@@ -590,7 +590,7 @@
    ],
    "id": "d34s6",
    "pr": "moi brat U-chi-tsya v TRYE-tyem KLA-sye",
-   "audio": null,
+   "audio": "890c4de533.mp3",
    "photo": {
     "id": "1646794158082-581d46582c14",
     "by": "Kinanti Pratiwi"
@@ -609,7 +609,7 @@
    ],
    "id": "d34s7",
    "pr": "on zhi-VYOT v TRYE-tyem DO-mye SPRA-va",
-   "audio": null,
+   "audio": "6d1eee5f76.mp3",
    "photo": {
     "id": "1464082354059-27db6ce50048",
     "by": "Toa Heftiba"
@@ -628,7 +628,7 @@
    ],
    "id": "d34s8",
    "pr": "si-VOD-nya chit-VYOR-ta-ye i-YU-nya",
-   "audio": null,
+   "audio": "67d9f1201b.mp3",
    "photo": {
     "id": "1552160793-cbaf3ebcba72",
     "by": "Jordan Cormack"
@@ -647,7 +647,7 @@
    ],
    "id": "d34s9",
    "pr": "a-u-DI-ta-ri-ya na chit-VYOR-tam e-ta-ZHE",
-   "audio": null,
+   "audio": "0ee722b718.mp3",
    "photo": {
     "id": "1599307169204-4176df0cdfe4",
     "by": "Denys Sudilkovsky"
@@ -666,7 +666,7 @@
    ],
    "id": "d34s10",
    "pr": "E-ta u-ZHE PYA-tih ras",
-   "audio": null,
+   "audio": "2841a5336b.mp3",
    "photo": {
     "id": "1622566359362-539a508d6af5",
     "by": "Yogendra Singh"
@@ -685,7 +685,7 @@
    ],
    "id": "d34s11",
    "pr": "ya ra-DIL-sya PYA-ta-va MA-ya",
-   "audio": null,
+   "audio": "793451e456.mp3",
    "photo": {
     "id": "1504751692041-39fb8c56d189",
     "by": "Megan Menegay"
@@ -704,7 +704,7 @@
    ],
    "id": "d34s12",
    "pr": "si-VOD-nya di-SYA-ta-ye di-kab-RYA",
-   "audio": null,
+   "audio": "27163569f2.mp3",
    "photo": {
     "id": "1477601263568-180e2c6d046e",
     "by": "Filip Bunkens"
@@ -723,7 +723,7 @@
    ],
    "id": "d34s13",
    "pr": "VSTRYE-cha BU-dit di-SYA-ta-va MAR-ta",
-   "audio": null,
+   "audio": "e1601341a1.mp3",
    "photo": {
     "id": "1649433391719-2e784576d044",
     "by": "Ed Hardie"
@@ -742,7 +742,7 @@
    ],
    "id": "d34s14",
    "pr": "mih zhi-VYOM v dva-TSA-tam VYE-kye nyet v DVA-tsat' PYER-vam",
-   "audio": null,
+   "audio": "7a3c551954.mp3",
    "photo": {
     "id": "1770723965117-cffbc9e307a2",
     "by": "ostudio"
@@ -761,7 +761,7 @@
    ],
    "id": "d34s15",
    "pr": "si-VOD-nya dva-TSA-ta-ye na-yab-RYA",
-   "audio": null,
+   "audio": "d1242548f6.mp3",
    "photo": {
     "id": "1723902534409-95441e1b50ce",
     "by": "Michael Hamments"
@@ -780,7 +780,7 @@
    ],
    "id": "d34s16",
    "pr": "ka-KO-ye si-VOD-nya chis-LO",
-   "audio": null,
+   "audio": "a2f3e6a4c1.mp3",
    "photo": {
     "id": "1763356844645-34a2be49d754",
     "by": "Jason Leung"
@@ -799,7 +799,7 @@
    ],
    "id": "d34s17",
    "pr": "ka-KO-va chis-LA tih u-yez-ZHA-yesh'",
-   "audio": null,
+   "audio": "1d23c8b58e.mp3",
    "photo": {
     "id": "1655065010331-debfbd912669",
     "by": "Lukas Souza"
@@ -818,7 +818,7 @@
    ],
    "id": "d34s18",
    "pr": "v yan-va-RYE v RI-gye KHO-lad-na",
-   "audio": null,
+   "audio": "b4ad9f1b1a.mp3",
    "photo": {
     "id": "1673011485234-a714a93cb07e",
     "by": "Andy Zaguzov"
@@ -837,7 +837,7 @@
    ],
    "id": "d34s19",
    "pr": "moi dyen' razh-DYE-ni-ya v ak-tyab-RYE",
-   "audio": null,
+   "audio": "f5d1e7961f.mp3",
    "photo": {
     "id": "1506193503569-d57d2a678510",
     "by": "Aaron Burden"
@@ -856,7 +856,7 @@
    ],
    "id": "d34s20",
    "pr": "LYEK-tsi-i na-chi-NA-yu-tsya PYER-va-va sin-tyab-RYA",
-   "audio": null,
+   "audio": "77fd0f9022.mp3",
    "photo": {
     "id": "1783244725236-e27c2e742deb",
     "by": "HsinKai Tai"
@@ -875,7 +875,7 @@
    ],
    "id": "d34s21",
    "pr": "kag-DA u ti-BYA dyen' razh-DYE-ni-ya",
-   "audio": null,
+   "audio": "aca53b3612.mp3",
    "photo": {
     "id": "1545696563-af8f6ec2295a",
     "by": "Aneta Pawlik"
@@ -894,7 +894,7 @@
    ],
    "id": "d34s22",
    "pr": "s dnyom razh-DYE-ni-ya",
-   "audio": null,
+   "audio": "acb2280172.mp3",
    "photo": {
     "id": "1530103862676-de8c9debad1d",
     "by": "Adi Goldstein"
@@ -913,7 +913,7 @@
    ],
    "id": "d34s23",
    "pr": "E-ta pas-LYED-niy av-TO-bus",
-   "audio": null,
+   "audio": "9d1f25f724.mp3",
    "photo": {
     "id": "1640125961405-b2b10771e374",
     "by": "Oleg Bilyk"
@@ -932,7 +932,7 @@
    ],
    "id": "d34s24",
    "pr": "v pas-LYED-ni-ye VRYE-mya ya MNO-ga ra-BO-ta-yu",
-   "audio": null,
+   "audio": "edc71efe17.mp3",
    "photo": {
     "id": "1758874383583-59c39da93e40",
     "by": "Vitaly Gariev"
@@ -951,7 +951,7 @@
    ],
    "id": "d34s25",
    "pr": "SLYE-du-yu-shcha-ya as-ta-NOV-ka tsent-RAL'-nih RIH-nak",
-   "audio": null,
+   "audio": "d8bf144714.mp3",
    "photo": {
     "id": "1788600804116-3802436fb972",
     "by": "Zoshua Colah"
@@ -970,7 +970,7 @@
    ],
    "id": "d34s26",
    "pr": "na SLYE-du-yu-shchii ni-DYE-lye u mi-NYA ek-ZA-min",
-   "audio": null,
+   "audio": "b58f17cfb4.mp3",
    "photo": {
     "id": "1506784365847-bbad939e9335",
     "by": "Estée Janssens"
@@ -989,7 +989,7 @@
    ],
    "id": "d34s27",
    "pr": "ya ra-DIL-sya v dvye TIH-sya-chi sid'-MOM ga-DU",
-   "audio": null,
+   "audio": "e82da786d1.mp3",
    "photo": {
     "id": "1510154221590-ff63e90a136f",
     "by": "Omar Lopez"
@@ -1010,7 +1010,7 @@
    "id": "d34s28",
    "ru": "Сего́дня пе́рвое ма́я.",
    "pr": "si-VOD-nya PYER-va-ye MA-ya",
-   "audio": null,
+   "audio": "ae4895ff57.mp3",
    "photo": {
     "id": "1554494583-c4e1649bfe71",
     "by": "Esther Gorlee"
@@ -1031,7 +1031,7 @@
    "id": "d34s29",
    "ru": "Я роди́лся пя́того ма́рта.",
    "pr": "ya ra-DIL-sya PYA-ta-va MAR-ta",
-   "audio": null,
+   "audio": "329f3034b9.mp3",
    "photo": {
     "id": "1582486225644-aeacf6aa0b1b",
     "by": "Nathan Dumlao"
@@ -1052,7 +1052,7 @@
    "id": "d34s30",
    "ru": "Мой день рожде́ния в ма́е.",
    "pr": "moi dyen' razh-DYE-ni-ya v MA-ye",
-   "audio": null,
+   "audio": "d6473f5d47.mp3",
    "photo": {
     "id": "1456415333674-42b11b9f5b7b",
     "by": "Gábor Juhász"

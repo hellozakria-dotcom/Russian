@@ -878,7 +878,7 @@ function tableHTML(t) {
 }
 function aspectHTML(w) { // imperfective vs perfective, side by side
   const a = w && w.aspect; if (!a) return '';
-  if (a.one) return `<div class="asp one"><b>One form to learn</b><br>${stress(a.one)}</div>`;
+  if (a.one) return `<div class="asp one"><b>${a.label||"One form to learn"}</b><br>${stress(a.one)}</div>`;
   const col = (cls, lab, verb, what, e) => `<div class="ac ${cls}"><div class="al">${lab}</div><div class="av ru-say" data-say="${esc(verb)}">${stress(verb)}</div><div class="aw">${esc(what)}</div>
     <div class="ae">${spk(e.audio, e.ru, 1)}<div><div style="font-weight:700">${stress(e.ru)}</div><div class="small muted">${esc(e.en)}</div></div></div></div>`;
   return `<div class="asp"><div class="ah">Imperfective vs perfective</div><div class="agrid">${col('ai', 'IMPERFECTIVE · process / often', a.pair[0], a.impf, a.ie)}${col('ap', 'PERFECTIVE · once, done', a.pair[1], a.pf, a.pe)}</div>${a.extra ? `<div class="small" style="margin-top:8px">${stress(a.extra)}</div>` : ''}</div>`;

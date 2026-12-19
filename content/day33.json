@@ -76,12 +76,12 @@
     "ie": {
      "ru": "Ко мне ча́сто подхо́дят тури́сты.",
      "en": "Tourists often come up to me.",
-     "audio": null
+     "audio": "f671b35fac.mp3"
     },
     "pe": {
      "ru": "Он подошёл и спроси́л вре́мя.",
      "en": "He came up and asked the time.",
-     "audio": null
+     "audio": "8013babf1c.mp3"
     },
     "pair": [
      "подходи́ть",
@@ -89,45 +89,45 @@
     ]
    },
    "pr": "pad-kha-DIT' / pa-dai-TI",
-   "audio": null,
+   "audio": "ffd8ed1d37.mp3",
    "use": [
     {
      "ru": "Подойди́те ко мне по́сле ле́кции.",
      "en": "Come and see me after the lecture.",
-     "audio": null
+     "audio": "70aa848d34.mp3"
     },
     {
      "ru": "Мне э́то подхо́дит.",
      "en": "That works for me.",
-     "audio": null
+     "audio": "cdd11a9e88.mp3"
     }
    ],
    "tip": "подходи́ть has two jobs: \"come up to\" (подойти́ к + dative) and \"to suit\" (+ dative: Мне подхо́дит).",
    "formAudio": {
-    "подходи́ть": null,
-    "подойти́": null,
-    "подхожу́": null,
-    "подойду́": null,
-    "подхо́дишь": null,
-    "подойдёшь": null,
-    "подхо́дит": null,
-    "подойдёт": null,
-    "подхо́дим": null,
-    "подойдём": null,
-    "подхо́дите": null,
-    "подойдёте": null,
-    "подхо́дят": null,
-    "подойду́т": null,
-    "подходи́л": null,
-    "подошёл": null,
-    "подходи́ла": null,
-    "подошла́": null,
-    "подходи́ли": null,
-    "подошли́": null,
-    "подходи́": null,
-    "подходи́те": null,
-    "подойди́": null,
-    "подойди́те": null
+    "подходи́ть": "78ca68c932.mp3",
+    "подойти́": "386d7d35c0.mp3",
+    "подхожу́": "a329ca33f0.mp3",
+    "подойду́": "044ea687f9.mp3",
+    "подхо́дишь": "ede4825c3b.mp3",
+    "подойдёшь": "2f80f44159.mp3",
+    "подхо́дит": "bebae1f86a.mp3",
+    "подойдёт": "51010710e6.mp3",
+    "подхо́дим": "898e5f6fbb.mp3",
+    "подойдём": "f99454f3bb.mp3",
+    "подхо́дите": "66f553aea9.mp3",
+    "подойдёте": "0ec107a17b.mp3",
+    "подхо́дят": "652f70f378.mp3",
+    "подойду́т": "14d324cb72.mp3",
+    "подходи́л": "b6db86f5ac.mp3",
+    "подошёл": "58e27576b1.mp3",
+    "подходи́ла": "49a7c6b9fc.mp3",
+    "подошла́": "17d13594c0.mp3",
+    "подходи́ли": "a4c6b3929f.mp3",
+    "подошли́": "f30f7143cb.mp3",
+    "подходи́": "9f6ea6f576.mp3",
+    "подходи́те": "e94824447b.mp3",
+    "подойди́": "b4de105594.mp3",
+    "подойди́те": "0e8e0fb472.mp3"
    },
    "photo": {
     "id": "1758525588870-ca82753a98e8",
@@ -207,12 +207,12 @@
     "ie": {
      "ru": "По́езд отхо́дит в де́вять.",
      "en": "The train leaves at nine.",
-     "audio": null
+     "audio": "472c7e8430.mp3"
     },
     "pe": {
      "ru": "Отойди́ от окна́!",
      "en": "Step away from the window!",
-     "audio": null
+     "audio": "3022783482.mp3"
     },
     "pair": [
      "отходи́ть",
@@ -220,44 +220,44 @@
     ]
    },
    "pr": "at-kha-DIT' / a-tai-TI",
-   "audio": null,
+   "audio": "530219f6f8.mp3",
    "use": [
     {
      "ru": "Отойди́те, пожа́луйста.",
      "en": "Step back, please.",
-     "audio": null
+     "audio": "9b47b2631f.mp3"
     },
     {
      "ru": "По́езд отхо́дит че́рез пять мину́т.",
      "en": "The train leaves in five minutes.",
-     "audio": null
+     "audio": "d53f35acc4.mp3"
     }
    ],
    "formAudio": {
-    "отходи́ть": null,
-    "отойти́": null,
-    "отхожу́": null,
-    "отойду́": null,
-    "отхо́дишь": null,
-    "отойдёшь": null,
-    "отхо́дит": null,
-    "отойдёт": null,
-    "отхо́дим": null,
-    "отойдём": null,
-    "отхо́дите": null,
-    "отойдёте": null,
-    "отхо́дят": null,
-    "отойду́т": null,
-    "отходи́л": null,
-    "отошёл": null,
-    "отходи́ла": null,
-    "отошла́": null,
-    "отходи́ли": null,
-    "отошли́": null,
-    "отходи́": null,
-    "отходи́те": null,
-    "отойди́": null,
-    "отойди́те": null
+    "отходи́ть": "b64eaa31fe.mp3",
+    "отойти́": "952219563e.mp3",
+    "отхожу́": "df24478292.mp3",
+    "отойду́": "589f7a06a4.mp3",
+    "отхо́дишь": "4d40ce6c98.mp3",
+    "отойдёшь": "8a089ddd3f.mp3",
+    "отхо́дит": "e9a53dd722.mp3",
+    "отойдёт": "30737f8fa7.mp3",
+    "отхо́дим": "9b9bc0558a.mp3",
+    "отойдём": "52c5ffecb0.mp3",
+    "отхо́дите": "c16991837f.mp3",
+    "отойдёте": "c1a8b49595.mp3",
+    "отхо́дят": "6e6f0caa36.mp3",
+    "отойду́т": "3d6cdc8085.mp3",
+    "отходи́л": "5a640d953f.mp3",
+    "отошёл": "29e3c232b4.mp3",
+    "отходи́ла": "79aba59efe.mp3",
+    "отошла́": "ec484d08c5.mp3",
+    "отходи́ли": "bb69788f88.mp3",
+    "отошли́": "374cf42f58.mp3",
+    "отходи́": "d716714ddf.mp3",
+    "отходи́те": "9fefc16000.mp3",
+    "отойди́": "9988bc02cb.mp3",
+    "отойди́те": "4fd2980478.mp3"
    },
    "photo": {
     "id": "1517216123561-40634dc087f6",
@@ -337,12 +337,12 @@
     "ie": {
      "ru": "Проходи́те!",
      "en": "Come in!",
-     "audio": null
+     "audio": "19dc7dab7f.mp3"
     },
     "pe": {
      "ru": "Как пройти́ к вокза́лу?",
      "en": "How do I get to the station?",
-     "audio": null
+     "audio": "a360b9159f.mp3"
     },
     "pair": [
      "проходи́ть",
@@ -350,12 +350,12 @@
     ]
    },
    "pr": "pra-kha-DIT' / prai-TI",
-   "audio": null,
+   "audio": "41c7227af4.mp3",
    "use": [
     {
      "ru": "Проходи́те, пожа́луйста!",
      "en": "Come in, please!",
-     "audio": null
+     "audio": "d3b71cd8fd.mp3"
     },
     {
      "ru": "Как пройти́ к метро́?",
@@ -365,35 +365,35 @@
     {
      "ru": "Всё прошло́ хорошо́.",
      "en": "Everything went well.",
-     "audio": null
+     "audio": "cc21828a04.mp3"
     }
    ],
    "tip": "Проходи́те! is what a Russian host says at the door. It means \"come in / go through\".",
    "formAudio": {
-    "проходи́ть": null,
-    "пройти́": null,
-    "прохожу́": null,
-    "пройду́": null,
-    "прохо́дишь": null,
-    "пройдёшь": null,
-    "прохо́дит": null,
-    "пройдёт": null,
-    "прохо́дим": null,
-    "пройдём": null,
-    "прохо́дите": null,
-    "пройдёте": null,
-    "прохо́дят": null,
-    "пройду́т": null,
-    "проходи́л": null,
-    "прошёл": null,
-    "проходи́ла": null,
-    "прошла́": null,
-    "проходи́ли": null,
-    "прошли́": null,
-    "проходи́": null,
-    "проходи́те": null,
-    "пройди́": null,
-    "пройди́те": null
+    "проходи́ть": "5445bfe957.mp3",
+    "пройти́": "41797fa3d3.mp3",
+    "прохожу́": "6bab3ded0f.mp3",
+    "пройду́": "95aa150073.mp3",
+    "прохо́дишь": "2e6af01ab1.mp3",
+    "пройдёшь": "5dd97e332e.mp3",
+    "прохо́дит": "f9dd9b00ed.mp3",
+    "пройдёт": "9f84218deb.mp3",
+    "прохо́дим": "5b1960ebb0.mp3",
+    "пройдём": "5759532a48.mp3",
+    "прохо́дите": "b7dfb0d58d.mp3",
+    "пройдёте": "56d39a5a1c.mp3",
+    "прохо́дят": "a01aed06ee.mp3",
+    "пройду́т": "69726b9163.mp3",
+    "проходи́л": "c7f6d0bd7e.mp3",
+    "прошёл": "2408b5352a.mp3",
+    "проходи́ла": "997b438941.mp3",
+    "прошла́": "4552e914d1.mp3",
+    "проходи́ли": "d7912c1c98.mp3",
+    "прошли́": "80d9df72fd.mp3",
+    "проходи́": "e2ba7f2a58.mp3",
+    "проходи́те": "2af2d6bc6c.mp3",
+    "пройди́": "69cccdb908.mp3",
+    "пройди́те": "0a5d383ee2.mp3"
    },
    "photo": {
     "id": "1545009784-1cd5854f1570",
@@ -473,12 +473,12 @@
     "ie": {
      "ru": "Я всегда́ обхожу́ э́тот парк.",
      "en": "I always go around this park.",
-     "audio": null
+     "audio": "0e075b0dfa.mp3"
     },
     "pe": {
      "ru": "Мы обошли́ весь го́род.",
      "en": "We walked around the whole city.",
-     "audio": null
+     "audio": "ba8d2c28ab.mp3"
     },
     "pair": [
      "обходи́ть",
@@ -486,44 +486,44 @@
     ]
    },
    "pr": "ab-kha-DIT' / a-bai-TI",
-   "audio": null,
+   "audio": "512cea14f3.mp3",
    "use": [
     {
      "ru": "Мы обошли́ все магази́ны.",
      "en": "We went round all the shops.",
-     "audio": null
+     "audio": "f7fe872ea5.mp3"
     },
     {
      "ru": "Обойди́те здесь.",
      "en": "Go around here.",
-     "audio": null
+     "audio": "468cd23329.mp3"
     }
    ],
    "formAudio": {
-    "обходи́ть": null,
-    "обойти́": null,
-    "обхожу́": null,
-    "обойду́": null,
-    "обхо́дишь": null,
-    "обойдёшь": null,
-    "обхо́дит": null,
-    "обойдёт": null,
-    "обхо́дим": null,
-    "обойдём": null,
-    "обхо́дите": null,
-    "обойдёте": null,
-    "обхо́дят": null,
-    "обойду́т": null,
-    "обходи́л": null,
-    "обошёл": null,
-    "обходи́ла": null,
-    "обошла́": null,
-    "обходи́ли": null,
-    "обошли́": null,
-    "обходи́": null,
-    "обходи́те": null,
-    "обойди́": null,
-    "обойди́те": null
+    "обходи́ть": "239b5a048e.mp3",
+    "обойти́": "7ad4fcb7d9.mp3",
+    "обхожу́": "f1a4a470ea.mp3",
+    "обойду́": "ab0bac2568.mp3",
+    "обхо́дишь": "eb20801991.mp3",
+    "обойдёшь": "209cc029e0.mp3",
+    "обхо́дит": "3427d894cb.mp3",
+    "обойдёт": "bf670c8584.mp3",
+    "обхо́дим": "8c7343711d.mp3",
+    "обойдём": "941189f120.mp3",
+    "обхо́дите": "ea04c00f78.mp3",
+    "обойдёте": "9f983739e8.mp3",
+    "обхо́дят": "6acd14f7d5.mp3",
+    "обойду́т": "108e95e13b.mp3",
+    "обходи́л": "526d0fd063.mp3",
+    "обошёл": "398b16d03f.mp3",
+    "обходи́ла": "ef7951f33a.mp3",
+    "обошла́": "4e5ed84712.mp3",
+    "обходи́ли": "4df767b925.mp3",
+    "обошли́": "2ddb2aca75.mp3",
+    "обходи́": "2426a54cb1.mp3",
+    "обходи́те": "63d3278270.mp3",
+    "обойди́": "1311e97135.mp3",
+    "обойди́те": "031aedfe28.mp3"
    },
    "photo": {
     "id": "1755416943037-63e0dcb93ae4",
@@ -603,12 +603,12 @@
     "ie": {
      "ru": "Он всегда́ прино́сит хлеб.",
      "en": "He always brings bread.",
-     "audio": null
+     "audio": "d3a86803f1.mp3"
     },
     "pe": {
      "ru": "Принеси́ во́ду, пожа́луйста.",
      "en": "Bring some water, please.",
-     "audio": null
+     "audio": "2ddc595812.mp3"
     },
     "pair": [
      "приноси́ть",
@@ -616,45 +616,45 @@
     ]
    },
    "pr": "pri-na-SIT' / pri-nis-TI",
-   "audio": null,
+   "audio": "f05ba7f2b0.mp3",
    "use": [
     {
      "ru": "Принеси́те счёт, пожа́луйста.",
      "en": "The bill, please.",
-     "audio": null
+     "audio": "2eb00117fb.mp3"
     },
     {
      "ru": "Что тебе́ принести́?",
      "en": "What can I bring you?",
-     "audio": null
+     "audio": "605e71da5e.mp3"
     }
    ],
    "tip": "Принеси́те счёт = the standard way to ask for the bill in a café.",
    "formAudio": {
-    "приноси́ть": null,
-    "принести́": null,
-    "приношу́": null,
-    "принесу́": null,
-    "прино́сишь": null,
-    "принесёшь": null,
-    "прино́сит": null,
-    "принесёт": null,
-    "прино́сим": null,
-    "принесём": null,
-    "прино́сите": null,
-    "принесёте": null,
-    "прино́сят": null,
-    "принесу́т": null,
-    "приноси́л": null,
-    "принёс": null,
-    "приноси́ла": null,
-    "принесла́": null,
-    "приноси́ли": null,
-    "принесли́": null,
-    "приноси́": null,
-    "приноси́те": null,
-    "принеси́": null,
-    "принеси́те": null
+    "приноси́ть": "80500a2dfb.mp3",
+    "принести́": "e2281e6fd3.mp3",
+    "приношу́": "016aebefd0.mp3",
+    "принесу́": "850765da2f.mp3",
+    "прино́сишь": "261f013348.mp3",
+    "принесёшь": "7f4d623e1d.mp3",
+    "прино́сит": "720d852f93.mp3",
+    "принесёт": "412050c921.mp3",
+    "прино́сим": "fb35624e1d.mp3",
+    "принесём": "db73c32a70.mp3",
+    "прино́сите": "a2839c1747.mp3",
+    "принесёте": "a94f6c5761.mp3",
+    "прино́сят": "35f3692399.mp3",
+    "принесу́т": "3be2b1a100.mp3",
+    "приноси́л": "e0b15ab733.mp3",
+    "принёс": "62712760aa.mp3",
+    "приноси́ла": "6cc71703ea.mp3",
+    "принесла́": "836ba7c53c.mp3",
+    "приноси́ли": "5f9e066c80.mp3",
+    "принесли́": "ef2427fbe5.mp3",
+    "приноси́": "92c9f5323d.mp3",
+    "приноси́те": "b75ca898a2.mp3",
+    "принеси́": "318c1a28e4.mp3",
+    "принеси́те": "3ff283c31b.mp3"
    },
    "photo": {
     "id": "1566576721346-d4a3b4eaeb55",
@@ -734,12 +734,12 @@
     "ie": {
      "ru": "Я обы́чно отношу́ кни́ги в библиоте́ку.",
      "en": "I usually take the books to the library.",
-     "audio": null
+     "audio": "2037c646e1.mp3"
     },
     "pe": {
      "ru": "Я отнесу́ посу́ду на ку́хню.",
      "en": "I'll take the dishes to the kitchen.",
-     "audio": null
+     "audio": "eea1ba43eb.mp3"
     },
     "pair": [
      "относи́ть",
@@ -747,44 +747,44 @@
     ]
    },
    "pr": "at-na-SIT' / at-nis-TI",
-   "audio": null,
+   "audio": "8e9b9e1f95.mp3",
    "use": [
     {
      "ru": "Отнеси́ э́то ма́ме.",
      "en": "Take this to mum.",
-     "audio": null
+     "audio": "e85087e680.mp3"
     },
     {
      "ru": "Я отнесу́ посу́ду на ку́хню.",
      "en": "I'll take the dishes to the kitchen.",
-     "audio": null
+     "audio": "eea1ba43eb.mp3"
     }
    ],
    "formAudio": {
-    "относи́ть": null,
-    "отнести́": null,
-    "отношу́": null,
-    "отнесу́": null,
-    "отно́сишь": null,
-    "отнесёшь": null,
-    "отно́сит": null,
-    "отнесёт": null,
-    "отно́сим": null,
-    "отнесём": null,
-    "отно́сите": null,
-    "отнесёте": null,
-    "отно́сят": null,
-    "отнесу́т": null,
-    "относи́л": null,
-    "отнёс": null,
-    "относи́ла": null,
-    "отнесла́": null,
-    "относи́ли": null,
-    "отнесли́": null,
-    "относи́": null,
-    "относи́те": null,
-    "отнеси́": null,
-    "отнеси́те": null
+    "относи́ть": "6815441a3a.mp3",
+    "отнести́": "da6f2fdf92.mp3",
+    "отношу́": "0971e79df9.mp3",
+    "отнесу́": "4b22c0b65a.mp3",
+    "отно́сишь": "78cb9d5c42.mp3",
+    "отнесёшь": "b726cf10e5.mp3",
+    "отно́сит": "fc89897ee0.mp3",
+    "отнесёт": "67a4c966e2.mp3",
+    "отно́сим": "b4da2a7a2e.mp3",
+    "отнесём": "b0c1951704.mp3",
+    "отно́сите": "4c031af9a4.mp3",
+    "отнесёте": "9c424c81ef.mp3",
+    "отно́сят": "e505288bbf.mp3",
+    "отнесу́т": "e3e13bbd5e.mp3",
+    "относи́л": "feee5c9466.mp3",
+    "отнёс": "b0ce516351.mp3",
+    "относи́ла": "2372013ed2.mp3",
+    "отнесла́": "8494576d91.mp3",
+    "относи́ли": "4b9583dffd.mp3",
+    "отнесли́": "6b203e66af.mp3",
+    "относи́": "bd8ebcb7bd.mp3",
+    "относи́те": "a300a02b90.mp3",
+    "отнеси́": "6289bbb787.mp3",
+    "отнеси́те": "a4981ea342.mp3"
    },
    "photo": {
     "id": "1603058817990-2b9a9abbce86",
@@ -864,12 +864,12 @@
     "ie": {
      "ru": "Он ча́сто приво́дит дру́зей.",
      "en": "He often brings friends.",
-     "audio": null
+     "audio": "e1a3ea8035.mp3"
     },
     "pe": {
      "ru": "Мо́жно я приведу́ бра́та?",
      "en": "Can I bring my brother?",
-     "audio": null
+     "audio": "b93547ec18.mp3"
     },
     "pair": [
      "приводи́ть",
@@ -877,44 +877,44 @@
     ]
    },
    "pr": "pri-va-DIT' / pri-vis-TI",
-   "audio": null,
+   "audio": "abd79981de.mp3",
    "use": [
     {
      "ru": "Приводи́ дру́зей!",
      "en": "Bring your friends!",
-     "audio": null
+     "audio": "e3e791332f.mp3"
     },
     {
      "ru": "Я приведу́ бра́та.",
      "en": "I'll bring my brother.",
-     "audio": null
+     "audio": "d6a7579b06.mp3"
     }
    ],
    "formAudio": {
-    "приводи́ть": null,
-    "привести́": null,
-    "привожу́": null,
-    "приведу́": null,
-    "приво́дишь": null,
-    "приведёшь": null,
-    "приво́дит": null,
-    "приведёт": null,
-    "приво́дим": null,
-    "приведём": null,
-    "приво́дите": null,
-    "приведёте": null,
-    "приво́дят": null,
-    "приведу́т": null,
-    "приводи́л": null,
-    "привёл": null,
-    "приводи́ла": null,
-    "привела́": null,
-    "приводи́ли": null,
-    "привели́": null,
-    "приводи́": null,
-    "приводи́те": null,
-    "приведи́": null,
-    "приведи́те": null
+    "приводи́ть": "b80f638bd6.mp3",
+    "привести́": "96351ecb5f.mp3",
+    "привожу́": "b3d6521802.mp3",
+    "приведу́": "a4bdcef1e5.mp3",
+    "приво́дишь": "a92ecaa572.mp3",
+    "приведёшь": "3482b6e018.mp3",
+    "приво́дит": "c28b21d6d5.mp3",
+    "приведёт": "606314ec91.mp3",
+    "приво́дим": "762a6afaca.mp3",
+    "приведём": "61e4899025.mp3",
+    "приво́дите": "5b435aafbb.mp3",
+    "приведёте": "85a6a4899b.mp3",
+    "приво́дят": "f30cda1c0a.mp3",
+    "приведу́т": "d723d6c5af.mp3",
+    "приводи́л": "489ffd2c5d.mp3",
+    "привёл": "352aee1638.mp3",
+    "приводи́ла": "5a90ad1870.mp3",
+    "привела́": "fc00df0b99.mp3",
+    "приводи́ли": "a4504aaec6.mp3",
+    "привели́": "96d3c522f5.mp3",
+    "приводи́": "337f5846d6.mp3",
+    "приводи́те": "7f2196eab0.mp3",
+    "приведи́": "dfc5873d16.mp3",
+    "приведи́те": "039b362946.mp3"
    },
    "photo": {
     "id": "1796579336184-e2e7ee41baea",
@@ -994,12 +994,12 @@
     "ie": {
      "ru": "Па́па всегда́ приво́зит пода́рки.",
      "en": "Dad always brings presents.",
-     "audio": null
+     "audio": "c1d1d72124.mp3"
     },
     "pe": {
      "ru": "Я привёз тебе́ пода́рок.",
      "en": "I brought you a present.",
-     "audio": null
+     "audio": "bed7e5f12e.mp3"
     },
     "pair": [
      "привози́ть",
@@ -1007,45 +1007,45 @@
     ]
    },
    "pr": "pri-va-ZIT' / pri-viz-TI",
-   "audio": null,
+   "audio": "5cb4937c62.mp3",
    "use": [
     {
      "ru": "Что ты привёз из Ли́вии?",
      "en": "What did you bring from Libya?",
-     "audio": null
+     "audio": "0f299469de.mp3"
     },
     {
      "ru": "Я привезу́ тебе́ пода́рок.",
      "en": "I'll bring you a present.",
-     "audio": null
+     "audio": "1943bc7c7c.mp3"
     }
    ],
    "tip": "привезти́ is for things brought by transport or from a trip. Walking with it in your hands → принести́.",
    "formAudio": {
-    "привози́ть": null,
-    "привезти́": null,
-    "привожу́": null,
-    "привезу́": null,
-    "приво́зишь": null,
-    "привезёшь": null,
-    "приво́зит": null,
-    "привезёт": null,
-    "приво́зим": null,
-    "привезём": null,
-    "приво́зите": null,
-    "привезёте": null,
-    "приво́зят": null,
-    "привезу́т": null,
-    "привози́л": null,
-    "привёз": null,
-    "привози́ла": null,
-    "привезла́": null,
-    "привози́ли": null,
-    "привезли́": null,
-    "привози́": null,
-    "привози́те": null,
-    "привези́": null,
-    "привези́те": null
+    "привози́ть": "0fddbcbd1c.mp3",
+    "привезти́": "f6f84c3e20.mp3",
+    "привожу́": "b3d6521802.mp3",
+    "привезу́": "9ddff0f3b1.mp3",
+    "приво́зишь": "be4e0f7f28.mp3",
+    "привезёшь": "75db45b78d.mp3",
+    "приво́зит": "c65cb5de01.mp3",
+    "привезёт": "9ed49e7908.mp3",
+    "приво́зим": "5ada69ad58.mp3",
+    "привезём": "b7ef14758d.mp3",
+    "приво́зите": "e99c238cd2.mp3",
+    "привезёте": "9f2e67d6f4.mp3",
+    "приво́зят": "b2583f7692.mp3",
+    "привезу́т": "ad66644d3b.mp3",
+    "привози́л": "cca4ab66ea.mp3",
+    "привёз": "2e5f4b4c3d.mp3",
+    "привози́ла": "1231ad3bea.mp3",
+    "привезла́": "661b58790d.mp3",
+    "привози́ли": "a97532c102.mp3",
+    "привезли́": "5eb935db15.mp3",
+    "привози́": "b67da0c0f8.mp3",
+    "привози́те": "8426290c67.mp3",
+    "привези́": "e9af06f7f2.mp3",
+    "привези́те": "9227a5ffd3.mp3"
    },
    "photo": {
     "id": "1639743776498-987ad401f4e7",
@@ -1125,12 +1125,12 @@
     "ie": {
      "ru": "Мы проезжа́ем ми́мо музе́я.",
      "en": "We're driving past the museum.",
-     "audio": null
+     "audio": "34c9df170b.mp3"
     },
     "pe": {
      "ru": "Мы прое́хали остано́вку!",
      "en": "We missed the stop!",
-     "audio": null
+     "audio": "6849cf17d2.mp3"
     },
     "pair": [
      "проезжа́ть",
@@ -1138,42 +1138,42 @@
     ]
    },
    "pr": "pra-yez-ZHAT' / pra-YE-khat'",
-   "audio": null,
+   "audio": "b119cdfa4e.mp3",
    "use": [
     {
      "ru": "Скажи́те, как прое́хать в аэропо́рт?",
      "en": "Excuse me, how do I get to the airport?",
-     "audio": null
+     "audio": "6cc1d350f4.mp3"
     },
     {
      "ru": "Мы прое́хали ми́мо!",
      "en": "We drove past it!",
-     "audio": null
+     "audio": "abe60d8ebd.mp3"
     }
    ],
    "formAudio": {
-    "проезжа́ть": null,
-    "прое́хать": null,
-    "проезжа́ю": null,
-    "прое́ду": null,
-    "проезжа́ешь": null,
-    "прое́дешь": null,
-    "проезжа́ет": null,
-    "прое́дет": null,
-    "проезжа́ем": null,
-    "прое́дем": null,
-    "проезжа́ете": null,
-    "прое́дете": null,
-    "проезжа́ют": null,
-    "прое́дут": null,
-    "проезжа́л": null,
-    "прое́хал": null,
-    "проезжа́ла": null,
-    "прое́хала": null,
-    "проезжа́ли": null,
-    "прое́хали": null,
-    "проезжа́й": null,
-    "проезжа́йте": null
+    "проезжа́ть": "427877b401.mp3",
+    "прое́хать": "0eb1162d63.mp3",
+    "проезжа́ю": "00c1f4ded7.mp3",
+    "прое́ду": "c271716737.mp3",
+    "проезжа́ешь": "efe532a8c7.mp3",
+    "прое́дешь": "f843549e26.mp3",
+    "проезжа́ет": "a0b62c9de5.mp3",
+    "прое́дет": "762fbc519c.mp3",
+    "проезжа́ем": "e752f45d33.mp3",
+    "прое́дем": "947c841a4d.mp3",
+    "проезжа́ете": "c34eda7aa9.mp3",
+    "прое́дете": "1c1e247cd7.mp3",
+    "проезжа́ют": "d7539ef68d.mp3",
+    "прое́дут": "23d2d94a76.mp3",
+    "проезжа́л": "ceac6fa65d.mp3",
+    "прое́хал": "de49a76264.mp3",
+    "проезжа́ла": "eab24bb75b.mp3",
+    "прое́хала": "b872f854f1.mp3",
+    "проезжа́ли": "1fb642d9f6.mp3",
+    "прое́хали": "2c3b378eec.mp3",
+    "проезжа́й": "559f1ec333.mp3",
+    "проезжа́йте": "3de37537fa.mp3"
    },
    "photo": {
     "id": "1600198741448-fc40d918673a",
@@ -1253,12 +1253,12 @@
     "ie": {
      "ru": "Я подъезжа́ю.",
      "en": "I'm nearly there.",
-     "audio": null
+     "audio": "661fb32bd8.mp3"
     },
     "pe": {
      "ru": "Такси́ подъе́хало.",
      "en": "The taxi is here.",
-     "audio": null
+     "audio": "8162ba84a0.mp3"
     },
     "pair": [
      "подъезжа́ть",
@@ -1266,43 +1266,43 @@
     ]
    },
    "pr": "pa-dyez-ZHAT' / pa-DYE-khat'",
-   "audio": null,
+   "audio": "6b111ce9e9.mp3",
    "use": [
     {
      "ru": "Я подъезжа́ю, бу́ду че́рез пять мину́т.",
      "en": "I'm nearly there, I'll be there in five minutes.",
-     "audio": null
+     "audio": "9ebfca50eb.mp3"
     },
     {
      "ru": "Такси́ подъе́хало.",
      "en": "The taxi is here.",
-     "audio": null
+     "audio": "8162ba84a0.mp3"
     }
    ],
    "tip": "Write the hard sign: подъе́хать, подъезжа́ть (not подьехать).",
    "formAudio": {
-    "подъезжа́ть": null,
-    "подъе́хать": null,
-    "подъезжа́ю": null,
-    "подъе́ду": null,
-    "подъезжа́ешь": null,
-    "подъе́дешь": null,
-    "подъезжа́ет": null,
-    "подъе́дет": null,
-    "подъезжа́ем": null,
-    "подъе́дем": null,
-    "подъезжа́ете": null,
-    "подъе́дете": null,
-    "подъезжа́ют": null,
-    "подъе́дут": null,
-    "подъезжа́л": null,
-    "подъе́хал": null,
-    "подъезжа́ла": null,
-    "подъе́хала": null,
-    "подъезжа́ли": null,
-    "подъе́хали": null,
-    "подъезжа́й": null,
-    "подъезжа́йте": null
+    "подъезжа́ть": "5a75a2325a.mp3",
+    "подъе́хать": "fe9e2101cf.mp3",
+    "подъезжа́ю": "51886718c5.mp3",
+    "подъе́ду": "c14920cf4e.mp3",
+    "подъезжа́ешь": "694c9a6b66.mp3",
+    "подъе́дешь": "00697cb965.mp3",
+    "подъезжа́ет": "b805173aa1.mp3",
+    "подъе́дет": "75b70bae7d.mp3",
+    "подъезжа́ем": "c50c76604a.mp3",
+    "подъе́дем": "2b8328e6ff.mp3",
+    "подъезжа́ете": "730b4b83a6.mp3",
+    "подъе́дете": "3d5ef11e52.mp3",
+    "подъезжа́ют": "5ce7b821ab.mp3",
+    "подъе́дут": "d52e637f05.mp3",
+    "подъезжа́л": "8f1c1f2a95.mp3",
+    "подъе́хал": "c02bf24af8.mp3",
+    "подъезжа́ла": "bc68e6f137.mp3",
+    "подъе́хала": "01fed95bfe.mp3",
+    "подъезжа́ли": "31ac8d57fd.mp3",
+    "подъе́хали": "d60d6ef53b.mp3",
+    "подъезжа́й": "1242df8a1c.mp3",
+    "подъезжа́йте": "fe32433fc3.mp3"
    },
    "photo": {
     "id": "1605194173943-9167005d9dfc",
@@ -1318,17 +1318,17 @@
    "note": "ми́мо + genitive: Мы прошли́ ми́мо музе́я = We walked past the museum.",
    "id": "d33w11",
    "pr": "MI-ma",
-   "audio": null,
+   "audio": "927b69c861.mp3",
    "use": [
     {
      "ru": "Не проходи́те ми́мо!",
      "en": "Don't walk past! (Stop and look!)",
-     "audio": null
+     "audio": "4590696788.mp3"
     },
     {
      "ru": "Он прошёл ми́мо меня́.",
      "en": "He walked past me.",
-     "audio": null
+     "audio": "410c11e7be.mp3"
     }
    ],
    "photo": {
@@ -1350,12 +1350,12 @@
     {
      "ru": "Перейди́те че́рез доро́гу.",
      "en": "Cross the road.",
-     "audio": null
+     "audio": "2f252c228b.mp3"
     },
     {
      "ru": "Уви́димся че́рез неде́лю.",
      "en": "See you in a week.",
-     "audio": null
+     "audio": "dce947166f.mp3"
     }
    ],
    "photo": {
@@ -1501,7 +1501,7 @@
    ],
    "id": "d33s1",
    "pr": "on pa-da-SHOL ko mnye i ska-ZAL pri-VYET",
-   "audio": null,
+   "audio": "09ff2224f5.mp3",
    "photo": {
     "id": "1629274308341-4fc3a1cacb1f",
     "by": "Josh Muller"
@@ -1520,7 +1520,7 @@
    ],
    "id": "d33s2",
    "pr": "pa-dai-DI syu-DA pa-ZHA-lus-ta",
-   "audio": null,
+   "audio": "8cef7c1cc9.mp3",
    "photo": {
     "id": "1636043832994-06a686c44fed",
     "by": "Chuko Cribb"
@@ -1539,7 +1539,7 @@
    ],
    "id": "d33s3",
    "pr": "E-ta ru-BASH-ka ti-BYE pad-KHO-dit",
-   "audio": null,
+   "audio": "5220c8c760.mp3",
    "photo": {
     "id": "1602810316693-3667c854239a",
     "by": "Nimble Made"
@@ -1558,7 +1558,7 @@
    ],
    "id": "d33s4",
    "pr": "kag-DA vam pad-KHO-dit",
-   "audio": null,
+   "audio": "34762d1e6f.mp3",
    "photo": {
     "id": "1541140911322-98afe66ea6da",
     "by": "Jess Bailey"
@@ -1577,7 +1577,7 @@
    ],
    "id": "d33s5",
    "pr": "a-tai-DI ot da-RO-gi",
-   "audio": null,
+   "audio": "ba575745d0.mp3",
    "photo": {
     "id": "1602951172321-fe0aa8865e6b",
     "by": "Kathy"
@@ -1596,7 +1596,7 @@
    ],
    "id": "d33s6",
    "pr": "PO-yezt at-KHO-dit v DYE-syat' cha-SOF",
-   "audio": null,
+   "audio": "ac43975535.mp3",
    "photo": {
     "id": "1693572322416-9ea4b36482ce",
     "by": "Alviansyah Kuswidyatama"
@@ -1615,7 +1615,7 @@
    ],
    "id": "d33s7",
    "pr": "pra-kha-DI-tye sa-DI-tis'",
-   "audio": null,
+   "audio": "cc593d939c.mp3",
    "photo": {
     "id": "1605774337664-7a846e9cdf17",
     "by": "Katja Rooke"
@@ -1634,7 +1634,7 @@
    ],
    "id": "d33s8",
    "pr": "ska-ZHI-tye kak prai-TI k vak-ZA-lu",
-   "audio": null,
+   "audio": "0c96afe764.mp3",
    "photo": {
     "id": "1532105956626-9569c03602f6",
     "by": "Chris Yang"
@@ -1653,7 +1653,7 @@
    ],
    "id": "d33s9",
    "pr": "VRYE-mya BIHST-ra prash-LO",
-   "audio": null,
+   "audio": "a4779f567a.mp3",
    "photo": {
     "id": "1582558008094-75a4f90a8553",
     "by": "Roy Muz"
@@ -1672,7 +1672,7 @@
    ],
    "id": "d33s10",
    "pr": "ya pra-SHOL MI-ma tva-ye-VO DO-ma",
-   "audio": null,
+   "audio": "b7d96ddce9.mp3",
    "photo": {
     "id": "1510627489930-0c1b0bfb6785",
     "by": "Gustavo Zambelli"
@@ -1691,7 +1691,7 @@
    ],
    "id": "d33s11",
    "pr": "mih a-bash-LI vyes' GO-rat",
-   "audio": null,
+   "audio": "ba8d2c28ab.mp3",
    "photo": {
     "id": "1618769089518-e2e94ef970c0",
     "by": "Patrick Federi"
@@ -1710,7 +1710,7 @@
    ],
    "id": "d33s12",
    "pr": "a-bai-DI LU-zhu",
-   "audio": null,
+   "audio": "e2e9cd3c1d.mp3",
    "photo": {
     "id": "1560782202-154b39d57ef2",
     "by": "Matt Hoffman"
@@ -1729,7 +1729,7 @@
    ],
    "id": "d33s13",
    "pr": "pri-ni-SI pa-ZHA-lus-ta VO-du",
-   "audio": null,
+   "audio": "691aaab15f.mp3",
    "photo": {
     "id": "1614887065001-06c958a7cddd",
     "by": "Giorgio Trovato"
@@ -1748,7 +1748,7 @@
    ],
    "id": "d33s14",
    "pr": "ya pri-NYOS ti-BYE pa-DA-rak",
-   "audio": null,
+   "audio": "48b6c2ee54.mp3",
    "photo": {
     "id": "1635166304779-8ebcfe8e57bd",
     "by": "Towfiqu barbhuiya"
@@ -1767,7 +1767,7 @@
    ],
    "id": "d33s15",
    "pr": "a-fi-tsi-ANT pri-NO-sit mi-NYU",
-   "audio": null,
+   "audio": "72bcc5dd05.mp3",
    "photo": {
     "id": "1588675646184-f5b0b0b0b2de",
     "by": "Jessie McCall"
@@ -1786,7 +1786,7 @@
    ],
    "id": "d33s16",
    "pr": "ya at-ni-SU KNI-gu v bib-li-a-TYE-ku",
-   "audio": null,
+   "audio": "b3a3ea1cd8.mp3",
    "photo": {
     "id": "1709924168698-620ea32c3488",
     "by": "Jayanth Muppaneni"
@@ -1805,7 +1805,7 @@
    ],
    "id": "d33s17",
    "pr": "at-ni-SI ta-RYEL-ki na KUKH-nyu",
-   "audio": null,
+   "audio": "943149f0cd.mp3",
    "photo": {
     "id": "1715690998809-11c2a60558fd",
     "by": "Monika Borys"
@@ -1824,7 +1824,7 @@
    ],
    "id": "d33s18",
    "pr": "MOZH-na ya pri-vi-DU DRU-ga",
-   "audio": null,
+   "audio": "f4e0428ad7.mp3",
    "photo": {
     "id": "1572897938832-fcce7f53ccaa",
     "by": "Pedram Normohamadian"
@@ -1843,7 +1843,7 @@
    ],
    "id": "d33s19",
    "pr": "a-TYETS pri-VYOL SIH-na v mi-CHYET'",
-   "audio": null,
+   "audio": "9d64e57a65.mp3",
    "photo": {
     "id": "1635211058633-258a011b60df",
     "by": "Levi Meir Clancy"
@@ -1862,7 +1862,7 @@
    ],
    "id": "d33s20",
    "pr": "ya pri-VYOS pa-DAR-ki is LI-vi-i",
-   "audio": null,
+   "audio": "4cd806870d.mp3",
    "photo": {
     "id": "1629218091978-f70a20a43aab",
     "by": "Linus Mimietz"
@@ -1881,7 +1881,7 @@
    ],
    "id": "d33s21",
    "pr": "shto ti-BYE pri-viz-TI",
-   "audio": null,
+   "audio": "0b45536d74.mp3",
    "photo": {
     "id": "1779364815236-923ed8e77f5d",
     "by": "Jens Riesenberg"
@@ -1900,7 +1900,7 @@
    ],
    "id": "d33s22",
    "pr": "mih pra-YE-kha-li NA-shu as-ta-NOV-ku",
-   "audio": null,
+   "audio": "b9a7cf0a2b.mp3",
    "photo": {
     "id": "1538054274783-71563ab54168",
     "by": "Aleksandr Popov"
@@ -1919,7 +1919,7 @@
    ],
    "id": "d33s23",
    "pr": "kak pra-YE-khat' v tsentr",
-   "audio": null,
+   "audio": "3cec7bd557.mp3",
    "photo": {
     "id": "1514355453671-d0164a278218",
     "by": "Nathan Dumlao"
@@ -1938,7 +1938,7 @@
    ],
    "id": "d33s24",
    "pr": "tak-SI u-ZHE pa-DYE-kha-la",
-   "audio": null,
+   "audio": "65546fea3f.mp3",
    "photo": {
     "id": "1628000726658-81c8beb93d46",
     "by": "Evgenii Vasilenko"
@@ -1957,7 +1957,7 @@
    ],
    "id": "d33s25",
    "pr": "ya pa-dyez-ZHA-yu k DO-mu",
-   "audio": null,
+   "audio": "5108429890.mp3",
    "photo": {
     "id": "1778961419897-2e3bb65d74b6",
     "by": "Linus Belanger"
@@ -1976,7 +1976,7 @@
    ],
    "id": "d33s26",
    "pr": "av-TO-bus pra-YE-khal MI-ma",
-   "audio": null,
+   "audio": "a3a5e6eccd.mp3",
    "photo": {
     "id": "1547886597-7e87e5288619",
     "by": "CHUTTERSNAP"
@@ -1995,7 +1995,7 @@
    ],
    "id": "d33s27",
    "pr": "mih pi-rish-LI CHYE-ris U-li-tsu",
-   "audio": null,
+   "audio": "40a75dce1a.mp3",
    "photo": {
     "id": "1608487583634-0f31766e4cb1",
     "by": "Chris Barbalis"
@@ -2014,7 +2014,7 @@
    ],
    "id": "d33s28",
    "pr": "ya pri-DU CHYE-ris chas",
-   "audio": null,
+   "audio": "ee47223cc4.mp3",
    "photo": {
     "id": "1555255675-1d2d8db2d191",
     "by": "Gaelle Marcel"
@@ -2035,7 +2035,7 @@
    "id": "d33s29",
    "ru": "Он подошёл ко мне.",
    "pr": "on pa-da-SHOL ko mnye",
-   "audio": null,
+   "audio": "ac9000f54c.mp3",
    "photo": {
     "id": "1618729550526-631fd01ebaee",
     "by": "Harshad Khandare"
@@ -2056,7 +2056,7 @@
    "id": "d33s30",
    "ru": "Отойди́ от окна́.",
    "pr": "a-tai-DI ot ak-NA",
-   "audio": null,
+   "audio": "d9f0ea9549.mp3",
    "photo": {
     "id": "1564939973676-9da8d97e0e96",
     "by": "Maxim Shklyaev"
@@ -2077,7 +2077,7 @@
    "id": "d33s31",
    "ru": "Мы прошли́ ми́мо па́рка.",
    "pr": "mih prash-LI MI-ma PAR-ka",
-   "audio": null,
+   "audio": "dd507f2e79.mp3",
    "photo": {
     "id": "1652487308763-4e9cee456d12",
     "by": "GV Chana"
@@ -2098,7 +2098,7 @@
    "id": "d33s32",
    "ru": "Я перешёл че́рез у́лицу.",
    "pr": "ya pi-ri-SHOL CHYE-ris U-li-tsu",
-   "audio": null,
+   "audio": "c6d2c0cb80.mp3",
    "photo": {
     "id": "1677658121153-38c2152843fa",
     "by": "Leo Okuyama"
