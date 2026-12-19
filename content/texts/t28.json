@@ -1,0 +1,280 @@
+{
+ "id": 28,
+ "kind": "story",
+ "title": "Моя́ но́вая кварти́ра",
+ "en": "My new flat",
+ "level": "A2",
+ "after": 28,
+ "pic": "House",
+ "sentences": [
+  {
+   "ru": "Неде́лю наза́д я перее́хал в но́вую кварти́ру.",
+   "en": "A week ago I moved into a new flat.",
+   "photo": {
+    "id": "1783473007464-1dbf2ff30dec",
+    "by": "Joseph Prospere"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Она́ на тре́тьем этаже́, и в до́ме нет ли́фта.",
+   "en": "It's on the third floor, and the building has no lift.",
+   "photo": {
+    "id": "1592276040264-e10344a6a10e",
+    "by": "Doug Bagg"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В кварти́ре две ко́мнаты и ма́ленькая ку́хня.",
+   "en": "The flat has two rooms and a small kitchen.",
+   "photo": {
+    "id": "1586208958839-06c17cacdf08",
+    "by": "Kam Idris"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В мое́й ко́мнате есть крова́ть, стол, два сту́ла и шкаф.",
+   "en": "In my room there's a bed, a table, two chairs and a wardrobe.",
+   "photo": {
+    "id": "1576354302919-96748cb8299e",
+    "by": "Gabriel Alenius"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "На ку́хне бы́ло ма́ло посу́ды: две таре́лки и три ча́шки.",
+   "en": "There weren't many dishes in the kitchen: two plates and three cups.",
+   "photo": {
+    "id": "1737681707230-04eebda96529",
+    "by": "Didi Paul"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Поэ́тому я купи́л не́сколько таре́лок и ча́шек.",
+   "en": "So I bought a few plates and cups.",
+   "photo": {
+    "id": "1560228022-f1a3298022e9",
+    "by": "Rodolfo Marques"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ещё я купи́л хлеб, я́йца и буты́лку воды́.",
+   "en": "I also bought bread, eggs and a bottle of water.",
+   "photo": {
+    "id": "1506976785307-8732e854ad03",
+    "by": "Erol Ahmed"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Вчера́ я потеря́л ключи́ от кварти́ры!",
+   "en": "Yesterday I lost the flat keys!",
+   "photo": {
+    "id": "1759428679273-11d914866394",
+    "by": "Jakub Żerdzicki"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "К сча́стью, у сосе́да бы́ли запасны́е ключи́.",
+   "en": "Luckily, the neighbour had spare keys.",
+   "photo": {
+    "id": "1781229771042-2a859f8f8022",
+    "by": "Tuấn 123"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "переехал": {
+   "w": "перее́хал",
+   "lemma": "перее́хать",
+   "en": "moved (house)"
+  },
+  "новую": {
+   "w": "но́вую",
+   "lemma": "но́вый",
+   "en": "new",
+   "info": "accusative feminine"
+  },
+  "квартире": {
+   "w": "кварти́ре",
+   "lemma": "кварти́ра",
+   "en": "flat",
+   "info": "в + prepositional"
+  },
+  "квартиру": {
+   "w": "кварти́ру",
+   "lemma": "кварти́ра",
+   "en": "flat",
+   "info": "в + accusative"
+  },
+  "третьем": {
+   "w": "тре́тьем",
+   "lemma": "тре́тий",
+   "en": "third",
+   "info": "на тре́тьем этаже́"
+  },
+  "этаже": {
+   "w": "этаже́",
+   "lemma": "эта́ж",
+   "en": "floor",
+   "info": "на + prepositional"
+  },
+  "доме": {
+   "w": "до́ме",
+   "lemma": "дом",
+   "en": "building · house"
+  },
+  "лифта": {
+   "w": "ли́фта",
+   "lemma": "лифт",
+   "en": "lift",
+   "info": "нет + genitive"
+  },
+  "комнаты": {
+   "w": "ко́мнаты",
+   "lemma": "ко́мната",
+   "en": "rooms",
+   "info": "две + genitive singular"
+  },
+  "кухня": {
+   "w": "ку́хня",
+   "lemma": "ку́хня",
+   "en": "kitchen"
+  },
+  "моей": {
+   "w": "мое́й",
+   "lemma": "мой",
+   "en": "my",
+   "info": "prepositional feminine"
+  },
+  "комнате": {
+   "w": "ко́мнате",
+   "lemma": "ко́мната",
+   "en": "room"
+  },
+  "кровать": {
+   "w": "крова́ть",
+   "lemma": "крова́ть",
+   "en": "bed"
+  },
+  "стол": {
+   "w": "стол",
+   "lemma": "стол",
+   "en": "table"
+  },
+  "стула": {
+   "w": "сту́ла",
+   "lemma": "стул",
+   "en": "chair",
+   "info": "два + genitive singular"
+  },
+  "шкаф": {
+   "w": "шкаф",
+   "lemma": "шкаф",
+   "en": "wardrobe"
+  },
+  "кухне": {
+   "w": "ку́хне",
+   "lemma": "ку́хня",
+   "en": "kitchen",
+   "info": "на ку́хне"
+  },
+  "мало": {
+   "w": "ма́ло",
+   "lemma": "ма́ло",
+   "en": "little · not many",
+   "info": "+ genitive"
+  },
+  "посуды": {
+   "w": "посу́ды",
+   "lemma": "посу́да",
+   "en": "dishes",
+   "info": "ма́ло + genitive"
+  },
+  "тарелки": {
+   "w": "таре́лки",
+   "lemma": "таре́лка",
+   "en": "plates",
+   "info": "две + genitive singular"
+  },
+  "чашки": {
+   "w": "ча́шки",
+   "lemma": "ча́шка",
+   "en": "cups",
+   "info": "три + genitive singular"
+  },
+  "несколько": {
+   "w": "не́сколько",
+   "lemma": "не́сколько",
+   "en": "a few",
+   "info": "+ genitive plural"
+  },
+  "тарелок": {
+   "w": "таре́лок",
+   "lemma": "таре́лка",
+   "en": "plates",
+   "info": "genitive plural"
+  },
+  "чашек": {
+   "w": "ча́шек",
+   "lemma": "ча́шка",
+   "en": "cups",
+   "info": "genitive plural"
+  },
+  "яйца": {
+   "w": "я́йца",
+   "lemma": "яйцо́",
+   "en": "eggs",
+   "info": "accusative plural"
+  },
+  "бутылку": {
+   "w": "буты́лку",
+   "lemma": "буты́лка",
+   "en": "bottle",
+   "info": "accusative"
+  },
+  "воды": {
+   "w": "воды́",
+   "lemma": "вода́",
+   "en": "water",
+   "info": "genitive: a bottle of water"
+  },
+  "потерял": {
+   "w": "потеря́л",
+   "lemma": "потеря́ть",
+   "en": "lost"
+  },
+  "ключи": {
+   "w": "ключи́",
+   "lemma": "ключ",
+   "en": "keys"
+  },
+  "счастью": {
+   "w": "сча́стью",
+   "lemma": "сча́стье",
+   "en": "luck",
+   "info": "к сча́стью = luckily"
+  },
+  "соседа": {
+   "w": "сосе́да",
+   "lemma": "сосе́д",
+   "en": "neighbour",
+   "info": "у + genitive"
+  },
+  "запасные": {
+   "w": "запасны́е",
+   "lemma": "запасно́й",
+   "en": "spare"
+  }
+ },
+ "cover": {
+  "id": "1783473007464-1dbf2ff30dec",
+  "by": "Joseph Prospere"
+ }
+}

@@ -3582,5 +3582,473 @@
    }
   ],
   "note": ""
+ },
+ "d26w1": {
+  "ex": [
+   {
+    "ru": "Пойдём в музе́й!",
+    "en": "Let's go to the museum!"
+   },
+   {
+    "ru": "Музе́й закры́т по понеде́льникам.",
+    "en": "The museum is closed on Mondays."
+   }
+  ],
+  "note": "Many museums are closed on Mondays: по понеде́льникам = on Mondays (every Monday)."
+ },
+ "d26w2": {
+  "ex": [
+   {
+    "ru": "Мы идём в теа́тр.",
+    "en": "We're going to the theatre."
+   },
+   {
+    "ru": "Я давно́ не был в теа́тре.",
+    "en": "I haven't been to the theatre for a long time."
+   }
+  ],
+  "note": ""
+ },
+ "d26w3": {
+  "ex": [
+   {
+    "ru": "Мы бы́ли на вы́ставке.",
+    "en": "We were at an exhibition."
+   },
+   {
+    "ru": "Вы́ставка рабо́тает до воскресе́нья.",
+    "en": "The exhibition is on until Sunday."
+   }
+  ],
+  "note": "вы́ставка takes на: на вы́ставке, на вы́ставку."
+ },
+ "d26w4": {
+  "ex": [
+   {
+    "ru": "Я хочу́ пойти́ на экску́рсию.",
+    "en": "I want to go on a tour."
+   },
+   {
+    "ru": "Экску́рсия на англи́йском?",
+    "en": "Is the tour in English?"
+   }
+  ],
+  "note": ""
+ },
+ "d26w5": {
+  "ex": [
+   {
+    "ru": "Встре́тимся на пло́щади.",
+    "en": "Let's meet on the square."
+   },
+   {
+    "ru": "Ра́тушная пло́щадь в це́нтре.",
+    "en": "Town Hall Square is in the centre."
+   }
+  ],
+  "note": ""
+ },
+ "d26w6": {
+  "ex": [
+   {
+    "ru": "В како́м зда́нии ле́кция?",
+    "en": "Which building is the lecture in?"
+   },
+   {
+    "ru": "Э́то зда́ние университе́та.",
+    "en": "This is the university building."
+   }
+  ],
+  "note": ""
+ },
+ "d26w7": {
+  "ex": [
+   {
+    "ru": "Где па́мятник Свобо́ды?",
+    "en": "Where is the Freedom Monument?"
+   },
+   {
+    "ru": "Встре́тимся у па́мятника.",
+    "en": "Let's meet by the monument."
+   }
+  ],
+  "note": "у + genitive = by / next to: у па́мятника."
+ },
+ "d26w8": {
+  "ex": [
+   {
+    "ru": "Мы гуля́ли вдоль реки́.",
+    "en": "We walked along the river."
+   },
+   {
+    "ru": "На реке́ лёд.",
+    "en": "There's ice on the river."
+   }
+  ],
+  "note": ""
+ },
+ "d26w9": {
+  "ex": [
+   {
+    "ru": "Пойдём в лес за гриба́ми!",
+    "en": "Let's go to the woods to pick mushrooms!"
+   },
+   {
+    "ru": "Мы гуля́ли в лесу́.",
+    "en": "We walked in the woods."
+   }
+  ],
+  "note": "в лесу́ has a special ending -у́. Similar: в шкафу́, в аэропорту́, на мосту́."
+ },
+ "d26w10": {
+  "ex": [
+   {
+    "ru": "Ле́том мы е́здим на о́зеро.",
+    "en": "In summer we go to the lake."
+   }
+  ],
+  "note": ""
+ },
+ "d26w11": {
+  "ex": [
+   {
+    "ru": "Я никогда́ не был в гора́х.",
+    "en": "I've never been to the mountains."
+   },
+   {
+    "ru": "Мы е́дем в го́ры.",
+    "en": "We're going to the mountains."
+   }
+  ],
+  "note": ""
+ },
+ "d26w12": {
+  "ex": [
+   {
+    "ru": "Ри́га — столи́ца Ла́твии.",
+    "en": "Riga is the capital of Latvia."
+   },
+   {
+    "ru": "Как называ́ется столи́ца Ли́вии?",
+    "en": "What is the capital of Libya called?"
+   },
+   {
+    "ru": "Три́поли — столи́ца Ли́вии.",
+    "en": "Tripoli is the capital of Libya."
+   }
+  ],
+  "note": ""
+ },
+ "d27w1": {
+  "ex": [
+   {
+    "ru": "Мой сосе́д о́чень шу́мный.",
+    "en": "My neighbour is very noisy."
+   },
+   {
+    "ru": "Мы живём по сосе́дству.",
+    "en": "We live next door to each other."
+   }
+  ],
+  "note": "Irregular plural: сосе́ди, сосе́дей (the stem goes soft)."
+ },
+ "d27w2": {
+  "ex": [
+   {
+    "ru": "Приходи́ к нам в го́сти!",
+    "en": "Come and visit us!"
+   },
+   {
+    "ru": "Мы бы́ли в гостя́х.",
+    "en": "We were visiting (someone)."
+   }
+  ],
+  "note": "в го́сти = (go) visiting; в гостя́х = (be) visiting. Two set phrases you hear all the time."
+ },
+ "d27w3": {
+  "ex": [
+   {
+    "ru": "Мой колле́га из Ла́твии.",
+    "en": "My colleague is from Latvia."
+   },
+   {
+    "ru": "Э́то моя́ колле́га.",
+    "en": "This is my colleague. (a woman)"
+   }
+  ],
+  "note": ""
+ },
+ "d27w4": {
+  "ex": [
+   {
+    "ru": "У меня́ мно́го ро́дственников.",
+    "en": "I have a lot of relatives."
+   },
+   {
+    "ru": "Мы е́дем к ро́дственникам.",
+    "en": "We're going to see our relatives."
+   }
+  ],
+  "note": ""
+ },
+ "d27w5": {
+  "ex": [
+   {
+    "ru": "Продаве́ц помо́г мне вы́брать.",
+    "en": "The shop assistant helped me choose."
+   },
+   {
+    "ru": "Я рабо́тал продавцо́м.",
+    "en": "I worked as a shop assistant."
+   }
+  ],
+  "note": ""
+ },
+ "d27w6": {
+  "ex": [
+   {
+    "ru": "Покупа́тели стоя́т в о́череди.",
+    "en": "The customers are standing in the queue."
+   }
+  ],
+  "note": ""
+ },
+ "d27w7": {
+  "ex": [
+   {
+    "ru": "Э́то пода́рок для тебя́!",
+    "en": "This is a present for you!"
+   },
+   {
+    "ru": "Спаси́бо за пода́рок!",
+    "en": "Thank you for the present!"
+   }
+  ],
+  "note": "для + genitive = for (someone): пода́рок для тебя́, для ма́мы."
+ },
+ "d27w8": {
+  "ex": [
+   {
+    "ru": "С пра́здником!",
+    "en": "Happy holiday!"
+   },
+   {
+    "ru": "Ско́ро пра́здник.",
+    "en": "The holiday is soon."
+   }
+  ],
+  "note": "The д in пра́здник is silent: PRAZ-nik."
+ },
+ "d27w9": {
+  "ex": [
+   {
+    "ru": "Что тебе́ подари́ть на день рожде́ния?",
+    "en": "What should I give you for your birthday?"
+   },
+   {
+    "ru": "Мне подари́ли часы́.",
+    "en": "I was given a watch."
+   }
+  ],
+  "note": "\"They gave me…\" (подари́ли, no subject) is the normal way to say \"I was given…\"."
+ },
+ "d27w10": {
+  "ex": [
+   {
+    "ru": "Мо́жешь мне помо́чь?",
+    "en": "Can you help me?"
+   },
+   {
+    "ru": "Спаси́бо, вы мне о́чень помогли́!",
+    "en": "Thank you, you helped me a lot!"
+   },
+   {
+    "ru": "Чем вам помо́чь?",
+    "en": "How can I help you?"
+   }
+  ],
+  "note": "Always the dative: помога́ть кому́ (мне, ма́ме), never the accusative."
+ },
+ "d27w11": {
+  "ex": [
+   {
+    "ru": "Мы ча́сто разгова́риваем по телефо́ну.",
+    "en": "We often talk on the phone."
+   },
+   {
+    "ru": "С кем ты разгова́ривал?",
+    "en": "Who were you talking to?"
+   }
+  ],
+  "note": "\"talk on the phone\" = разгова́ривать по телефо́ну."
+ },
+ "d27w12": {
+  "ex": [
+   {
+    "ru": "У тебя́ есть соба́ка?",
+    "en": "Do you have a dog?"
+   },
+   {
+    "ru": "Я гуля́ю с соба́кой.",
+    "en": "I'm walking the dog."
+   }
+  ],
+  "note": ""
+ },
+ "d28w1": {
+  "ex": [
+   {
+    "ru": "Сади́тесь за стол!",
+    "en": "Sit down at the table!"
+   },
+   {
+    "ru": "Ключи́ на столе́.",
+    "en": "The keys are on the table."
+   }
+  ],
+  "note": "за стол = (sit) at the table for a meal; на стол = (put) onto the table."
+ },
+ "d28w2": {
+  "ex": [
+   {
+    "ru": "Сади́тесь, вот стул.",
+    "en": "Sit down, here's a chair."
+   },
+   {
+    "ru": "Мо́жно взять э́тот стул?",
+    "en": "Can I take this chair?"
+   }
+  ],
+  "note": ""
+ },
+ "d28w3": {
+  "ex": [
+   {
+    "ru": "Положи́ оде́жду в шкаф.",
+    "en": "Put the clothes in the wardrobe."
+   },
+   {
+    "ru": "Ку́ртка в шкафу́.",
+    "en": "The jacket is in the wardrobe."
+   }
+  ],
+  "note": ""
+ },
+ "d28w4": {
+  "ex": [
+   {
+    "ru": "Я ложу́сь спать в оди́ннадцать.",
+    "en": "I go to bed at eleven."
+   },
+   {
+    "ru": "Крова́ть о́чень удо́бная.",
+    "en": "The bed is very comfortable."
+   }
+  ],
+  "note": "\"to go to bed\" = ложи́ться спать, not \"идти́ в крова́ть\"."
+ },
+ "d28w5": {
+  "ex": [
+   {
+    "ru": "Мы ужина́ем на ку́хне.",
+    "en": "We have dinner in the kitchen."
+   },
+   {
+    "ru": "Что на ку́хне?",
+    "en": "What's in the kitchen?"
+   }
+  ],
+  "note": "Kitchen takes на: на ку́хне, на ку́хню. Most rooms take в: в ко́мнате, в спа́льне."
+ },
+ "d28w6": {
+  "ex": [
+   {
+    "ru": "На како́м этаже́ ты живёшь?",
+    "en": "Which floor do you live on?"
+   },
+   {
+    "ru": "Я живу́ на второ́м этаже́.",
+    "en": "I live on the second floor."
+   }
+  ],
+  "note": "The ground floor in Russia is the пе́рвый эта́ж (first floor)."
+ },
+ "d28w7": {
+  "ex": [
+   {
+    "ru": "Где мои́ ключи́?",
+    "en": "Where are my keys?"
+   },
+   {
+    "ru": "Я забы́л ключи́ до́ма.",
+    "en": "I forgot my keys at home."
+   }
+  ],
+  "note": ""
+ },
+ "d28w8": {
+  "ex": [
+   {
+    "ru": "Дай мне таре́лку, пожа́луйста.",
+    "en": "Give me a plate, please."
+   },
+   {
+    "ru": "Таре́лка су́па.",
+    "en": "A bowl of soup."
+   }
+  ],
+  "note": "Russians eat soup from a таре́лка (a deep plate), so \"a bowl of soup\" = таре́лка су́па."
+ },
+ "d28w9": {
+  "ex": [
+   {
+    "ru": "Хо́чешь ча́шку ча́я?",
+    "en": "Would you like a cup of tea?"
+   },
+   {
+    "ru": "Я вы́пил ча́шку ко́фе.",
+    "en": "I drank a cup of coffee."
+   }
+  ],
+  "note": ""
+ },
+ "d28w10": {
+  "ex": [
+   {
+    "ru": "Буты́лку воды́, пожа́луйста.",
+    "en": "A bottle of water, please."
+   },
+   {
+    "ru": "Вода́ без га́за и́ли с га́зом?",
+    "en": "Still or sparkling water?"
+   }
+  ],
+  "note": "\"still water\" = без га́за, \"sparkling\" = с га́зом."
+ },
+ "d28w11": {
+  "ex": [
+   {
+    "ru": "Я ем яи́чницу на за́втрак.",
+    "en": "I eat fried eggs for breakfast."
+   },
+   {
+    "ru": "Купи́ деся́ток яи́ц.",
+    "en": "Buy ten eggs."
+   }
+  ],
+  "note": "Irregular genitive plural: яи́ц. Fried eggs = яи́чница."
+ },
+ "d28w12": {
+  "ex": [
+   {
+    "ru": "Мо́жно зада́ть не́сколько вопро́сов?",
+    "en": "Can I ask a few questions?"
+   },
+   {
+    "ru": "Я бу́ду там не́сколько дней.",
+    "en": "I'll be there for a few days."
+   }
+  ],
+  "note": ""
  }
 }

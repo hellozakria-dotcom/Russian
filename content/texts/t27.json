@@ -1,0 +1,241 @@
+{
+ "id": 27,
+ "kind": "story",
+ "title": "Пра́здник у сосе́дей",
+ "en": "A celebration at the neighbours'",
+ "level": "A2",
+ "after": 27,
+ "pic": "Party popper",
+ "sentences": [
+  {
+   "ru": "Мои́ сосе́ди пригласи́ли меня́ в го́сти.",
+   "en": "My neighbours invited me to visit them.",
+   "photo": {
+    "id": "1562580532-bfe8a067857a",
+    "by": "Corina Straub"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "У них был пра́здник: их сы́ну испо́лнилось пять лет.",
+   "en": "They had a celebration: their son turned five.",
+   "photo": {
+    "id": "1772724317403-63337bf58fff",
+    "by": "Apartment Life"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я купи́л пода́рок и цветы́.",
+   "en": "I bought a present and flowers.",
+   "photo": {
+    "id": "1759420303135-0224b8d9b798",
+    "by": "feey"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В гостя́х бы́ло мно́го ро́дственников и друзе́й.",
+   "en": "There were many relatives and friends there.",
+   "photo": {
+    "id": "1788529933261-06dda639e214",
+    "by": "Clay Banks"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я разгова́ривал с сосе́дями и с их ро́дственниками.",
+   "en": "I talked with the neighbours and their relatives.",
+   "photo": {
+    "id": "1758519289174-72721d274e4a",
+    "by": "Vitaly Gariev"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ма́льчик был рад пода́рку.",
+   "en": "The boy was happy with the present.",
+   "photo": {
+    "id": "1529347599731-ec02b259c9f0",
+    "by": "Ardian Lumi"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "По́сле у́жина я помо́г сосе́дям убра́ть со стола́.",
+   "en": "After dinner I helped the neighbours clear the table.",
+   "photo": {
+    "id": "1617295097082-96897a3d23ad",
+    "by": "Janko Ferlič"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Пото́м мы гуля́ли с их соба́кой.",
+   "en": "Then we walked their dog.",
+   "photo": {
+    "id": "1648304887391-a6c2cf2228e4",
+    "by": "Ethan Walsweer"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я сказа́л спаси́бо хозя́евам и пошёл домо́й.",
+   "en": "I thanked the hosts and went home.",
+   "photo": {
+    "id": "1646588760263-14fcdab9c822",
+    "by": "Sofija"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "соседи": {
+   "w": "сосе́ди",
+   "lemma": "сосе́д",
+   "en": "neighbours"
+  },
+  "пригласили": {
+   "w": "пригласи́ли",
+   "lemma": "пригласи́ть",
+   "en": "invited"
+  },
+  "гости": {
+   "w": "го́сти",
+   "lemma": "гость",
+   "en": "guests",
+   "info": "в го́сти = (to go) visiting"
+  },
+  "праздник": {
+   "w": "пра́здник",
+   "lemma": "пра́здник",
+   "en": "celebration"
+  },
+  "сыну": {
+   "w": "сы́ну",
+   "lemma": "сын",
+   "en": "son",
+   "info": "dative: to their son"
+  },
+  "исполнилось": {
+   "w": "испо́лнилось",
+   "lemma": "испо́лниться",
+   "en": "turned (age)",
+   "info": "кому́ + испо́лнилось + age"
+  },
+  "подарок": {
+   "w": "пода́рок",
+   "lemma": "пода́рок",
+   "en": "present"
+  },
+  "цветы": {
+   "w": "цветы́",
+   "lemma": "цвето́к",
+   "en": "flowers",
+   "info": "irregular plural"
+  },
+  "гостях": {
+   "w": "гостя́х",
+   "lemma": "гость",
+   "en": "guests",
+   "info": "в гостя́х = visiting"
+  },
+  "родственников": {
+   "w": "ро́дственников",
+   "lemma": "ро́дственник",
+   "en": "relatives",
+   "info": "genitive plural after мно́го"
+  },
+  "друзей": {
+   "w": "друзе́й",
+   "lemma": "друг",
+   "en": "friends",
+   "info": "genitive plural"
+  },
+  "разговаривал": {
+   "w": "разгова́ривал",
+   "lemma": "разгова́ривать",
+   "en": "talked"
+  },
+  "соседями": {
+   "w": "сосе́дями",
+   "lemma": "сосе́д",
+   "en": "neighbours",
+   "info": "с + instrumental plural"
+  },
+  "родственниками": {
+   "w": "ро́дственниками",
+   "lemma": "ро́дственник",
+   "en": "relatives",
+   "info": "instrumental plural -ами"
+  },
+  "мальчик": {
+   "w": "ма́льчик",
+   "lemma": "ма́льчик",
+   "en": "boy"
+  },
+  "рад": {
+   "w": "рад",
+   "lemma": "рад",
+   "en": "glad",
+   "info": "short adjective + dative"
+  },
+  "подарку": {
+   "w": "пода́рку",
+   "lemma": "пода́рок",
+   "en": "present",
+   "info": "рад + dative"
+  },
+  "ужина": {
+   "w": "у́жина",
+   "lemma": "у́жин",
+   "en": "dinner",
+   "info": "по́сле + genitive"
+  },
+  "помог": {
+   "w": "помо́г",
+   "lemma": "помо́чь",
+   "en": "helped",
+   "info": "+ dative"
+  },
+  "соседям": {
+   "w": "сосе́дям",
+   "lemma": "сосе́д",
+   "en": "neighbours",
+   "info": "dative plural -ям"
+  },
+  "убрать": {
+   "w": "убра́ть",
+   "lemma": "убра́ть",
+   "en": "to clear · to tidy",
+   "info": "убра́ть со стола́ = clear the table"
+  },
+  "стола": {
+   "w": "стола́",
+   "lemma": "стол",
+   "en": "table",
+   "info": "со + genitive: from the table"
+  },
+  "собакой": {
+   "w": "соба́кой",
+   "lemma": "соба́ка",
+   "en": "dog",
+   "info": "с + instrumental"
+  },
+  "хозяевам": {
+   "w": "хозя́евам",
+   "lemma": "хозя́ин",
+   "en": "hosts",
+   "info": "dative plural; irregular plural хозя́ева"
+  },
+  "пошел": {
+   "w": "пошёл",
+   "lemma": "пойти́",
+   "en": "went (set off)"
+  }
+ },
+ "cover": {
+  "id": "1562580532-bfe8a067857a",
+  "by": "Corina Straub"
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "id": 26,
+ "kind": "story",
+ "title": "Выходны́е в Ри́ге",
+ "en": "A weekend in Riga",
+ "level": "A2",
+ "after": 26,
+ "pic": "Classical building",
+ "sentences": [
+  {
+   "ru": "В суббо́ту мы с друзья́ми пошли́ на экску́рсию по го́роду.",
+   "en": "On Saturday my friends and I went on a city tour.",
+   "photo": {
+    "id": "1647975766378-cbc0528b7a23",
+    "by": "Krišjānis Kazaks"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мы встре́тились на пло́щади у ра́туши.",
+   "en": "We met on the square by the town hall.",
+   "photo": {
+    "id": "1694369338040-d53f2ddadbac",
+    "by": "Mony Misheal"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Гид рассказа́л нам о ста́рых зда́ниях и па́мятниках.",
+   "en": "The guide told us about the old buildings and monuments.",
+   "photo": {
+    "id": "1668256549865-cfe9e7dc195e",
+    "by": "Tom Podmore"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Пото́м мы пошли́ в музе́й.",
+   "en": "Then we went to a museum.",
+   "photo": {
+    "id": "1774514580599-c3dae376348e",
+    "by": "Neon Wang"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В музе́е бы́ло мно́го интере́сных карти́н.",
+   "en": "There were many interesting paintings in the museum.",
+   "photo": {
+    "id": "1775416343921-6dfe2cf21424",
+    "by": "mana5280"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "По́сле обе́да мы гуля́ли вдоль реки́.",
+   "en": "After lunch we walked along the river.",
+   "photo": {
+    "id": "1725947119585-e87ff9da8db2",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ве́чером мы бы́ли в теа́тре.",
+   "en": "In the evening we were at the theatre.",
+   "photo": {
+    "id": "1514306191717-452ec28c7814",
+    "by": "Rob Laughter"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В воскресе́нье мы пое́хали в лес и на о́зеро.",
+   "en": "On Sunday we went to the woods and to a lake.",
+   "photo": {
+    "id": "1678789400501-7f48e296be17",
+    "by": "Viesturs Brolišs"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В лесу́ бы́ло ти́хо и краси́во.",
+   "en": "It was quiet and beautiful in the woods.",
+   "photo": {
+    "id": "1603492501465-2d1bf970b974",
+    "by": "Jack Skinner"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ри́га — краси́вая столи́ца, и я хочу́ уви́деть други́е столи́цы Евро́пы.",
+   "en": "Riga is a beautiful capital, and I want to see other European capitals.",
+   "photo": {
+    "id": "1783954200026-cc460a2a4850",
+    "by": "Kseniia Poroshkova"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "пошли": {
+   "w": "пошли́",
+   "lemma": "пойти́",
+   "en": "went",
+   "info": "perfective past (they set off)"
+  },
+  "экскурсию": {
+   "w": "экску́рсию",
+   "lemma": "экску́рсия",
+   "en": "tour",
+   "info": "на + accusative"
+  },
+  "городу": {
+   "w": "го́роду",
+   "lemma": "го́род",
+   "en": "city",
+   "info": "по + dative = around"
+  },
+  "встретились": {
+   "w": "встре́тились",
+   "lemma": "встре́титься",
+   "en": "met"
+  },
+  "площади": {
+   "w": "пло́щади",
+   "lemma": "пло́щадь",
+   "en": "square",
+   "info": "на + prepositional"
+  },
+  "ратуши": {
+   "w": "ра́туши",
+   "lemma": "ра́туша",
+   "en": "town hall",
+   "info": "у + genitive = by"
+  },
+  "гид": {
+   "w": "гид",
+   "lemma": "гид",
+   "en": "guide"
+  },
+  "рассказал": {
+   "w": "рассказа́л",
+   "lemma": "рассказа́ть",
+   "en": "told"
+  },
+  "старых": {
+   "w": "ста́рых",
+   "lemma": "ста́рый",
+   "en": "old",
+   "info": "prepositional plural -ых"
+  },
+  "зданиях": {
+   "w": "зда́ниях",
+   "lemma": "зда́ние",
+   "en": "building",
+   "info": "prepositional plural -ях"
+  },
+  "памятниках": {
+   "w": "па́мятниках",
+   "lemma": "па́мятник",
+   "en": "monument",
+   "info": "prepositional plural -ах"
+  },
+  "музей": {
+   "w": "музе́й",
+   "lemma": "музе́й",
+   "en": "museum"
+  },
+  "музее": {
+   "w": "музе́е",
+   "lemma": "музе́й",
+   "en": "museum",
+   "info": "в + prepositional"
+  },
+  "интересных": {
+   "w": "интере́сных",
+   "lemma": "интере́сный",
+   "en": "interesting",
+   "info": "genitive plural after мно́го"
+  },
+  "картин": {
+   "w": "карти́н",
+   "lemma": "карти́на",
+   "en": "painting",
+   "info": "genitive plural: no ending"
+  },
+  "обеда": {
+   "w": "обе́да",
+   "lemma": "обе́д",
+   "en": "lunch",
+   "info": "по́сле + genitive"
+  },
+  "вдоль": {
+   "w": "вдоль",
+   "lemma": "вдоль",
+   "en": "along",
+   "info": "+ genitive"
+  },
+  "реки": {
+   "w": "реки́",
+   "lemma": "река́",
+   "en": "river",
+   "info": "genitive after вдоль"
+  },
+  "театре": {
+   "w": "теа́тре",
+   "lemma": "теа́тр",
+   "en": "theatre",
+   "info": "в + prepositional"
+  },
+  "поехали": {
+   "w": "пое́хали",
+   "lemma": "пое́хать",
+   "en": "went (by transport)"
+  },
+  "лес": {
+   "w": "лес",
+   "lemma": "лес",
+   "en": "forest",
+   "info": "в + accusative: direction"
+  },
+  "озеро": {
+   "w": "о́зеро",
+   "lemma": "о́зеро",
+   "en": "lake",
+   "info": "на + accusative"
+  },
+  "лесу": {
+   "w": "лесу́",
+   "lemma": "лес",
+   "en": "forest",
+   "info": "в лесу́: special -у́"
+  },
+  "тихо": {
+   "w": "ти́хо",
+   "lemma": "ти́хо",
+   "en": "quiet"
+  },
+  "красиво": {
+   "w": "краси́во",
+   "lemma": "краси́во",
+   "en": "beautiful (it was)"
+  },
+  "нам": {
+   "w": "нам",
+   "lemma": "мы",
+   "en": "(to) us",
+   "info": "dative of мы"
+  },
+  "о": {
+   "w": "о",
+   "lemma": "о",
+   "en": "about",
+   "info": "+ prepositional"
+  },
+  "столица": {
+   "w": "столи́ца",
+   "lemma": "столи́ца",
+   "en": "capital"
+  },
+  "увидеть": {
+   "w": "уви́деть",
+   "lemma": "уви́деть",
+   "en": "to see"
+  },
+  "другие": {
+   "w": "други́е",
+   "lemma": "друго́й",
+   "en": "other"
+  },
+  "столицы": {
+   "w": "столи́цы",
+   "lemma": "столи́ца",
+   "en": "capitals",
+   "info": "accusative plural (things)"
+  },
+  "европы": {
+   "w": "Евро́пы",
+   "lemma": "Евро́па",
+   "en": "Europe",
+   "info": "genitive: of Europe"
+  }
+ },
+ "cover": {
+  "id": "1647975766378-cbc0528b7a23",
+  "by": "Krišjānis Kazaks"
+ }
+}

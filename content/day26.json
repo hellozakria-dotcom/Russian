@@ -1,0 +1,975 @@
+{
+ "id": 26,
+ "title": "Day 26",
+ "topic": "Plural: in the cities, about the museums (prepositional & accusative plural)",
+ "words": [
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "музе́й",
+   "en": "museum",
+   "pic": "classical_building.png",
+   "note": "Plural: музе́и. в музе́е (in the museum), в музе́ях (in museums).",
+   "id": "d26w1",
+   "pr": "mu-ZYEI",
+   "audio": "58caf6a3ba.mp3",
+   "use": [
+    {
+     "ru": "Пойдём в музе́й!",
+     "en": "Let's go to the museum!",
+     "audio": "16b679dc1c.mp3"
+    },
+    {
+     "ru": "Музе́й закры́т по понеде́льникам.",
+     "en": "The museum is closed on Mondays.",
+     "audio": "2d2d90901e.mp3"
+    }
+   ],
+   "tip": "Many museums are closed on Mondays: по понеде́льникам = on Mondays (every Monday).",
+   "photo": {
+    "id": "1491156855053-9cdff72c7f85",
+    "by": "Claudio Testa"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "теа́тр",
+   "en": "theatre",
+   "pic": "performing_arts.png",
+   "note": "в теа́тре = at the theatre (в, not на).",
+   "id": "d26w2",
+   "pr": "ti-ATR",
+   "audio": "f51ed5d01f.mp3",
+   "use": [
+    {
+     "ru": "Мы идём в теа́тр.",
+     "en": "We're going to the theatre.",
+     "audio": "d1356455d7.mp3"
+    },
+    {
+     "ru": "Я давно́ не был в теа́тре.",
+     "en": "I haven't been to the theatre for a long time.",
+     "audio": "67c3f52280.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1615414047026-802692414b79",
+    "by": "Liam McGarry"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "вы́ставка",
+   "en": "exhibition",
+   "pic": "framed_picture.png",
+   "note": "на вы́ставке = at an exhibition (на, not в).",
+   "id": "d26w3",
+   "pr": "VIHS-tav-ka",
+   "audio": "bb435c00e3.mp3",
+   "use": [
+    {
+     "ru": "Мы бы́ли на вы́ставке.",
+     "en": "We were at an exhibition.",
+     "audio": "33f5f0a524.mp3"
+    },
+    {
+     "ru": "Вы́ставка рабо́тает до воскресе́нья.",
+     "en": "The exhibition is on until Sunday.",
+     "audio": "369eed74a4.mp3"
+    }
+   ],
+   "tip": "вы́ставка takes на: на вы́ставке, на вы́ставку.",
+   "photo": {
+    "id": "1518998053901-5348d3961a04",
+    "by": "Dannie Jing"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "экску́рсия",
+   "en": "guided tour · excursion",
+   "pic": "camera_with_flash.png",
+   "note": "на экску́рсии = on a tour; пойти́ на экску́рсию = go on a tour.",
+   "id": "d26w4",
+   "pr": "eks-KUR-si-ya",
+   "audio": "1bce61495f.mp3",
+   "use": [
+    {
+     "ru": "Я хочу́ пойти́ на экску́рсию.",
+     "en": "I want to go on a tour.",
+     "audio": "438a2e666f.mp3"
+    },
+    {
+     "ru": "Экску́рсия на англи́йском?",
+     "en": "Is the tour in English?",
+     "audio": "b33de22fe3.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1645468085508-11d3ee94fcef",
+    "by": "Jametlene Reskp"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "пло́щадь",
+   "en": "square (in a city)",
+   "pic": "cityscape.png",
+   "note": "Feminine (ends in ь): на пло́щади, на площадя́х.",
+   "id": "d26w5",
+   "pr": "PLO-shchad'",
+   "audio": "119ff6a2bc.mp3",
+   "use": [
+    {
+     "ru": "Встре́тимся на пло́щади.",
+     "en": "Let's meet on the square.",
+     "audio": "b214adf549.mp3"
+    },
+    {
+     "ru": "Ра́тушная пло́щадь в це́нтре.",
+     "en": "Town Hall Square is in the centre.",
+     "audio": "75b3fcb9bb.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1694369338191-9beb1950b3c7",
+    "by": "Mony Misheal"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "n",
+   "ru": "зда́ние",
+   "en": "building",
+   "pic": "office_building.png",
+   "note": "Plural: зда́ния. в зда́нии (in the building).",
+   "id": "d26w6",
+   "pr": "ZDA-ni-ye",
+   "audio": "4d81063c89.mp3",
+   "use": [
+    {
+     "ru": "В како́м зда́нии ле́кция?",
+     "en": "Which building is the lecture in?",
+     "audio": "f3ba5c5f7c.mp3"
+    },
+    {
+     "ru": "Э́то зда́ние университе́та.",
+     "en": "This is the university building.",
+     "audio": "99302e0a77.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1574848296471-28f79a036f79",
+    "by": "Victor"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "па́мятник",
+   "en": "monument",
+   "pic": "statue_of_liberty.png",
+   "note": "па́мятник + dative = monument to someone: па́мятник Пу́шкину.",
+   "id": "d26w7",
+   "pr": "PA-myat-nik",
+   "audio": "55807c4b58.mp3",
+   "use": [
+    {
+     "ru": "Где па́мятник Свобо́ды?",
+     "en": "Where is the Freedom Monument?",
+     "audio": "443b756f2f.mp3"
+    },
+    {
+     "ru": "Встре́тимся у па́мятника.",
+     "en": "Let's meet by the monument.",
+     "audio": "dafa90ebda.mp3"
+    }
+   ],
+   "tip": "у + genitive = by / next to: у па́мятника.",
+   "photo": {
+    "id": "1756611441250-ccb6419f9671",
+    "by": "Reinis Brūzītis"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "река́",
+   "en": "river",
+   "pic": "water_wave.png",
+   "note": "Stress moves: река́ → ре́ку → ре́ки. на реке́ = on / by the river.",
+   "id": "d26w8",
+   "pr": "ri-KA",
+   "audio": "5ee405223b.mp3",
+   "use": [
+    {
+     "ru": "Мы гуля́ли вдоль реки́.",
+     "en": "We walked along the river.",
+     "audio": "9aef237508.mp3"
+    },
+    {
+     "ru": "На реке́ лёд.",
+     "en": "There's ice on the river.",
+     "audio": "0878fffc8c.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1691852453580-18e261f8b11c",
+    "by": "Anna Kovaļova"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "лес",
+   "en": "forest · woods",
+   "pic": "evergreen_tree.png",
+   "note": "в лесу́ (special ending -у́). Plural: леса́.",
+   "id": "d26w9",
+   "pr": "lyes",
+   "audio": "7b88573359.mp3",
+   "use": [
+    {
+     "ru": "Пойдём в лес за гриба́ми!",
+     "en": "Let's go to the woods to pick mushrooms!",
+     "audio": "65eee823cb.mp3"
+    },
+    {
+     "ru": "Мы гуля́ли в лесу́.",
+     "en": "We walked in the woods.",
+     "audio": "b9d48c9473.mp3"
+    }
+   ],
+   "tip": "в лесу́ has a special ending -у́. Similar: в шкафу́, в аэропорту́, на мосту́.",
+   "photo": {
+    "id": "1441974231531-c6227db76b6e",
+    "by": "Lukasz Szmigiel"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "n",
+   "ru": "о́зеро",
+   "en": "lake",
+   "pic": "canoe.png",
+   "note": "Plural: озёра (stress and ё!). на о́зере = at the lake.",
+   "id": "d26w10",
+   "pr": "O-zi-ra",
+   "audio": "204cbe7a5a.mp3",
+   "use": [
+    {
+     "ru": "Ле́том мы е́здим на о́зеро.",
+     "en": "In summer we go to the lake.",
+     "audio": "f0913e2280.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1635918795251-a1839f08d10f",
+    "by": "Ainārs Cekuls"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "гора́",
+   "en": "mountain",
+   "pic": "snow-capped_mountain.png",
+   "note": "Plural: го́ры. в гора́х = in the mountains.",
+   "id": "d26w11",
+   "pr": "ga-RA",
+   "audio": "950bf64129.mp3",
+   "use": [
+    {
+     "ru": "Я никогда́ не был в гора́х.",
+     "en": "I've never been to the mountains.",
+     "audio": "557b591b3f.mp3"
+    },
+    {
+     "ru": "Мы е́дем в го́ры.",
+     "en": "We're going to the mountains.",
+     "audio": "ffb6a74475.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1483921020237-2ff51e8e4b22",
+    "by": "Erol Ahmed"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "столи́ца",
+   "en": "capital (city)",
+   "pic": "classical_building.png",
+   "note": "Ри́га — столи́ца Ла́твии (столи́ца + genitive).",
+   "id": "d26w12",
+   "pr": "sta-LI-tsa",
+   "audio": "a4cfebb661.mp3",
+   "use": [
+    {
+     "ru": "Ри́га — столи́ца Ла́твии.",
+     "en": "Riga is the capital of Latvia.",
+     "audio": "896f8d4939.mp3"
+    },
+    {
+     "ru": "Как называ́ется столи́ца Ли́вии?",
+     "en": "What is the capital of Libya called?",
+     "audio": "8ed170924b.mp3"
+    },
+    {
+     "ru": "Три́поли — столи́ца Ли́вии.",
+     "en": "Tripoli is the capital of Libya.",
+     "audio": "63b546f7ae.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1600623471616-8c1966c91ff6",
+    "by": "William Zhang"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "h": "Plural prepositional: one ending for everything",
+   "lines": [
+    "Every noun, every gender: -ах (after a hard consonant) or -ях (after a soft one): в музе́ях, на площадя́х, в гора́х, о друзья́х.",
+    "Adjectives: -ых / -их: в ста́рых зда́ниях, во мно́гих столи́цах.",
+    "Easy rule: in the plural, the prepositional, dative and instrumental always end in -ах, -ам and -ами (Units 26–27)."
+   ]
+  },
+  {
+   "h": "Plural accusative",
+   "lines": [
+    "Things (inanimate): accusative plural = nominative plural: Я ви́жу па́мятники, ре́ки, озёра.",
+    "People and animals (animate): accusative plural = genitive plural: Я ви́жу друзе́й, студе́нтов (Unit 28)."
+   ]
+  },
+  {
+   "h": "в or на?",
+   "lines": [
+    "в: closed places: в музе́е, в теа́тре, в зда́нии, в лесу́, в гора́х.",
+    "на: events and open spaces: на вы́ставке, на экску́рсии, на пло́щади, на реке́, на о́зере.",
+    "The same choice gives the direction: в теа́тр, на вы́ставку."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Plural cases — prepositional & accusative",
+   "cols": [
+    "",
+    "singular",
+    "plural (prep.)",
+    "plural (acc., thing)"
+   ],
+   "rows": [
+    [
+     "музе́й",
+     "в музе́е",
+     "в музе́ях",
+     "музе́и"
+    ],
+    [
+     "пло́щадь",
+     "на пло́щади",
+     "на площадя́х",
+     "пло́щади"
+    ],
+    [
+     "зда́ние",
+     "в зда́нии",
+     "в зда́ниях",
+     "зда́ния"
+    ],
+    [
+     "гора́",
+     "в горе́",
+     "в гора́х",
+     "го́ры"
+    ],
+    [
+     "о́зеро",
+     "на о́зере",
+     "на озёрах",
+     "озёра"
+    ],
+    [
+     "adjective",
+     "в ста́ром",
+     "в ста́рых",
+     "ста́рые"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d26w1",
+   "ru": "В Ри́ге мно́го интере́сных музе́ев.",
+   "en": "There are many interesting museums in Riga.",
+   "pics": [
+    "classical_building.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "мно́го + genitive plural: музе́ев.",
+    "интере́сных — adjective genitive plural -ых."
+   ],
+   "id": "d26s1",
+   "pr": "v RI-gye MNO-ga in-ti-RYES-nihkh mu-ZYE-yef",
+   "audio": "a17f5efb21.mp3",
+   "photo": {
+    "id": "1770910213325-c426a2c9d7e0",
+    "by": "Adrien Olichon"
+   }
+  },
+  {
+   "word": "d26w1",
+   "ru": "Я люблю́ ходи́ть по музе́ям.",
+   "en": "I like going round museums.",
+   "pics": [
+    "classical_building.png",
+    "person_walking.png"
+   ],
+   "why": [
+    "по + dative plural: по музе́ям (around the museums)."
+   ],
+   "id": "d26s2",
+   "pr": "ya lyub-LYU kha-DIT' pa mu-ZYE-yam",
+   "audio": "04f339aa9a.mp3",
+   "photo": {
+    "id": "1761563071832-e548e022a706",
+    "by": "Mat"
+   }
+  },
+  {
+   "word": "d26w1",
+   "ru": "Мы бы́ли в двух музе́ях.",
+   "en": "We were in two museums.",
+   "pics": [
+    "classical_building.png",
+    "num_2.png"
+   ],
+   "why": [
+    "в + prepositional plural: -ах / -ях → в музе́ях."
+   ],
+   "id": "d26s3",
+   "pr": "mih BIH-li v dvukh mu-ZYE-yakh",
+   "audio": "9eaabf6e15.mp3",
+   "photo": {
+    "id": "1649452843752-663493034117",
+    "by": "Andrea De Santis"
+   }
+  },
+  {
+   "word": "d26w2",
+   "ru": "Вчера́ мы бы́ли в теа́тре.",
+   "en": "Yesterday we were at the theatre.",
+   "pics": [
+    "performing_arts.png",
+    "spiral_calendar.png"
+   ],
+   "why": [
+    "в теа́тре — prepositional singular -е."
+   ],
+   "id": "d26s4",
+   "pr": "fchi-RA mih BIH-li v ti-AT-rye",
+   "audio": "502c2bf81c.mp3",
+   "photo": {
+    "id": "1759851358346-23ae8c50d31c",
+    "by": "Peter Herrmann"
+   }
+  },
+  {
+   "word": "d26w2",
+   "ru": "В Москве́ мно́го теа́тров.",
+   "en": "There are many theatres in Moscow.",
+   "pics": [
+    "performing_arts.png",
+    "cityscape_at_dusk.png"
+   ],
+   "why": [
+    "мно́го + genitive plural: теа́тров."
+   ],
+   "id": "d26s5",
+   "pr": "v mask-VYE MNO-ga ti-AT-raf",
+   "audio": "6852bc32f3.mp3",
+   "photo": {
+    "id": "1742026285473-4b45cd60ae92",
+    "by": "Pavel Avakumov"
+   }
+  },
+  {
+   "word": "d26w3",
+   "ru": "Мы ходи́ли на вы́ставку.",
+   "en": "We went to an exhibition.",
+   "pics": [
+    "framed_picture.png",
+    "person_walking.png"
+   ],
+   "why": [
+    "на вы́ставку — на + accusative (direction): -а → -у.",
+    "ходи́ли = went and came back."
+   ],
+   "id": "d26s6",
+   "pr": "mih kha-DI-li na VIHS-tav-ku",
+   "audio": "e14d87cd06.mp3",
+   "photo": {
+    "id": "1767243304026-219d0acb7c6b",
+    "by": "You Le"
+   }
+  },
+  {
+   "word": "d26w3",
+   "ru": "Я ча́сто быва́ю на вы́ставках.",
+   "en": "I often go to exhibitions.",
+   "pics": [
+    "framed_picture.png",
+    "repeat_button.png"
+   ],
+   "why": [
+    "на + prepositional plural: вы́ставках."
+   ],
+   "id": "d26s7",
+   "pr": "ya CHAS-ta bih-VA-yu na VIHS-tav-kakh",
+   "audio": "99bac96f9b.mp3",
+   "photo": {
+    "id": "1780328863518-59a2105192ac",
+    "by": "Jimmy Liu"
+   }
+  },
+  {
+   "word": "d26w4",
+   "ru": "За́втра у нас экску́рсия по го́роду.",
+   "en": "Tomorrow we have a city tour.",
+   "pics": [
+    "camera_with_flash.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "экску́рсия по + dative: по го́роду (around the city)."
+   ],
+   "id": "d26s8",
+   "pr": "ZAVT-ra u nas eks-KUR-si-ya pa GO-ra-du",
+   "audio": "a7996c33c3.mp3",
+   "photo": {
+    "id": "1592906209472-a36b1f3782ef",
+    "by": "Ouael Ben Salah"
+   }
+  },
+  {
+   "word": "d26w4",
+   "ru": "Гид расска́зывает о па́мятниках.",
+   "en": "The guide is telling (us) about the monuments.",
+   "pics": [
+    "camera_with_flash.png",
+    "statue_of_liberty.png"
+   ],
+   "why": [
+    "о + prepositional plural: о па́мятниках (-ах)."
+   ],
+   "id": "d26s9",
+   "pr": "git ras-KA-zih-va-yet a PA-myat-ni-kakh",
+   "audio": "9836556ff9.mp3",
+   "photo": {
+    "id": "1656921738916-37afb4886b0a",
+    "by": "Doku Pauls"
+   }
+  },
+  {
+   "word": "d26w5",
+   "ru": "Мы встре́тились на пло́щади.",
+   "en": "We met on the square.",
+   "pics": [
+    "cityscape.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "на пло́щади — feminine in ь: prepositional -и."
+   ],
+   "id": "d26s10",
+   "pr": "mih VSTRYE-ti-lis' na PLO-shcha-di",
+   "audio": "6b77ad0eac.mp3",
+   "photo": {
+    "id": "1694369338113-f011f61f0418",
+    "by": "Mony Misheal"
+   }
+  },
+  {
+   "word": "d26w5",
+   "ru": "На площадя́х мно́го люде́й.",
+   "en": "There are a lot of people on the squares.",
+   "pics": [
+    "cityscape.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "на площадя́х — prepositional plural -ях.",
+    "люде́й — genitive plural of лю́ди."
+   ],
+   "id": "d26s11",
+   "pr": "na pla-shcha-DYAKH MNO-ga lyu-DYEI",
+   "audio": "538bae41d8.mp3",
+   "photo": {
+    "id": "1573941752491-ad9b713a7879",
+    "by": "Kristiāns Dundurs"
+   }
+  },
+  {
+   "word": "d26w6",
+   "ru": "Э́то са́мое высо́кое зда́ние в Ри́ге.",
+   "en": "This is the tallest building in Riga.",
+   "pics": [
+    "office_building.png",
+    "up_arrow.png"
+   ],
+   "why": [
+    "са́мое высо́кое — superlative (neuter, agrees with зда́ние)."
+   ],
+   "id": "d26s12",
+   "pr": "E-ta SA-ma-ye vih-SO-ka-ye ZDA-ni-ye v RI-gye",
+   "audio": "f8b48be8ef.mp3",
+   "photo": {
+    "id": "1748289973720-02b87cb050f1",
+    "by": "Bradley Pritchard Jones"
+   }
+  },
+  {
+   "word": "d26w6",
+   "ru": "В ста́рых зда́ниях краси́вые о́кна.",
+   "en": "Old buildings have beautiful windows.",
+   "pics": [
+    "office_building.png",
+    "window.png"
+   ],
+   "why": [
+    "в ста́рых зда́ниях — prepositional plural: adjective -ых, noun -ях."
+   ],
+   "id": "d26s13",
+   "pr": "v STA-rihkh ZDA-ni-yakh kra-SI-vih-ye OK-na",
+   "audio": "b6a4fdd6c8.mp3",
+   "photo": {
+    "id": "1519292585351-6f2aeb34ce86",
+    "by": "Kristaps Grundsteins"
+   }
+  },
+  {
+   "word": "d26w7",
+   "ru": "Где па́мятник Свобо́ды?",
+   "en": "Where is the Freedom Monument?",
+   "pics": [
+    "statue_of_liberty.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "па́мятник Свобо́ды — genitive: monument of freedom."
+   ],
+   "id": "d26s14",
+   "pr": "gdye PA-myat-nik sva-BO-dih",
+   "audio": "443b756f2f.mp3",
+   "photo": {
+    "id": "1697886990416-127b2ac0532a",
+    "by": "Krišjānis Kazaks"
+   }
+  },
+  {
+   "word": "d26w7",
+   "ru": "Я фотографи́рую па́мятники.",
+   "en": "I photograph monuments.",
+   "pics": [
+    "statue_of_liberty.png",
+    "camera_with_flash.png"
+   ],
+   "why": [
+    "па́мятники — accusative plural of a thing = nominative plural."
+   ],
+   "id": "d26s15",
+   "pr": "ya fa-tag-ra-FI-ru-yu PA-myat-ni-ki",
+   "audio": "c0e4f31f61.mp3",
+   "photo": {
+    "id": "1652259461901-a0979167c277",
+    "by": "kiryl"
+   }
+  },
+  {
+   "word": "d26w8",
+   "ru": "Ри́га стои́т на реке́ Даугаве.",
+   "en": "Riga stands on the Daugava river.",
+   "pics": [
+    "water_wave.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "на реке́ — на + prepositional (on a river)."
+   ],
+   "id": "d26s16",
+   "pr": "RI-ga sta-IT na ri-KYE da-u-ga-vye",
+   "audio": "fd1af85e40.mp3",
+   "photo": {
+    "id": "1725947119542-623324881ba7",
+    "by": "Kristīne Kozaka"
+   }
+  },
+  {
+   "word": "d26w8",
+   "ru": "Я ви́дел ре́ки и озёра Ла́твии.",
+   "en": "I've seen the rivers and lakes of Latvia.",
+   "pics": [
+    "water_wave.png",
+    "canoe.png"
+   ],
+   "why": [
+    "ре́ки, озёра — accusative plural of things = nominative plural."
+   ],
+   "id": "d26s17",
+   "pr": "ya VI-dil RYE-ki i a-ZYO-ra LAT-vi-i",
+   "audio": "ee76dba90e.mp3",
+   "photo": {
+    "id": "1654569433608-5b3524c222ce",
+    "by": "David Gor"
+   }
+  },
+  {
+   "word": "d26w9",
+   "ru": "Ле́том мы гуля́ем в лесу́.",
+   "en": "In summer we walk in the woods.",
+   "pics": [
+    "evergreen_tree.png",
+    "person_walking.png"
+   ],
+   "why": [
+    "в лесу́ — special prepositional ending -у́ (like в аэропорту́)."
+   ],
+   "id": "d26s18",
+   "pr": "LYE-tam mih gu-LYA-yem v li-SU",
+   "audio": "eebf244e1b.mp3",
+   "photo": {
+    "id": "1778326160879-76c7e45a1a7a",
+    "by": "Liana S"
+   }
+  },
+  {
+   "word": "d26w9",
+   "ru": "В Ла́твии мно́го лесо́в.",
+   "en": "There are many forests in Latvia.",
+   "pics": [
+    "evergreen_tree.png",
+    "world_map.png"
+   ],
+   "why": [
+    "мно́го + genitive plural: лесо́в."
+   ],
+   "id": "d26s19",
+   "pr": "v LAT-vi-i MNO-ga li-SOF",
+   "audio": "e068860775.mp3",
+   "photo": {
+    "id": "1579019554443-843d9130e480",
+    "by": "Klāvs Taimiņš"
+   }
+  },
+  {
+   "word": "d26w10",
+   "ru": "На о́зере ти́хо.",
+   "en": "It's quiet at the lake.",
+   "pics": [
+    "canoe.png",
+    "shushing_face.png"
+   ],
+   "why": [
+    "на о́зере — на + prepositional."
+   ],
+   "id": "d26s20",
+   "pr": "na O-zi-rye TI-kha",
+   "audio": "2ba5684d1e.mp3",
+   "photo": {
+    "id": "1655310101865-8ec37e816816",
+    "by": "Tanel A. Lind"
+   }
+  },
+  {
+   "word": "d26w10",
+   "ru": "Я люблю́ пла́вать в озёрах.",
+   "en": "I like swimming in lakes.",
+   "pics": [
+    "canoe.png",
+    "person_swimming.png"
+   ],
+   "why": [
+    "в озёрах — prepositional plural -ах (and ё in the plural)."
+   ],
+   "id": "d26s21",
+   "pr": "ya lyub-LYU PLA-vat' v a-ZYO-rakh",
+   "audio": "c28d22ac96.mp3",
+   "photo": {
+    "id": "1633722897600-c9874e95cb09",
+    "by": "Iveta S"
+   }
+  },
+  {
+   "word": "d26w11",
+   "ru": "Зимо́й мы е́здим в го́ры.",
+   "en": "In winter we go to the mountains.",
+   "pics": [
+    "snow-capped_mountain.png",
+    "snowflake.png"
+   ],
+   "why": [
+    "в го́ры — в + accusative plural (direction).",
+    "е́здим — go (regularly, by transport)."
+   ],
+   "id": "d26s22",
+   "pr": "zi-MOI mih YEZ-dim v GO-rih",
+   "audio": "94844346aa.mp3",
+   "photo": {
+    "id": "1775641993731-266c30dc1833",
+    "by": "Ilia Bronskiy"
+   }
+  },
+  {
+   "word": "d26w11",
+   "ru": "В гора́х хо́лодно.",
+   "en": "It's cold in the mountains.",
+   "pics": [
+    "snow-capped_mountain.png",
+    "cold_face.png"
+   ],
+   "why": [
+    "в гора́х — prepositional plural -ах."
+   ],
+   "id": "d26s23",
+   "pr": "v ga-RAKH KHO-lad-na",
+   "audio": "2b7b2807e8.mp3",
+   "photo": {
+    "id": "1465220183275-1faa863377e3",
+    "by": "Chris Biron"
+   }
+  },
+  {
+   "word": "d26w12",
+   "ru": "Ри́га — столи́ца Ла́твии.",
+   "en": "Riga is the capital of Latvia.",
+   "pics": [
+    "classical_building.png",
+    "world_map.png"
+   ],
+   "why": [
+    "столи́ца + genitive: Ла́твии."
+   ],
+   "id": "d26s24",
+   "pr": "RI-ga sta-LI-tsa LAT-vi-i",
+   "audio": "896f8d4939.mp3",
+   "photo": {
+    "id": "1654569433618-48454b20bbba",
+    "by": "David Gor"
+   }
+  },
+  {
+   "word": "d26w12",
+   "ru": "Я был во мно́гих столи́цах Евро́пы.",
+   "en": "I've been to many capitals of Europe.",
+   "pics": [
+    "classical_building.png",
+    "world_map.png"
+   ],
+   "why": [
+    "во мно́гих столи́цах — prepositional plural: adjective -их, noun -ах.",
+    "во (not в) before мн- is easier to say."
+   ],
+   "id": "d26s25",
+   "pr": "ya bihl vo MNO-gikh sta-LI-tsakh yev-RO-pih",
+   "audio": "94be44f356.mp3",
+   "photo": {
+    "id": "1564511287568-54483b52a35e",
+    "by": "Martin Krchnacek"
+   }
+  },
+  {
+   "mk": "Мы бы́ли в {музе́|ях}.",
+   "g": "x",
+   "case": "prepositional plural -ах/-ях",
+   "en": "We were in museums.",
+   "pics": [
+    "classical_building.png",
+    "check_mark_button.png"
+   ],
+   "why": [
+    "Prepositional plural: -ах / -ях for every gender."
+   ],
+   "id": "d26s26",
+   "ru": "Мы бы́ли в музе́ях.",
+   "pr": "mih BIH-li v mu-ZYE-yakh",
+   "audio": "55e05c5329.mp3",
+   "photo": {
+    "id": "1575223970966-76ae61ee7838",
+    "by": "Matteo Maretto"
+   }
+  },
+  {
+   "mk": "Я ду́маю о {друз|ья́х}.",
+   "g": "x",
+   "case": "prepositional plural -ах/-ях",
+   "en": "I'm thinking about my friends.",
+   "pics": [
+    "thinking_face.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "друзья́ → о друзья́х: prepositional plural -ях."
+   ],
+   "id": "d26s27",
+   "ru": "Я ду́маю о друзья́х.",
+   "pr": "ya DU-ma-yu a dru-ZYAKH",
+   "audio": "c8cc856e8f.mp3",
+   "photo": {
+    "id": "1720804272507-b6881f2e6577",
+    "by": "Jose Manuel Esp"
+   }
+  },
+  {
+   "mk": "Он живёт в {ста́р|ых} {дом|а́х}.",
+   "g": "x",
+   "case": "adjective -ых + noun -ах",
+   "en": "He lives in old houses.",
+   "pics": [
+    "house.png",
+    "office_building.png"
+   ],
+   "why": [
+    "Adjective prepositional plural: -ых / -их. Noun: -ах."
+   ],
+   "id": "d26s28",
+   "ru": "Он живёт в ста́рых дома́х.",
+   "pr": "on zhi-VYOT v STA-rihkh da-MAKH",
+   "audio": "6c2ff93004.mp3",
+   "photo": {
+    "id": "1689603235103-47d5d71c39f6",
+    "by": "Aini Rahmadini"
+   }
+  },
+  {
+   "mk": "Я люблю́ {го́р|ы} и {ре́к|и}.",
+   "g": "x",
+   "case": "accusative plural (things) = nominative",
+   "en": "I love mountains and rivers.",
+   "pics": [
+    "snow-capped_mountain.png",
+    "water_wave.png"
+   ],
+   "why": [
+    "Things in the accusative plural look like the nominative plural."
+   ],
+   "id": "d26s29",
+   "ru": "Я люблю́ го́ры и ре́ки.",
+   "pr": "ya lyub-LYU GO-rih i RYE-ki",
+   "audio": "63c5b75359.mp3",
+   "photo": {
+    "id": "1765126110664-34cbf8f1cd46",
+    "by": "Radomir Moysia"
+   }
+  }
+ ]
+}

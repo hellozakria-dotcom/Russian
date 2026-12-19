@@ -1,0 +1,1129 @@
+{
+ "id": 27,
+ "title": "Day 27",
+ "topic": "Plural: to my friends, with the neighbours (dative & instrumental plural)",
+ "words": [
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "сосе́д",
+   "en": "neighbour",
+   "pic": "house_with_garden.png",
+   "note": "Irregular plural: сосе́ди, сосе́дей, сосе́дям. A woman: сосе́дка.",
+   "id": "d27w1",
+   "pr": "sa-SYET",
+   "audio": "8ffcbeff4d.mp3",
+   "use": [
+    {
+     "ru": "Мой сосе́д о́чень шу́мный.",
+     "en": "My neighbour is very noisy.",
+     "audio": "a7988d6b54.mp3"
+    },
+    {
+     "ru": "Мы живём по сосе́дству.",
+     "en": "We live next door to each other.",
+     "audio": "abd73df4b9.mp3"
+    }
+   ],
+   "tip": "Irregular plural: сосе́ди, сосе́дей (the stem goes soft).",
+   "photo": {
+    "id": "1673746213987-dd46edd18be8",
+    "by": "Patrik Velich"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "гость",
+   "en": "guest",
+   "pic": "door.png",
+   "note": "Plural: го́сти, госте́й. в гостя́х = visiting (at someone's place); идти́ в го́сти = go visiting.",
+   "id": "d27w2",
+   "pr": "gost'",
+   "audio": "940fb9d078.mp3",
+   "use": [
+    {
+     "ru": "Приходи́ к нам в го́сти!",
+     "en": "Come and visit us!",
+     "audio": "3d6cdead99.mp3"
+    },
+    {
+     "ru": "Мы бы́ли в гостя́х.",
+     "en": "We were visiting (someone).",
+     "audio": "4ac0b63547.mp3"
+    }
+   ],
+   "tip": "в го́сти = (go) visiting; в гостя́х = (be) visiting. Two set phrases you hear all the time.",
+   "photo": {
+    "id": "1649507271104-5aa1d5891d84",
+    "by": "holakarlos"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "колле́га",
+   "en": "colleague",
+   "pic": "briefcase.png",
+   "note": "Ends in -а but can be a man: мой колле́га / моя́ колле́га.",
+   "id": "d27w3",
+   "pr": "ka-LYE-ga",
+   "audio": "afa7a84ded.mp3",
+   "use": [
+    {
+     "ru": "Мой колле́га из Ла́твии.",
+     "en": "My colleague is from Latvia.",
+     "audio": "36391f1891.mp3"
+    },
+    {
+     "ru": "Э́то моя́ колле́га.",
+     "en": "This is my colleague. (a woman)",
+     "audio": "45a2031be6.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1586480192912-62b67465296f",
+    "by": "Big Dodzy"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "ро́дственник",
+   "en": "relative",
+   "pic": "people_hugging.png",
+   "note": "Plural: ро́дственники. A female relative: ро́дственница.",
+   "id": "d27w4",
+   "pr": "RODST-vi-nik",
+   "audio": "5bb3cb208a.mp3",
+   "use": [
+    {
+     "ru": "У меня́ мно́го ро́дственников.",
+     "en": "I have a lot of relatives.",
+     "audio": "d17635a74d.mp3"
+    },
+    {
+     "ru": "Мы е́дем к ро́дственникам.",
+     "en": "We're going to see our relatives.",
+     "audio": "c584123274.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1771161409360-e07e34e20c1b",
+    "by": "David Todd McCarty"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "продаве́ц",
+   "en": "shop assistant · seller",
+   "pic": "convenience_store.png",
+   "note": "The е disappears: продаве́ц → продавца́, продавцы́.",
+   "id": "d27w5",
+   "pr": "pra-da-VYETS",
+   "audio": "7fa4a1c68e.mp3",
+   "use": [
+    {
+     "ru": "Продаве́ц помо́г мне вы́брать.",
+     "en": "The shop assistant helped me choose.",
+     "audio": "ea6b50241a.mp3"
+    },
+    {
+     "ru": "Я рабо́тал продавцо́м.",
+     "en": "I worked as a shop assistant.",
+     "audio": "647de1b858.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1587241321921-91a834d6d191",
+    "by": "Andy Li"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "покупа́тель",
+   "en": "customer · buyer",
+   "pic": "shopping_bags.png",
+   "note": "Plural: покупа́тели, покупа́телям.",
+   "id": "d27w6",
+   "pr": "pa-ku-PA-til'",
+   "audio": "1a60e2eb9b.mp3",
+   "use": [
+    {
+     "ru": "Покупа́тели стоя́т в о́череди.",
+     "en": "The customers are standing in the queue.",
+     "audio": "866ffb546a.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1752057118708-cb96baf7ef45",
+    "by": "Enkhjin photography"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "пода́рок",
+   "en": "present · gift",
+   "pic": "wrapped_gift.png",
+   "note": "The о disappears: пода́рок → пода́рка, пода́рки. дари́ть / подари́ть + dative = give as a present.",
+   "id": "d27w7",
+   "pr": "pa-DA-rak",
+   "audio": "d2f88cd98c.mp3",
+   "use": [
+    {
+     "ru": "Э́то пода́рок для тебя́!",
+     "en": "This is a present for you!",
+     "audio": "2fd35ace2d.mp3"
+    },
+    {
+     "ru": "Спаси́бо за пода́рок!",
+     "en": "Thank you for the present!",
+     "audio": "3319e1bf14.mp3"
+    }
+   ],
+   "tip": "для + genitive = for (someone): пода́рок для тебя́, для ма́мы.",
+   "photo": {
+    "id": "1549465220-1a8b9238cd48",
+    "by": "Ekaterina Shevchenko"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "пра́здник",
+   "en": "holiday · celebration",
+   "pic": "party_popper.png",
+   "note": "The д is silent: PRAZ-nik. С пра́здником! = Happy holiday!",
+   "id": "d27w8",
+   "pr": "PRAZD-nik",
+   "audio": "8cc33fffba.mp3",
+   "use": [
+    {
+     "ru": "С пра́здником!",
+     "en": "Happy holiday!",
+     "audio": "7f807b422c.mp3"
+    },
+    {
+     "ru": "Ско́ро пра́здник.",
+     "en": "The holiday is soon.",
+     "audio": "d88e793a2c.mp3"
+    }
+   ],
+   "tip": "The д in пра́здник is silent: PRAZ-nik.",
+   "photo": {
+    "id": "1765878108610-1797ff4d5fef",
+    "by": "Artur Opala"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "дари́ть / подари́ть",
+   "en": "to give (as a present)",
+   "pic": "wrapped_gift.png",
+   "note": "+ accusative (what) + dative (to whom): подари́ть пода́рок дру́гу.",
+   "id": "d27w9",
+   "table": {
+    "cols": [
+     "",
+     "дари́ть (now)",
+     "подари́ть (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "дарю́",
+      "подарю́"
+     ],
+     [
+      "ты",
+      "да́ришь",
+      "пода́ришь"
+     ],
+     [
+      "он / она́",
+      "да́рит",
+      "пода́рит"
+     ],
+     [
+      "мы",
+      "да́рим",
+      "пода́рим"
+     ],
+     [
+      "вы",
+      "да́рите",
+      "пода́рите"
+     ],
+     [
+      "они́",
+      "да́рят",
+      "пода́рят"
+     ],
+     [
+      "past: он",
+      "дари́л",
+      "подари́л"
+     ],
+     [
+      "past: она́",
+      "дари́ла",
+      "подари́ла"
+     ],
+     [
+      "past: они́",
+      "дари́ли",
+      "подари́ли"
+     ],
+     [
+      "command",
+      "дари́(те)",
+      "подари́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "give presents (often, in general)",
+    "pf": "give (one present)",
+    "ie": {
+     "ru": "На пра́здники мы да́рим пода́рки.",
+     "en": "On holidays we give presents.",
+     "audio": "8fedf3b39a.mp3"
+    },
+    "pe": {
+     "ru": "Что ты подари́л ма́ме?",
+     "en": "What did you give mum?",
+     "audio": "fd713f654d.mp3"
+    },
+    "pair": [
+     "дари́ть",
+     "подари́ть"
+    ]
+   },
+   "pr": "da-RIT' / pa-da-RIT'",
+   "audio": "f053107903.mp3",
+   "use": [
+    {
+     "ru": "Что тебе́ подари́ть на день рожде́ния?",
+     "en": "What should I give you for your birthday?",
+     "audio": "28e755b0bd.mp3"
+    },
+    {
+     "ru": "Мне подари́ли часы́.",
+     "en": "I was given a watch.",
+     "audio": "f01f36a7a6.mp3"
+    }
+   ],
+   "tip": "\"They gave me…\" (подари́ли, no subject) is the normal way to say \"I was given…\".",
+   "formAudio": {
+    "дари́ть": "6287e0b158.mp3",
+    "подари́ть": "6113a35f24.mp3",
+    "дарю́": "971012176b.mp3",
+    "подарю́": "f7b4240438.mp3",
+    "да́ришь": "68d962fee6.mp3",
+    "пода́ришь": "4e77a32458.mp3",
+    "да́рит": "a23dc7b57b.mp3",
+    "пода́рит": "bed4b193a0.mp3",
+    "да́рим": "bf28c657e8.mp3",
+    "пода́рим": "a8c5df3579.mp3",
+    "да́рите": "b55f839de7.mp3",
+    "пода́рите": "8039a12753.mp3",
+    "да́рят": "3694cfe9ec.mp3",
+    "пода́рят": "cd850c4f1e.mp3",
+    "дари́л": "a3ce9618ff.mp3",
+    "подари́л": "823567022e.mp3",
+    "дари́ла": "f4707ce42d.mp3",
+    "подари́ла": "294c4cbc86.mp3",
+    "дари́ли": "35e3ef0ec8.mp3",
+    "подари́ли": "9a4114eba0.mp3",
+    "дари́": "e28be25044.mp3",
+    "дари́те": "bc9a066fec.mp3",
+    "подари́": "7c7198d3a1.mp3",
+    "подари́те": "0ff1bc6d93.mp3"
+   },
+   "photo": {
+    "id": "1512909006721-3d6018887383",
+    "by": "Kira auf der Heide"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "помога́ть / помо́чь",
+   "en": "to help",
+   "pic": "handshake.png",
+   "note": "+ dative: помога́ть роди́телям. помо́чь: помогу́, помо́жешь… Past: помо́г, помогла́.",
+   "id": "d27w10",
+   "table": {
+    "cols": [
+     "",
+     "помога́ть (now)",
+     "помо́чь (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "помога́ю",
+      "помогу́"
+     ],
+     [
+      "ты",
+      "помога́ешь",
+      "помо́жешь"
+     ],
+     [
+      "он / она́",
+      "помога́ет",
+      "помо́жет"
+     ],
+     [
+      "мы",
+      "помога́ем",
+      "помо́жем"
+     ],
+     [
+      "вы",
+      "помога́ете",
+      "помо́жете"
+     ],
+     [
+      "они́",
+      "помога́ют",
+      "помо́гут"
+     ],
+     [
+      "past: он",
+      "помога́л",
+      "помо́г"
+     ],
+     [
+      "past: она́",
+      "помога́ла",
+      "помогла́"
+     ],
+     [
+      "past: они́",
+      "помога́ли",
+      "помогли́"
+     ],
+     [
+      "command",
+      "помога́й(те)",
+      "помоги́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "help (often, be helping)",
+    "pf": "help (once, with a result)",
+    "ie": {
+     "ru": "Я ча́сто помога́ю роди́телям.",
+     "en": "I often help my parents.",
+     "audio": "ecd26558af.mp3"
+    },
+    "pe": {
+     "ru": "Помоги́ мне, пожа́луйста!",
+     "en": "Help me, please!",
+     "audio": "524050c996.mp3"
+    },
+    "pair": [
+     "помога́ть",
+     "помо́чь"
+    ]
+   },
+   "pr": "pa-ma-GAT' / pa-MOCH'",
+   "audio": "024bf5ef9c.mp3",
+   "use": [
+    {
+     "ru": "Мо́жешь мне помо́чь?",
+     "en": "Can you help me?",
+     "audio": "8495a05e30.mp3"
+    },
+    {
+     "ru": "Спаси́бо, вы мне о́чень помогли́!",
+     "en": "Thank you, you helped me a lot!",
+     "audio": "efe010d9bf.mp3"
+    },
+    {
+     "ru": "Чем вам помо́чь?",
+     "en": "How can I help you?",
+     "audio": "71a43531cd.mp3"
+    }
+   ],
+   "tip": "Always the dative: помога́ть кому́ (мне, ма́ме), never the accusative.",
+   "formAudio": {
+    "помога́ть": "38be64d6fc.mp3",
+    "помо́чь": "bc39d9a3d7.mp3",
+    "помога́ю": "254bbfa03f.mp3",
+    "помогу́": "f87d4e5522.mp3",
+    "помога́ешь": "e9f510856f.mp3",
+    "помо́жешь": "5a17342821.mp3",
+    "помога́ет": "5505042417.mp3",
+    "помо́жет": "58fd398a4a.mp3",
+    "помога́ем": "dc6423a0d3.mp3",
+    "помо́жем": "daf379c748.mp3",
+    "помога́ете": "de91fec4cc.mp3",
+    "помо́жете": "0bceac0198.mp3",
+    "помога́ют": "d8fd2211f7.mp3",
+    "помо́гут": "5da9d152b7.mp3",
+    "помога́л": "8243b9e965.mp3",
+    "помо́г": "d425314b37.mp3",
+    "помога́ла": "6dbeb210c4.mp3",
+    "помогла́": "2540deb6f8.mp3",
+    "помога́ли": "88cafab493.mp3",
+    "помогли́": "8d27cb030b.mp3",
+    "помога́й": "b6f9ce398f.mp3",
+    "помога́йте": "10bc453700.mp3",
+    "помоги́": "2890081428.mp3",
+    "помоги́те": "fde02ceb42.mp3"
+   },
+   "photo": {
+    "id": "1758612898402-537df8d68723",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "разгова́ривать",
+   "en": "to talk · to chat",
+   "pic": "speech_balloon.png",
+   "note": "+ с + instrumental: разгова́ривать с сосе́дями.",
+   "id": "d27w11",
+   "aspect": {
+    "one": "No pair you need here. поговори́ть (have a talk, once) is the usual one-time verb: Дава́й поговори́м!"
+   },
+   "pr": "raz-ga-VA-ri-vat'",
+   "audio": "355828bfdf.mp3",
+   "use": [
+    {
+     "ru": "Мы ча́сто разгова́риваем по телефо́ну.",
+     "en": "We often talk on the phone.",
+     "audio": "9f8e4482e5.mp3"
+    },
+    {
+     "ru": "С кем ты разгова́ривал?",
+     "en": "Who were you talking to?",
+     "audio": "fe4b70a84a.mp3"
+    }
+   ],
+   "tip": "\"talk on the phone\" = разгова́ривать по телефо́ну.",
+   "photo": {
+    "id": "1758519289636-f4ce8e73c484",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "соба́ка",
+   "en": "dog",
+   "pic": "dog.png",
+   "note": "Plural: соба́ки. гуля́ть с соба́кой = walk the dog.",
+   "id": "d27w12",
+   "pr": "sa-BA-ka",
+   "audio": "6e5dcf0a9e.mp3",
+   "use": [
+    {
+     "ru": "У тебя́ есть соба́ка?",
+     "en": "Do you have a dog?",
+     "audio": "da794b6ab3.mp3"
+    },
+    {
+     "ru": "Я гуля́ю с соба́кой.",
+     "en": "I'm walking the dog.",
+     "audio": "8b8204ceaa.mp3"
+    }
+   ],
+   "photo": {
+    "id": "1609147963143-d0c3be096030",
+    "by": "Beth Macdonald"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "h": "Plural dative: to whom? (-ам / -ям)",
+   "lines": [
+    "Every gender: друзья́м, роди́телям, студе́нтам, сосе́дям.",
+    "Adjectives: -ым / -им: но́вым друзья́м, мои́м роди́телям.",
+    "Verbs that need the dative: помога́ть, звони́ть, дари́ть, писа́ть (кому́), говори́ть (кому́), and к + dative (to someone's place)."
+   ]
+  },
+  {
+   "h": "Plural instrumental: with whom? (-ами / -ями)",
+   "lines": [
+    "Every gender: с друзья́ми, с колле́гами, с сосе́дями.",
+    "Adjectives: -ыми / -ими: с но́выми друзья́ми.",
+    "Exceptions to remember: с детьми́ (with children), с людьми́ (with people)."
+   ]
+  },
+  {
+   "h": "The easy part of the plural",
+   "lines": [
+    "Prepositional -ах, dative -ам, instrumental -ами: the same for every noun. Only the nominative and genitive plural really vary (Unit 28)."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Plural cases — dative & instrumental",
+   "cols": [
+    "",
+    "dative (кому́?)",
+    "instrumental (с кем?)"
+   ],
+   "rows": [
+    [
+     "друзья́",
+     "друзья́м",
+     "с друзья́ми"
+    ],
+    [
+     "роди́тели",
+     "роди́телям",
+     "с роди́телями"
+    ],
+    [
+     "колле́ги",
+     "колле́гам",
+     "с колле́гами"
+    ],
+    [
+     "сосе́ди",
+     "сосе́дям",
+     "с сосе́дями"
+    ],
+    [
+     "де́ти",
+     "де́тям",
+     "с детьми́"
+    ],
+    [
+     "лю́ди",
+     "лю́дям",
+     "с людьми́"
+    ],
+    [
+     "adjective",
+     "но́вым",
+     "с но́выми"
+    ],
+    [
+     "мои́",
+     "мои́м",
+     "с мои́ми"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d27w1",
+   "ru": "Мои́ сосе́ди о́чень дружелю́бные.",
+   "en": "My neighbours are very friendly.",
+   "pics": [
+    "house_with_garden.png",
+    "smiling_face.png"
+   ],
+   "why": [
+    "сосе́ди — irregular soft plural."
+   ],
+   "id": "d27s1",
+   "pr": "ma-I sa-SYE-di O-chin' dru-zhe-LYUB-nih-ye",
+   "audio": "caa7bf842e.mp3",
+   "photo": {
+    "id": "1731576089558-560d50ccfa80",
+    "by": "Martin Baron"
+   }
+  },
+  {
+   "word": "d27w1",
+   "ru": "Я разгова́риваю с сосе́дями.",
+   "en": "I'm chatting with the neighbours.",
+   "pics": [
+    "house_with_garden.png",
+    "speech_balloon.png"
+   ],
+   "why": [
+    "с + instrumental plural: -ями."
+   ],
+   "id": "d27s2",
+   "pr": "ya raz-ga-VA-ri-va-yu s sa-SYE-dya-mi",
+   "audio": "804e7151ad.mp3",
+   "photo": {
+    "id": "1791608302949-1d6c11126060",
+    "by": "Johan Mouchet"
+   }
+  },
+  {
+   "word": "d27w2",
+   "ru": "В суббо́ту к нам приду́т го́сти.",
+   "en": "On Saturday guests are coming to us.",
+   "pics": [
+    "door.png",
+    "spiral_calendar.png"
+   ],
+   "why": [
+    "к нам — к + dative: to our place."
+   ],
+   "id": "d27s3",
+   "pr": "v su-BO-tu k nam pri-DUT GOS-ti",
+   "audio": "37eee892a4.mp3",
+   "photo": {
+    "id": "1788879103062-fc18520503ae",
+    "by": "Quinn Simonson"
+   }
+  },
+  {
+   "word": "d27w2",
+   "ru": "Мы бы́ли в гостя́х у друзе́й.",
+   "en": "We were visiting friends.",
+   "pics": [
+    "door.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "в гостя́х у + genitive = at someone's place."
+   ],
+   "id": "d27s4",
+   "pr": "mih BIH-li v gas-TYAKH u dru-ZYEI",
+   "audio": "0d3dae8f65.mp3",
+   "photo": {
+    "id": "1742497359760-2094fe95347a",
+    "by": "Boston Public Library"
+   }
+  },
+  {
+   "word": "d27w3",
+   "ru": "Я обе́даю с колле́гами.",
+   "en": "I have lunch with colleagues.",
+   "pics": [
+    "briefcase.png",
+    "fork_and_knife.png"
+   ],
+   "why": [
+    "с колле́гами — instrumental plural -ами."
+   ],
+   "id": "d27s5",
+   "pr": "ya a-BYE-da-yu s ka-LYE-ga-mi",
+   "audio": "66abb5fc86.mp3",
+   "photo": {
+    "id": "1717239682115-1927a64500a7",
+    "by": "Dimas Rizki Pratama"
+   }
+  },
+  {
+   "word": "d27w3",
+   "ru": "Я написа́л колле́гам письмо́.",
+   "en": "I wrote the colleagues an email.",
+   "pics": [
+    "briefcase.png",
+    "envelope.png"
+   ],
+   "why": [
+    "колле́гам — dative plural -ам (to whom)."
+   ],
+   "id": "d27s6",
+   "pr": "ya na-pi-SAL ka-LYE-gam pis'-MO",
+   "audio": "03a3ebaf5c.mp3",
+   "photo": {
+    "id": "1486312338219-ce68d2c6f44d",
+    "by": "Glenn Carstens-Peters"
+   }
+  },
+  {
+   "word": "d27w4",
+   "ru": "Ле́том я е́зжу к ро́дственникам.",
+   "en": "In summer I go to see my relatives.",
+   "pics": [
+    "people_hugging.png",
+    "airplane.png"
+   ],
+   "why": [
+    "к + dative plural: ро́дственникам."
+   ],
+   "id": "d27s7",
+   "pr": "LYE-tam ya YEZ-zhu k RODST-vi-ni-kam",
+   "audio": "a7e13651b7.mp3",
+   "photo": {
+    "id": "1773912309963-f4cf04d5d962",
+    "by": "Oskar Kadaksoo"
+   }
+  },
+  {
+   "word": "d27w4",
+   "ru": "У меня́ мно́го ро́дственников в Ли́вии.",
+   "en": "I have a lot of relatives in Libya.",
+   "pics": [
+    "people_hugging.png",
+    "desert.png"
+   ],
+   "why": [
+    "мно́го + genitive plural -ов."
+   ],
+   "id": "d27s8",
+   "pr": "u mi-NYA MNO-ga RODST-vi-ni-kaf v LI-vi-i",
+   "audio": "3536e0d269.mp3",
+   "photo": {
+    "id": "1547573854-74d2a71d0826",
+    "by": "Stefan Vladimirov"
+   }
+  },
+  {
+   "word": "d27w5",
+   "ru": "Продаве́ц сказа́л, что хлеб све́жий.",
+   "en": "The shop assistant said that the bread is fresh.",
+   "pics": [
+    "convenience_store.png",
+    "bread.png"
+   ],
+   "why": [
+    "сказа́л, что… — reported speech: he said that…",
+    "To call a shop assistant, people just say Извини́те!"
+   ],
+   "id": "d27s9",
+   "pr": "pra-da-VYETS ska-ZAL shto khlyep SVYE-zhiy",
+   "audio": "e8f6ea5705.mp3",
+   "photo": {
+    "id": "1783408355814-351ffec4a6ab",
+    "by": "Emmanuel M"
+   }
+  },
+  {
+   "word": "d27w5",
+   "ru": "Продавцы́ здесь говоря́т по-ру́сски.",
+   "en": "The shop assistants here speak Russian.",
+   "pics": [
+    "convenience_store.png",
+    "speech_balloon.png"
+   ],
+   "why": [
+    "продавцы́ — the е drops out in all other forms."
+   ],
+   "id": "d27s10",
+   "pr": "pra-dav-TSIH zdyes' ga-va-RYAT pa-RUS-ki",
+   "audio": "2dababacc7.mp3",
+   "photo": {
+    "id": "1775637659246-a508a5baa4eb",
+    "by": "Declan Sun"
+   }
+  },
+  {
+   "word": "d27w6",
+   "ru": "В магази́не мно́го покупа́телей.",
+   "en": "There are many customers in the shop.",
+   "pics": [
+    "shopping_bags.png",
+    "convenience_store.png"
+   ],
+   "why": [
+    "мно́го + genitive plural: -ей (soft stem)."
+   ],
+   "id": "d27s11",
+   "pr": "v ma-ga-ZI-nye MNO-ga pa-ku-PA-ti-lii",
+   "audio": "06360db756.mp3",
+   "photo": {
+    "id": "1770392171407-28f7de0aa258",
+    "by": "JEaLiFe Pictures"
+   }
+  },
+  {
+   "word": "d27w7",
+   "ru": "Я купи́л пода́рки роди́телям.",
+   "en": "I bought presents for my parents.",
+   "pics": [
+    "wrapped_gift.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "пода́рки — accusative plural (thing).",
+    "роди́телям — dative plural: for / to my parents."
+   ],
+   "id": "d27s12",
+   "pr": "ya ku-PIL pa-DAR-ki ra-DI-ti-lyam",
+   "audio": "0ad3c839f2.mp3",
+   "photo": {
+    "id": "1774451853657-a45138796465",
+    "by": "Khanh Do"
+   }
+  },
+  {
+   "word": "d27w8",
+   "ru": "С пра́здником!",
+   "en": "Happy holiday!",
+   "pics": [
+    "party_popper.png",
+    "sparkles.png"
+   ],
+   "why": [
+    "С + instrumental: (I congratulate you) with the holiday."
+   ],
+   "id": "d27s13",
+   "pr": "s PRAZD-ni-kam",
+   "audio": "7f807b422c.mp3",
+   "photo": {
+    "id": "1771148886150-fe1784951a68",
+    "by": "quentin touvard"
+   }
+  },
+  {
+   "word": "d27w8",
+   "ru": "Како́й твой люби́мый пра́здник?",
+   "en": "What's your favourite holiday?",
+   "pics": [
+    "party_popper.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "Remember: the д is silent."
+   ],
+   "id": "d27s14",
+   "pr": "ka-KOI tvoi lyu-BI-mih PRAZD-nik",
+   "audio": "bd7f7dec58.mp3",
+   "photo": {
+    "id": "1779599790541-2f50889661ed",
+    "by": "Samuel Ramos"
+   }
+  },
+  {
+   "word": "d27w9",
+   "ru": "Что ты подари́л бра́ту?",
+   "en": "What did you give your brother?",
+   "pics": [
+    "wrapped_gift.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "подари́ть + dative: бра́ту (to the brother)."
+   ],
+   "id": "d27s15",
+   "pr": "shto tih pa-da-RIL BRA-tu",
+   "audio": "1a2f868af5.mp3",
+   "photo": {
+    "id": "1608755728617-aefab37d2edd",
+    "by": "Nina Mercado"
+   }
+  },
+  {
+   "word": "d27w9",
+   "ru": "Я дарю́ цветы́ ма́ме.",
+   "en": "I give flowers to my mum.",
+   "pics": [
+    "bouquet.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "дари́ть + accusative (цветы́) + dative (ма́ме)."
+   ],
+   "id": "d27s16",
+   "pr": "ya da-RYU tsvi-TIH MA-mye",
+   "audio": "600b346154.mp3",
+   "photo": {
+    "id": "1759420319818-1a2c8684a584",
+    "by": "feey"
+   }
+  },
+  {
+   "word": "d27w10",
+   "ru": "Я помога́ю роди́телям.",
+   "en": "I help my parents.",
+   "pics": [
+    "handshake.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "помога́ть + dative plural -ям."
+   ],
+   "id": "d27s17",
+   "pr": "ya pa-ma-GA-yu ra-DI-ti-lyam",
+   "audio": "5279e4e57f.mp3",
+   "photo": {
+    "id": "1758687126375-e2c1683219e9",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d27w10",
+   "ru": "Мо́жешь мне помо́чь?",
+   "en": "Can you help me?",
+   "pics": [
+    "handshake.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "мне — dative of я."
+   ],
+   "id": "d27s18",
+   "pr": "MO-zhesh' mnye pa-MOCH'",
+   "audio": "8495a05e30.mp3",
+   "photo": {
+    "id": "1490349708435-19d432984978",
+    "by": "Cristina Gottardi"
+   }
+  },
+  {
+   "word": "d27w10",
+   "ru": "Он помо́г студе́нтам.",
+   "en": "He helped the students.",
+   "pics": [
+    "handshake.png",
+    "graduation_cap.png"
+   ],
+   "why": [
+    "студе́нтам — dative plural -ам. Past помо́г (no л!)."
+   ],
+   "id": "d27s19",
+   "pr": "on pa-MOK stu-DYEN-tam",
+   "audio": "1aac6060f8.mp3",
+   "photo": {
+    "id": "1758685733907-42e9651721f5",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d27w11",
+   "ru": "Мы до́лго разгова́ривали с друзья́ми.",
+   "en": "We talked with friends for a long time.",
+   "pics": [
+    "speech_balloon.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "с друзья́ми — instrumental plural -ями."
+   ],
+   "id": "d27s20",
+   "pr": "mih DOL-ga raz-ga-VA-ri-va-li s dru-ZYA-mi",
+   "audio": "d6472a5592.mp3",
+   "photo": {
+    "id": "1790965684267-cbe382720d51",
+    "by": "Evgeniy Beloshytskiy"
+   }
+  },
+  {
+   "word": "d27w12",
+   "ru": "У́тром я гуля́ю с соба́кой.",
+   "en": "In the morning I walk the dog.",
+   "pics": [
+    "dog.png",
+    "sunrise.png"
+   ],
+   "why": [
+    "с соба́кой — instrumental singular -ой."
+   ],
+   "id": "d27s21",
+   "pr": "UT-ram ya gu-LYA-yu s sa-BA-kai",
+   "audio": "cfa7bb3fa7.mp3",
+   "photo": {
+    "id": "1569992274375-e56b14e234f1",
+    "by": "Julia Vivcharyk"
+   }
+  },
+  {
+   "word": "d27w12",
+   "ru": "Я бою́сь соба́к.",
+   "en": "I'm afraid of dogs.",
+   "pics": [
+    "dog.png",
+    "fearful_face.png"
+   ],
+   "why": [
+    "боя́ться + genitive; genitive plural соба́к (no ending)."
+   ],
+   "id": "d27s22",
+   "pr": "ya ba-YUS' sa-BAK",
+   "audio": "e901074de1.mp3",
+   "photo": {
+    "id": "1530700131180-d43d9b8cc41f",
+    "by": "Andriyko Podilnyk"
+   }
+  },
+  {
+   "mk": "Я звоню́ {дру́з|ьям}.",
+   "g": "x",
+   "case": "dative plural -ам/-ям",
+   "en": "I call my friends.",
+   "pics": [
+    "telephone_receiver.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "Dative plural: -ам / -ям for every gender."
+   ],
+   "id": "d27s23",
+   "ru": "Я звоню́ дру́зьям.",
+   "pr": "ya zva-NYU DRU-zyam",
+   "audio": "cb5f491c53.mp3",
+   "photo": {
+    "id": "1563986768609-322da13575f3",
+    "by": "Austin Distel"
+   }
+  },
+  {
+   "mk": "Я помога́ю {сосе́д|ям}.",
+   "g": "x",
+   "case": "dative plural -ам/-ям",
+   "en": "I help the neighbours.",
+   "pics": [
+    "handshake.png",
+    "house_with_garden.png"
+   ],
+   "why": [
+    "Soft stem → -ям."
+   ],
+   "id": "d27s24",
+   "ru": "Я помога́ю сосе́дям.",
+   "pr": "ya pa-ma-GA-yu sa-SYE-dyam",
+   "audio": "46366a0b1c.mp3",
+   "photo": {
+    "id": "1625843702682-66732d634404",
+    "by": "Damon Lam"
+   }
+  },
+  {
+   "mk": "Я живу́ с {бра́ть|ями}.",
+   "g": "x",
+   "case": "instrumental plural -ами/-ями",
+   "en": "I live with my brothers.",
+   "pics": [
+    "people_hugging.png",
+    "house.png"
+   ],
+   "why": [
+    "Instrumental plural: -ами / -ями."
+   ],
+   "id": "d27s25",
+   "ru": "Я живу́ с бра́тьями.",
+   "pr": "ya zhi-VU s BRA-tya-mi",
+   "audio": "a6aa739e63.mp3",
+   "photo": {
+    "id": "1772450235553-5dc81b52e0fd",
+    "by": "Rodrigo Rodrigues"
+   }
+  },
+  {
+   "mk": "Мы разгова́риваем с {но́в|ыми} {студе́нт|ами}.",
+   "g": "x",
+   "case": "adjective -ыми + noun -ами",
+   "en": "We're talking with the new students.",
+   "pics": [
+    "speech_balloon.png",
+    "graduation_cap.png"
+   ],
+   "why": [
+    "Adjective instrumental plural: -ыми / -ими."
+   ],
+   "id": "d27s26",
+   "ru": "Мы разгова́риваем с но́выми студе́нтами.",
+   "pr": "mih raz-ga-VA-ri-va-yem s NO-vih-mi stu-DYEN-ta-mi",
+   "audio": "21ecb3b3dd.mp3",
+   "photo": {
+    "id": "1560090143-1b37560ce79f",
+    "by": "Louis Hansel"
+   }
+  }
+ ]
+}
