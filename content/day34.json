@@ -1,0 +1,1083 @@
+{
+ "id": 34,
+ "title": "Day 34",
+ "topic": "Ordinal numbers and dates: пе́рвый, второ́й… · како́е сего́дня число́?",
+ "words": [
+  {
+   "kind": "num",
+   "g": "adj",
+   "ru": "пе́рвый",
+   "en": "first",
+   "pic": "1st_place_medal.png",
+   "note": "Ordinals are adjectives: пе́рвый уро́к, пе́рвая неде́ля, пе́рвое ма́я.",
+   "id": "d34w1",
+   "pr": "PYER-vih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "В пе́рвый раз.",
+     "en": "For the first time.",
+     "audio": null
+    },
+    {
+     "ru": "Во-пе́рвых…",
+     "en": "Firstly…",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "num",
+   "g": "adj",
+   "ru": "второ́й",
+   "en": "second",
+   "pic": "2nd_place_medal.png",
+   "note": "Stress on the end: второ́й, втора́я, второ́е.",
+   "id": "d34w2",
+   "pr": "vta-ROI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Во-вторы́х…",
+     "en": "Secondly…",
+     "audio": null
+    },
+    {
+     "ru": "Второ́й эта́ж.",
+     "en": "Second floor.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "num",
+   "g": "adj",
+   "ru": "тре́тий",
+   "en": "third",
+   "pic": "3rd_place_medal.png",
+   "note": "Special endings: тре́тий, тре́тья, тре́тье, тре́тьи.",
+   "id": "d34w3",
+   "pr": "TRYE-tiy",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Тре́тий раз.",
+     "en": "The third time.",
+     "audio": null
+    },
+    {
+     "ru": "Ка́ждый тре́тий студе́нт.",
+     "en": "Every third student.",
+     "audio": null
+    }
+   ],
+   "tip": "тре́тий has its own endings: тре́тья (f), тре́тье (n), тре́тьего, тре́тьем."
+  },
+  {
+   "kind": "num",
+   "g": "adj",
+   "ru": "четвёртый",
+   "en": "fourth",
+   "pic": "num_4.png",
+   "note": "четы́ре → четвёртый.",
+   "id": "d34w4",
+   "pr": "chit-VYOR-tih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "На четвёртом этаже́.",
+     "en": "On the fourth floor.",
+     "audio": null
+    },
+    {
+     "ru": "Четвёртое ию́ля.",
+     "en": "The fourth of July.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "num",
+   "g": "adj",
+   "ru": "пя́тый",
+   "en": "fifth",
+   "pic": "num_5.png",
+   "note": "Then: шесто́й, седьмо́й, восьмо́й, девя́тый.",
+   "id": "d34w5",
+   "pr": "PYA-tih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Пя́тый эта́ж.",
+     "en": "Fifth floor.",
+     "audio": null
+    },
+    {
+     "ru": "Уже́ пя́тый час.",
+     "en": "It's already past four. (the fifth hour)",
+     "audio": null
+    }
+   ],
+   "tip": "пя́тый час = \"the 5th hour\" = between 4 and 5 o'clock. Russians really say this."
+  },
+  {
+   "kind": "num",
+   "g": "adj",
+   "ru": "деся́тый",
+   "en": "tenth",
+   "pic": "num_10.png",
+   "note": "11th–19th: оди́ннадцатый, двена́дцатый… девятна́дцатый.",
+   "id": "d34w6",
+   "pr": "di-SYA-tih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Деся́тый класс.",
+     "en": "Tenth grade.",
+     "audio": null
+    },
+    {
+     "ru": "Деся́того числа́.",
+     "en": "On the tenth.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "num",
+   "g": "adj",
+   "ru": "двадца́тый",
+   "en": "twentieth",
+   "pic": "num_20.png",
+   "note": "21st: два́дцать пе́рвый — only the LAST word is an ordinal.",
+   "id": "d34w7",
+   "pr": "dva-TSA-tih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "В двадца́том ве́ке.",
+     "en": "In the twentieth century.",
+     "audio": null
+    },
+    {
+     "ru": "Двадца́тое января́.",
+     "en": "The twentieth of January.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "noun",
+   "g": "n",
+   "ru": "число́",
+   "en": "date (day of month) · number",
+   "pic": "calendar.png",
+   "note": "Како́е сего́дня число́? = What's the date today?",
+   "id": "d34w8",
+   "pr": "chis-LO",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Како́е сего́дня число́?",
+     "en": "What's the date today?",
+     "audio": null
+    },
+    {
+     "ru": "Како́го числа́?",
+     "en": "On what date?",
+     "audio": null
+    }
+   ],
+   "tip": "The answer to Како́е сего́дня число́? uses a neuter ordinal: Сего́дня пя́тое.",
+   "photo": {
+    "id": "1673597487243-8e84ae538b8d",
+    "by": "Crystal Y"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "янва́рь",
+   "en": "January (and the other months)",
+   "pic": "spiral_calendar.png",
+   "note": "янва́рь, февра́ль, март, апре́ль, май, ию́нь, ию́ль, а́вгуст, сентя́брь, октя́брь, ноя́брь, дека́брь — all masculine, small letter.",
+   "id": "d34w9",
+   "pr": "yan-VAR'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "В ма́е.",
+     "en": "In May.",
+     "audio": null
+    },
+    {
+     "ru": "Пе́рвого января́.",
+     "en": "On the first of January.",
+     "audio": null
+    }
+   ],
+   "tip": "Months are written with a small letter: 5 ма́я, not Мая.",
+   "photo": {
+    "id": "1642618598178-52eb00dc544d",
+    "by": "Behnam Norouzi"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "день рожде́ния",
+   "en": "birthday",
+   "pic": "birthday_cake.png",
+   "note": "У меня́ день рожде́ния пя́того ма́я. С днём рожде́ния! = Happy birthday!",
+   "id": "d34w10",
+   "pr": "din' -razh-DYE-ni-ya",
+   "audio": null,
+   "use": [
+    {
+     "ru": "С днём рожде́ния!",
+     "en": "Happy birthday!",
+     "audio": null
+    },
+    {
+     "ru": "Когда́ у тебя́ день рожде́ния?",
+     "en": "When is your birthday?",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1562804698-732e972e46e4",
+    "by": "prosha amiri"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "после́дний",
+   "en": "last (final)",
+   "pic": "chequered_flag.png",
+   "note": "Soft adjective: после́дний, после́дняя, после́днее. после́дний авто́бус = the last bus.",
+   "id": "d34w11",
+   "pr": "pas-LYED-niy",
+   "audio": null,
+   "use": [
+    {
+     "ru": "После́дний раз.",
+     "en": "The last time.",
+     "audio": null
+    },
+    {
+     "ru": "В после́днее вре́мя.",
+     "en": "Lately.",
+     "audio": null
+    }
+   ],
+   "tip": "после́дний = the final one. \"Last week\" (= the past one) is на про́шлой неде́ле, not после́дней.",
+   "photo": {
+    "id": "1632650312771-52c324fb4d83",
+    "by": "david Griffiths"
+   }
+  },
+  {
+   "kind": "adj",
+   "g": "adj",
+   "ru": "сле́дующий",
+   "en": "next",
+   "pic": "next_track_button.png",
+   "note": "сле́дующая остано́вка = next stop. на сле́дующей неде́ле = next week.",
+   "id": "d34w12",
+   "pr": "SLYE-du-yu-shchiy",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Сле́дующая остано́вка.",
+     "en": "The next stop.",
+     "audio": null
+    },
+    {
+     "ru": "В сле́дующий раз.",
+     "en": "Next time.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1684934899514-772e03714de5",
+    "by": "Frederic Köberl"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "h": "Ordinals are adjectives",
+   "lines": [
+    "пе́рвый, второ́й, тре́тий… change like adjectives: пе́рвый день, пе́рвая неде́ля, пе́рвое число́, пе́рвые шаги́.",
+    "тре́тий is special: тре́тий, тре́тья, тре́тье, тре́тьи.",
+    "In big numbers only the LAST word changes: два́дцать пе́рвый, сто второ́й, две ты́сячи седьмо́й."
+   ]
+  },
+  {
+   "h": "Saying the date",
+   "lines": [
+    "Today is… → neuter ordinal (число́ is hidden) + month in the genitive: Сего́дня пе́рвое ма́я.",
+    "On a date → both in the genitive: Я роди́лся пя́того ма́я.",
+    "In a month → в + prepositional: в ма́е, в январе́, в сентябре́.",
+    "Questions: Како́е сего́дня число́? / Како́го числа́…?"
+   ]
+  },
+  {
+   "h": "Years and centuries",
+   "lines": [
+    "In a year → в + prepositional ordinal + году́: в две ты́сячи седьмо́м году́ (in 2007).",
+    "This year: в э́том году́. Last year: в про́шлом году́.",
+    "Century: в два́дцать пе́рвом ве́ке (in the 21st century)."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Ordinal numbers 1–10, 20",
+   "cols": [
+    "number",
+    "он",
+    "она́",
+    "оно́ (date)"
+   ],
+   "rows": [
+    [
+     "1",
+     "пе́рвый",
+     "пе́рвая",
+     "пе́рвое"
+    ],
+    [
+     "2",
+     "второ́й",
+     "втора́я",
+     "второ́е"
+    ],
+    [
+     "3",
+     "тре́тий",
+     "тре́тья",
+     "тре́тье"
+    ],
+    [
+     "4",
+     "четвёртый",
+     "четвёртая",
+     "четвёртое"
+    ],
+    [
+     "5",
+     "пя́тый",
+     "пя́тая",
+     "пя́тое"
+    ],
+    [
+     "6",
+     "шесто́й",
+     "шеста́я",
+     "шесто́е"
+    ],
+    [
+     "7",
+     "седьмо́й",
+     "седьма́я",
+     "седьмо́е"
+    ],
+    [
+     "8",
+     "восьмо́й",
+     "восьма́я",
+     "восьмо́е"
+    ],
+    [
+     "9",
+     "девя́тый",
+     "девя́тая",
+     "девя́тое"
+    ],
+    [
+     "10",
+     "деся́тый",
+     "деся́тая",
+     "деся́тое"
+    ],
+    [
+     "20",
+     "двадца́тый",
+     "двадца́тая",
+     "двадца́тое"
+    ]
+   ]
+  },
+  {
+   "title": "Months",
+   "cols": [
+    "month",
+    "of (genitive) — on 5th …",
+    "in (prepositional)"
+   ],
+   "rows": [
+    [
+     "янва́рь",
+     "пя́того января́",
+     "в январе́"
+    ],
+    [
+     "февра́ль",
+     "февраля́",
+     "в феврале́"
+    ],
+    [
+     "март",
+     "ма́рта",
+     "в ма́рте"
+    ],
+    [
+     "апре́ль",
+     "апре́ля",
+     "в апре́ле"
+    ],
+    [
+     "май",
+     "ма́я",
+     "в ма́е"
+    ],
+    [
+     "ию́нь",
+     "ию́ня",
+     "в ию́не"
+    ],
+    [
+     "ию́ль",
+     "ию́ля",
+     "в ию́ле"
+    ],
+    [
+     "а́вгуст",
+     "а́вгуста",
+     "в а́вгусте"
+    ],
+    [
+     "сентя́брь",
+     "сентября́",
+     "в сентябре́"
+    ],
+    [
+     "октя́брь",
+     "октября́",
+     "в октябре́"
+    ],
+    [
+     "ноя́брь",
+     "ноября́",
+     "в ноябре́"
+    ],
+    [
+     "дека́брь",
+     "декабря́",
+     "в декабре́"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d34w1",
+   "ru": "Э́то мой пе́рвый день в Ри́ге.",
+   "en": "This is my first day in Riga.",
+   "pics": [
+    "1st_place_medal.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "пе́рвый — agrees like an adjective (день, masc.)."
+   ],
+   "id": "d34s1",
+   "pr": "E-ta moi PYER-vih dyen' v RI-gye",
+   "audio": null,
+   "photo": {
+    "id": "1701079622951-a10d3b76e5e1",
+    "by": "Kristīne Kozaka"
+   }
+  },
+  {
+   "word": "d34w1",
+   "ru": "Он пришёл пе́рвым.",
+   "en": "He came first.",
+   "pics": [
+    "1st_place_medal.png",
+    "person_running.png"
+   ],
+   "why": [
+    "пе́рвым — instrumental: 'as the first one'."
+   ],
+   "id": "d34s2",
+   "pr": "on pri-SHOL PYER-vihm",
+   "audio": null,
+   "photo": {
+    "id": "1766970096331-78c8af007a3b",
+    "by": "Felix yu"
+   }
+  },
+  {
+   "word": "d34w1",
+   "ru": "Сего́дня пе́рвое ма́я.",
+   "en": "Today is the first of May.",
+   "pics": [
+    "calendar.png",
+    "tulip.png"
+   ],
+   "why": [
+    "Date = neuter ordinal (число́) + month in the genitive."
+   ],
+   "id": "d34s3",
+   "pr": "si-VOD-nya PYER-va-ye MA-ya",
+   "audio": null,
+   "photo": {
+    "id": "1763559865685-27704b8e0ea5",
+    "by": "Nguyen Giang Ngan Lê"
+   }
+  },
+  {
+   "word": "d34w2",
+   "ru": "Я живу́ на второ́м этаже́.",
+   "en": "I live on the second floor.",
+   "pics": [
+    "2nd_place_medal.png",
+    "house.png"
+   ],
+   "why": [
+    "на + prepositional: на второ́м этаже́."
+   ],
+   "id": "d34s4",
+   "pr": "ya zhi-VU na vta-ROM e-ta-ZHE",
+   "audio": "00ade620e7.mp3",
+   "photo": {
+    "id": "1570675894641-8860d49afece",
+    "by": "Matt Reames"
+   }
+  },
+  {
+   "word": "d34w2",
+   "ru": "Э́то моя́ втора́я ча́шка ча́я.",
+   "en": "This is my second cup of tea.",
+   "pics": [
+    "2nd_place_medal.png",
+    "teacup_without_handle.png"
+   ],
+   "why": [
+    "втора́я — feminine (ча́шка)."
+   ],
+   "id": "d34s5",
+   "pr": "E-ta ma-YA vta-RA-ya CHASH-ka CHA-ya",
+   "audio": null,
+   "photo": {
+    "id": "1531551255020-4e26564ad8aa",
+    "by": "五玄土 ORIENTO"
+   }
+  },
+  {
+   "word": "d34w3",
+   "ru": "Мой брат у́чится в тре́тьем кла́ссе.",
+   "en": "My brother is in the third grade.",
+   "pics": [
+    "3rd_place_medal.png",
+    "school.png"
+   ],
+   "why": [
+    "тре́тий → в тре́тьем (prep.)."
+   ],
+   "id": "d34s6",
+   "pr": "moi brat U-chi-tsya v TRYE-tyem KLA-sye",
+   "audio": null,
+   "photo": {
+    "id": "1646794158082-581d46582c14",
+    "by": "Kinanti Pratiwi"
+   }
+  },
+  {
+   "word": "d34w3",
+   "ru": "Он живёт в тре́тьем до́ме спра́ва.",
+   "en": "He lives in the third house on the right.",
+   "pics": [
+    "3rd_place_medal.png",
+    "house.png"
+   ],
+   "why": [
+    "тре́тьем — prepositional."
+   ],
+   "id": "d34s7",
+   "pr": "on zhi-VYOT v TRYE-tyem DO-mye SPRA-va",
+   "audio": null,
+   "photo": {
+    "id": "1464082354059-27db6ce50048",
+    "by": "Toa Heftiba"
+   }
+  },
+  {
+   "word": "d34w4",
+   "ru": "Сего́дня четвёртое ию́ня.",
+   "en": "Today is the fourth of June.",
+   "pics": [
+    "num_4.png",
+    "calendar.png"
+   ],
+   "why": [
+    "четвёртое (число́) ию́ня."
+   ],
+   "id": "d34s8",
+   "pr": "si-VOD-nya chit-VYOR-ta-ye i-YU-nya",
+   "audio": null,
+   "photo": {
+    "id": "1552160793-cbaf3ebcba72",
+    "by": "Jordan Cormack"
+   }
+  },
+  {
+   "word": "d34w4",
+   "ru": "Ауди́тория на четвёртом этаже́.",
+   "en": "The classroom is on the fourth floor.",
+   "pics": [
+    "num_4.png",
+    "school.png"
+   ],
+   "why": [
+    "на четвёртом этаже́."
+   ],
+   "id": "d34s9",
+   "pr": "a-u-DI-ta-ri-ya na chit-VYOR-tam e-ta-ZHE",
+   "audio": null,
+   "photo": {
+    "id": "1599307169204-4176df0cdfe4",
+    "by": "Denys Sudilkovsky"
+   }
+  },
+  {
+   "word": "d34w5",
+   "ru": "Э́то уже́ пя́тый раз!",
+   "en": "This is already the fifth time!",
+   "pics": [
+    "num_5.png",
+    "repeat_button.png"
+   ],
+   "why": [
+    "пя́тый раз = the fifth time."
+   ],
+   "id": "d34s10",
+   "pr": "E-ta u-ZHE PYA-tih ras",
+   "audio": null,
+   "photo": {
+    "id": "1622566359362-539a508d6af5",
+    "by": "Yogendra Singh"
+   }
+  },
+  {
+   "word": "d34w5",
+   "ru": "Я роди́лся пя́того ма́я.",
+   "en": "I was born on the fifth of May.",
+   "pics": [
+    "num_5.png",
+    "baby.png"
+   ],
+   "why": [
+    "ON a date → genitive: пя́того ма́я."
+   ],
+   "id": "d34s11",
+   "pr": "ya ra-DIL-sya PYA-ta-va MA-ya",
+   "audio": null,
+   "photo": {
+    "id": "1504751692041-39fb8c56d189",
+    "by": "Megan Menegay"
+   }
+  },
+  {
+   "word": "d34w6",
+   "ru": "Сего́дня деся́тое декабря́.",
+   "en": "Today is the tenth of December.",
+   "pics": [
+    "num_10.png",
+    "snowflake.png"
+   ],
+   "why": [
+    "декабря́ — genitive of дека́брь."
+   ],
+   "id": "d34s12",
+   "pr": "si-VOD-nya di-SYA-ta-ye di-kab-RYA",
+   "audio": null,
+   "photo": {
+    "id": "1477601263568-180e2c6d046e",
+    "by": "Filip Bunkens"
+   }
+  },
+  {
+   "word": "d34w6",
+   "ru": "Встре́ча бу́дет деся́того ма́рта.",
+   "en": "The meeting will be on the tenth of March.",
+   "pics": [
+    "num_10.png",
+    "calendar.png"
+   ],
+   "why": [
+    "деся́того ма́рта — 'on the 10th of March'."
+   ],
+   "id": "d34s13",
+   "pr": "VSTRYE-cha BU-dit di-SYA-ta-va MAR-ta",
+   "audio": null,
+   "photo": {
+    "id": "1577394732330-38cef75bc388",
+    "by": "Eliza Diamond"
+   }
+  },
+  {
+   "word": "d34w7",
+   "ru": "Мы живём в двадца́том ве́ке? Нет, в два́дцать пе́рвом!",
+   "en": "Do we live in the 20th century? No, the 21st!",
+   "pics": [
+    "num_20.png",
+    "globe_showing_europe-africa.png"
+   ],
+   "why": [
+    "в + prepositional: в два́дцать пе́рвом ве́ке."
+   ],
+   "id": "d34s14",
+   "pr": "mih zhi-VYOM v dva-TSA-tam VYE-kye nyet v DVA-tsat' PYER-vam",
+   "audio": null,
+   "photo": {
+    "id": "1770723965117-cffbc9e307a2",
+    "by": "ostudio"
+   }
+  },
+  {
+   "word": "d34w7",
+   "ru": "Сего́дня двадца́тое ноября́.",
+   "en": "Today is the twentieth of November.",
+   "pics": [
+    "num_20.png",
+    "fallen_leaf.png"
+   ],
+   "why": [
+    "двадца́тое ноября́."
+   ],
+   "id": "d34s15",
+   "pr": "si-VOD-nya dva-TSA-ta-ye na-yab-RYA",
+   "audio": null,
+   "photo": {
+    "id": "1723902534409-95441e1b50ce",
+    "by": "Michael Hamments"
+   }
+  },
+  {
+   "word": "d34w8",
+   "ru": "Како́е сего́дня число́?",
+   "en": "What's the date today?",
+   "pics": [
+    "calendar.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "Answer: Сего́дня + neuter ordinal + month (genitive)."
+   ],
+   "id": "d34s16",
+   "pr": "ka-KO-ye si-VOD-nya chis-LO",
+   "audio": null,
+   "photo": {
+    "id": "1763356844645-34a2be49d754",
+    "by": "Jason Leung"
+   }
+  },
+  {
+   "word": "d34w8",
+   "ru": "Како́го числа́ ты уезжа́ешь?",
+   "en": "On what date are you leaving?",
+   "pics": [
+    "calendar.png",
+    "airplane_departure.png"
+   ],
+   "why": [
+    "'On what date' = Како́го числа́ (genitive)."
+   ],
+   "id": "d34s17",
+   "pr": "ka-KO-va chis-LA tih u-yez-ZHA-yesh'",
+   "audio": null,
+   "photo": {
+    "id": "1655065010331-debfbd912669",
+    "by": "Lukas Souza"
+   }
+  },
+  {
+   "word": "d34w9",
+   "ru": "В январе́ в Ри́ге хо́лодно.",
+   "en": "In January it's cold in Riga.",
+   "pics": [
+    "spiral_calendar.png",
+    "snowflake.png"
+   ],
+   "why": [
+    "IN a month → в + prepositional: в январе́, в ма́е."
+   ],
+   "id": "d34s18",
+   "pr": "v yan-va-RYE v RI-gye KHO-lad-na",
+   "audio": null,
+   "photo": {
+    "id": "1673011485234-a714a93cb07e",
+    "by": "Andy Zaguzov"
+   }
+  },
+  {
+   "word": "d34w9",
+   "ru": "Мой день рожде́ния в октябре́.",
+   "en": "My birthday is in October.",
+   "pics": [
+    "spiral_calendar.png",
+    "birthday_cake.png"
+   ],
+   "why": [
+    "в октябре́ — prepositional."
+   ],
+   "id": "d34s19",
+   "pr": "moi dyen' razh-DYE-ni-ya v ak-tyab-RYE",
+   "audio": null,
+   "photo": {
+    "id": "1506193503569-d57d2a678510",
+    "by": "Aaron Burden"
+   }
+  },
+  {
+   "word": "d34w9",
+   "ru": "Ле́кции начина́ются пе́рвого сентября́.",
+   "en": "Lectures start on the first of September.",
+   "pics": [
+    "spiral_calendar.png",
+    "school.png"
+   ],
+   "why": [
+    "пе́рвого сентября́ — on 1 September."
+   ],
+   "id": "d34s20",
+   "pr": "LYEK-tsi-i na-chi-NA-yu-tsya PYER-va-va sin-tyab-RYA",
+   "audio": null,
+   "photo": {
+    "id": "1783244725236-e27c2e742deb",
+    "by": "HsinKai Tai"
+   }
+  },
+  {
+   "word": "d34w10",
+   "ru": "Когда́ у тебя́ день рожде́ния?",
+   "en": "When is your birthday?",
+   "pics": [
+    "birthday_cake.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "у тебя́ = you have."
+   ],
+   "id": "d34s21",
+   "pr": "kag-DA u ti-BYA dyen' razh-DYE-ni-ya",
+   "audio": null,
+   "photo": {
+    "id": "1545696563-af8f6ec2295a",
+    "by": "Aneta Pawlik"
+   }
+  },
+  {
+   "word": "d34w10",
+   "ru": "С днём рожде́ния!",
+   "en": "Happy birthday!",
+   "pics": [
+    "birthday_cake.png",
+    "party_popper.png"
+   ],
+   "why": [
+    "The standard wish (с + instrumental)."
+   ],
+   "id": "d34s22",
+   "pr": "s dnyom razh-DYE-ni-ya",
+   "audio": null,
+   "photo": {
+    "id": "1530103862676-de8c9debad1d",
+    "by": "Adi Goldstein"
+   }
+  },
+  {
+   "word": "d34w11",
+   "ru": "Э́то после́дний авто́бус.",
+   "en": "This is the last bus.",
+   "pics": [
+    "chequered_flag.png",
+    "bus.png"
+   ],
+   "why": [
+    "после́дний — soft adjective."
+   ],
+   "id": "d34s23",
+   "pr": "E-ta pas-LYED-niy av-TO-bus",
+   "audio": null,
+   "photo": {
+    "id": "1640125961405-b2b10771e374",
+    "by": "Oleg Bilyk"
+   }
+  },
+  {
+   "word": "d34w11",
+   "ru": "В после́днее вре́мя я мно́го рабо́таю.",
+   "en": "Lately I've been working a lot.",
+   "pics": [
+    "chequered_flag.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "в после́днее вре́мя = lately."
+   ],
+   "id": "d34s24",
+   "pr": "v pas-LYED-ni-ye VRYE-mya ya MNO-ga ra-BO-ta-yu",
+   "audio": null,
+   "photo": {
+    "id": "1758874383583-59c39da93e40",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d34w12",
+   "ru": "Сле́дующая остано́вка — Центра́льный ры́нок.",
+   "en": "Next stop: Central Market.",
+   "pics": [
+    "next_track_button.png",
+    "bus_stop.png"
+   ],
+   "why": [
+    "You hear this on Riga trams!"
+   ],
+   "id": "d34s25",
+   "pr": "SLYE-du-yu-shcha-ya as-ta-NOV-ka tsent-RAL'-nih RIH-nak",
+   "audio": null,
+   "photo": {
+    "id": "1788600804116-3802436fb972",
+    "by": "Zoshua Colah"
+   }
+  },
+  {
+   "word": "d34w12",
+   "ru": "На сле́дующей неде́ле у меня́ экза́мен.",
+   "en": "Next week I have an exam.",
+   "pics": [
+    "next_track_button.png",
+    "memo.png"
+   ],
+   "why": [
+    "на сле́дующей неде́ле = next week."
+   ],
+   "id": "d34s26",
+   "pr": "na SLYE-du-yu-shchii ni-DYE-lye u mi-NYA ek-ZA-min",
+   "audio": null,
+   "photo": {
+    "id": "1506784365847-bbad939e9335",
+    "by": "Estée Janssens"
+   }
+  },
+  {
+   "word": "d34w12",
+   "ru": "Я роди́лся в две ты́сячи седьмо́м году́.",
+   "en": "I was born in 2007.",
+   "pics": [
+    "baby.png",
+    "calendar.png"
+   ],
+   "why": [
+    "IN a year → в + prepositional ordinal + году́."
+   ],
+   "id": "d34s27",
+   "pr": "ya ra-DIL-sya v dvye TIH-sya-chi sid'-MOM ga-DU",
+   "audio": null,
+   "photo": {
+    "id": "1510154221590-ff63e90a136f",
+    "by": "Omar Lopez"
+   }
+  },
+  {
+   "mk": "Сего́дня {пе́рв|ое} ма́я.",
+   "g": "n",
+   "case": "today is … → nominative",
+   "en": "Today is the first of May.",
+   "pics": [
+    "1st_place_medal.png",
+    "calendar.png"
+   ],
+   "why": [
+    "Today is… → neuter nominative (число́): пе́рвое."
+   ],
+   "id": "d34s28",
+   "ru": "Сего́дня пе́рвое ма́я.",
+   "pr": "si-VOD-nya PYER-va-ye MA-ya",
+   "audio": null,
+   "photo": {
+    "id": "1554494583-c4e1649bfe71",
+    "by": "Esther Gorlee"
+   }
+  },
+  {
+   "mk": "Я роди́лся {пя́т|ого} ма́рта.",
+   "g": "n",
+   "case": "on a date → genitive",
+   "en": "I was born on the fifth of March.",
+   "pics": [
+    "num_5.png",
+    "baby.png"
+   ],
+   "why": [
+    "On a date → genitive: пя́того."
+   ],
+   "id": "d34s29",
+   "ru": "Я роди́лся пя́того ма́рта.",
+   "pr": "ya ra-DIL-sya PYA-ta-va MAR-ta",
+   "audio": null,
+   "photo": {
+    "id": "1582486225644-aeacf6aa0b1b",
+    "by": "Nathan Dumlao"
+   }
+  },
+  {
+   "mk": "Мой день рожде́ния в {ма́|е}.",
+   "g": "m",
+   "case": "в + month → prepositional",
+   "en": "My birthday is in May.",
+   "pics": [
+    "spiral_calendar.png",
+    "birthday_cake.png"
+   ],
+   "why": [
+    "в + month → prepositional: май → в ма́е."
+   ],
+   "id": "d34s30",
+   "ru": "Мой день рожде́ния в ма́е.",
+   "pr": "moi dyen' razh-DYE-ni-ya v MA-ye",
+   "audio": null,
+   "photo": {
+    "id": "1456415333674-42b11b9f5b7b",
+    "by": "Gábor Juhász"
+   }
+  },
+  {
+   "mk": "Я живу́ на {втор|о́м} этаже́.",
+   "g": "m",
+   "case": "ordinal = adjective endings",
+   "en": "I live on the second floor.",
+   "pics": [
+    "2nd_place_medal.png",
+    "house.png"
+   ],
+   "why": [
+    "на + prepositional: второ́й → на второ́м."
+   ],
+   "id": "d34s31",
+   "ru": "Я живу́ на второ́м этаже́.",
+   "pr": "ya zhi-VU na vta-ROM e-ta-ZHE",
+   "audio": "00ade620e7.mp3",
+   "photo": {
+    "id": "1579632652768-6cb9dcf85912",
+    "by": "Seyi Ariyo"
+   }
+  }
+ ]
+}

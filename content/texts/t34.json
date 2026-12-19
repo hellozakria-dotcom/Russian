@@ -1,0 +1,236 @@
+{
+ "id": 34,
+ "kind": "story",
+ "title": "Ва́жные да́ты",
+ "en": "Important dates",
+ "level": "A2",
+ "after": 34,
+ "pic": "Calendar",
+ "sentences": [
+  {
+   "ru": "Я роди́лся в Мисура́те в две ты́сячи седьмо́м году́.",
+   "en": "I was born in Misrata in 2007.",
+   "photo": {
+    "id": "1702024088797-5214de1fe009",
+    "by": "ABD ALRHMAN ABU ALASAD"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мой день рожде́ния — пя́того ма́рта.",
+   "en": "My birthday is on the fifth of March.",
+   "photo": {
+    "id": "1779103281115-517d7e572855",
+    "by": "phoebe lynch"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Пе́рвого сентября́ я прилете́л в Ри́гу.",
+   "en": "On the first of September I flew to Riga.",
+   "photo": {
+    "id": "1550521915-1b993f1d7b15",
+    "by": "Oleg Larkin"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Э́то был мой пе́рвый день в Евро́пе.",
+   "en": "It was my first day in Europe.",
+   "photo": {
+    "id": "1758242867442-ba3f5ceadae9",
+    "by": "Luke Greenwood"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Сего́дня девятна́дцатое декабря́.",
+   "en": "Today is the nineteenth of December.",
+   "photo": {
+    "id": "1675762635891-c97da2e05784",
+    "by": "Alexander Fastovets"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "На сле́дующей неде́ле у меня́ после́дний экза́мен.",
+   "en": "Next week I have my last exam.",
+   "photo": {
+    "id": "1692158961562-cb06d93fb63c",
+    "by": "My Profit Tutor"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я живу́ на тре́тьем этаже́ в общежи́тии.",
+   "en": "I live on the third floor of the dorm.",
+   "photo": {
+    "id": "1642204525589-978a8117a6e5",
+    "by": "Glenna Haug"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "В январе́ начина́ется второ́й семе́стр.",
+   "en": "In January the second semester begins.",
+   "photo": {
+    "id": "1642618717985-a681a41d04bc",
+    "by": "Behnam Norouzi"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "родился": {
+   "w": "роди́лся",
+   "lemma": "роди́ться",
+   "en": "was born"
+  },
+  "мисурате": {
+   "w": "мисура́те",
+   "lemma": "Мисура́та",
+   "en": "Misrata",
+   "info": "в + prepositional"
+  },
+  "тысячи": {
+   "w": "ты́сячи",
+   "lemma": "ты́сяча",
+   "en": "thousand",
+   "info": "две ты́сячи"
+  },
+  "седьмом": {
+   "w": "седьмо́м",
+   "lemma": "седьмо́й",
+   "en": "seventh",
+   "info": "в … седьмо́м году́"
+  },
+  "году": {
+   "w": "году́",
+   "lemma": "год",
+   "en": "year",
+   "info": "в … году́"
+  },
+  "рождения": {
+   "w": "рожде́ния",
+   "lemma": "рожде́ние",
+   "en": "birth",
+   "info": "день рожде́ния = birthday"
+  },
+  "пятого": {
+   "w": "пя́того",
+   "lemma": "пя́тый",
+   "en": "fifth",
+   "info": "on the 5th → genitive"
+  },
+  "марта": {
+   "w": "ма́рта",
+   "lemma": "март",
+   "en": "March",
+   "info": "genitive"
+  },
+  "первого": {
+   "w": "пе́рвого",
+   "lemma": "пе́рвый",
+   "en": "first",
+   "info": "genitive"
+  },
+  "сентября": {
+   "w": "сентября́",
+   "lemma": "сентя́брь",
+   "en": "September",
+   "info": "genitive"
+  },
+  "прилетел": {
+   "w": "прилете́л",
+   "lemma": "прилете́ть",
+   "en": "flew in · arrived"
+  },
+  "первый": {
+   "w": "пе́рвый",
+   "lemma": "пе́рвый",
+   "en": "first"
+  },
+  "европе": {
+   "w": "евро́пе",
+   "lemma": "Евро́па",
+   "en": "Europe",
+   "info": "в + prepositional"
+  },
+  "девятнадцатое": {
+   "w": "девятна́дцатое",
+   "lemma": "девятна́дцатый",
+   "en": "nineteenth",
+   "info": "neuter (число́)"
+  },
+  "декабря": {
+   "w": "декабря́",
+   "lemma": "дека́брь",
+   "en": "December",
+   "info": "genitive"
+  },
+  "следующей": {
+   "w": "сле́дующей",
+   "lemma": "сле́дующий",
+   "en": "next",
+   "info": "на сле́дующей неде́ле"
+  },
+  "неделе": {
+   "w": "неде́ле",
+   "lemma": "неде́ля",
+   "en": "week"
+  },
+  "последний": {
+   "w": "после́дний",
+   "lemma": "после́дний",
+   "en": "last"
+  },
+  "экзамен": {
+   "w": "экза́мен",
+   "lemma": "экза́мен",
+   "en": "exam"
+  },
+  "третьем": {
+   "w": "тре́тьем",
+   "lemma": "тре́тий",
+   "en": "third",
+   "info": "prepositional"
+  },
+  "этаже": {
+   "w": "этаже́",
+   "lemma": "эта́ж",
+   "en": "floor",
+   "info": "на + prepositional"
+  },
+  "общежитии": {
+   "w": "общежи́тии",
+   "lemma": "общежи́тие",
+   "en": "dorm",
+   "info": "в + prepositional"
+  },
+  "январе": {
+   "w": "январе́",
+   "lemma": "янва́рь",
+   "en": "January",
+   "info": "в + prepositional"
+  },
+  "начинается": {
+   "w": "начина́ется",
+   "lemma": "начина́ться",
+   "en": "begins"
+  },
+  "второй": {
+   "w": "второ́й",
+   "lemma": "второ́й",
+   "en": "second"
+  },
+  "семестр": {
+   "w": "семе́стр",
+   "lemma": "семе́стр",
+   "en": "semester"
+  }
+ },
+ "cover": {
+  "id": "1702024088797-5214de1fe009",
+  "by": "ABD ALRHMAN ABU ALASAD"
+ }
+}

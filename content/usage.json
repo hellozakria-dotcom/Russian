@@ -4526,5 +4526,477 @@
    }
   ],
   "note": "собира́ться + infinitive = to plan to. Without an infinitive it means \"to get ready\": Я собира́юсь (I'm getting ready)."
+ },
+ "d32w1": {
+  "ex": [
+   {
+    "ru": "Я хожу́ в спортза́л три ра́за в неде́лю.",
+    "en": "I go to the gym three times a week."
+   },
+   {
+    "ru": "Ты ходи́л к врачу́?",
+    "en": "Did you go to the doctor?"
+   }
+  ],
+  "note": "Past ходи́л = \"went and came back\": Я ходи́л в банк = I went to the bank (and I'm back now)."
+ },
+ "d32w2": {
+  "ex": [
+   {
+    "ru": "Я е́зжу на рабо́ту на авто́бусе.",
+    "en": "I go to work by bus."
+   },
+   {
+    "ru": "Мы е́здили на мо́ре.",
+    "en": "We went to the seaside."
+   }
+  ],
+  "note": "я е́зжу (д → ж), but ты е́здишь, он е́здит."
+ },
+ "d32w3": {
+  "ex": [
+   {
+    "ru": "Я не люблю́ лета́ть.",
+    "en": "I don't like flying."
+   },
+   {
+    "ru": "Как ча́сто ты лета́ешь домо́й?",
+    "en": "How often do you fly home?"
+   }
+  ],
+  "note": ""
+ },
+ "d32w4": {
+  "ex": [
+   {
+    "ru": "Я бегу́!",
+    "en": "I'm coming! (rushing)"
+   },
+   {
+    "ru": "Беги́!",
+    "en": "Run!"
+   }
+  ],
+  "note": "бежа́ть is irregular: бегу́, бежи́шь, бежи́т, бежи́м, бежи́те, бегу́т."
+ },
+ "d32w5": {
+  "ex": [
+   {
+    "ru": "Плыви́ к бе́регу!",
+    "en": "Swim to the shore!"
+   },
+   {
+    "ru": "Ло́дка плывёт.",
+    "en": "The boat is sailing."
+   }
+  ],
+  "note": ""
+ },
+ "d32w6": {
+  "ex": [
+   {
+    "ru": "Что ты несёшь?",
+    "en": "What are you carrying?"
+   },
+   {
+    "ru": "Дава́й я понесу́.",
+    "en": "Let me carry it."
+   }
+  ],
+  "note": "носи́ть also means \"to wear\": Он но́сит очки́ = He wears glasses."
+ },
+ "d32w7": {
+  "ex": [
+   {
+    "ru": "Ты во́дишь маши́ну?",
+    "en": "Do you drive?"
+   },
+   {
+    "ru": "Я веду́ дете́й в парк.",
+    "en": "I'm taking the kids to the park."
+   }
+  ],
+  "note": "вести́ also means \"to lead / run\": вести́ уро́к = to teach a class."
+ },
+ "d32w8": {
+  "ex": [
+   {
+    "ru": "Куда́ вы нас везёте?",
+    "en": "Where are you taking us?"
+   },
+   {
+    "ru": "Он во́зит дете́й в шко́лу.",
+    "en": "He drives the children to school."
+   }
+  ],
+  "note": ""
+ },
+ "d32w9": {
+  "ex": [
+   {
+    "ru": "Пойдём пешко́м!",
+    "en": "Let's walk!"
+   },
+   {
+    "ru": "Я хожу́ на рабо́ту пешко́м.",
+    "en": "I walk to work."
+   }
+  ],
+  "note": ""
+ },
+ "d32w10": {
+  "ex": [
+   {
+    "ru": "Я ча́сто об э́том ду́маю.",
+    "en": "I often think about it."
+   },
+   {
+    "ru": "Как ча́сто?",
+    "en": "How often?"
+   }
+  ],
+  "note": ""
+ },
+ "d32w11": {
+  "ex": [
+   {
+    "ru": "Я ре́дко боле́ю.",
+    "en": "I rarely get ill."
+   },
+   {
+    "ru": "Мы ре́дко ви́димся.",
+    "en": "We rarely see each other."
+   }
+  ],
+  "note": ""
+ },
+ "d32w12": {
+  "ex": [
+   {
+    "ru": "Я ско́ро верну́сь обра́тно.",
+    "en": "I'll be back soon."
+   },
+   {
+    "ru": "Биле́т туда́ и обра́тно, пожа́луйста.",
+    "en": "A return ticket, please."
+   }
+  ],
+  "note": ""
+ },
+ "d33w1": {
+  "ex": [
+   {
+    "ru": "Подойди́те ко мне по́сле ле́кции.",
+    "en": "Come and see me after the lecture."
+   },
+   {
+    "ru": "Мне э́то подхо́дит.",
+    "en": "That works for me."
+   }
+  ],
+  "note": "подходи́ть has two jobs: \"come up to\" (подойти́ к + dative) and \"to suit\" (+ dative: Мне подхо́дит)."
+ },
+ "d33w2": {
+  "ex": [
+   {
+    "ru": "Отойди́те, пожа́луйста.",
+    "en": "Step back, please."
+   },
+   {
+    "ru": "По́езд отхо́дит че́рез пять мину́т.",
+    "en": "The train leaves in five minutes."
+   }
+  ],
+  "note": ""
+ },
+ "d33w3": {
+  "ex": [
+   {
+    "ru": "Проходи́те, пожа́луйста!",
+    "en": "Come in, please!"
+   },
+   {
+    "ru": "Как пройти́ к метро́?",
+    "en": "How do I get to the metro?"
+   },
+   {
+    "ru": "Всё прошло́ хорошо́.",
+    "en": "Everything went well."
+   }
+  ],
+  "note": "Проходи́те! is what a Russian host says at the door. It means \"come in / go through\"."
+ },
+ "d33w4": {
+  "ex": [
+   {
+    "ru": "Мы обошли́ все магази́ны.",
+    "en": "We went round all the shops."
+   },
+   {
+    "ru": "Обойди́те здесь.",
+    "en": "Go around here."
+   }
+  ],
+  "note": ""
+ },
+ "d33w5": {
+  "ex": [
+   {
+    "ru": "Принеси́те счёт, пожа́луйста.",
+    "en": "The bill, please."
+   },
+   {
+    "ru": "Что тебе́ принести́?",
+    "en": "What can I bring you?"
+   }
+  ],
+  "note": "Принеси́те счёт = the standard way to ask for the bill in a café."
+ },
+ "d33w6": {
+  "ex": [
+   {
+    "ru": "Отнеси́ э́то ма́ме.",
+    "en": "Take this to mum."
+   },
+   {
+    "ru": "Я отнесу́ посу́ду на ку́хню.",
+    "en": "I'll take the dishes to the kitchen."
+   }
+  ],
+  "note": ""
+ },
+ "d33w7": {
+  "ex": [
+   {
+    "ru": "Приводи́ дру́зей!",
+    "en": "Bring your friends!"
+   },
+   {
+    "ru": "Я приведу́ бра́та.",
+    "en": "I'll bring my brother."
+   }
+  ],
+  "note": ""
+ },
+ "d33w8": {
+  "ex": [
+   {
+    "ru": "Что ты привёз из Ли́вии?",
+    "en": "What did you bring from Libya?"
+   },
+   {
+    "ru": "Я привезу́ тебе́ пода́рок.",
+    "en": "I'll bring you a present."
+   }
+  ],
+  "note": "привезти́ is for things brought by transport or from a trip. Walking with it in your hands → принести́."
+ },
+ "d33w9": {
+  "ex": [
+   {
+    "ru": "Скажи́те, как прое́хать в аэропо́рт?",
+    "en": "Excuse me, how do I get to the airport?"
+   },
+   {
+    "ru": "Мы прое́хали ми́мо!",
+    "en": "We drove past it!"
+   }
+  ],
+  "note": ""
+ },
+ "d33w10": {
+  "ex": [
+   {
+    "ru": "Я подъезжа́ю, бу́ду че́рез пять мину́т.",
+    "en": "I'm nearly there, I'll be there in five minutes."
+   },
+   {
+    "ru": "Такси́ подъе́хало.",
+    "en": "The taxi is here."
+   }
+  ],
+  "note": "Write the hard sign: подъе́хать, подъезжа́ть (not подьехать)."
+ },
+ "d33w11": {
+  "ex": [
+   {
+    "ru": "Не проходи́те ми́мо!",
+    "en": "Don't walk past! (Stop and look!)"
+   },
+   {
+    "ru": "Он прошёл ми́мо меня́.",
+    "en": "He walked past me."
+   }
+  ],
+  "note": ""
+ },
+ "d33w12": {
+  "ex": [
+   {
+    "ru": "Перейди́те че́рез доро́гу.",
+    "en": "Cross the road."
+   },
+   {
+    "ru": "Уви́димся че́рез неде́лю.",
+    "en": "See you in a week."
+   }
+  ],
+  "note": ""
+ },
+ "d34w1": {
+  "ex": [
+   {
+    "ru": "В пе́рвый раз.",
+    "en": "For the first time."
+   },
+   {
+    "ru": "Во-пе́рвых…",
+    "en": "Firstly…"
+   }
+  ],
+  "note": ""
+ },
+ "d34w2": {
+  "ex": [
+   {
+    "ru": "Во-вторы́х…",
+    "en": "Secondly…"
+   },
+   {
+    "ru": "Второ́й эта́ж.",
+    "en": "Second floor."
+   }
+  ],
+  "note": ""
+ },
+ "d34w3": {
+  "ex": [
+   {
+    "ru": "Тре́тий раз.",
+    "en": "The third time."
+   },
+   {
+    "ru": "Ка́ждый тре́тий студе́нт.",
+    "en": "Every third student."
+   }
+  ],
+  "note": "тре́тий has its own endings: тре́тья (f), тре́тье (n), тре́тьего, тре́тьем."
+ },
+ "d34w4": {
+  "ex": [
+   {
+    "ru": "На четвёртом этаже́.",
+    "en": "On the fourth floor."
+   },
+   {
+    "ru": "Четвёртое ию́ля.",
+    "en": "The fourth of July."
+   }
+  ],
+  "note": ""
+ },
+ "d34w5": {
+  "ex": [
+   {
+    "ru": "Пя́тый эта́ж.",
+    "en": "Fifth floor."
+   },
+   {
+    "ru": "Уже́ пя́тый час.",
+    "en": "It's already past four. (the fifth hour)"
+   }
+  ],
+  "note": "пя́тый час = \"the 5th hour\" = between 4 and 5 o'clock. Russians really say this."
+ },
+ "d34w6": {
+  "ex": [
+   {
+    "ru": "Деся́тый класс.",
+    "en": "Tenth grade."
+   },
+   {
+    "ru": "Деся́того числа́.",
+    "en": "On the tenth."
+   }
+  ],
+  "note": ""
+ },
+ "d34w7": {
+  "ex": [
+   {
+    "ru": "В двадца́том ве́ке.",
+    "en": "In the twentieth century."
+   },
+   {
+    "ru": "Двадца́тое января́.",
+    "en": "The twentieth of January."
+   }
+  ],
+  "note": ""
+ },
+ "d34w8": {
+  "ex": [
+   {
+    "ru": "Како́е сего́дня число́?",
+    "en": "What's the date today?"
+   },
+   {
+    "ru": "Како́го числа́?",
+    "en": "On what date?"
+   }
+  ],
+  "note": "The answer to Како́е сего́дня число́? uses a neuter ordinal: Сего́дня пя́тое."
+ },
+ "d34w9": {
+  "ex": [
+   {
+    "ru": "В ма́е.",
+    "en": "In May."
+   },
+   {
+    "ru": "Пе́рвого января́.",
+    "en": "On the first of January."
+   }
+  ],
+  "note": "Months are written with a small letter: 5 ма́я, not Мая."
+ },
+ "d34w10": {
+  "ex": [
+   {
+    "ru": "С днём рожде́ния!",
+    "en": "Happy birthday!"
+   },
+   {
+    "ru": "Когда́ у тебя́ день рожде́ния?",
+    "en": "When is your birthday?"
+   }
+  ],
+  "note": ""
+ },
+ "d34w11": {
+  "ex": [
+   {
+    "ru": "После́дний раз.",
+    "en": "The last time."
+   },
+   {
+    "ru": "В после́днее вре́мя.",
+    "en": "Lately."
+   }
+  ],
+  "note": "после́дний = the final one. \"Last week\" (= the past one) is на про́шлой неде́ле, not после́дней."
+ },
+ "d34w12": {
+  "ex": [
+   {
+    "ru": "Сле́дующая остано́вка.",
+    "en": "The next stop."
+   },
+   {
+    "ru": "В сле́дующий раз.",
+    "en": "Next time."
+   }
+  ],
+  "note": ""
  }
 }

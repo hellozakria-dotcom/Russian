@@ -1,0 +1,2108 @@
+{
+ "id": 33,
+ "title": "Day 33",
+ "topic": "Motion verbs with под-, от-, про-, об- · bringing things and people",
+ "words": [
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "подходи́ть / подойти́",
+   "en": "to come up to · approach · suit",
+   "pic": "person_walking.png",
+   "note": "под- = up to, close to. + к + dative: Он подошёл ко мне. Also 'to suit': Э́тот цвет тебе́ подхо́дит.",
+   "id": "d33w1",
+   "table": {
+    "cols": [
+     "",
+     "подходи́ть (now)",
+     "подойти́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "подхожу́",
+      "подойду́"
+     ],
+     [
+      "ты",
+      "подхо́дишь",
+      "подойдёшь"
+     ],
+     [
+      "он / она́",
+      "подхо́дит",
+      "подойдёт"
+     ],
+     [
+      "мы",
+      "подхо́дим",
+      "подойдём"
+     ],
+     [
+      "вы",
+      "подхо́дите",
+      "подойдёте"
+     ],
+     [
+      "они́",
+      "подхо́дят",
+      "подойду́т"
+     ],
+     [
+      "past: он",
+      "подходи́л",
+      "подошёл"
+     ],
+     [
+      "past: она́",
+      "подходи́ла",
+      "подошла́"
+     ],
+     [
+      "past: они́",
+      "подходи́ли",
+      "подошли́"
+     ],
+     [
+      "command",
+      "подходи́(те)",
+      "подойди́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "come up / suit (in progress, often)",
+    "pf": "come up to (once)",
+    "ie": {
+     "ru": "Ко мне ча́сто подхо́дят тури́сты.",
+     "en": "Tourists often come up to me.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Он подошёл и спроси́л вре́мя.",
+     "en": "He came up and asked the time.",
+     "audio": null
+    },
+    "pair": [
+     "подходи́ть",
+     "подойти́"
+    ]
+   },
+   "pr": "pad-kha-DIT' / pa-dai-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Подойди́те ко мне по́сле ле́кции.",
+     "en": "Come and see me after the lecture.",
+     "audio": null
+    },
+    {
+     "ru": "Мне э́то подхо́дит.",
+     "en": "That works for me.",
+     "audio": null
+    }
+   ],
+   "tip": "подходи́ть has two jobs: \"come up to\" (подойти́ к + dative) and \"to suit\" (+ dative: Мне подхо́дит).",
+   "formAudio": {
+    "подходи́ть": null,
+    "подойти́": null,
+    "подхожу́": null,
+    "подойду́": null,
+    "подхо́дишь": null,
+    "подойдёшь": null,
+    "подхо́дит": null,
+    "подойдёт": null,
+    "подхо́дим": null,
+    "подойдём": null,
+    "подхо́дите": null,
+    "подойдёте": null,
+    "подхо́дят": null,
+    "подойду́т": null,
+    "подходи́л": null,
+    "подошёл": null,
+    "подходи́ла": null,
+    "подошла́": null,
+    "подходи́ли": null,
+    "подошли́": null,
+    "подходи́": null,
+    "подходи́те": null,
+    "подойди́": null,
+    "подойди́те": null
+   },
+   "photo": {
+    "id": "1758525588870-ca82753a98e8",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "отходи́ть / отойти́",
+   "en": "to step away · move away · depart",
+   "pic": "right_arrow.png",
+   "note": "от- = away from. + от + genitive: Отойди́ от окна́. По́езд отхо́дит в 10:00.",
+   "id": "d33w2",
+   "table": {
+    "cols": [
+     "",
+     "отходи́ть (now)",
+     "отойти́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "отхожу́",
+      "отойду́"
+     ],
+     [
+      "ты",
+      "отхо́дишь",
+      "отойдёшь"
+     ],
+     [
+      "он / она́",
+      "отхо́дит",
+      "отойдёт"
+     ],
+     [
+      "мы",
+      "отхо́дим",
+      "отойдём"
+     ],
+     [
+      "вы",
+      "отхо́дите",
+      "отойдёте"
+     ],
+     [
+      "они́",
+      "отхо́дят",
+      "отойду́т"
+     ],
+     [
+      "past: он",
+      "отходи́л",
+      "отошёл"
+     ],
+     [
+      "past: она́",
+      "отходи́ла",
+      "отошла́"
+     ],
+     [
+      "past: они́",
+      "отходи́ли",
+      "отошли́"
+     ],
+     [
+      "command",
+      "отходи́(те)",
+      "отойди́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "depart (timetable, in general)",
+    "pf": "step away (once)",
+    "ie": {
+     "ru": "По́езд отхо́дит в де́вять.",
+     "en": "The train leaves at nine.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Отойди́ от окна́!",
+     "en": "Step away from the window!",
+     "audio": null
+    },
+    "pair": [
+     "отходи́ть",
+     "отойти́"
+    ]
+   },
+   "pr": "at-kha-DIT' / a-tai-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Отойди́те, пожа́луйста.",
+     "en": "Step back, please.",
+     "audio": null
+    },
+    {
+     "ru": "По́езд отхо́дит че́рез пять мину́т.",
+     "en": "The train leaves in five minutes.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "отходи́ть": null,
+    "отойти́": null,
+    "отхожу́": null,
+    "отойду́": null,
+    "отхо́дишь": null,
+    "отойдёшь": null,
+    "отхо́дит": null,
+    "отойдёт": null,
+    "отхо́дим": null,
+    "отойдём": null,
+    "отхо́дите": null,
+    "отойдёте": null,
+    "отхо́дят": null,
+    "отойду́т": null,
+    "отходи́л": null,
+    "отошёл": null,
+    "отходи́ла": null,
+    "отошла́": null,
+    "отходи́ли": null,
+    "отошли́": null,
+    "отходи́": null,
+    "отходи́те": null,
+    "отойди́": null,
+    "отойди́те": null
+   },
+   "photo": {
+    "id": "1517216123561-40634dc087f6",
+    "by": "Matéo Broquedis"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "проходи́ть / пройти́",
+   "en": "to pass · go through · come in",
+   "pic": "door.png",
+   "note": "про- = through / past. Проходи́те! = Come in! Как пройти́ к вокза́лу? = How do I get to the station?",
+   "id": "d33w3",
+   "table": {
+    "cols": [
+     "",
+     "проходи́ть (now)",
+     "пройти́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "прохожу́",
+      "пройду́"
+     ],
+     [
+      "ты",
+      "прохо́дишь",
+      "пройдёшь"
+     ],
+     [
+      "он / она́",
+      "прохо́дит",
+      "пройдёт"
+     ],
+     [
+      "мы",
+      "прохо́дим",
+      "пройдём"
+     ],
+     [
+      "вы",
+      "прохо́дите",
+      "пройдёте"
+     ],
+     [
+      "они́",
+      "прохо́дят",
+      "пройду́т"
+     ],
+     [
+      "past: он",
+      "проходи́л",
+      "прошёл"
+     ],
+     [
+      "past: она́",
+      "проходи́ла",
+      "прошла́"
+     ],
+     [
+      "past: они́",
+      "проходи́ли",
+      "прошли́"
+     ],
+     [
+      "command",
+      "проходи́(те)",
+      "пройди́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "come in / pass (often, process)",
+    "pf": "get through / pass (once)",
+    "ie": {
+     "ru": "Проходи́те!",
+     "en": "Come in!",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Как пройти́ к вокза́лу?",
+     "en": "How do I get to the station?",
+     "audio": null
+    },
+    "pair": [
+     "проходи́ть",
+     "пройти́"
+    ]
+   },
+   "pr": "pra-kha-DIT' / prai-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Проходи́те, пожа́луйста!",
+     "en": "Come in, please!",
+     "audio": null
+    },
+    {
+     "ru": "Как пройти́ к метро́?",
+     "en": "How do I get to the metro?",
+     "audio": "2d1e94ef17.mp3"
+    },
+    {
+     "ru": "Всё прошло́ хорошо́.",
+     "en": "Everything went well.",
+     "audio": null
+    }
+   ],
+   "tip": "Проходи́те! is what a Russian host says at the door. It means \"come in / go through\".",
+   "formAudio": {
+    "проходи́ть": null,
+    "пройти́": null,
+    "прохожу́": null,
+    "пройду́": null,
+    "прохо́дишь": null,
+    "пройдёшь": null,
+    "прохо́дит": null,
+    "пройдёт": null,
+    "прохо́дим": null,
+    "пройдём": null,
+    "прохо́дите": null,
+    "пройдёте": null,
+    "прохо́дят": null,
+    "пройду́т": null,
+    "проходи́л": null,
+    "прошёл": null,
+    "проходи́ла": null,
+    "прошла́": null,
+    "проходи́ли": null,
+    "прошли́": null,
+    "проходи́": null,
+    "проходи́те": null,
+    "пройди́": null,
+    "пройди́те": null
+   },
+   "photo": {
+    "id": "1545009784-1cd5854f1570",
+    "by": "Joaquin Paz y Miño"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "обходи́ть / обойти́",
+   "en": "to go around",
+   "pic": "counterclockwise_arrows_button.png",
+   "note": "об- = around: обойти́ лу́жу = go around a puddle; обойти́ все магази́ны = go round all the shops.",
+   "id": "d33w4",
+   "table": {
+    "cols": [
+     "",
+     "обходи́ть (now)",
+     "обойти́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "обхожу́",
+      "обойду́"
+     ],
+     [
+      "ты",
+      "обхо́дишь",
+      "обойдёшь"
+     ],
+     [
+      "он / она́",
+      "обхо́дит",
+      "обойдёт"
+     ],
+     [
+      "мы",
+      "обхо́дим",
+      "обойдём"
+     ],
+     [
+      "вы",
+      "обхо́дите",
+      "обойдёте"
+     ],
+     [
+      "они́",
+      "обхо́дят",
+      "обойду́т"
+     ],
+     [
+      "past: он",
+      "обходи́л",
+      "обошёл"
+     ],
+     [
+      "past: она́",
+      "обходи́ла",
+      "обошла́"
+     ],
+     [
+      "past: они́",
+      "обходи́ли",
+      "обошли́"
+     ],
+     [
+      "command",
+      "обходи́(те)",
+      "обойди́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "go around (usually)",
+    "pf": "go around (once, completely)",
+    "ie": {
+     "ru": "Я всегда́ обхожу́ э́тот парк.",
+     "en": "I always go around this park.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Мы обошли́ весь го́род.",
+     "en": "We walked around the whole city.",
+     "audio": null
+    },
+    "pair": [
+     "обходи́ть",
+     "обойти́"
+    ]
+   },
+   "pr": "ab-kha-DIT' / a-bai-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Мы обошли́ все магази́ны.",
+     "en": "We went round all the shops.",
+     "audio": null
+    },
+    {
+     "ru": "Обойди́те здесь.",
+     "en": "Go around here.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "обходи́ть": null,
+    "обойти́": null,
+    "обхожу́": null,
+    "обойду́": null,
+    "обхо́дишь": null,
+    "обойдёшь": null,
+    "обхо́дит": null,
+    "обойдёт": null,
+    "обхо́дим": null,
+    "обойдём": null,
+    "обхо́дите": null,
+    "обойдёте": null,
+    "обхо́дят": null,
+    "обойду́т": null,
+    "обходи́л": null,
+    "обошёл": null,
+    "обходи́ла": null,
+    "обошла́": null,
+    "обходи́ли": null,
+    "обошли́": null,
+    "обходи́": null,
+    "обходи́те": null,
+    "обойди́": null,
+    "обойди́те": null
+   },
+   "photo": {
+    "id": "1755416943037-63e0dcb93ae4",
+    "by": "mark wang"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "приноси́ть / принести́",
+   "en": "to bring (carrying, on foot)",
+   "pic": "package.png",
+   "note": "при- + нести́: Принеси́, пожа́луйста, во́ду = Bring some water, please.",
+   "id": "d33w5",
+   "table": {
+    "cols": [
+     "",
+     "приноси́ть (now)",
+     "принести́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "приношу́",
+      "принесу́"
+     ],
+     [
+      "ты",
+      "прино́сишь",
+      "принесёшь"
+     ],
+     [
+      "он / она́",
+      "прино́сит",
+      "принесёт"
+     ],
+     [
+      "мы",
+      "прино́сим",
+      "принесём"
+     ],
+     [
+      "вы",
+      "прино́сите",
+      "принесёте"
+     ],
+     [
+      "они́",
+      "прино́сят",
+      "принесу́т"
+     ],
+     [
+      "past: он",
+      "приноси́л",
+      "принёс"
+     ],
+     [
+      "past: она́",
+      "приноси́ла",
+      "принесла́"
+     ],
+     [
+      "past: они́",
+      "приноси́ли",
+      "принесли́"
+     ],
+     [
+      "command",
+      "приноси́(те)",
+      "принеси́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "bring (often)",
+    "pf": "bring (once)",
+    "ie": {
+     "ru": "Он всегда́ прино́сит хлеб.",
+     "en": "He always brings bread.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Принеси́ во́ду, пожа́луйста.",
+     "en": "Bring some water, please.",
+     "audio": null
+    },
+    "pair": [
+     "приноси́ть",
+     "принести́"
+    ]
+   },
+   "pr": "pri-na-SIT' / pri-nis-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Принеси́те счёт, пожа́луйста.",
+     "en": "The bill, please.",
+     "audio": null
+    },
+    {
+     "ru": "Что тебе́ принести́?",
+     "en": "What can I bring you?",
+     "audio": null
+    }
+   ],
+   "tip": "Принеси́те счёт = the standard way to ask for the bill in a café.",
+   "formAudio": {
+    "приноси́ть": null,
+    "принести́": null,
+    "приношу́": null,
+    "принесу́": null,
+    "прино́сишь": null,
+    "принесёшь": null,
+    "прино́сит": null,
+    "принесёт": null,
+    "прино́сим": null,
+    "принесём": null,
+    "прино́сите": null,
+    "принесёте": null,
+    "прино́сят": null,
+    "принесу́т": null,
+    "приноси́л": null,
+    "принёс": null,
+    "приноси́ла": null,
+    "принесла́": null,
+    "приноси́ли": null,
+    "принесли́": null,
+    "приноси́": null,
+    "приноси́те": null,
+    "принеси́": null,
+    "принеси́те": null
+   },
+   "photo": {
+    "id": "1566576721346-d4a3b4eaeb55",
+    "by": "RoseBox"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "относи́ть / отнести́",
+   "en": "to take (something) somewhere · take away",
+   "pic": "envelope.png",
+   "note": "Я отнесу́ кни́гу в библиоте́ку = I'll take the book to the library.",
+   "id": "d33w6",
+   "table": {
+    "cols": [
+     "",
+     "относи́ть (now)",
+     "отнести́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "отношу́",
+      "отнесу́"
+     ],
+     [
+      "ты",
+      "отно́сишь",
+      "отнесёшь"
+     ],
+     [
+      "он / она́",
+      "отно́сит",
+      "отнесёт"
+     ],
+     [
+      "мы",
+      "отно́сим",
+      "отнесём"
+     ],
+     [
+      "вы",
+      "отно́сите",
+      "отнесёте"
+     ],
+     [
+      "они́",
+      "отно́сят",
+      "отнесу́т"
+     ],
+     [
+      "past: он",
+      "относи́л",
+      "отнёс"
+     ],
+     [
+      "past: она́",
+      "относи́ла",
+      "отнесла́"
+     ],
+     [
+      "past: они́",
+      "относи́ли",
+      "отнесли́"
+     ],
+     [
+      "command",
+      "относи́(те)",
+      "отнеси́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "take somewhere (often)",
+    "pf": "take somewhere (once)",
+    "ie": {
+     "ru": "Я обы́чно отношу́ кни́ги в библиоте́ку.",
+     "en": "I usually take the books to the library.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Я отнесу́ посу́ду на ку́хню.",
+     "en": "I'll take the dishes to the kitchen.",
+     "audio": null
+    },
+    "pair": [
+     "относи́ть",
+     "отнести́"
+    ]
+   },
+   "pr": "at-na-SIT' / at-nis-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Отнеси́ э́то ма́ме.",
+     "en": "Take this to mum.",
+     "audio": null
+    },
+    {
+     "ru": "Я отнесу́ посу́ду на ку́хню.",
+     "en": "I'll take the dishes to the kitchen.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "относи́ть": null,
+    "отнести́": null,
+    "отношу́": null,
+    "отнесу́": null,
+    "отно́сишь": null,
+    "отнесёшь": null,
+    "отно́сит": null,
+    "отнесёт": null,
+    "отно́сим": null,
+    "отнесём": null,
+    "отно́сите": null,
+    "отнесёте": null,
+    "отно́сят": null,
+    "отнесу́т": null,
+    "относи́л": null,
+    "отнёс": null,
+    "относи́ла": null,
+    "отнесла́": null,
+    "относи́ли": null,
+    "отнесли́": null,
+    "относи́": null,
+    "относи́те": null,
+    "отнеси́": null,
+    "отнеси́те": null
+   },
+   "photo": {
+    "id": "1603058817990-2b9a9abbce86",
+    "by": "Eilis Garvey"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "приводи́ть / привести́",
+   "en": "to bring (a person, on foot)",
+   "pic": "children_crossing.png",
+   "note": "привести́ дру́га = bring a friend (leading them). Приводи́ бра́та! = Bring your brother!",
+   "id": "d33w7",
+   "table": {
+    "cols": [
+     "",
+     "приводи́ть (now)",
+     "привести́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "привожу́",
+      "приведу́"
+     ],
+     [
+      "ты",
+      "приво́дишь",
+      "приведёшь"
+     ],
+     [
+      "он / она́",
+      "приво́дит",
+      "приведёт"
+     ],
+     [
+      "мы",
+      "приво́дим",
+      "приведём"
+     ],
+     [
+      "вы",
+      "приво́дите",
+      "приведёте"
+     ],
+     [
+      "они́",
+      "приво́дят",
+      "приведу́т"
+     ],
+     [
+      "past: он",
+      "приводи́л",
+      "привёл"
+     ],
+     [
+      "past: она́",
+      "приводи́ла",
+      "привела́"
+     ],
+     [
+      "past: они́",
+      "приводи́ли",
+      "привели́"
+     ],
+     [
+      "command",
+      "приводи́(те)",
+      "приведи́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "bring a person (often)",
+    "pf": "bring a person (once)",
+    "ie": {
+     "ru": "Он ча́сто приво́дит дру́зей.",
+     "en": "He often brings friends.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Мо́жно я приведу́ бра́та?",
+     "en": "Can I bring my brother?",
+     "audio": null
+    },
+    "pair": [
+     "приводи́ть",
+     "привести́"
+    ]
+   },
+   "pr": "pri-va-DIT' / pri-vis-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Приводи́ дру́зей!",
+     "en": "Bring your friends!",
+     "audio": null
+    },
+    {
+     "ru": "Я приведу́ бра́та.",
+     "en": "I'll bring my brother.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "приводи́ть": null,
+    "привести́": null,
+    "привожу́": null,
+    "приведу́": null,
+    "приво́дишь": null,
+    "приведёшь": null,
+    "приво́дит": null,
+    "приведёт": null,
+    "приво́дим": null,
+    "приведём": null,
+    "приво́дите": null,
+    "приведёте": null,
+    "приво́дят": null,
+    "приведу́т": null,
+    "приводи́л": null,
+    "привёл": null,
+    "приводи́ла": null,
+    "привела́": null,
+    "приводи́ли": null,
+    "привели́": null,
+    "приводи́": null,
+    "приводи́те": null,
+    "приведи́": null,
+    "приведи́те": null
+   },
+   "photo": {
+    "id": "1469989336803-8876b8443f06",
+    "by": "Jonas Weckschmied"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "привози́ть / привезти́",
+   "en": "to bring (by vehicle, from a trip)",
+   "pic": "delivery_truck.png",
+   "note": "Я привёз пода́рки из Ли́вии = I brought presents from Libya.",
+   "id": "d33w8",
+   "table": {
+    "cols": [
+     "",
+     "привози́ть (now)",
+     "привезти́ (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "привожу́",
+      "привезу́"
+     ],
+     [
+      "ты",
+      "приво́зишь",
+      "привезёшь"
+     ],
+     [
+      "он / она́",
+      "приво́зит",
+      "привезёт"
+     ],
+     [
+      "мы",
+      "приво́зим",
+      "привезём"
+     ],
+     [
+      "вы",
+      "приво́зите",
+      "привезёте"
+     ],
+     [
+      "они́",
+      "приво́зят",
+      "привезу́т"
+     ],
+     [
+      "past: он",
+      "привози́л",
+      "привёз"
+     ],
+     [
+      "past: она́",
+      "привози́ла",
+      "привезла́"
+     ],
+     [
+      "past: они́",
+      "привози́ли",
+      "привезли́"
+     ],
+     [
+      "command",
+      "привози́(те)",
+      "привези́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "bring from trips (often)",
+    "pf": "bring (once)",
+    "ie": {
+     "ru": "Па́па всегда́ приво́зит пода́рки.",
+     "en": "Dad always brings presents.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Я привёз тебе́ пода́рок.",
+     "en": "I brought you a present.",
+     "audio": null
+    },
+    "pair": [
+     "привози́ть",
+     "привезти́"
+    ]
+   },
+   "pr": "pri-va-ZIT' / pri-viz-TI",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Что ты привёз из Ли́вии?",
+     "en": "What did you bring from Libya?",
+     "audio": null
+    },
+    {
+     "ru": "Я привезу́ тебе́ пода́рок.",
+     "en": "I'll bring you a present.",
+     "audio": null
+    }
+   ],
+   "tip": "привезти́ is for things brought by transport or from a trip. Walking with it in your hands → принести́.",
+   "formAudio": {
+    "привози́ть": null,
+    "привезти́": null,
+    "привожу́": null,
+    "привезу́": null,
+    "приво́зишь": null,
+    "привезёшь": null,
+    "приво́зит": null,
+    "привезёт": null,
+    "приво́зим": null,
+    "привезём": null,
+    "приво́зите": null,
+    "привезёте": null,
+    "приво́зят": null,
+    "привезу́т": null,
+    "привози́л": null,
+    "привёз": null,
+    "привози́ла": null,
+    "привезла́": null,
+    "привози́ли": null,
+    "привезли́": null,
+    "привози́": null,
+    "привози́те": null,
+    "привези́": null,
+    "привези́те": null
+   },
+   "photo": {
+    "id": "1639743776498-987ad401f4e7",
+    "by": "Korng Sok"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "проезжа́ть / прое́хать",
+   "en": "to pass · drive past · go (some distance)",
+   "pic": "bus.png",
+   "note": "Мы прое́хали ста́нцию! = We missed the stop! Как прое́хать в центр? = How do I get to the centre?",
+   "id": "d33w9",
+   "table": {
+    "cols": [
+     "",
+     "проезжа́ть (now)",
+     "прое́хать (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "проезжа́ю",
+      "прое́ду"
+     ],
+     [
+      "ты",
+      "проезжа́ешь",
+      "прое́дешь"
+     ],
+     [
+      "он / она́",
+      "проезжа́ет",
+      "прое́дет"
+     ],
+     [
+      "мы",
+      "проезжа́ем",
+      "прое́дем"
+     ],
+     [
+      "вы",
+      "проезжа́ете",
+      "прое́дете"
+     ],
+     [
+      "они́",
+      "проезжа́ют",
+      "прое́дут"
+     ],
+     [
+      "past: он",
+      "проезжа́л",
+      "прое́хал"
+     ],
+     [
+      "past: она́",
+      "проезжа́ла",
+      "прое́хала"
+     ],
+     [
+      "past: они́",
+      "проезжа́ли",
+      "прое́хали"
+     ],
+     [
+      "command",
+      "проезжа́й(те)",
+      "проезжа́й(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "pass by (often, in progress)",
+    "pf": "pass / miss (once)",
+    "ie": {
+     "ru": "Мы проезжа́ем ми́мо музе́я.",
+     "en": "We're driving past the museum.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Мы прое́хали остано́вку!",
+     "en": "We missed the stop!",
+     "audio": null
+    },
+    "pair": [
+     "проезжа́ть",
+     "прое́хать"
+    ]
+   },
+   "pr": "pra-yez-ZHAT' / pra-YE-khat'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Скажи́те, как прое́хать в аэропо́рт?",
+     "en": "Excuse me, how do I get to the airport?",
+     "audio": null
+    },
+    {
+     "ru": "Мы прое́хали ми́мо!",
+     "en": "We drove past it!",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "проезжа́ть": null,
+    "прое́хать": null,
+    "проезжа́ю": null,
+    "прое́ду": null,
+    "проезжа́ешь": null,
+    "прое́дешь": null,
+    "проезжа́ет": null,
+    "прое́дет": null,
+    "проезжа́ем": null,
+    "прое́дем": null,
+    "проезжа́ете": null,
+    "прое́дете": null,
+    "проезжа́ют": null,
+    "прое́дут": null,
+    "проезжа́л": null,
+    "прое́хал": null,
+    "проезжа́ла": null,
+    "прое́хала": null,
+    "проезжа́ли": null,
+    "прое́хали": null,
+    "проезжа́й": null,
+    "проезжа́йте": null
+   },
+   "photo": {
+    "id": "1600198741448-fc40d918673a",
+    "by": "Neal Chopra"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "подъезжа́ть / подъе́хать",
+   "en": "to drive up to · arrive near",
+   "pic": "taxi.png",
+   "note": "Такси́ уже́ подъе́хало = The taxi is here. Note the hard sign: подъ-е́хать.",
+   "id": "d33w10",
+   "table": {
+    "cols": [
+     "",
+     "подъезжа́ть (now)",
+     "подъе́хать (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "подъезжа́ю",
+      "подъе́ду"
+     ],
+     [
+      "ты",
+      "подъезжа́ешь",
+      "подъе́дешь"
+     ],
+     [
+      "он / она́",
+      "подъезжа́ет",
+      "подъе́дет"
+     ],
+     [
+      "мы",
+      "подъезжа́ем",
+      "подъе́дем"
+     ],
+     [
+      "вы",
+      "подъезжа́ете",
+      "подъе́дете"
+     ],
+     [
+      "они́",
+      "подъезжа́ют",
+      "подъе́дут"
+     ],
+     [
+      "past: он",
+      "подъезжа́л",
+      "подъе́хал"
+     ],
+     [
+      "past: она́",
+      "подъезжа́ла",
+      "подъе́хала"
+     ],
+     [
+      "past: они́",
+      "подъезжа́ли",
+      "подъе́хали"
+     ],
+     [
+      "command",
+      "подъезжа́й(те)",
+      "подъезжа́й(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "be getting close (in progress)",
+    "pf": "arrive near (once)",
+    "ie": {
+     "ru": "Я подъезжа́ю.",
+     "en": "I'm nearly there.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Такси́ подъе́хало.",
+     "en": "The taxi is here.",
+     "audio": null
+    },
+    "pair": [
+     "подъезжа́ть",
+     "подъе́хать"
+    ]
+   },
+   "pr": "pa-dyez-ZHAT' / pa-DYE-khat'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я подъезжа́ю, бу́ду че́рез пять мину́т.",
+     "en": "I'm nearly there, I'll be there in five minutes.",
+     "audio": null
+    },
+    {
+     "ru": "Такси́ подъе́хало.",
+     "en": "The taxi is here.",
+     "audio": null
+    }
+   ],
+   "tip": "Write the hard sign: подъе́хать, подъезжа́ть (not подьехать).",
+   "formAudio": {
+    "подъезжа́ть": null,
+    "подъе́хать": null,
+    "подъезжа́ю": null,
+    "подъе́ду": null,
+    "подъезжа́ешь": null,
+    "подъе́дешь": null,
+    "подъезжа́ет": null,
+    "подъе́дет": null,
+    "подъезжа́ем": null,
+    "подъе́дем": null,
+    "подъезжа́ете": null,
+    "подъе́дете": null,
+    "подъезжа́ют": null,
+    "подъе́дут": null,
+    "подъезжа́л": null,
+    "подъе́хал": null,
+    "подъезжа́ла": null,
+    "подъе́хала": null,
+    "подъезжа́ли": null,
+    "подъе́хали": null,
+    "подъезжа́й": null,
+    "подъезжа́йте": null
+   },
+   "photo": {
+    "id": "1605194173943-9167005d9dfc",
+    "by": "Tim Hüfner"
+   }
+  },
+  {
+   "kind": "prep",
+   "g": "prep",
+   "ru": "ми́мо",
+   "en": "past (going by)",
+   "pic": "fast-forward_button.png",
+   "note": "ми́мо + genitive: Мы прошли́ ми́мо музе́я = We walked past the museum.",
+   "id": "d33w11",
+   "pr": "MI-ma",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Не проходи́те ми́мо!",
+     "en": "Don't walk past! (Stop and look!)",
+     "audio": null
+    },
+    {
+     "ru": "Он прошёл ми́мо меня́.",
+     "en": "He walked past me.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1534800891164-a1d96b5114e7",
+    "by": "Lachlan Gowen"
+   }
+  },
+  {
+   "kind": "prep",
+   "g": "prep",
+   "ru": "че́рез",
+   "en": "across · through",
+   "pic": "bridge_at_night.png",
+   "note": "че́рез + accusative: перейти́ че́рез у́лицу = cross the street. Also time: че́рез час = in an hour.",
+   "id": "d33w12",
+   "pr": "CHYE-ris",
+   "audio": "2b6ea6c312.mp3",
+   "use": [
+    {
+     "ru": "Перейди́те че́рез доро́гу.",
+     "en": "Cross the road.",
+     "audio": null
+    },
+    {
+     "ru": "Уви́димся че́рез неде́лю.",
+     "en": "See you in a week.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1522897048979-e407743f3603",
+    "by": "13on"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "h": "Prefixes give direction",
+   "lines": [
+    "You already know при- (arrive), у- (leave), в- (in), вы- (out), пере- (across), за- (drop in), до- (reach).",
+    "под- = up to, close to: подойти́ к две́ри.",
+    "от- = away from (a short distance): отойти́ от окна́.",
+    "про- = through or past: пройти́ ми́мо, прое́хать остано́вку.",
+    "об- = around: обойти́ дом."
+   ]
+  },
+  {
+   "h": "A prefix makes a normal aspect pair",
+   "lines": [
+    "With a prefix, the one-way verb becomes PERFECTIVE: идти́ → подойти́, нести́ → принести́, вести́ → привести́, везти́ → привезти́.",
+    "The any-way verb becomes IMPERFECTIVE: ходи́ть → подходи́ть, носи́ть → приноси́ть, води́ть → приводи́ть, вози́ть → привози́ть.",
+    "е́хать is special: прое́хать (pf.) / проезжа́ть (impf.), подъе́хать / подъезжа́ть."
+   ]
+  },
+  {
+   "h": "Bring: three verbs",
+   "lines": [
+    "принести́ = bring a THING, carrying it: принести́ во́ду.",
+    "привести́ = bring a PERSON, walking with them: привести́ дру́га.",
+    "привезти́ = bring by VEHICLE (or from a trip): привезти́ пода́рки из Ли́вии."
+   ]
+  },
+  {
+   "h": "Prepositions that go with them",
+   "lines": [
+    "подойти́ к + dative (к до́му, ко мне)",
+    "отойти́ от + genitive (от окна́)",
+    "пройти́ ми́мо + genitive (ми́мо музе́я)",
+    "перейти́ че́рез + accusative (че́рез у́лицу)"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Prefixes and their meaning",
+   "cols": [
+    "prefix",
+    "meaning",
+    "on foot (pf.)",
+    "by transport (pf.)"
+   ],
+   "rows": [
+    [
+     "при-",
+     "arrive",
+     "прийти́",
+     "прие́хать"
+    ],
+    [
+     "у-",
+     "leave",
+     "уйти́",
+     "уе́хать"
+    ],
+    [
+     "под-",
+     "come up to",
+     "подойти́",
+     "подъе́хать"
+    ],
+    [
+     "от-",
+     "move away",
+     "отойти́",
+     "отъе́хать"
+    ],
+    [
+     "про-",
+     "pass · go through",
+     "пройти́",
+     "прое́хать"
+    ],
+    [
+     "об-",
+     "go around",
+     "обойти́",
+     "объе́хать"
+    ],
+    [
+     "пере-",
+     "cross",
+     "перейти́",
+     "перее́хать"
+    ],
+    [
+     "в- / вы-",
+     "in / out",
+     "войти́ / вы́йти",
+     "въе́хать / вы́ехать"
+    ]
+   ]
+  },
+  {
+   "title": "Bring and take",
+   "cols": [
+    "",
+    "bring (pf. / impf.)",
+    "take away (pf. / impf.)"
+   ],
+   "rows": [
+    [
+     "a thing (carry)",
+     "принести́ / приноси́ть",
+     "отнести́ / относи́ть"
+    ],
+    [
+     "a person (lead)",
+     "привести́ / приводи́ть",
+     "отвести́ / отводи́ть"
+    ],
+    [
+     "by vehicle",
+     "привезти́ / привози́ть",
+     "отвезти́ / отвози́ть"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d33w1",
+   "ru": "Он подошёл ко мне и сказа́л: «Приве́т!»",
+   "en": "He came up to me and said, \"Hi!\"",
+   "pics": [
+    "person_walking.png",
+    "waving_hand.png"
+   ],
+   "why": [
+    "подойти́ к + dative = come up to someone."
+   ],
+   "id": "d33s1",
+   "pr": "on pa-da-SHOL ko mnye i ska-ZAL pri-VYET",
+   "audio": null,
+   "photo": {
+    "id": "1629274308341-4fc3a1cacb1f",
+    "by": "Josh Muller"
+   }
+  },
+  {
+   "word": "d33w1",
+   "ru": "Подойди́ сюда́, пожа́луйста.",
+   "en": "Come here, please.",
+   "pics": [
+    "person_walking.png",
+    "down_arrow.png"
+   ],
+   "why": [
+    "Подойди́ — the command."
+   ],
+   "id": "d33s2",
+   "pr": "pa-dai-DI syu-DA pa-ZHA-lus-ta",
+   "audio": null,
+   "photo": {
+    "id": "1636043832994-06a686c44fed",
+    "by": "Chuko Cribb"
+   }
+  },
+  {
+   "word": "d33w1",
+   "ru": "Э́та руба́шка тебе́ подхо́дит.",
+   "en": "This shirt suits you.",
+   "pics": [
+    "t-shirt.png",
+    "thumbs_up.png"
+   ],
+   "why": [
+    "подходи́ть + dative = to suit someone."
+   ],
+   "id": "d33s3",
+   "pr": "E-ta ru-BASH-ka ti-BYE pad-KHO-dit",
+   "audio": null,
+   "photo": {
+    "id": "1602810316693-3667c854239a",
+    "by": "Nimble Made"
+   }
+  },
+  {
+   "word": "d33w1",
+   "ru": "Когда́ вам подхо́дит?",
+   "en": "When suits you?",
+   "pics": [
+    "spiral_calendar.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "Very useful for making plans."
+   ],
+   "id": "d33s4",
+   "pr": "kag-DA vam pad-KHO-dit",
+   "audio": null,
+   "photo": {
+    "id": "1541140911322-98afe66ea6da",
+    "by": "Jess Bailey"
+   }
+  },
+  {
+   "word": "d33w2",
+   "ru": "Отойди́ от доро́ги!",
+   "en": "Step away from the road!",
+   "pics": [
+    "right_arrow.png",
+    "motorway.png"
+   ],
+   "why": [
+    "отойти́ от + genitive = move away from."
+   ],
+   "id": "d33s5",
+   "pr": "a-tai-DI ot da-RO-gi",
+   "audio": null,
+   "photo": {
+    "id": "1602951172321-fe0aa8865e6b",
+    "by": "Kathy"
+   }
+  },
+  {
+   "word": "d33w2",
+   "ru": "По́езд отхо́дит в де́сять часо́в.",
+   "en": "The train departs at ten o'clock.",
+   "pics": [
+    "train.png",
+    "num_10.png"
+   ],
+   "why": [
+    "отходи́ть — a train leaves the platform."
+   ],
+   "id": "d33s6",
+   "pr": "PO-yezt at-KHO-dit v DYE-syat' cha-SOF",
+   "audio": null,
+   "photo": {
+    "id": "1693572322416-9ea4b36482ce",
+    "by": "Alviansyah Kuswidyatama"
+   }
+  },
+  {
+   "word": "d33w3",
+   "ru": "Проходи́те, сади́тесь!",
+   "en": "Come in, sit down!",
+   "pics": [
+    "door.png",
+    "chair.png"
+   ],
+   "why": [
+    "Проходи́те = come in (said to guests)."
+   ],
+   "id": "d33s7",
+   "pr": "pra-kha-DI-tye sa-DI-tis'",
+   "audio": null,
+   "photo": {
+    "id": "1605774337664-7a846e9cdf17",
+    "by": "Katja Rooke"
+   }
+  },
+  {
+   "word": "d33w3",
+   "ru": "Скажи́те, как пройти́ к вокза́лу?",
+   "en": "Excuse me, how do I get to the station?",
+   "pics": [
+    "world_map.png",
+    "station.png"
+   ],
+   "why": [
+    "Как пройти́ к + dative? — on foot."
+   ],
+   "id": "d33s8",
+   "pr": "ska-ZHI-tye kak prai-TI k vak-ZA-lu",
+   "audio": null,
+   "photo": {
+    "id": "1532105956626-9569c03602f6",
+    "by": "Chris Yang"
+   }
+  },
+  {
+   "word": "d33w3",
+   "ru": "Вре́мя бы́стро прошло́.",
+   "en": "Time passed quickly.",
+   "pics": [
+    "hourglass_done.png",
+    "person_running.png"
+   ],
+   "why": [
+    "пройти́ — time passes too."
+   ],
+   "id": "d33s9",
+   "pr": "VRYE-mya BIHST-ra prash-LO",
+   "audio": null,
+   "photo": {
+    "id": "1582558008094-75a4f90a8553",
+    "by": "Roy Muz"
+   }
+  },
+  {
+   "word": "d33w3",
+   "ru": "Я прошёл ми́мо твоего́ до́ма.",
+   "en": "I walked past your house.",
+   "pics": [
+    "house.png",
+    "fast-forward_button.png"
+   ],
+   "why": [
+    "пройти́ ми́мо + genitive."
+   ],
+   "id": "d33s10",
+   "pr": "ya pra-SHOL MI-ma tva-ye-VO DO-ma",
+   "audio": null,
+   "photo": {
+    "id": "1510627489930-0c1b0bfb6785",
+    "by": "Gustavo Zambelli"
+   }
+  },
+  {
+   "word": "d33w4",
+   "ru": "Мы обошли́ весь го́род.",
+   "en": "We walked around the whole city.",
+   "pics": [
+    "counterclockwise_arrows_button.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "обойти́ = go around."
+   ],
+   "id": "d33s11",
+   "pr": "mih a-bash-LI vyes' GO-rat",
+   "audio": null,
+   "photo": {
+    "id": "1618769089518-e2e94ef970c0",
+    "by": "Patrick Federi"
+   }
+  },
+  {
+   "word": "d33w4",
+   "ru": "Обойди́ лу́жу!",
+   "en": "Go around the puddle!",
+   "pics": [
+    "counterclockwise_arrows_button.png",
+    "droplet.png"
+   ],
+   "why": [
+    "обойти́ + accusative (what you go around)."
+   ],
+   "id": "d33s12",
+   "pr": "a-bai-DI LU-zhu",
+   "audio": null,
+   "photo": {
+    "id": "1560782202-154b39d57ef2",
+    "by": "Matt Hoffman"
+   }
+  },
+  {
+   "word": "d33w5",
+   "ru": "Принеси́, пожа́луйста, во́ду.",
+   "en": "Bring some water, please.",
+   "pics": [
+    "package.png",
+    "glass_of_milk.png"
+   ],
+   "why": [
+    "принести́ — bring something, on foot."
+   ],
+   "id": "d33s13",
+   "pr": "pri-ni-SI pa-ZHA-lus-ta VO-du",
+   "audio": null,
+   "photo": {
+    "id": "1614887065001-06c958a7cddd",
+    "by": "Giorgio Trovato"
+   }
+  },
+  {
+   "word": "d33w5",
+   "ru": "Я принёс тебе́ пода́рок.",
+   "en": "I brought you a present.",
+   "pics": [
+    "wrapped_gift.png",
+    "package.png"
+   ],
+   "why": [
+    "принёс — past, masculine."
+   ],
+   "id": "d33s14",
+   "pr": "ya pri-NYOS ti-BYE pa-DA-rak",
+   "audio": null,
+   "photo": {
+    "id": "1635166304779-8ebcfe8e57bd",
+    "by": "Towfiqu barbhuiya"
+   }
+  },
+  {
+   "word": "d33w5",
+   "ru": "Официа́нт прино́сит меню́.",
+   "en": "The waiter brings the menu.",
+   "pics": [
+    "package.png",
+    "fork_and_knife_with_plate.png"
+   ],
+   "why": [
+    "прино́сит — present (impf.)."
+   ],
+   "id": "d33s15",
+   "pr": "a-fi-tsi-ANT pri-NO-sit mi-NYU",
+   "audio": null,
+   "photo": {
+    "id": "1588675646184-f5b0b0b0b2de",
+    "by": "Jessie McCall"
+   }
+  },
+  {
+   "word": "d33w6",
+   "ru": "Я отнесу́ кни́гу в библиоте́ку.",
+   "en": "I'll take the book to the library.",
+   "pics": [
+    "books.png",
+    "classical_building.png"
+   ],
+   "why": [
+    "отнести́ — take something somewhere and leave it."
+   ],
+   "id": "d33s16",
+   "pr": "ya at-ni-SU KNI-gu v bib-li-a-TYE-ku",
+   "audio": null,
+   "photo": {
+    "id": "1709924168698-620ea32c3488",
+    "by": "Jayanth Muppaneni"
+   }
+  },
+  {
+   "word": "d33w6",
+   "ru": "Отнеси́ таре́лки на ку́хню.",
+   "en": "Take the plates to the kitchen.",
+   "pics": [
+    "fork_and_knife_with_plate.png",
+    "envelope.png"
+   ],
+   "why": [
+    "Отнеси́ — command."
+   ],
+   "id": "d33s17",
+   "pr": "at-ni-SI ta-RYEL-ki na KUKH-nyu",
+   "audio": null,
+   "photo": {
+    "id": "1715690998809-11c2a60558fd",
+    "by": "Monika Borys"
+   }
+  },
+  {
+   "word": "d33w7",
+   "ru": "Мо́жно я приведу́ дру́га?",
+   "en": "Can I bring a friend?",
+   "pics": [
+    "children_crossing.png",
+    "people_hugging.png"
+   ],
+   "why": [
+    "привести́ — bring a person."
+   ],
+   "id": "d33s18",
+   "pr": "MOZH-na ya pri-vi-DU DRU-ga",
+   "audio": null,
+   "photo": {
+    "id": "1770887381710-68cb9ca12a91",
+    "by": "atelierbyvineeth"
+   }
+  },
+  {
+   "word": "d33w7",
+   "ru": "Оте́ц привёл сы́на в мече́ть.",
+   "en": "The father brought his son to the mosque.",
+   "pics": [
+    "children_crossing.png",
+    "mosque.png"
+   ],
+   "why": [
+    "привёл — past of привести́."
+   ],
+   "id": "d33s19",
+   "pr": "a-TYETS pri-VYOL SIH-na v mi-CHYET'",
+   "audio": null,
+   "photo": {
+    "id": "1635211058633-258a011b60df",
+    "by": "Levi Meir Clancy"
+   }
+  },
+  {
+   "word": "d33w8",
+   "ru": "Я привёз пода́рки из Ли́вии.",
+   "en": "I brought presents from Libya.",
+   "pics": [
+    "wrapped_gift.png",
+    "airplane.png"
+   ],
+   "why": [
+    "привезти́ — bring by transport / from a trip."
+   ],
+   "id": "d33s20",
+   "pr": "ya pri-VYOS pa-DAR-ki is LI-vi-i",
+   "audio": null,
+   "photo": {
+    "id": "1629218091978-f70a20a43aab",
+    "by": "Linus Mimietz"
+   }
+  },
+  {
+   "word": "d33w8",
+   "ru": "Что тебе́ привезти́?",
+   "en": "What should I bring you (from my trip)?",
+   "pics": [
+    "delivery_truck.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "Asked before a trip."
+   ],
+   "id": "d33s21",
+   "pr": "shto ti-BYE pri-viz-TI",
+   "audio": null,
+   "photo": {
+    "id": "1779364815236-923ed8e77f5d",
+    "by": "Jens Riesenberg"
+   }
+  },
+  {
+   "word": "d33w9",
+   "ru": "Мы прое́хали на́шу остано́вку!",
+   "en": "We missed our stop!",
+   "pics": [
+    "bus.png",
+    "bus_stop.png"
+   ],
+   "why": [
+    "прое́хать = go past (by transport)."
+   ],
+   "id": "d33s22",
+   "pr": "mih pra-YE-kha-li NA-shu as-ta-NOV-ku",
+   "audio": null,
+   "photo": {
+    "id": "1538054274783-71563ab54168",
+    "by": "Aleksandr Popov"
+   }
+  },
+  {
+   "word": "d33w9",
+   "ru": "Как прое́хать в центр?",
+   "en": "How do I get to the centre (by transport)?",
+   "pics": [
+    "bus.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "Как прое́хать… — by car / bus."
+   ],
+   "id": "d33s23",
+   "pr": "kak pra-YE-khat' v tsentr",
+   "audio": null,
+   "photo": {
+    "id": "1514355453671-d0164a278218",
+    "by": "Nathan Dumlao"
+   }
+  },
+  {
+   "word": "d33w10",
+   "ru": "Такси́ уже́ подъе́хало.",
+   "en": "The taxi has arrived.",
+   "pics": [
+    "taxi.png",
+    "check_mark_button.png"
+   ],
+   "why": [
+    "подъе́хать = drive up to."
+   ],
+   "id": "d33s24",
+   "pr": "tak-SI u-ZHE pa-DYE-kha-la",
+   "audio": null,
+   "photo": {
+    "id": "1628000726658-81c8beb93d46",
+    "by": "Evgenii Vasilenko"
+   }
+  },
+  {
+   "word": "d33w10",
+   "ru": "Я подъезжа́ю к до́му.",
+   "en": "I'm getting close to the house.",
+   "pics": [
+    "automobile.png",
+    "house.png"
+   ],
+   "why": [
+    "подъезжа́ть — present, in progress."
+   ],
+   "id": "d33s25",
+   "pr": "ya pa-dyez-ZHA-yu k DO-mu",
+   "audio": null,
+   "photo": {
+    "id": "1778961419897-2e3bb65d74b6",
+    "by": "Linus Belanger"
+   }
+  },
+  {
+   "word": "d33w11",
+   "ru": "Авто́бус прое́хал ми́мо.",
+   "en": "The bus drove past.",
+   "pics": [
+    "bus.png",
+    "fast-forward_button.png"
+   ],
+   "why": [
+    "ми́мо = past (without stopping)."
+   ],
+   "id": "d33s26",
+   "pr": "av-TO-bus pra-YE-khal MI-ma",
+   "audio": null,
+   "photo": {
+    "id": "1547886597-7e87e5288619",
+    "by": "CHUTTERSNAP"
+   }
+  },
+  {
+   "word": "d33w12",
+   "ru": "Мы перешли́ че́рез у́лицу.",
+   "en": "We crossed the street.",
+   "pics": [
+    "bridge_at_night.png",
+    "vertical_traffic_light.png"
+   ],
+   "why": [
+    "че́рез + accusative = across."
+   ],
+   "id": "d33s27",
+   "pr": "mih pi-rish-LI CHYE-ris U-li-tsu",
+   "audio": null,
+   "photo": {
+    "id": "1608487583634-0f31766e4cb1",
+    "by": "Chris Barbalis"
+   }
+  },
+  {
+   "word": "d33w12",
+   "ru": "Я приду́ че́рез час.",
+   "en": "I'll come in an hour.",
+   "pics": [
+    "hourglass_done.png",
+    "person_walking.png"
+   ],
+   "why": [
+    "че́рез + time = in (after)."
+   ],
+   "id": "d33s28",
+   "pr": "ya pri-DU CHYE-ris chas",
+   "audio": null,
+   "photo": {
+    "id": "1555255675-1d2d8db2d191",
+    "by": "Gaelle Marcel"
+   }
+  },
+  {
+   "mk": "Он подошёл {к|о} мне.",
+   "g": "x",
+   "case": "подойти́ к + dative",
+   "en": "He came up to me.",
+   "pics": [
+    "person_walking.png",
+    "waving_hand.png"
+   ],
+   "why": [
+    "к мне is hard to say, so Russian adds -о: ко мне."
+   ],
+   "id": "d33s29",
+   "ru": "Он подошёл ко мне.",
+   "pr": "on pa-da-SHOL ko mnye",
+   "audio": null,
+   "photo": {
+    "id": "1618729550526-631fd01ebaee",
+    "by": "Harshad Khandare"
+   }
+  },
+  {
+   "mk": "Отойди́ от {окн|а́}.",
+   "g": "n",
+   "case": "от + genitive",
+   "en": "Step away from the window.",
+   "pics": [
+    "right_arrow.png",
+    "window.png"
+   ],
+   "why": [
+    "от + genitive: окно́ → окна́."
+   ],
+   "id": "d33s30",
+   "ru": "Отойди́ от окна́.",
+   "pr": "a-tai-DI ot ak-NA",
+   "audio": null,
+   "photo": {
+    "id": "1564939973676-9da8d97e0e96",
+    "by": "Maxim Shklyaev"
+   }
+  },
+  {
+   "mk": "Мы прошли́ ми́мо {па́рк|а}.",
+   "g": "m",
+   "case": "ми́мо + genitive",
+   "en": "We walked past the park.",
+   "pics": [
+    "deciduous_tree.png",
+    "fast-forward_button.png"
+   ],
+   "why": [
+    "ми́мо + genitive: парк → па́рка."
+   ],
+   "id": "d33s31",
+   "ru": "Мы прошли́ ми́мо па́рка.",
+   "pr": "mih prash-LI MI-ma PAR-ka",
+   "audio": null,
+   "photo": {
+    "id": "1652487308763-4e9cee456d12",
+    "by": "GV Chana"
+   }
+  },
+  {
+   "mk": "Я перешёл че́рез {у́лиц|у}.",
+   "g": "f",
+   "case": "че́рез + accusative",
+   "en": "I crossed the street.",
+   "pics": [
+    "vertical_traffic_light.png",
+    "person_walking.png"
+   ],
+   "why": [
+    "че́рез + accusative: у́лица → у́лицу."
+   ],
+   "id": "d33s32",
+   "ru": "Я перешёл че́рез у́лицу.",
+   "pr": "ya pi-ri-SHOL CHYE-ris U-li-tsu",
+   "audio": null,
+   "photo": {
+    "id": "1677658121153-38c2152843fa",
+    "by": "Leo Okuyama"
+   }
+  }
+ ]
+}

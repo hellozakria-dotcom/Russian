@@ -1,0 +1,226 @@
+{
+ "id": 32,
+ "kind": "story",
+ "title": "Как я хожу́ и е́зжу",
+ "en": "How I get around",
+ "level": "A2",
+ "after": 32,
+ "pic": "Tram",
+ "sentences": [
+  {
+   "ru": "В Ри́ге я ча́сто хожу́ пешко́м.",
+   "en": "In Riga I often walk.",
+   "photo": {
+    "id": "1646588759583-75273d8fd070",
+    "by": "Sofija"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "На рабо́ту я е́зжу на трамва́е, а в университе́т хожу́ пешко́м.",
+   "en": "I go to work by tram, and I walk to the university.",
+   "photo": {
+    "id": "1620502259523-0951a1c96b98",
+    "by": "Adam Borkowski"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ка́ждую пя́тницу я хожу́ в мече́ть.",
+   "en": "Every Friday I go to the mosque.",
+   "photo": {
+    "id": "1761939998497-1be4fb369e0e",
+    "by": "Alim"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Сейча́с я иду́ домо́й и несу́ тяжёлую су́мку.",
+   "en": "Right now I'm walking home and carrying a heavy bag.",
+   "photo": {
+    "id": "1767409899586-4bd8db622d01",
+    "by": "Palina Kharlanovich"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Вдруг я ви́жу мой авто́бус и бегу́ на остано́вку.",
+   "en": "Suddenly I see my bus and run to the stop.",
+   "photo": {
+    "id": "1756020897176-8c381b24d276",
+    "by": "Kovács Aladár"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мой брат уме́ет води́ть маши́ну и ча́сто во́зит дру́зей.",
+   "en": "My brother can drive and often gives his friends rides.",
+   "photo": {
+    "id": "1611508106567-6218ae6c5f6a",
+    "by": "Mira Kireeva"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я ре́дко лета́ю, потому́ что биле́ты дороги́е.",
+   "en": "I rarely fly because tickets are expensive.",
+   "photo": {
+    "id": "1787260310851-668254cb5ec8",
+    "by": "Zoshua Colah"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Но ле́том я полечу́ домо́й, туда́ и обра́тно.",
+   "en": "But in summer I'll fly home, there and back.",
+   "photo": {
+    "id": "1543797414-a0c3ad076f7c",
+    "by": "@felirbe"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "машину": {
+   "w": "маши́ну",
+   "lemma": "маши́на",
+   "en": "car",
+   "info": "accusative"
+  },
+  "работу": {
+   "w": "рабо́ту",
+   "lemma": "рабо́та",
+   "en": "work",
+   "info": "на + accusative"
+  },
+  "хожу": {
+   "w": "хожу́",
+   "lemma": "ходи́ть",
+   "en": "(I) go (on foot, habit)"
+  },
+  "езжу": {
+   "w": "е́зжу",
+   "lemma": "е́здить",
+   "en": "(I) go (by transport, habit)"
+  },
+  "пешком": {
+   "w": "пешко́м",
+   "lemma": "пешко́м",
+   "en": "on foot"
+  },
+  "трамвае": {
+   "w": "трамва́е",
+   "lemma": "трамва́й",
+   "en": "tram",
+   "info": "на трамва́е = by tram"
+  },
+  "каждую": {
+   "w": "ка́ждую",
+   "lemma": "ка́ждый",
+   "en": "every",
+   "info": "accusative fem."
+  },
+  "пятницу": {
+   "w": "пя́тницу",
+   "lemma": "пя́тница",
+   "en": "Friday",
+   "info": "в пя́тницу"
+  },
+  "иду": {
+   "w": "иду́",
+   "lemma": "идти́",
+   "en": "(I) am going (now)"
+  },
+  "несу": {
+   "w": "несу́",
+   "lemma": "нести́",
+   "en": "(I) am carrying"
+  },
+  "тяжелую": {
+   "w": "тяжёлую",
+   "lemma": "тяжёлый",
+   "en": "heavy"
+  },
+  "сумку": {
+   "w": "су́мку",
+   "lemma": "су́мка",
+   "en": "bag"
+  },
+  "вдруг": {
+   "w": "вдруг",
+   "lemma": "вдруг",
+   "en": "suddenly"
+  },
+  "бегу": {
+   "w": "бегу́",
+   "lemma": "бежа́ть",
+   "en": "(I) run (now)"
+  },
+  "остановку": {
+   "w": "остано́вку",
+   "lemma": "остано́вка",
+   "en": "stop",
+   "info": "на + accusative"
+  },
+  "умеет": {
+   "w": "уме́ет",
+   "lemma": "уме́ть",
+   "en": "can (knows how)"
+  },
+  "водить": {
+   "w": "води́ть",
+   "lemma": "води́ть",
+   "en": "to drive"
+  },
+  "возит": {
+   "w": "во́зит",
+   "lemma": "вози́ть",
+   "en": "drives (people around)"
+  },
+  "друзей": {
+   "w": "дру́зей",
+   "lemma": "друг",
+   "en": "friends",
+   "info": "accusative plural"
+  },
+  "редко": {
+   "w": "ре́дко",
+   "lemma": "ре́дко",
+   "en": "rarely"
+  },
+  "летаю": {
+   "w": "лета́ю",
+   "lemma": "лета́ть",
+   "en": "(I) fly (in general)"
+  },
+  "билеты": {
+   "w": "биле́ты",
+   "lemma": "биле́т",
+   "en": "tickets"
+  },
+  "дорогие": {
+   "w": "дороги́е",
+   "lemma": "дорого́й",
+   "en": "expensive"
+  },
+  "полечу": {
+   "w": "полечу́",
+   "lemma": "полете́ть",
+   "en": "(I) will fly"
+  },
+  "туда": {
+   "w": "туда́",
+   "lemma": "туда́",
+   "en": "there"
+  },
+  "обратно": {
+   "w": "обра́тно",
+   "lemma": "обра́тно",
+   "en": "back"
+  }
+ },
+ "cover": {
+  "id": "1646588759583-75273d8fd070",
+  "by": "Sofija"
+ }
+}

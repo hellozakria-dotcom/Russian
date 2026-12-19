@@ -1,0 +1,251 @@
+{
+ "id": 33,
+ "kind": "story",
+ "title": "Го́сти",
+ "en": "Guests",
+ "level": "A2",
+ "after": 33,
+ "pic": "Wrapped gift",
+ "sentences": [
+  {
+   "ru": "В суббо́ту ко мне пришли́ го́сти.",
+   "en": "On Saturday some guests came to see me.",
+   "photo": {
+    "id": "1779107940287-3344f421a1a6",
+    "by": "Jonas Gerlach"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ахме́д привёл своего́ бра́та.",
+   "en": "Ahmed brought his brother.",
+   "photo": {
+    "id": "1767080661661-ab375ea46319",
+    "by": "Yishen Ji"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Они́ принесли́ торт и фру́кты.",
+   "en": "They brought a cake and fruit.",
+   "photo": {
+    "id": "1508736375612-66c03035c629",
+    "by": "Allen Rad"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "«Проходи́те, сади́тесь!» — сказа́л я.",
+   "en": "\"Come in, sit down!\" I said.",
+   "photo": {
+    "id": "1779078652921-44629ffbcd07",
+    "by": "Franco Debartolo"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ахме́д привёз мне пода́рок из Ту́рции.",
+   "en": "Ahmed brought me a present from Turkey.",
+   "photo": {
+    "id": "1575384043001-f37f48835528",
+    "by": "Superkitina"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "По́сле обе́да мы обошли́ весь Ста́рый го́род.",
+   "en": "After lunch we walked around the whole Old Town.",
+   "photo": {
+    "id": "1785062959223-b7d77eccf364",
+    "by": "Kristīne Kozaka"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мы прошли́ ми́мо собо́ра и перешли́ че́рез мост.",
+   "en": "We walked past the cathedral and crossed the bridge.",
+   "photo": {
+    "id": "1791887452216-407098b52249",
+    "by": "Beth Chobanova"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ве́чером к до́му подъе́хало такси́, и го́сти уе́хали.",
+   "en": "In the evening a taxi pulled up to the house and the guests left.",
+   "photo": {
+    "id": "1792999528930-cd826e64066a",
+    "by": "Hưng Phạm"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я отнёс посу́ду на ку́хню и лёг спать.",
+   "en": "I took the dishes to the kitchen and went to bed.",
+   "photo": {
+    "id": "1709891733205-094e35e1fd23",
+    "by": "Marc Pell"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "кухню": {
+   "w": "ку́хню",
+   "lemma": "ку́хня",
+   "en": "kitchen",
+   "info": "на + accusative"
+  },
+  "пришли": {
+   "w": "пришли́",
+   "lemma": "прийти́",
+   "en": "came"
+  },
+  "гости": {
+   "w": "го́сти",
+   "lemma": "гость",
+   "en": "guests"
+  },
+  "привел": {
+   "w": "привёл",
+   "lemma": "привести́",
+   "en": "brought (a person)"
+  },
+  "своего": {
+   "w": "своего́",
+   "lemma": "свой",
+   "en": "his (own)",
+   "info": "accusative"
+  },
+  "брата": {
+   "w": "бра́та",
+   "lemma": "брат",
+   "en": "brother",
+   "info": "accusative"
+  },
+  "принесли": {
+   "w": "принесли́",
+   "lemma": "принести́",
+   "en": "brought (carried)"
+  },
+  "торт": {
+   "w": "торт",
+   "lemma": "торт",
+   "en": "cake"
+  },
+  "фрукты": {
+   "w": "фру́кты",
+   "lemma": "фру́кты",
+   "en": "fruit"
+  },
+  "проходите": {
+   "w": "проходи́те",
+   "lemma": "проходи́ть",
+   "en": "come in!"
+  },
+  "садитесь": {
+   "w": "сади́тесь",
+   "lemma": "сади́ться",
+   "en": "sit down!"
+  },
+  "привез": {
+   "w": "привёз",
+   "lemma": "привезти́",
+   "en": "brought (from a trip)"
+  },
+  "подарок": {
+   "w": "пода́рок",
+   "lemma": "пода́рок",
+   "en": "present"
+  },
+  "турции": {
+   "w": "ту́рции",
+   "lemma": "Ту́рция",
+   "en": "Turkey",
+   "info": "из + genitive"
+  },
+  "обеда": {
+   "w": "обе́да",
+   "lemma": "обе́д",
+   "en": "lunch",
+   "info": "по́сле + genitive"
+  },
+  "обошли": {
+   "w": "обошли́",
+   "lemma": "обойти́",
+   "en": "walked around"
+  },
+  "старый": {
+   "w": "ста́рый",
+   "lemma": "ста́рый",
+   "en": "old",
+   "info": "Ста́рый го́род = Old Town"
+  },
+  "прошли": {
+   "w": "прошли́",
+   "lemma": "пройти́",
+   "en": "walked (past)"
+  },
+  "мимо": {
+   "w": "ми́мо",
+   "lemma": "ми́мо",
+   "en": "past"
+  },
+  "собора": {
+   "w": "собо́ра",
+   "lemma": "собо́р",
+   "en": "cathedral",
+   "info": "ми́мо + genitive"
+  },
+  "перешли": {
+   "w": "перешли́",
+   "lemma": "перейти́",
+   "en": "crossed"
+  },
+  "через": {
+   "w": "че́рез",
+   "lemma": "че́рез",
+   "en": "across"
+  },
+  "мост": {
+   "w": "мост",
+   "lemma": "мост",
+   "en": "bridge"
+  },
+  "подъехало": {
+   "w": "подъе́хало",
+   "lemma": "подъе́хать",
+   "en": "drove up"
+  },
+  "такси": {
+   "w": "такси́",
+   "lemma": "такси́",
+   "en": "taxi"
+  },
+  "уехали": {
+   "w": "уе́хали",
+   "lemma": "уе́хать",
+   "en": "left"
+  },
+  "отнес": {
+   "w": "отнёс",
+   "lemma": "отнести́",
+   "en": "took (to)"
+  },
+  "посуду": {
+   "w": "посу́ду",
+   "lemma": "посу́да",
+   "en": "dishes"
+  },
+  "лег": {
+   "w": "лёг",
+   "lemma": "лечь",
+   "en": "lay down",
+   "info": "лёг спать = went to bed"
+  }
+ },
+ "cover": {
+  "id": "1779107940287-3344f421a1a6",
+  "by": "Jonas Gerlach"
+ }
+}

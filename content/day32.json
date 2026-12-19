@@ -1,0 +1,1786 @@
+{
+ "id": 32,
+ "title": "Day 32",
+ "topic": "Going: идти́ or ходи́ть? Motion verbs — one way vs back and forth",
+ "words": [
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "ходи́ть",
+   "en": "to go (on foot) — regularly, there and back",
+   "pic": "person_walking.png",
+   "note": "Pair: идти́ = one trip, one direction, now. ходи́ть = habit, many trips, or there-and-back: Я хожу́ в мече́ть ка́ждую пя́тницу.",
+   "id": "d32w1",
+   "table": {
+    "cols": [
+     "",
+     "идти́ (one way · now)",
+     "ходи́ть (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "иду́",
+      "хожу́"
+     ],
+     [
+      "ты",
+      "идёшь",
+      "хо́дишь"
+     ],
+     [
+      "он / она́",
+      "идёт",
+      "хо́дит"
+     ],
+     [
+      "мы",
+      "идём",
+      "хо́дим"
+     ],
+     [
+      "вы",
+      "идёте",
+      "хо́дите"
+     ],
+     [
+      "они́",
+      "иду́т",
+      "хо́дят"
+     ],
+     [
+      "past: он",
+      "шёл",
+      "ходи́л"
+     ],
+     [
+      "past: она́",
+      "шла",
+      "ходи́ла"
+     ],
+     [
+      "past: они́",
+      "шли",
+      "ходи́ли"
+     ],
+     [
+      "command",
+      "иди́(те)",
+      "ходи́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "Not a perfective pair: ходи́ть is the \"any way\" partner of идти́. Both are imperfective. идти́ = one trip now; ходи́ть = habit or there and back. For \"set off once\" use пойти́."
+   },
+   "pr": "kha-DIT'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я хожу́ в спортза́л три ра́за в неде́лю.",
+     "en": "I go to the gym three times a week.",
+     "audio": null
+    },
+    {
+     "ru": "Ты ходи́л к врачу́?",
+     "en": "Did you go to the doctor?",
+     "audio": null
+    }
+   ],
+   "tip": "Past ходи́л = \"went and came back\": Я ходи́л в банк = I went to the bank (and I'm back now).",
+   "formAudio": {
+    "иду́": "c3b96fed2c.mp3",
+    "хожу́": null,
+    "идёшь": "9980dd716f.mp3",
+    "хо́дишь": null,
+    "идёт": "89cc893fbf.mp3",
+    "хо́дит": null,
+    "идём": "b0ee822b23.mp3",
+    "хо́дим": null,
+    "идёте": "d13c02cf4d.mp3",
+    "хо́дите": null,
+    "иду́т": "da720f29fd.mp3",
+    "хо́дят": null,
+    "шёл": "f94b5ead0f.mp3",
+    "ходи́л": null,
+    "шла": "cdd787dfb8.mp3",
+    "ходи́ла": null,
+    "шли": "b62cc21db2.mp3",
+    "ходи́ли": null,
+    "иди́": "8f2c6e400d.mp3",
+    "иди́те": "2899731ff6.mp3",
+    "ходи́": null,
+    "ходи́те": null
+   },
+   "photo": {
+    "id": "1526161672995-20609e0d1212",
+    "by": "Serhat Beyazkaya"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "е́здить",
+   "en": "to go (by transport) — regularly, there and back",
+   "pic": "bus.png",
+   "note": "Pair: е́хать = one trip now. е́здить = habit / there and back: Я е́зжу на рабо́ту на трамва́е.",
+   "id": "d32w2",
+   "table": {
+    "cols": [
+     "",
+     "е́хать (one way · now)",
+     "е́здить (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "е́ду",
+      "е́зжу"
+     ],
+     [
+      "ты",
+      "е́дешь",
+      "е́здишь"
+     ],
+     [
+      "он / она́",
+      "е́дет",
+      "е́здит"
+     ],
+     [
+      "мы",
+      "е́дем",
+      "е́здим"
+     ],
+     [
+      "вы",
+      "е́дете",
+      "е́здите"
+     ],
+     [
+      "они́",
+      "е́дут",
+      "е́здят"
+     ],
+     [
+      "past: он",
+      "е́хал",
+      "е́здил"
+     ],
+     [
+      "past: она́",
+      "е́хала",
+      "е́здила"
+     ],
+     [
+      "past: они́",
+      "е́хали",
+      "е́здили"
+     ],
+     [
+      "command",
+      "поезжа́й(те)",
+      "е́зди(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "Not a perfective pair: е́здить is the \"any way\" partner of е́хать. е́хать = one trip now; е́здить = habit or there and back. For \"set off once\" use пое́хать."
+   },
+   "pr": "YEZ-dit'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я е́зжу на рабо́ту на авто́бусе.",
+     "en": "I go to work by bus.",
+     "audio": null
+    },
+    {
+     "ru": "Мы е́здили на мо́ре.",
+     "en": "We went to the seaside.",
+     "audio": null
+    }
+   ],
+   "tip": "я е́зжу (д → ж), but ты е́здишь, он е́здит.",
+   "formAudio": {
+    "е́ду": "616fa45aad.mp3",
+    "е́зжу": null,
+    "е́дешь": "010db4d457.mp3",
+    "е́здишь": null,
+    "е́дет": "44584c97f7.mp3",
+    "е́здит": null,
+    "е́дем": "476a1f2f9b.mp3",
+    "е́здим": null,
+    "е́дете": "2a5ac7d547.mp3",
+    "е́здите": null,
+    "е́дут": "6ad5c43ff7.mp3",
+    "е́здят": null,
+    "е́хал": "1b88150413.mp3",
+    "е́здил": null,
+    "е́хала": "c3c4fdc4a2.mp3",
+    "е́здила": null,
+    "е́хали": "34bf91c7d5.mp3",
+    "е́здили": null,
+    "поезжа́й": "4896b34dd2.mp3",
+    "поезжа́йте": "eca76e2846.mp3",
+    "е́зди": null
+   },
+   "photo": {
+    "id": "1520442922418-8211a6fe605c",
+    "by": "Pau Casals"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "лета́ть",
+   "en": "to fly — regularly, there and back",
+   "pic": "airplane.png",
+   "note": "Pair: лете́ть = one flight now. лета́ть = in general / often: Пти́цы лета́ют. Я ча́сто лета́ю в Ту́рцию.",
+   "id": "d32w3",
+   "table": {
+    "cols": [
+     "",
+     "лете́ть (one way · now)",
+     "лета́ть (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "лечу́",
+      "лета́ю"
+     ],
+     [
+      "ты",
+      "лети́шь",
+      "лета́ешь"
+     ],
+     [
+      "он / она́",
+      "лети́т",
+      "лета́ет"
+     ],
+     [
+      "мы",
+      "лети́м",
+      "лета́ем"
+     ],
+     [
+      "вы",
+      "лети́те",
+      "лета́ете"
+     ],
+     [
+      "они́",
+      "летя́т",
+      "лета́ют"
+     ],
+     [
+      "past: он",
+      "лете́л",
+      "лета́л"
+     ],
+     [
+      "past: она́",
+      "лете́ла",
+      "лета́ла"
+     ],
+     [
+      "past: они́",
+      "лете́ли",
+      "лета́ли"
+     ],
+     [
+      "command",
+      "лети́(те)",
+      "лета́й(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "Not a perfective pair: лета́ть is the \"any way\" partner of лете́ть. For \"fly off once\" use полете́ть."
+   },
+   "pr": "li-TAT'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я не люблю́ лета́ть.",
+     "en": "I don't like flying.",
+     "audio": null
+    },
+    {
+     "ru": "Как ча́сто ты лета́ешь домо́й?",
+     "en": "How often do you fly home?",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "лечу́": "439c0d7981.mp3",
+    "лета́ю": null,
+    "лети́шь": "971d0be5ca.mp3",
+    "лета́ешь": null,
+    "лети́т": "adf7194963.mp3",
+    "лета́ет": null,
+    "лети́м": "1253b13fb9.mp3",
+    "лета́ем": null,
+    "лети́те": "e75c3e166e.mp3",
+    "лета́ете": null,
+    "летя́т": "6b90c15512.mp3",
+    "лета́ют": null,
+    "лете́л": "5401b11218.mp3",
+    "лета́л": null,
+    "лете́ла": "9b1d825454.mp3",
+    "лета́ла": null,
+    "лете́ли": "07a0db89d8.mp3",
+    "лета́ли": null,
+    "лети́": "e1ce418296.mp3",
+    "лета́й": null,
+    "лета́йте": null
+   },
+   "photo": {
+    "id": "1517999349371-c43520457b23",
+    "by": "Sacha Verheij"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "бежа́ть",
+   "en": "to run (one way, now)",
+   "pic": "person_running.png",
+   "note": "Pair: бе́гать = run in general / jog: Я бе́гаю по утра́м. But: Я бегу́ на авто́бус! (rushing now)",
+   "id": "d32w4",
+   "table": {
+    "cols": [
+     "",
+     "бежа́ть (one way · now)",
+     "бе́гать (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "бегу́",
+      "бе́гаю"
+     ],
+     [
+      "ты",
+      "бежи́шь",
+      "бе́гаешь"
+     ],
+     [
+      "он / она́",
+      "бежи́т",
+      "бе́гает"
+     ],
+     [
+      "мы",
+      "бежи́м",
+      "бе́гаем"
+     ],
+     [
+      "вы",
+      "бежи́те",
+      "бе́гаете"
+     ],
+     [
+      "они́",
+      "бегу́т",
+      "бе́гают"
+     ],
+     [
+      "past: он",
+      "бежа́л",
+      "бе́гал"
+     ],
+     [
+      "past: она́",
+      "бежа́ла",
+      "бе́гала"
+     ],
+     [
+      "past: они́",
+      "бежа́ли",
+      "бе́гали"
+     ],
+     [
+      "command",
+      "беги́(те)",
+      "бе́гай(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "бежа́ть is the \"one way\" partner of бе́гать (both imperfective). For \"start running\" use побежа́ть."
+   },
+   "pr": "bi-ZHAT'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я бегу́!",
+     "en": "I'm coming! (rushing)",
+     "audio": null
+    },
+    {
+     "ru": "Беги́!",
+     "en": "Run!",
+     "audio": null
+    }
+   ],
+   "tip": "бежа́ть is irregular: бегу́, бежи́шь, бежи́т, бежи́м, бежи́те, бегу́т.",
+   "formAudio": {
+    "бегу́": null,
+    "бе́гаю": null,
+    "бежи́шь": null,
+    "бе́гаешь": null,
+    "бежи́т": null,
+    "бе́гает": null,
+    "бежи́м": null,
+    "бе́гаем": null,
+    "бежи́те": null,
+    "бе́гаете": null,
+    "бегу́т": null,
+    "бе́гают": null,
+    "бежа́л": null,
+    "бе́гал": null,
+    "бежа́ла": null,
+    "бе́гала": null,
+    "бежа́ли": null,
+    "бе́гали": null,
+    "беги́": null,
+    "беги́те": null,
+    "бе́гай": null,
+    "бе́гайте": null
+   },
+   "photo": {
+    "id": "1652447198049-d70d2b77ddb1",
+    "by": "Nick Gosset"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "плыть",
+   "en": "to swim · sail (one way, now)",
+   "pic": "sailboat.png",
+   "note": "Pair: пла́вать = swim in general: Я уме́ю пла́вать. плыть = now, towards a goal: Ло́дка плывёт к бе́регу.",
+   "id": "d32w5",
+   "table": {
+    "cols": [
+     "",
+     "плыть (one way · now)",
+     "пла́вать (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "плыву́",
+      "пла́ваю"
+     ],
+     [
+      "ты",
+      "плывёшь",
+      "пла́ваешь"
+     ],
+     [
+      "он / она́",
+      "плывёт",
+      "пла́вает"
+     ],
+     [
+      "мы",
+      "плывём",
+      "пла́ваем"
+     ],
+     [
+      "вы",
+      "плывёте",
+      "пла́ваете"
+     ],
+     [
+      "они́",
+      "плыву́т",
+      "пла́вают"
+     ],
+     [
+      "past: он",
+      "плыл",
+      "пла́вал"
+     ],
+     [
+      "past: она́",
+      "плыла́",
+      "пла́вала"
+     ],
+     [
+      "past: они́",
+      "плы́ли",
+      "пла́вали"
+     ],
+     [
+      "command",
+      "плыви́(те)",
+      "пла́вай(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "плыть is the \"one way\" partner of пла́вать (both imperfective). For \"swim off\" use поплы́ть."
+   },
+   "pr": "pliht'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Плыви́ к бе́регу!",
+     "en": "Swim to the shore!",
+     "audio": null
+    },
+    {
+     "ru": "Ло́дка плывёт.",
+     "en": "The boat is sailing.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "плыву́": null,
+    "пла́ваю": null,
+    "плывёшь": null,
+    "пла́ваешь": null,
+    "плывёт": null,
+    "пла́вает": null,
+    "плывём": null,
+    "пла́ваем": null,
+    "плывёте": null,
+    "пла́ваете": null,
+    "плыву́т": null,
+    "пла́вают": null,
+    "плыл": null,
+    "пла́вал": null,
+    "плыла́": null,
+    "пла́вала": null,
+    "плы́ли": null,
+    "пла́вали": null,
+    "плыви́": null,
+    "плыви́те": null,
+    "пла́вай": null,
+    "пла́вайте": null
+   },
+   "photo": {
+    "id": "1678687974700-bfa0518bbc87",
+    "by": "Евгений Шевченко"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "нести́ / носи́ть",
+   "en": "to carry (on foot)",
+   "pic": "shopping_bags.png",
+   "note": "нести́ = carrying now, one way: Я несу́ су́мку. носи́ть = carry often (and also 'to wear').",
+   "id": "d32w6",
+   "table": {
+    "cols": [
+     "",
+     "нести́ (one way · now)",
+     "носи́ть (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "несу́",
+      "ношу́"
+     ],
+     [
+      "ты",
+      "несёшь",
+      "но́сишь"
+     ],
+     [
+      "он / она́",
+      "несёт",
+      "но́сит"
+     ],
+     [
+      "мы",
+      "несём",
+      "но́сим"
+     ],
+     [
+      "вы",
+      "несёте",
+      "но́сите"
+     ],
+     [
+      "они́",
+      "несу́т",
+      "но́сят"
+     ],
+     [
+      "past: он",
+      "нёс",
+      "носи́л"
+     ],
+     [
+      "past: она́",
+      "несла́",
+      "носи́ла"
+     ],
+     [
+      "past: они́",
+      "несли́",
+      "носи́ли"
+     ],
+     [
+      "command",
+      "неси́(те)",
+      "носи́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "нести́ (one way, now) and носи́ть (habit) are both imperfective. The perfective for \"take / carry off once\" is понести́; with a prefix you get pairs like принести́ / приноси́ть."
+   },
+   "pr": "nis-TI / na-SIT'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Что ты несёшь?",
+     "en": "What are you carrying?",
+     "audio": null
+    },
+    {
+     "ru": "Дава́й я понесу́.",
+     "en": "Let me carry it.",
+     "audio": null
+    }
+   ],
+   "tip": "носи́ть also means \"to wear\": Он но́сит очки́ = He wears glasses.",
+   "formAudio": {
+    "несу́": null,
+    "ношу́": "5742c49371.mp3",
+    "несёшь": null,
+    "но́сишь": "1115979eab.mp3",
+    "несёт": null,
+    "но́сит": "fba2ddf70d.mp3",
+    "несём": null,
+    "но́сим": "5a4c3b44e7.mp3",
+    "несёте": null,
+    "но́сите": "390c31c6dc.mp3",
+    "несу́т": null,
+    "но́сят": "0ee8efa8c4.mp3",
+    "нёс": null,
+    "носи́л": null,
+    "несла́": null,
+    "носи́ла": null,
+    "несли́": null,
+    "носи́ли": null,
+    "неси́": null,
+    "неси́те": null,
+    "носи́": null,
+    "носи́те": null
+   },
+   "photo": {
+    "id": "1769966146263-d8553a57dca1",
+    "by": "Pritish Dutta"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "вести́ / води́ть",
+   "en": "to lead · take (someone on foot) · to drive",
+   "pic": "children_crossing.png",
+   "note": "Я веду́ сы́на в шко́лу (now). Я ка́ждый день вожу́ сы́на в шко́лу. води́ть маши́ну = to drive a car.",
+   "id": "d32w7",
+   "table": {
+    "cols": [
+     "",
+     "вести́ (one way · now)",
+     "води́ть (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "веду́",
+      "вожу́"
+     ],
+     [
+      "ты",
+      "ведёшь",
+      "во́дишь"
+     ],
+     [
+      "он / она́",
+      "ведёт",
+      "во́дит"
+     ],
+     [
+      "мы",
+      "ведём",
+      "во́дим"
+     ],
+     [
+      "вы",
+      "ведёте",
+      "во́дите"
+     ],
+     [
+      "они́",
+      "веду́т",
+      "во́дят"
+     ],
+     [
+      "past: он",
+      "вёл",
+      "води́л"
+     ],
+     [
+      "past: она́",
+      "вела́",
+      "води́ла"
+     ],
+     [
+      "past: они́",
+      "вели́",
+      "води́ли"
+     ],
+     [
+      "command",
+      "веди́(те)",
+      "води́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "вести́ (one way, now) and води́ть (habit, and \"drive a car\") are both imperfective. With a prefix: привести́ / приводи́ть."
+   },
+   "pr": "vis-TI / va-DIT'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты во́дишь маши́ну?",
+     "en": "Do you drive?",
+     "audio": null
+    },
+    {
+     "ru": "Я веду́ дете́й в парк.",
+     "en": "I'm taking the kids to the park.",
+     "audio": null
+    }
+   ],
+   "tip": "вести́ also means \"to lead / run\": вести́ уро́к = to teach a class.",
+   "formAudio": {
+    "веду́": null,
+    "вожу́": null,
+    "ведёшь": null,
+    "во́дишь": null,
+    "ведёт": null,
+    "во́дит": null,
+    "ведём": null,
+    "во́дим": null,
+    "ведёте": null,
+    "во́дите": null,
+    "веду́т": null,
+    "во́дят": null,
+    "вёл": null,
+    "води́л": null,
+    "вела́": null,
+    "води́ла": null,
+    "вели́": null,
+    "води́ли": null,
+    "веди́": null,
+    "веди́те": null,
+    "води́": null,
+    "води́те": null
+   },
+   "photo": {
+    "id": "1503160814947-656030efef06",
+    "by": "Sabine van Straaten"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "везти́ / вози́ть",
+   "en": "to take · transport (by vehicle)",
+   "pic": "delivery_truck.png",
+   "note": "Такси́ везёт нас в аэропо́рт (now). Па́па во́зит дете́й в шко́лу (regularly).",
+   "id": "d32w8",
+   "table": {
+    "cols": [
+     "",
+     "везти́ (one way · now)",
+     "вози́ть (habit · any way)"
+    ],
+    "rows": [
+     [
+      "я",
+      "везу́",
+      "вожу́"
+     ],
+     [
+      "ты",
+      "везёшь",
+      "во́зишь"
+     ],
+     [
+      "он / она́",
+      "везёт",
+      "во́зит"
+     ],
+     [
+      "мы",
+      "везём",
+      "во́зим"
+     ],
+     [
+      "вы",
+      "везёте",
+      "во́зите"
+     ],
+     [
+      "они́",
+      "везу́т",
+      "во́зят"
+     ],
+     [
+      "past: он",
+      "вёз",
+      "вози́л"
+     ],
+     [
+      "past: она́",
+      "везла́",
+      "вози́ла"
+     ],
+     [
+      "past: они́",
+      "везли́",
+      "вози́ли"
+     ],
+     [
+      "command",
+      "вези́(те)",
+      "вози́(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "one": "везти́ (one way, now) and вози́ть (habit) are both imperfective. With a prefix: привезти́ / привози́ть."
+   },
+   "pr": "viz-TI / va-ZIT'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Куда́ вы нас везёте?",
+     "en": "Where are you taking us?",
+     "audio": null
+    },
+    {
+     "ru": "Он во́зит дете́й в шко́лу.",
+     "en": "He drives the children to school.",
+     "audio": null
+    }
+   ],
+   "formAudio": {
+    "везу́": null,
+    "вожу́": null,
+    "везёшь": null,
+    "во́зишь": null,
+    "везёт": null,
+    "во́зит": null,
+    "везём": null,
+    "во́зим": null,
+    "везёте": null,
+    "во́зите": null,
+    "везу́т": null,
+    "во́зят": null,
+    "вёз": null,
+    "вози́л": null,
+    "везла́": null,
+    "вози́ла": null,
+    "везли́": null,
+    "вози́ли": null,
+    "вези́": null,
+    "вези́те": null,
+    "вози́": null,
+    "вози́те": null
+   },
+   "photo": {
+    "id": "1616432043562-3671ea2e5242",
+    "by": "Caleb Ruiter"
+   }
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "пешко́м",
+   "en": "on foot",
+   "pic": "footprints.png",
+   "note": "идти́ / ходи́ть пешко́м = to walk (not by transport).",
+   "id": "d32w9",
+   "pr": "pish-KOM",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Пойдём пешко́м!",
+     "en": "Let's walk!",
+     "audio": null
+    },
+    {
+     "ru": "Я хожу́ на рабо́ту пешко́м.",
+     "en": "I walk to work.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1623524106230-a172ffbb3769",
+    "by": "Veikko Venemies"
+   }
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "ча́сто",
+   "en": "often",
+   "pic": "repeat_button.png",
+   "note": "A habit word → use ходи́ть, е́здить, лета́ть: Я ча́сто хожу́ в парк.",
+   "id": "d32w10",
+   "pr": "CHAS-ta",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я ча́сто об э́том ду́маю.",
+     "en": "I often think about it.",
+     "audio": null
+    },
+    {
+     "ru": "Как ча́сто?",
+     "en": "How often?",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "ре́дко",
+   "en": "rarely",
+   "pic": "snail.png",
+   "note": "Я ре́дко е́зжу на такси́ = I rarely take a taxi.",
+   "id": "d32w11",
+   "pr": "RYED-ka",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я ре́дко боле́ю.",
+     "en": "I rarely get ill.",
+     "audio": null
+    },
+    {
+     "ru": "Мы ре́дко ви́димся.",
+     "en": "We rarely see each other.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "обра́тно",
+   "en": "back (return)",
+   "pic": "left_arrow.png",
+   "note": "туда́ и обра́тно = there and back. биле́т туда́ и обра́тно = return ticket.",
+   "id": "d32w12",
+   "pr": "ab-RAT-na",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я ско́ро верну́сь обра́тно.",
+     "en": "I'll be back soon.",
+     "audio": null
+    },
+    {
+     "ru": "Биле́т туда́ и обра́тно, пожа́луйста.",
+     "en": "A return ticket, please.",
+     "audio": null
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "h": "Two verbs for every kind of going",
+   "lines": [
+    "Russian has PAIRS of motion verbs, both imperfective.",
+    "ONE WAY (now, one trip, one direction): идти́, е́хать, лете́ть, бежа́ть, плыть, нести́, вести́, везти́.",
+    "ANY WAY (habit, ability, back and forth, there and back): ходи́ть, е́здить, лета́ть, бе́гать, пла́вать, носи́ть, води́ть, вози́ть."
+   ]
+  },
+  {
+   "h": "How to choose",
+   "lines": [
+    "Right now, going somewhere → one-way verb: Я иду́ в магази́н.",
+    "Habit (ча́сто, ка́ждый день, обы́чно, ре́дко) → any-way verb: Я ча́сто хожу́ в магази́н.",
+    "Ability or in general → any-way verb: Он хорошо́ пла́вает. Пти́цы лета́ют.",
+    "Past round trip (went and came back) → any-way verb: Вчера́ я ходи́л в банк = Yesterday I went to the bank."
+   ]
+  },
+  {
+   "h": "Foot or transport?",
+   "lines": [
+    "идти́ / ходи́ть = on foot (or a bus/train 'goes': Авто́бус идёт).",
+    "е́хать / е́здить = by any vehicle: на авто́бусе, на маши́не, на по́езде.",
+    "Inside a city you can say both, but if it's far or by transport, use е́хать."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Motion verb pairs",
+   "cols": [
+    "",
+    "one way · now",
+    "any way · habit"
+   ],
+   "rows": [
+    [
+     "go on foot",
+     "идти́ — иду́, идёшь",
+     "ходи́ть — хожу́, хо́дишь"
+    ],
+    [
+     "go by transport",
+     "е́хать — е́ду, е́дешь",
+     "е́здить — е́зжу, е́здишь"
+    ],
+    [
+     "fly",
+     "лете́ть — лечу́, лети́шь",
+     "лета́ть — лета́ю, лета́ешь"
+    ],
+    [
+     "run",
+     "бежа́ть — бегу́, бежи́шь",
+     "бе́гать — бе́гаю, бе́гаешь"
+    ],
+    [
+     "swim · sail",
+     "плыть — плыву́, плывёшь",
+     "пла́вать — пла́ваю, пла́ваешь"
+    ],
+    [
+     "carry",
+     "нести́ — несу́, несёшь",
+     "носи́ть — ношу́, но́сишь"
+    ],
+    [
+     "lead · take",
+     "вести́ — веду́, ведёшь",
+     "води́ть — вожу́, во́дишь"
+    ],
+    [
+     "transport",
+     "везти́ — везу́, везёшь",
+     "вози́ть — вожу́, во́зишь"
+    ]
+   ]
+  },
+  {
+   "title": "Past tense",
+   "cols": [
+    "",
+    "он",
+    "она́",
+    "они́"
+   ],
+   "rows": [
+    [
+     "идти́",
+     "шёл",
+     "шла",
+     "шли"
+    ],
+    [
+     "ходи́ть",
+     "ходи́л",
+     "ходи́ла",
+     "ходи́ли"
+    ],
+    [
+     "нести́",
+     "нёс",
+     "несла́",
+     "несли́"
+    ],
+    [
+     "вести́",
+     "вёл",
+     "вела́",
+     "вели́"
+    ],
+    [
+     "везти́",
+     "вёз",
+     "везла́",
+     "везли́"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d32w1",
+   "ru": "Я хожу́ в мече́ть ка́ждую пя́тницу.",
+   "en": "I go to the mosque every Friday.",
+   "pics": [
+    "person_walking.png",
+    "mosque.png"
+   ],
+   "why": [
+    "ходи́ть — a regular trip (habit)."
+   ],
+   "id": "d32s1",
+   "pr": "ya kha-ZHU v mi-CHYET' KAZH-du-yu PYAT-ni-tsu",
+   "audio": null,
+   "photo": {
+    "id": "1767268857699-c2db5fa7c95f",
+    "by": "Marcel L."
+   }
+  },
+  {
+   "word": "d32w1",
+   "ru": "Сейча́с я иду́ в мече́ть.",
+   "en": "Right now I'm going to the mosque.",
+   "pics": [
+    "person_walking.png",
+    "mosque.png"
+   ],
+   "why": [
+    "идти́ — one trip, happening now."
+   ],
+   "id": "d32s2",
+   "pr": "sii-CHAS ya i-DU v mi-CHYET'",
+   "audio": null,
+   "photo": {
+    "id": "1759047589470-a1e877b717aa",
+    "by": "Marwa Kombanezhuth"
+   }
+  },
+  {
+   "word": "d32w1",
+   "ru": "Вчера́ я ходи́л в музе́й.",
+   "en": "Yesterday I went to the museum (and came back).",
+   "pics": [
+    "person_walking.png",
+    "classical_building.png"
+   ],
+   "why": [
+    "ходи́л (past) = went there and came back."
+   ],
+   "id": "d32s3",
+   "pr": "fchi-RA ya kha-DIL v mu-ZYEI",
+   "audio": null,
+   "photo": {
+    "id": "1724778069430-7014dc51d932",
+    "by": "Mateusz Bajdak"
+   }
+  },
+  {
+   "word": "d32w1",
+   "ru": "Ребёнок уже́ хо́дит.",
+   "en": "The child can already walk.",
+   "pics": [
+    "baby.png",
+    "footprints.png"
+   ],
+   "why": [
+    "ходи́ть = to walk in general (an ability)."
+   ],
+   "id": "d32s4",
+   "pr": "ri-BYO-nak u-ZHE KHO-dit",
+   "audio": null,
+   "photo": {
+    "id": "1598427448556-03e1e3279bd3",
+    "by": "Josh Withers"
+   }
+  },
+  {
+   "word": "d32w2",
+   "ru": "Я е́зжу на рабо́ту на трамва́е.",
+   "en": "I go to work by tram.",
+   "pics": [
+    "tram.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "е́здить — regular trips by transport. я е́зжу (д → ж)."
+   ],
+   "id": "d32s5",
+   "pr": "ya YEZ-zhu na ra-BO-tu na tram-VA-ye",
+   "audio": null,
+   "photo": {
+    "id": "1602427644515-cd764fc44f87",
+    "by": "Alison Pang"
+   }
+  },
+  {
+   "word": "d32w2",
+   "ru": "Сейча́с я е́ду домо́й.",
+   "en": "I'm on my way home now.",
+   "pics": [
+    "bus.png",
+    "house.png"
+   ],
+   "why": [
+    "е́хать — one trip, now."
+   ],
+   "id": "d32s6",
+   "pr": "sii-CHAS ya YE-du da-MOI",
+   "audio": null,
+   "photo": {
+    "id": "1570714436355-2556087f0912",
+    "by": "Clay Banks"
+   }
+  },
+  {
+   "word": "d32w2",
+   "ru": "Ле́том мы е́здили в Ли́вию.",
+   "en": "In summer we went to Libya (and came back).",
+   "pics": [
+    "airplane.png",
+    "sun.png"
+   ],
+   "why": [
+    "е́здили (past) = a round trip."
+   ],
+   "id": "d32s7",
+   "pr": "LYE-tam mih YEZ-di-li v LI-vi-yu",
+   "audio": null,
+   "photo": {
+    "id": "1529002045502-d3c5024f8e24",
+    "by": "Audrius Sutkus"
+   }
+  },
+  {
+   "word": "d32w2",
+   "ru": "Ты ча́сто е́здишь домо́й?",
+   "en": "Do you often go home?",
+   "pics": [
+    "repeat_button.png",
+    "house.png"
+   ],
+   "why": [
+    "ча́сто → е́здить."
+   ],
+   "id": "d32s8",
+   "pr": "tih CHAS-ta YEZ-dish' da-MOI",
+   "audio": null,
+   "photo": {
+    "id": "1787260310807-f981df04748e",
+    "by": "Zoshua Colah"
+   }
+  },
+  {
+   "word": "d32w3",
+   "ru": "Я ча́сто лета́ю в Стамбу́л.",
+   "en": "I often fly to Istanbul.",
+   "pics": [
+    "airplane.png",
+    "repeat_button.png"
+   ],
+   "why": [
+    "лета́ть — often."
+   ],
+   "id": "d32s9",
+   "pr": "ya CHAS-ta li-TA-yu v stam-BUL",
+   "audio": null,
+   "photo": {
+    "id": "1761434019030-3161137b751e",
+    "by": "Yao Hu"
+   }
+  },
+  {
+   "word": "d32w3",
+   "ru": "Пти́цы лета́ют над мо́рем.",
+   "en": "Birds are flying over the sea.",
+   "pics": [
+    "bird.png",
+    "water_wave.png"
+   ],
+   "why": [
+    "Flying around, in all directions → лета́ть."
+   ],
+   "id": "d32s10",
+   "pr": "PTI-tsih li-TA-yut nat MO-rim",
+   "audio": null,
+   "photo": {
+    "id": "1644321983774-89061710b5f2",
+    "by": "Lesya Soboleva"
+   }
+  },
+  {
+   "word": "d32w3",
+   "ru": "Ты когда́-нибудь лета́л на самолёте?",
+   "en": "Have you ever flown on a plane?",
+   "pics": [
+    "airplane.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "Experience (ever) → лета́ть."
+   ],
+   "id": "d32s11",
+   "pr": "tih kag-DA-ni-bud' li-TAL na sa-ma-LYO-tye",
+   "audio": null,
+   "photo": {
+    "id": "1594937113195-27f8b9046013",
+    "by": "Jim Flores"
+   }
+  },
+  {
+   "word": "d32w4",
+   "ru": "Я бегу́ на авто́бус!",
+   "en": "I'm running for the bus!",
+   "pics": [
+    "person_running.png",
+    "bus.png"
+   ],
+   "why": [
+    "бежа́ть — one direction, now. я бегу́, ты бежи́шь."
+   ],
+   "id": "d32s12",
+   "pr": "ya bi-GU na av-TO-bus",
+   "audio": null,
+   "photo": {
+    "id": "1759834857374-2f0a09dc6daf",
+    "by": "eowynring"
+   }
+  },
+  {
+   "word": "d32w4",
+   "ru": "Я бе́гаю в па́рке по утра́м.",
+   "en": "I jog in the park in the mornings.",
+   "pics": [
+    "person_running.png",
+    "deciduous_tree.png"
+   ],
+   "why": [
+    "бе́гать — as a habit / sport."
+   ],
+   "id": "d32s13",
+   "pr": "ya BYE-ga-yu v PAR-kye pa ut-RAM",
+   "audio": null,
+   "photo": {
+    "id": "1750089440020-58fcbd0f0d89",
+    "by": "Zoshua Colah"
+   }
+  },
+  {
+   "word": "d32w4",
+   "ru": "Куда́ ты бежи́шь?",
+   "en": "Where are you running to?",
+   "pics": [
+    "person_running.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "Куда́ + now → бежа́ть."
+   ],
+   "id": "d32s14",
+   "pr": "ku-DA tih bi-ZHISH'",
+   "audio": null,
+   "photo": {
+    "id": "1662651800287-ffd2fe719ec7",
+    "by": "Edagar Antoni Ann"
+   }
+  },
+  {
+   "word": "d32w5",
+   "ru": "Ло́дка плывёт к бе́регу.",
+   "en": "The boat is sailing to the shore.",
+   "pics": [
+    "sailboat.png",
+    "beach_with_umbrella.png"
+   ],
+   "why": [
+    "плыть — one direction, now."
+   ],
+   "id": "d32s15",
+   "pr": "LOD-ka plih-VYOT k BYE-ri-gu",
+   "audio": null,
+   "photo": {
+    "id": "1734120113848-660e4204d67c",
+    "by": "Tirth Jivani"
+   }
+  },
+  {
+   "word": "d32w5",
+   "ru": "Я уме́ю пла́вать.",
+   "en": "I can swim.",
+   "pics": [
+    "person_swimming.png",
+    "water_wave.png"
+   ],
+   "why": [
+    "An ability → пла́вать."
+   ],
+   "id": "d32s16",
+   "pr": "ya u-MYE-yu PLA-vat'",
+   "audio": null,
+   "photo": {
+    "id": "1772519275437-3029ac1d3941",
+    "by": "Alea Long"
+   }
+  },
+  {
+   "word": "d32w6",
+   "ru": "Я несу́ тяжёлую су́мку.",
+   "en": "I'm carrying a heavy bag.",
+   "pics": [
+    "shopping_bags.png",
+    "flexed_biceps.png"
+   ],
+   "why": [
+    "нести́ — carrying now, one way."
+   ],
+   "id": "d32s17",
+   "pr": "ya ni-SU tya-ZHO-lu-yu SUM-ku",
+   "audio": null,
+   "photo": {
+    "id": "1776659216322-4d8e7ad83459",
+    "by": "jason hu"
+   }
+  },
+  {
+   "word": "d32w6",
+   "ru": "Он всегда́ но́сит с собо́й кни́гу.",
+   "en": "He always carries a book with him.",
+   "pics": [
+    "books.png",
+    "repeat_button.png"
+   ],
+   "why": [
+    "носи́ть — always / regularly."
+   ],
+   "id": "d32s18",
+   "pr": "on vsig-DA NO-sit s sa-BOI KNI-gu",
+   "audio": null,
+   "photo": {
+    "id": "1771540567590-9645b4663d67",
+    "by": "Arjun Myanger"
+   }
+  },
+  {
+   "word": "d32w6",
+   "ru": "Официа́нт несёт чай.",
+   "en": "The waiter is bringing tea.",
+   "pics": [
+    "teacup_without_handle.png",
+    "person_walking.png"
+   ],
+   "why": [
+    "несёт — он form of нести́."
+   ],
+   "id": "d32s19",
+   "pr": "a-fi-tsi-ANT ni-SYOT chai",
+   "audio": null,
+   "photo": {
+    "id": "1763590373020-5e3d3352e7f5",
+    "by": "Mehdi Raad"
+   }
+  },
+  {
+   "word": "d32w7",
+   "ru": "Па́па ведёт сы́на в шко́лу.",
+   "en": "Dad is taking his son to school.",
+   "pics": [
+    "children_crossing.png",
+    "school.png"
+   ],
+   "why": [
+    "вести́ — leading someone on foot, now."
+   ],
+   "id": "d32s20",
+   "pr": "PA-pa vi-DYOT SIH-na v SHKO-lu",
+   "audio": null,
+   "photo": {
+    "id": "1715657247463-c29b4e9e88c7",
+    "by": "Tim Mossholder"
+   }
+  },
+  {
+   "word": "d32w7",
+   "ru": "Ты уме́ешь води́ть маши́ну?",
+   "en": "Can you drive a car?",
+   "pics": [
+    "automobile.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "води́ть маши́ну = to drive."
+   ],
+   "id": "d32s21",
+   "pr": "tih u-MYE-yesh' va-DIT' ma-SHI-nu",
+   "audio": null,
+   "photo": {
+    "id": "1449965408869-eaa3f722e40d",
+    "by": "why kei"
+   }
+  },
+  {
+   "word": "d32w7",
+   "ru": "Я ча́сто вожу́ бра́та в парк.",
+   "en": "I often take my brother to the park.",
+   "pics": [
+    "children_crossing.png",
+    "deciduous_tree.png"
+   ],
+   "why": [
+    "води́ть — regularly. я вожу́ (д → ж)."
+   ],
+   "id": "d32s22",
+   "pr": "ya CHAS-ta va-ZHU BRA-ta v park",
+   "audio": null,
+   "photo": {
+    "id": "1458200830758-34c37b884f58",
+    "by": "Tim Mossholder"
+   }
+  },
+  {
+   "word": "d32w8",
+   "ru": "Такси́ везёт нас в аэропо́рт.",
+   "en": "The taxi is taking us to the airport.",
+   "pics": [
+    "taxi.png",
+    "airplane_departure.png"
+   ],
+   "why": [
+    "везти́ — by vehicle, now."
+   ],
+   "id": "d32s23",
+   "pr": "tak-SI vi-ZYOT nas v a-e-ra-PORT",
+   "audio": null,
+   "photo": {
+    "id": "1685553704810-54625a18124a",
+    "by": "Ramprasad Kansari"
+   }
+  },
+  {
+   "word": "d32w8",
+   "ru": "Э́тот грузови́к во́зит хлеб.",
+   "en": "This truck carries bread.",
+   "pics": [
+    "delivery_truck.png",
+    "bread.png"
+   ],
+   "why": [
+    "вози́ть — regularly."
+   ],
+   "id": "d32s24",
+   "pr": "E-tat gru-za-VIK VO-zit khlyep",
+   "audio": null,
+   "photo": {
+    "id": "1592838064575-70ed626d3a0e",
+    "by": "Sander Yigin"
+   }
+  },
+  {
+   "word": "d32w9",
+   "ru": "Я иду́ домо́й пешко́м.",
+   "en": "I'm walking home.",
+   "pics": [
+    "footprints.png",
+    "house.png"
+   ],
+   "why": [
+    "пешко́м = on foot."
+   ],
+   "id": "d32s25",
+   "pr": "ya i-DU da-MOI pish-KOM",
+   "audio": null,
+   "photo": {
+    "id": "1767020989851-b418c85f57b2",
+    "by": "Brooke Balentine"
+   }
+  },
+  {
+   "word": "d32w9",
+   "ru": "До университе́та мо́жно дойти́ пешко́м.",
+   "en": "You can walk to the university.",
+   "pics": [
+    "footprints.png",
+    "school.png"
+   ],
+   "why": [
+    "дойти́ пешко́м = get there on foot."
+   ],
+   "id": "d32s26",
+   "pr": "do u-ni-vir-si-TYE-ta MOZH-na dai-TI pish-KOM",
+   "audio": null,
+   "photo": {
+    "id": "1731349219592-60ca16964631",
+    "by": "Andreas Haslinger"
+   }
+  },
+  {
+   "word": "d32w10",
+   "ru": "Мы ча́сто хо́дим в кафе́.",
+   "en": "We often go to a café.",
+   "pics": [
+    "repeat_button.png",
+    "hot_beverage.png"
+   ],
+   "why": [
+    "ча́сто → a habit → ходи́ть."
+   ],
+   "id": "d32s27",
+   "pr": "mih CHAS-ta KHO-dim v ka-FYE",
+   "audio": null,
+   "photo": {
+    "id": "1634465474088-e82e29b64ecc",
+    "by": "Daniel Seßler"
+   }
+  },
+  {
+   "word": "d32w11",
+   "ru": "Я ре́дко е́зжу на такси́.",
+   "en": "I rarely take a taxi.",
+   "pics": [
+    "snail.png",
+    "taxi.png"
+   ],
+   "why": [
+    "ре́дко → habit → е́здить."
+   ],
+   "id": "d32s28",
+   "pr": "ya RYED-ka YEZ-zhu na tak-SI",
+   "audio": null,
+   "photo": {
+    "id": "1582820795651-f358eebe4406",
+    "by": "Markus Spiske"
+   }
+  },
+  {
+   "word": "d32w12",
+   "ru": "Мне ну́жен биле́т туда́ и обра́тно.",
+   "en": "I need a return ticket.",
+   "pics": [
+    "ticket.png",
+    "left_arrow.png"
+   ],
+   "why": [
+    "туда́ и обра́тно = there and back."
+   ],
+   "id": "d32s29",
+   "pr": "mnye NU-zhen bi-LYET tu-DA i ab-RAT-na",
+   "audio": null,
+   "photo": {
+    "id": "1567748534085-467f8a8a475d",
+    "by": "Amir Hanna"
+   }
+  },
+  {
+   "word": "d32w12",
+   "ru": "Когда́ ты пое́дешь обра́тно?",
+   "en": "When will you go back?",
+   "pics": [
+    "left_arrow.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "обра́тно = back."
+   ],
+   "id": "d32s30",
+   "pr": "kag-DA tih pa-YE-dish' ab-RAT-na",
+   "audio": null,
+   "photo": {
+    "id": "1746125047145-d6698eef563a",
+    "by": "Lumin Osity"
+   }
+  },
+  {
+   "mk": "Ка́ждый день я {хож|у́} на рабо́ту.",
+   "g": "x",
+   "case": "habit → ходи́ть",
+   "en": "Every day I go to work.",
+   "pics": [
+    "person_walking.png",
+    "briefcase.png"
+   ],
+   "why": [
+    "Every day = a habit → ходи́ть (я хожу́)."
+   ],
+   "id": "d32s31",
+   "ru": "Ка́ждый день я хожу́ на рабо́ту.",
+   "pr": "KAZH-dih dyen' ya kha-ZHU na ra-BO-tu",
+   "audio": null,
+   "photo": {
+    "id": "1612660012225-4c3b89f07690",
+    "by": "Considerate Agency"
+   }
+  },
+  {
+   "mk": "Смотри́, он {ид|ёт} к нам!",
+   "g": "x",
+   "case": "now, one way → идти́",
+   "en": "Look, he's coming towards us!",
+   "pics": [
+    "person_walking.png",
+    "eyes.png"
+   ],
+   "why": [
+    "Right now, one direction → идти́ (он идёт)."
+   ],
+   "id": "d32s32",
+   "ru": "Смотри́, он идёт к нам!",
+   "pr": "smat-RI on i-DYOT k nam",
+   "audio": null,
+   "photo": {
+    "id": "1719958141193-05dc5090c1ba",
+    "by": "Alan Scaria Thomas"
+   }
+  },
+  {
+   "mk": "Мы {е́зд|им} в Ри́гу ка́ждое ле́то.",
+   "g": "x",
+   "case": "habit → е́здить",
+   "en": "We go to Riga every summer.",
+   "pics": [
+    "bus.png",
+    "sun.png"
+   ],
+   "why": [
+    "Every summer = habit → е́здить (мы е́здим)."
+   ],
+   "id": "d32s33",
+   "ru": "Мы е́здим в Ри́гу ка́ждое ле́то.",
+   "pr": "mih YEZ-dim v RI-gu KAZH-da-ye LYE-ta",
+   "audio": null,
+   "photo": {
+    "id": "1686399763575-c66e54a8f83e",
+    "by": "Anastasiya Badun"
+   }
+  },
+  {
+   "mk": "Сейча́с я {е́д|у} в центр.",
+   "g": "x",
+   "case": "now, one way → е́хать",
+   "en": "I'm going to the centre now.",
+   "pics": [
+    "bus.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "Now, one trip → е́хать (я е́ду)."
+   ],
+   "id": "d32s34",
+   "ru": "Сейча́с я е́ду в центр.",
+   "pr": "sii-CHAS ya YE-du v tsentr",
+   "audio": null,
+   "photo": {
+    "id": "1559538834-8b012e20a84f",
+    "by": "Marek Rucinski"
+   }
+  }
+ ]
+}
