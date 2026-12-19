@@ -1,0 +1,1212 @@
+{
+ "id": 36,
+ "title": "Day 36",
+ "topic": "кото́рый — who, which, that · films, books and news",
+ "words": [
+  {
+   "kind": "pron",
+   "g": "adj",
+   "ru": "кото́рый",
+   "en": "who · which · that (joins two sentences)",
+   "pic": "link.png",
+   "note": "Gender and number come from the word it describes; the case comes from its own part of the sentence: друг, кото́рый живёт… / кни́га, кото́рую я чита́ю.",
+   "id": "d36w1",
+   "pr": "ka-TO-rih",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Челове́к, кото́рый мне помо́г.",
+     "en": "The person who helped me.",
+     "audio": null
+    },
+    {
+     "ru": "Вот дом, в кото́ром я живу́.",
+     "en": "Here's the house I live in.",
+     "audio": null
+    }
+   ],
+   "tip": "кото́рый can never be dropped, unlike English \"the book (that) I read\"."
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "фильм",
+   "en": "film · movie",
+   "pic": "film_frames.png",
+   "note": "смотре́ть фильм. Plural: фи́льмы.",
+   "id": "d36w2",
+   "pr": "fil'm",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Посмо́трим фильм?",
+     "en": "Shall we watch a film?",
+     "audio": null
+    },
+    {
+     "ru": "Фильм на ру́сском с суби́трами.",
+     "en": "A film in Russian with subtitles.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1595769816263-9b910be24d5f",
+    "by": "Geoffrey Moffett"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "пе́сня",
+   "en": "song",
+   "pic": "musical_notes.png",
+   "note": "Genitive plural: пе́сен.",
+   "id": "d36w3",
+   "pr": "PYES-nya",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Кака́я краси́вая пе́сня!",
+     "en": "What a beautiful song!",
+     "audio": null
+    },
+    {
+     "ru": "Э́та пе́сня мне нра́вится.",
+     "en": "I like this song.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1483412033650-1015ddeb83d1",
+    "by": "blocks"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "писа́тель",
+   "en": "writer",
+   "pic": "fountain_pen.png",
+   "note": "Soft sign: писа́тель, писа́теля. Толсто́й — ру́сский писа́тель.",
+   "id": "d36w4",
+   "pr": "pi-SA-til'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Кто твой люби́мый писа́тель?",
+     "en": "Who's your favourite writer?",
+     "audio": null
+    },
+    {
+     "ru": "Он изве́стный писа́тель.",
+     "en": "He's a famous writer.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1518674660708-0e2c0473e68e",
+    "by": "Art Lasovsky"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "f",
+   "ru": "газе́та",
+   "en": "newspaper",
+   "pic": "newspaper.png",
+   "note": "чита́ть газе́ту. в газе́те = in the newspaper.",
+   "id": "d36w5",
+   "pr": "ga-ZYE-ta",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я не чита́ю газе́ты.",
+     "en": "I don't read newspapers.",
+     "audio": null
+    },
+    {
+     "ru": "В газе́те написа́ли, что…",
+     "en": "The newspaper says that…",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1504711434969-e33886168f5c",
+    "by": "AbsolutVision"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "pl",
+   "ru": "но́вости",
+   "en": "news",
+   "pic": "rolled-up_newspaper.png",
+   "note": "Plural in Russian: Каки́е но́вости? = What's new? One piece of news: но́вость (f).",
+   "id": "d36w6",
+   "pr": "NO-vas-ti",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Каки́е но́вости?",
+     "en": "What's new?",
+     "audio": null
+    },
+    {
+     "ru": "У меня́ хоро́шая но́вость!",
+     "en": "I have good news!",
+     "audio": null
+    }
+   ],
+   "tip": "\"News\" is plural: Каки́е но́вости? One piece of news: но́вость (f), хоро́шая но́вость.",
+   "photo": {
+    "id": "1742805382153-bb4be26d6031",
+    "by": "mustafa alabri"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "расска́з",
+   "en": "short story",
+   "pic": "open_book.png",
+   "note": "расска́з = a short story. A long one: рома́н (novel).",
+   "id": "d36w7",
+   "pr": "ras-KAS",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я прочита́л расска́з Че́хова.",
+     "en": "I read a story by Chekhov.",
+     "audio": null
+    },
+    {
+     "ru": "Э́то коро́ткий расска́з.",
+     "en": "It's a short story.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1784967589989-e8ff2499a3d7",
+    "by": "Mohammadreza Charkhgard"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "сериа́л",
+   "en": "TV series",
+   "pic": "television.png",
+   "note": "смотре́ть сериа́л. Its parts: се́рия = episode.",
+   "id": "d36w8",
+   "pr": "si-ri-AL",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Како́й сериа́л ты смо́тришь?",
+     "en": "What series are you watching?",
+     "audio": null
+    },
+    {
+     "ru": "Я посмотре́л все се́рии.",
+     "en": "I've watched all the episodes.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1560169897-fc0cdbdfa4d5",
+    "by": "Glenn Carstens-Peters"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "сайт",
+   "en": "website",
+   "pic": "globe_with_meridians.png",
+   "note": "на са́йте = on the website.",
+   "id": "d36w9",
+   "pr": "sait",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Посмотри́ на са́йте.",
+     "en": "Look on the website.",
+     "audio": null
+    },
+    {
+     "ru": "Како́й а́дрес са́йта?",
+     "en": "What's the website address?",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1664748512003-8820b08d8161",
+    "by": "paweldotio"
+   }
+  },
+  {
+   "kind": "noun",
+   "g": "m",
+   "ru": "а́втор",
+   "en": "author",
+   "pic": "writing_hand.png",
+   "note": "а́втор кни́ги = the author of the book (genitive).",
+   "id": "d36w10",
+   "pr": "AV-tar",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Кто а́втор?",
+     "en": "Who's the author?",
+     "audio": null
+    },
+    {
+     "ru": "А́втор э́той пе́сни — мой друг.",
+     "en": "The author of this song is my friend.",
+     "audio": null
+    }
+   ],
+   "photo": {
+    "id": "1682545084341-1cca795add33",
+    "by": "Harmandeep Singh"
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "сове́товать / посове́товать",
+   "en": "to advise · recommend",
+   "pic": "light_bulb.png",
+   "note": "+ dative (to whom): Я сове́тую тебе́ посмотре́ть э́тот фильм.",
+   "id": "d36w11",
+   "table": {
+    "cols": [
+     "",
+     "сове́товать (now)",
+     "посове́товать (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "сове́тую",
+      "посове́тую"
+     ],
+     [
+      "ты",
+      "сове́туешь",
+      "посове́туешь"
+     ],
+     [
+      "он / она́",
+      "сове́тует",
+      "посове́тует"
+     ],
+     [
+      "мы",
+      "сове́туем",
+      "посове́туем"
+     ],
+     [
+      "вы",
+      "сове́туете",
+      "посове́туете"
+     ],
+     [
+      "они́",
+      "сове́туют",
+      "посове́туют"
+     ],
+     [
+      "past: он",
+      "сове́товал",
+      "посове́товал"
+     ],
+     [
+      "past: она́",
+      "сове́товала",
+      "посове́товала"
+     ],
+     [
+      "past: они́",
+      "сове́товали",
+      "посове́товали"
+     ],
+     [
+      "command",
+      "сове́туй(те)",
+      "посове́туй(те)"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "advise (in general, often)",
+    "pf": "recommend (once)",
+    "ie": {
+     "ru": "Врачи́ сове́туют пить мно́го воды́.",
+     "en": "Doctors advise drinking lots of water.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Я посове́товал дру́гу э́тот фильм.",
+     "en": "I recommended this film to my friend.",
+     "audio": null
+    },
+    "pair": [
+     "сове́товать",
+     "посове́товать"
+    ]
+   },
+   "pr": "sa-VYE-ta-vat' / pa-sa-VYE-ta-vat'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Что посове́туешь?",
+     "en": "What would you recommend?",
+     "audio": null
+    },
+    {
+     "ru": "Сове́тую тебе́ отдохну́ть.",
+     "en": "I advise you to rest.",
+     "audio": null
+    }
+   ],
+   "tip": "сове́товать + dative (кому́): Я сове́тую тебе́… not \"тебя́\".",
+   "formAudio": {
+    "сове́товать": null,
+    "посове́товать": null,
+    "сове́тую": null,
+    "посове́тую": null,
+    "сове́туешь": null,
+    "посове́туешь": null,
+    "сове́тует": null,
+    "посове́тует": null,
+    "сове́туем": null,
+    "посове́туем": null,
+    "сове́туете": null,
+    "посове́туете": null,
+    "сове́туют": null,
+    "посове́туют": null,
+    "сове́товал": null,
+    "посове́товал": null,
+    "сове́товала": null,
+    "посове́товала": null,
+    "сове́товали": null,
+    "посове́товали": null,
+    "сове́туй": null,
+    "сове́туйте": null,
+    "посове́туй": null,
+    "посове́туйте": null
+   }
+  },
+  {
+   "kind": "verb",
+   "g": "verb",
+   "ru": "нра́виться / понра́виться",
+   "en": "to be liked (I like…)",
+   "pic": "red_heart.png",
+   "note": "The THING is the subject, the person is in the dative: Мне нра́вится э́тот фильм. Мне понра́вилась кни́га.",
+   "id": "d36w12",
+   "table": {
+    "cols": [
+     "",
+     "нра́виться (now)",
+     "понра́виться (future)"
+    ],
+    "rows": [
+     [
+      "я",
+      "нра́влюсь",
+      "понра́влюсь"
+     ],
+     [
+      "ты",
+      "нра́вишься",
+      "понра́вишься"
+     ],
+     [
+      "он / она́",
+      "нра́вится",
+      "понра́вится"
+     ],
+     [
+      "мы",
+      "нра́вимся",
+      "понра́вимся"
+     ],
+     [
+      "вы",
+      "нра́витесь",
+      "понра́витесь"
+     ],
+     [
+      "они́",
+      "нра́вятся",
+      "понра́вятся"
+     ],
+     [
+      "past: он",
+      "нра́вился",
+      "понра́вился"
+     ],
+     [
+      "past: она́",
+      "нра́вилась",
+      "понра́вилась"
+     ],
+     [
+      "past: они́",
+      "нра́вились",
+      "понра́вились"
+     ],
+     [
+      "command",
+      "—",
+      "—"
+     ]
+    ]
+   },
+   "aspect": {
+    "impf": "like (in general, a state)",
+    "pf": "come to like (a first impression, once)",
+    "ie": {
+     "ru": "Мне нра́вится Ри́га.",
+     "en": "I like Riga.",
+     "audio": null
+    },
+    "pe": {
+     "ru": "Тебе́ понра́вился фильм?",
+     "en": "Did you like the film?",
+     "audio": null
+    },
+    "pair": [
+     "нра́виться",
+     "понра́виться"
+    ]
+   },
+   "pr": "NRA-vi-tsya / pan-RA-vi-tsya",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Мне нра́вится.",
+     "en": "I like it.",
+     "audio": null
+    },
+    {
+     "ru": "Тебе́ понра́вилось?",
+     "en": "Did you like it?",
+     "audio": null
+    },
+    {
+     "ru": "Мне не нра́вится, когда́ шу́мно.",
+     "en": "I don't like it when it's noisy.",
+     "audio": null
+    }
+   ],
+   "tip": "нра́виться = \"like\" for things and people; люби́ть = love / like very much (activities, people close to you).",
+   "formAudio": {
+    "нра́виться": null,
+    "понра́виться": null,
+    "нра́влюсь": null,
+    "понра́влюсь": null,
+    "нра́вишься": null,
+    "понра́вишься": null,
+    "нра́вится": null,
+    "понра́вится": null,
+    "нра́вимся": null,
+    "понра́вимся": null,
+    "нра́витесь": null,
+    "понра́витесь": null,
+    "нра́вятся": null,
+    "понра́вятся": null,
+    "нра́вился": null,
+    "понра́вился": null,
+    "нра́вилась": null,
+    "понра́вилась": null,
+    "нра́вились": null,
+    "понра́вились": null
+   }
+  }
+ ],
+ "notes": [
+  {
+   "h": "кото́рый = who / which / that",
+   "lines": [
+    "It joins two sentences: У меня́ есть друг. Он живёт в Москве́. → У меня́ есть друг, кото́рый живёт в Москве́.",
+    "Always a comma before кото́рый.",
+    "Unlike English, you can never leave it out: 'the book I read' = кни́га, кото́рую я чита́л."
+   ]
+  },
+  {
+   "h": "Two questions to get the ending",
+   "lines": [
+    "1. Gender and number: look BACK at the word it describes: друг → кото́рый, кни́га → кото́рая, письмо́ → кото́рое, друзья́ → кото́рые.",
+    "2. Case: look at ITS OWN part of the sentence: …кото́рую я чита́ю (I read WHAT? → accusative), …о кото́ром я ду́мал (о + prepositional), …с кото́рым я рабо́таю (с + instrumental).",
+    "It has adjective endings, like но́вый."
+   ]
+  },
+  {
+   "h": "нра́виться — 'to be pleasing'",
+   "lines": [
+    "Russian says 'the film is pleasing to me': Мне нра́вится фильм.",
+    "The verb agrees with the thing: Мне нра́вится пе́сня / нра́вятся пе́сни. Past: понра́вился фильм, понра́вилась кни́га.",
+    "With a verb: Мне нра́вится чита́ть."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "кото́рый in all cases",
+   "cols": [
+    "case",
+    "он (m)",
+    "она́ (f)",
+    "оно́ (n)",
+    "они́ (pl)"
+   ],
+   "rows": [
+    [
+     "nominative",
+     "кото́рый",
+     "кото́рая",
+     "кото́рое",
+     "кото́рые"
+    ],
+    [
+     "accusative",
+     "кото́рый / кото́рого*",
+     "кото́рую",
+     "кото́рое",
+     "кото́рые / кото́рых*"
+    ],
+    [
+     "genitive",
+     "кото́рого",
+     "кото́рой",
+     "кото́рого",
+     "кото́рых"
+    ],
+    [
+     "dative",
+     "кото́рому",
+     "кото́рой",
+     "кото́рому",
+     "кото́рым"
+    ],
+    [
+     "instrumental",
+     "кото́рым",
+     "кото́рой",
+     "кото́рым",
+     "кото́рыми"
+    ],
+    [
+     "prepositional",
+     "о кото́ром",
+     "о кото́рой",
+     "о кото́ром",
+     "о кото́рых"
+    ]
+   ]
+  },
+  {
+   "title": "* people vs things in the accusative",
+   "cols": [
+    "",
+    "thing",
+    "person"
+   ],
+   "rows": [
+    [
+     "masc.",
+     "фильм, кото́рый я ви́дел",
+     "друг, кото́рого я ви́дел"
+    ],
+    [
+     "plural",
+     "фи́льмы, кото́рые я ви́дел",
+     "друзья́, кото́рых я ви́дел"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d36w1",
+   "ru": "У меня́ есть друг, кото́рый живёт в Москве́.",
+   "en": "I have a friend who lives in Moscow.",
+   "pics": [
+    "link.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "кото́рый — masculine (друг), nominative (he lives)."
+   ],
+   "id": "d36s1",
+   "pr": "u mi-NYA yest' druk ka-TO-rih zhi-VYOT v mask-VYE",
+   "audio": null,
+   "photo": {
+    "id": "1782535163015-9d6d7a68b0e2",
+    "by": "Rina Kemppainen"
+   }
+  },
+  {
+   "word": "d36w1",
+   "ru": "Э́то кни́га, кото́рую я чита́ю.",
+   "en": "This is the book (that) I'm reading.",
+   "pics": [
+    "link.png",
+    "books.png"
+   ],
+   "why": [
+    "кото́рую — feminine (кни́га), accusative (I read it)."
+   ],
+   "id": "d36s2",
+   "pr": "E-ta KNI-ga ka-TO-ru-yu ya chi-TA-yu",
+   "audio": null,
+   "photo": {
+    "id": "1770501615564-eee0b7826669",
+    "by": "Oksana Demenko"
+   }
+  },
+  {
+   "word": "d36w1",
+   "ru": "Где су́мка, кото́рая была́ здесь?",
+   "en": "Where's the bag that was here?",
+   "pics": [
+    "link.png",
+    "handbag.png"
+   ],
+   "why": [
+    "кото́рая — feminine, nominative."
+   ],
+   "id": "d36s3",
+   "pr": "gdye SUM-ka ka-TO-ra-ya bih-LA zdyes'",
+   "audio": null,
+   "photo": {
+    "id": "1605733513597-a8f8341084e6",
+    "by": "mostafa mahmoudi"
+   }
+  },
+  {
+   "word": "d36w1",
+   "ru": "Э́то преподава́тель, о кото́ром я тебе́ расска́зывал.",
+   "en": "This is the lecturer I told you about.",
+   "pics": [
+    "link.png",
+    "man_teacher.png"
+   ],
+   "why": [
+    "о кото́ром — prepositional (о + …)."
+   ],
+   "id": "d36s4",
+   "pr": "E-ta pri-pa-da-VA-til' a ka-TO-ram ya ti-BYE ras-KA-zih-val",
+   "audio": null,
+   "photo": {
+    "id": "1758270704587-43339a801396",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d36w1",
+   "ru": "Вот го́род, в кото́ром я роди́лся.",
+   "en": "Here's the city where I was born.",
+   "pics": [
+    "link.png",
+    "mosque.png"
+   ],
+   "why": [
+    "в кото́ром = in which = where."
+   ],
+   "id": "d36s5",
+   "pr": "vot GO-rat v ka-TO-ram ya ra-DIL-sya",
+   "audio": null,
+   "photo": {
+    "id": "1724145309320-a3ef718bdaf9",
+    "by": "Usman Yousaf"
+   }
+  },
+  {
+   "word": "d36w1",
+   "ru": "Студе́нты, кото́рые живу́т в общежи́тии, ча́сто гото́вят вме́сте.",
+   "en": "Students who live in the dorm often cook together.",
+   "pics": [
+    "link.png",
+    "cooking.png"
+   ],
+   "why": [
+    "кото́рые — plural."
+   ],
+   "id": "d36s6",
+   "pr": "stu-DYEN-tih ka-TO-rih-ye zhi-VUT v ab-shchi-ZHI-ti-i CHAS-ta ga-TO-vyat VMYES-tye",
+   "audio": null,
+   "photo": {
+    "id": "1575691386840-d355059d6341",
+    "by": "CET"
+   }
+  },
+  {
+   "word": "d36w2",
+   "ru": "Фильм, кото́рый мы смотре́ли вчера́, был о́чень интере́сный.",
+   "en": "The film we watched yesterday was very interesting.",
+   "pics": [
+    "film_frames.png",
+    "popcorn.png"
+   ],
+   "why": [
+    "кото́рый — masc., accusative = nominative for things."
+   ],
+   "id": "d36s7",
+   "pr": "fil'm ka-TO-rih mih smat-RYE-li fchi-RA bihl O-chin' in-ti-RYES-nih",
+   "audio": null,
+   "photo": {
+    "id": "1578849278619-e73505e9610f",
+    "by": "Pylz Works"
+   }
+  },
+  {
+   "word": "d36w2",
+   "ru": "Како́й твой люби́мый фильм?",
+   "en": "What's your favourite film?",
+   "pics": [
+    "film_frames.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "люби́мый = favourite."
+   ],
+   "id": "d36s8",
+   "pr": "ka-KOI tvoi lyu-BI-mih fil'm",
+   "audio": null,
+   "photo": {
+    "id": "1485846234645-a62644f84728",
+    "by": "Jakob Owens"
+   }
+  },
+  {
+   "word": "d36w3",
+   "ru": "Мне нра́вится пе́сня, кото́рую ты пел.",
+   "en": "I like the song you were singing.",
+   "pics": [
+    "musical_notes.png",
+    "red_heart.png"
+   ],
+   "why": [
+    "пе́сня → кото́рую (acc., fem.)."
+   ],
+   "id": "d36s9",
+   "pr": "mnye NRA-vi-tsya PYES-nya ka-TO-ru-yu tih pyel",
+   "audio": null,
+   "photo": {
+    "id": "1484704849700-f032a568e944",
+    "by": "Lee Campbell"
+   }
+  },
+  {
+   "word": "d36w4",
+   "ru": "Пу́шкин — писа́тель, кото́рого зна́ют все ру́сские.",
+   "en": "Pushkin is a writer every Russian knows.",
+   "pics": [
+    "fountain_pen.png",
+    "books.png"
+   ],
+   "why": [
+    "кото́рого — accusative of a person (animate) = genitive."
+   ],
+   "id": "d36s10",
+   "pr": "PUSH-kin pi-SA-til' ka-TO-ra-va ZNA-yut vsye RUS-ki-ye",
+   "audio": null,
+   "photo": {
+    "id": "1625053376622-e462848c453f",
+    "by": "Peter Herrmann"
+   }
+  },
+  {
+   "word": "d36w4",
+   "ru": "Мой люби́мый писа́тель — Толсто́й.",
+   "en": "My favourite writer is Tolstoy.",
+   "pics": [
+    "fountain_pen.png",
+    "open_book.png"
+   ],
+   "why": [
+    "писа́тель — masculine, soft sign."
+   ],
+   "id": "d36s11",
+   "pr": "moi lyu-BI-mih pi-SA-til' tals-TOI",
+   "audio": null,
+   "photo": {
+    "id": "1707287142569-467b4cce62fd",
+    "by": "Muhammad Wasif"
+   }
+  },
+  {
+   "word": "d36w5",
+   "ru": "Я чита́л об э́том в газе́те.",
+   "en": "I read about it in the newspaper.",
+   "pics": [
+    "newspaper.png",
+    "glasses.png"
+   ],
+   "why": [
+    "в газе́те — prepositional."
+   ],
+   "id": "d36s12",
+   "pr": "ya chi-TAL op E-tam v ga-ZYE-tye",
+   "audio": null,
+   "photo": {
+    "id": "1566378246598-5b11a0d486cc",
+    "by": "Rishabh Sharma"
+   }
+  },
+  {
+   "word": "d36w5",
+   "ru": "Па́па ка́ждое у́тро чита́ет газе́ту.",
+   "en": "Dad reads the paper every morning.",
+   "pics": [
+    "newspaper.png",
+    "hot_beverage.png"
+   ],
+   "why": [
+    "газе́ту — accusative."
+   ],
+   "id": "d36s13",
+   "pr": "PA-pa KAZH-da-ye UT-ra chi-TA-yet ga-ZYE-tu",
+   "audio": null,
+   "photo": {
+    "id": "1765799603033-b5df0eedbfbc",
+    "by": "Saman Me Kala"
+   }
+  },
+  {
+   "word": "d36w6",
+   "ru": "Каки́е но́вости?",
+   "en": "What's new?",
+   "pics": [
+    "rolled-up_newspaper.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "но́вости — plural in Russian."
+   ],
+   "id": "d36s14",
+   "pr": "ka-KI-ye NO-vas-ti",
+   "audio": null,
+   "photo": {
+    "id": "1645626610957-2968656ace38",
+    "by": "Çağlar Oskay"
+   }
+  },
+  {
+   "word": "d36w6",
+   "ru": "Я смотрю́ но́вости ка́ждый ве́чер.",
+   "en": "I watch the news every evening.",
+   "pics": [
+    "rolled-up_newspaper.png",
+    "television.png"
+   ],
+   "why": [
+    "смотре́ть но́вости = watch the news."
+   ],
+   "id": "d36s15",
+   "pr": "ya smat-RYU NO-vas-ti KAZH-dih VYE-chir",
+   "audio": null,
+   "photo": {
+    "id": "1584905066893-7d5c142ba4e1",
+    "by": "Erik Mclean"
+   }
+  },
+  {
+   "word": "d36w7",
+   "ru": "Э́то расска́з, кото́рый написа́л Че́хов.",
+   "en": "This is a story that Chekhov wrote.",
+   "pics": [
+    "open_book.png",
+    "fountain_pen.png"
+   ],
+   "why": [
+    "кото́рый — the story is the object, but for things accusative = nominative."
+   ],
+   "id": "d36s16",
+   "pr": "E-ta ras-KAS ka-TO-rih na-pi-SAL CHYE-khaf",
+   "audio": null,
+   "photo": {
+    "id": "1785707087518-0466dee85e51",
+    "by": "Paul Coenen"
+   }
+  },
+  {
+   "word": "d36w8",
+   "ru": "Я смотрю́ туре́цкий сериа́л.",
+   "en": "I'm watching a Turkish series.",
+   "pics": [
+    "television.png",
+    "couch_and_lamp.png"
+   ],
+   "why": [
+    "сериа́л = TV series."
+   ],
+   "id": "d36s17",
+   "pr": "ya smat-RYU tu-RYETS-kiy si-ri-AL",
+   "audio": null,
+   "photo": {
+    "id": "1538131587570-641359811581",
+    "by": "Pinho ."
+   }
+  },
+  {
+   "word": "d36w8",
+   "ru": "Ско́лько се́рий в э́том сериа́ле?",
+   "en": "How many episodes are in this series?",
+   "pics": [
+    "television.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "се́рия = episode; ско́лько + genitive plural."
+   ],
+   "id": "d36s18",
+   "pr": "SKOL'-ka SYE-riy v E-tam si-ri-A-lye",
+   "audio": null,
+   "photo": {
+    "id": "1781146810397-cb82f5cb8064",
+    "by": "Zeg Young"
+   }
+  },
+  {
+   "word": "d36w9",
+   "ru": "Э́то сайт, на кото́ром мо́жно купи́ть биле́ты.",
+   "en": "This is the website where you can buy tickets.",
+   "pics": [
+    "globe_with_meridians.png",
+    "ticket.png"
+   ],
+   "why": [
+    "на кото́ром — prepositional (на са́йте)."
+   ],
+   "id": "d36s19",
+   "pr": "E-ta sait na ka-TO-ram MOZH-na ku-PIT' bi-LYE-tih",
+   "audio": null,
+   "photo": {
+    "id": "1544474560-5b2a788d024a",
+    "by": "Rumman Amin"
+   }
+  },
+  {
+   "word": "d36w9",
+   "ru": "Посмотри́ на са́йте университе́та.",
+   "en": "Have a look on the university website.",
+   "pics": [
+    "globe_with_meridians.png",
+    "school.png"
+   ],
+   "why": [
+    "на са́йте — prepositional."
+   ],
+   "id": "d36s20",
+   "pr": "pas-mat-RI na SAI-tye u-ni-vir-si-TYE-ta",
+   "audio": null,
+   "photo": {
+    "id": "1556155092-490a1ba16284",
+    "by": "Austin Distel"
+   }
+  },
+  {
+   "word": "d36w10",
+   "ru": "Кто а́втор э́той кни́ги?",
+   "en": "Who is the author of this book?",
+   "pics": [
+    "writing_hand.png",
+    "books.png"
+   ],
+   "why": [
+    "а́втор + genitive."
+   ],
+   "id": "d36s21",
+   "pr": "kto AV-tar E-tai KNI-gi",
+   "audio": null,
+   "photo": {
+    "id": "1506880018603-83d5b814b5a6",
+    "by": "Blaz Photo"
+   }
+  },
+  {
+   "word": "d36w11",
+   "ru": "Что ты мне сове́туешь?",
+   "en": "What do you recommend (to me)?",
+   "pics": [
+    "light_bulb.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "сове́товать + dative: мне."
+   ],
+   "id": "d36s22",
+   "pr": "shto tih mnye sa-VYE-tu-yesh'",
+   "audio": null,
+   "photo": {
+    "id": "1758523668661-3ed85a005b0d",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d36w11",
+   "ru": "Я посове́товал дру́гу э́тот фильм.",
+   "en": "I recommended this film to my friend.",
+   "pics": [
+    "light_bulb.png",
+    "film_frames.png"
+   ],
+   "why": [
+    "посове́товал — once, finished."
+   ],
+   "id": "d36s23",
+   "pr": "ya pa-sa-VYE-ta-val DRU-gu E-tat fil'm",
+   "audio": null,
+   "photo": {
+    "id": "1517604931442-7e0c8ed2963c",
+    "by": "Krists Luhaers"
+   }
+  },
+  {
+   "word": "d36w12",
+   "ru": "Мне нра́вится э́тот сериа́л.",
+   "en": "I like this series.",
+   "pics": [
+    "red_heart.png",
+    "television.png"
+   ],
+   "why": [
+    "нра́вится agrees with сериа́л (the thing)."
+   ],
+   "id": "d36s24",
+   "pr": "mnye NRA-vi-tsya E-tat si-ri-AL",
+   "audio": null,
+   "photo": {
+    "id": "1540842246364-f7cf19d24e73",
+    "by": "Marcos Ramírez"
+   }
+  },
+  {
+   "word": "d36w12",
+   "ru": "Тебе́ понра́вился фильм?",
+   "en": "Did you like the film?",
+   "pics": [
+    "red_heart.png",
+    "film_frames.png"
+   ],
+   "why": [
+    "понра́вился — past, masc. (фильм)."
+   ],
+   "id": "d36s25",
+   "pr": "ti-BYE pan-RA-vil-sya fil'm",
+   "audio": null,
+   "photo": {
+    "id": "1766844649143-af98d71e346b",
+    "by": "Rapha Wilde"
+   }
+  },
+  {
+   "word": "d36w12",
+   "ru": "Нам о́чень понра́вилась Ри́га.",
+   "en": "We really liked Riga.",
+   "pics": [
+    "red_heart.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "понра́вилась — feminine (Ри́га)."
+   ],
+   "id": "d36s26",
+   "pr": "nam O-chin' pan-RA-vi-las' RI-ga",
+   "audio": null,
+   "photo": {
+    "id": "1569744829292-d78b14e125ee",
+    "by": "CARTIST"
+   }
+  },
+  {
+   "mk": "Э́то мой брат, {кото́р|ый} живёт в Ли́вии.",
+   "g": "m",
+   "case": "кото́рый: gender + case",
+   "en": "This is my brother, who lives in Libya.",
+   "pics": [
+    "link.png",
+    "man.png"
+   ],
+   "why": [
+    "брат (masc.) + he lives (subject) → кото́рый."
+   ],
+   "id": "d36s27",
+   "ru": "Э́то мой брат, кото́рый живёт в Ли́вии.",
+   "pr": "E-ta moi brat ka-TO-rih zhi-VYOT v LI-vi-i",
+   "audio": null,
+   "photo": {
+    "id": "1572535013720-f608943d54d4",
+    "by": "M.T ElGassier"
+   }
+  },
+  {
+   "mk": "Где кни́га, {кото́р|ую} ты купи́л?",
+   "g": "f",
+   "case": "кото́рый: gender + case",
+   "en": "Where's the book you bought?",
+   "pics": [
+    "link.png",
+    "books.png"
+   ],
+   "why": [
+    "кни́га (fem.) + you bought IT (accusative) → кото́рую."
+   ],
+   "id": "d36s28",
+   "ru": "Где кни́га, кото́рую ты купи́л?",
+   "pr": "gdye KNI-ga ka-TO-ru-yu tih ku-PIL",
+   "audio": null,
+   "photo": {
+    "id": "1491841573634-28140fc7ced7",
+    "by": "Chris Lawton"
+   }
+  },
+  {
+   "mk": "Вот дом, в {кото́р|ом} я живу́.",
+   "g": "m",
+   "case": "в кото́ром = where",
+   "en": "Here's the house I live in.",
+   "pics": [
+    "link.png",
+    "house.png"
+   ],
+   "why": [
+    "в + prepositional → в кото́ром."
+   ],
+   "id": "d36s29",
+   "ru": "Вот дом, в кото́ром я живу́.",
+   "pr": "vot dom v ka-TO-ram ya zhi-VU",
+   "audio": null,
+   "photo": {
+    "id": "1560026301-88340cf16be7",
+    "by": "Jennifer R."
+   }
+  },
+  {
+   "mk": "Мне {нра́в|ится} э́та пе́сня.",
+   "g": "x",
+   "case": "мне нра́вится",
+   "en": "I like this song.",
+   "pics": [
+    "red_heart.png",
+    "musical_notes.png"
+   ],
+   "why": [
+    "The song is the subject: она́ нра́вится."
+   ],
+   "id": "d36s30",
+   "ru": "Мне нра́вится э́та пе́сня.",
+   "pr": "mnye NRA-vi-tsya E-ta PYES-nya",
+   "audio": null,
+   "photo": {
+    "id": "1583394838336-acd977736f90",
+    "by": "Kiran CK"
+   }
+  }
+ ]
+}

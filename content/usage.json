@@ -4998,5 +4998,481 @@
    }
   ],
   "note": ""
+ },
+ "d35w1": {
+  "ex": [
+   {
+    "ru": "Никто́ не зна́ет.",
+    "en": "Nobody knows."
+   },
+   {
+    "ru": "Я никого́ здесь не зна́ю.",
+    "en": "I don't know anyone here."
+   }
+  ],
+  "note": "Always add не: Никто́ не пришёл (not \"Никто́ пришёл\")."
+ },
+ "d35w2": {
+  "ex": [
+   {
+    "ru": "Ничего́ стра́шного.",
+    "en": "It's nothing. / Never mind."
+   },
+   {
+    "ru": "Я ничего́ не по́нял.",
+    "en": "I didn't understand anything."
+   },
+   {
+    "ru": "Ничего́ себе́!",
+    "en": "Wow! / No way!"
+   }
+  ],
+  "note": "Ничего́ себе́! is a very common reaction of surprise."
+ },
+ "d35w3": {
+  "ex": [
+   {
+    "ru": "Я нигде́ не был.",
+    "en": "I haven't been anywhere."
+   },
+   {
+    "ru": "Его́ нигде́ нет.",
+    "en": "He's nowhere to be found."
+   }
+  ],
+  "note": ""
+ },
+ "d35w4": {
+  "ex": [
+   {
+    "ru": "Никуда́ не уходи́!",
+    "en": "Don't go anywhere!"
+   },
+   {
+    "ru": "Я никуда́ не спешу́.",
+    "en": "I'm in no hurry."
+   }
+  ],
+  "note": "нигде́ = no place (где?), никуда́ = to no place (куда́?). Same logic as где / куда́."
+ },
+ "d35w5": {
+  "ex": [
+   {
+    "ru": "Я ника́к не могу́ усну́ть.",
+    "en": "I just can't fall asleep."
+   },
+   {
+    "ru": "Ника́к!",
+    "en": "No way! / Not at all!"
+   }
+  ],
+  "note": ""
+ },
+ "d35w6": {
+  "ex": [
+   {
+    "ru": "Ни одного́ сло́ва!",
+    "en": "Not a single word!"
+   },
+   {
+    "ru": "Я не ви́дел ни одного́ фи́льма.",
+    "en": "I haven't seen a single film."
+   }
+  ],
+  "note": ""
+ },
+ "d35w7": {
+  "ex": [
+   {
+    "ru": "Кто́-то пришёл.",
+    "en": "Someone has come."
+   },
+   {
+    "ru": "Тебя́ кто́-то ждёт.",
+    "en": "Someone is waiting for you."
+   }
+  ],
+  "note": ""
+ },
+ "d35w8": {
+  "ex": [
+   {
+    "ru": "Что́-то не так?",
+    "en": "Is something wrong?"
+   },
+   {
+    "ru": "Я что́-то забы́л.",
+    "en": "I've forgotten something."
+   }
+  ],
+  "note": ""
+ },
+ "d35w9": {
+  "ex": [
+   {
+    "ru": "Где́-то здесь.",
+    "en": "Somewhere around here."
+   },
+   {
+    "ru": "Он живёт где́-то в це́нтре.",
+    "en": "He lives somewhere in the centre."
+   }
+  ],
+  "note": ""
+ },
+ "d35w10": {
+  "ex": [
+   {
+    "ru": "Кто́-нибудь до́ма?",
+    "en": "Is anybody home?"
+   },
+   {
+    "ru": "Спроси́ кого́-нибудь.",
+    "en": "Ask someone."
+   }
+  ],
+  "note": "-нибудь = \"any (it doesn't matter which)\": questions, requests, the future."
+ },
+ "d35w11": {
+  "ex": [
+   {
+    "ru": "Что́-нибудь ещё?",
+    "en": "Anything else?"
+   },
+   {
+    "ru": "Скажи́ что́-нибудь по-ру́сски!",
+    "en": "Say something in Russian!"
+   }
+  ],
+  "note": "Что́-нибудь ещё? is what shop assistants and waiters ask."
+ },
+ "d35w12": {
+  "ex": [
+   {
+    "ru": "Ты когда́-нибудь был в Росси́и?",
+    "en": "Have you ever been to Russia?"
+   },
+   {
+    "ru": "Когда́-нибудь я э́то сде́лаю.",
+    "en": "Someday I'll do it."
+   }
+  ],
+  "note": ""
+ },
+ "d36w1": {
+  "ex": [
+   {
+    "ru": "Челове́к, кото́рый мне помо́г.",
+    "en": "The person who helped me."
+   },
+   {
+    "ru": "Вот дом, в кото́ром я живу́.",
+    "en": "Here's the house I live in."
+   }
+  ],
+  "note": "кото́рый can never be dropped, unlike English \"the book (that) I read\"."
+ },
+ "d36w2": {
+  "ex": [
+   {
+    "ru": "Посмо́трим фильм?",
+    "en": "Shall we watch a film?"
+   },
+   {
+    "ru": "Фильм на ру́сском с суби́трами.",
+    "en": "A film in Russian with subtitles."
+   }
+  ],
+  "note": ""
+ },
+ "d36w3": {
+  "ex": [
+   {
+    "ru": "Кака́я краси́вая пе́сня!",
+    "en": "What a beautiful song!"
+   },
+   {
+    "ru": "Э́та пе́сня мне нра́вится.",
+    "en": "I like this song."
+   }
+  ],
+  "note": ""
+ },
+ "d36w4": {
+  "ex": [
+   {
+    "ru": "Кто твой люби́мый писа́тель?",
+    "en": "Who's your favourite writer?"
+   },
+   {
+    "ru": "Он изве́стный писа́тель.",
+    "en": "He's a famous writer."
+   }
+  ],
+  "note": ""
+ },
+ "d36w5": {
+  "ex": [
+   {
+    "ru": "Я не чита́ю газе́ты.",
+    "en": "I don't read newspapers."
+   },
+   {
+    "ru": "В газе́те написа́ли, что…",
+    "en": "The newspaper says that…"
+   }
+  ],
+  "note": ""
+ },
+ "d36w6": {
+  "ex": [
+   {
+    "ru": "Каки́е но́вости?",
+    "en": "What's new?"
+   },
+   {
+    "ru": "У меня́ хоро́шая но́вость!",
+    "en": "I have good news!"
+   }
+  ],
+  "note": "\"News\" is plural: Каки́е но́вости? One piece of news: но́вость (f), хоро́шая но́вость."
+ },
+ "d36w7": {
+  "ex": [
+   {
+    "ru": "Я прочита́л расска́з Че́хова.",
+    "en": "I read a story by Chekhov."
+   },
+   {
+    "ru": "Э́то коро́ткий расска́з.",
+    "en": "It's a short story."
+   }
+  ],
+  "note": ""
+ },
+ "d36w8": {
+  "ex": [
+   {
+    "ru": "Како́й сериа́л ты смо́тришь?",
+    "en": "What series are you watching?"
+   },
+   {
+    "ru": "Я посмотре́л все се́рии.",
+    "en": "I've watched all the episodes."
+   }
+  ],
+  "note": ""
+ },
+ "d36w9": {
+  "ex": [
+   {
+    "ru": "Посмотри́ на са́йте.",
+    "en": "Look on the website."
+   },
+   {
+    "ru": "Како́й а́дрес са́йта?",
+    "en": "What's the website address?"
+   }
+  ],
+  "note": ""
+ },
+ "d36w10": {
+  "ex": [
+   {
+    "ru": "Кто а́втор?",
+    "en": "Who's the author?"
+   },
+   {
+    "ru": "А́втор э́той пе́сни — мой друг.",
+    "en": "The author of this song is my friend."
+   }
+  ],
+  "note": ""
+ },
+ "d36w11": {
+  "ex": [
+   {
+    "ru": "Что посове́туешь?",
+    "en": "What would you recommend?"
+   },
+   {
+    "ru": "Сове́тую тебе́ отдохну́ть.",
+    "en": "I advise you to rest."
+   }
+  ],
+  "note": "сове́товать + dative (кому́): Я сове́тую тебе́… not \"тебя́\"."
+ },
+ "d36w12": {
+  "ex": [
+   {
+    "ru": "Мне нра́вится.",
+    "en": "I like it."
+   },
+   {
+    "ru": "Тебе́ понра́вилось?",
+    "en": "Did you like it?"
+   },
+   {
+    "ru": "Мне не нра́вится, когда́ шу́мно.",
+    "en": "I don't like it when it's noisy."
+   }
+  ],
+  "note": "нра́виться = \"like\" for things and people; люби́ть = love / like very much (activities, people close to you)."
+ },
+ "d37w1": {
+  "ex": [
+   {
+    "ru": "Что́бы не опозда́ть, я встаю́ ра́но.",
+    "en": "I get up early so as not to be late."
+   },
+   {
+    "ru": "Я хочу́, что́бы ты был сча́стлив.",
+    "en": "I want you to be happy."
+   }
+  ],
+  "note": "что́бы + infinitive (same person) or + past tense (different person)."
+ },
+ "d37w2": {
+  "ex": [
+   {
+    "ru": "Кака́я у тебя́ цель?",
+    "en": "What's your goal?"
+   },
+   {
+    "ru": "Цель дости́гнута!",
+    "en": "Goal achieved!"
+   }
+  ],
+  "note": ""
+ },
+ "d37w3": {
+  "ex": [
+   {
+    "ru": "Мечта́ сбыла́сь!",
+    "en": "The dream came true!"
+   },
+   {
+    "ru": "Э́то моя́ мечта́.",
+    "en": "It's my dream."
+   }
+  ],
+  "note": ""
+ },
+ "d37w4": {
+  "ex": [
+   {
+    "ru": "Мечта́ю отдохну́ть!",
+    "en": "I'm dying to rest! (I dream of resting)"
+   },
+   {
+    "ru": "О чём ты мечта́ешь?",
+    "en": "What do you dream of?"
+   }
+  ],
+  "note": ""
+ },
+ "d37w5": {
+  "ex": [
+   {
+    "ru": "Мо́жно вас попроси́ть?",
+    "en": "Could I ask you (something)?"
+   },
+   {
+    "ru": "Я прошу́ проще́ния.",
+    "en": "I beg your pardon. / I'm sorry."
+   }
+  ],
+  "note": "проси́ть = ask FOR something / ask someone to do something. To ask a question: спра́шивать / спроси́ть."
+ },
+ "d37w6": {
+  "ex": [
+   {
+    "ru": "Жела́ю уда́чи!",
+    "en": "Good luck!"
+   },
+   {
+    "ru": "Всего́ хоро́шего!",
+    "en": "All the best!"
+   }
+  ],
+  "note": "жела́ть + genitive: уда́чи, сча́стья, здоро́вья, успе́хов."
+ },
+ "d37w7": {
+  "ex": [
+   {
+    "ru": "Разреши́те?",
+    "en": "May I? (come in / pass)"
+   },
+   {
+    "ru": "Здесь не разреша́ется фотографи́ровать.",
+    "en": "Taking photos isn't allowed here."
+   }
+  ],
+  "note": ""
+ },
+ "d37w8": {
+  "ex": [
+   {
+    "ru": "Ско́лько ты зараба́тываешь?",
+    "en": "How much do you earn?"
+   },
+   {
+    "ru": "Он хорошо́ зараба́тывает.",
+    "en": "He earns well."
+   }
+  ],
+  "note": "Ско́лько ты зараба́тываешь? is considered a personal question in Russia."
+ },
+ "d37w9": {
+  "ex": [
+   {
+    "ru": "Я коплю́ на пое́здку.",
+    "en": "I'm saving up for a trip."
+   },
+   {
+    "ru": "Ско́лько ты накопи́л?",
+    "en": "How much have you saved?"
+   }
+  ],
+  "note": ""
+ },
+ "d37w10": {
+  "ex": [
+   {
+    "ru": "Ты получи́л моё сообще́ние?",
+    "en": "Did you get my message?"
+   },
+   {
+    "ru": "Я получи́л ви́зу!",
+    "en": "I got the visa!"
+   }
+  ],
+  "note": ""
+ },
+ "d37w11": {
+  "ex": [
+   {
+    "ru": "Я получи́л стипе́ндию!",
+    "en": "I got the scholarship!"
+   },
+   {
+    "ru": "Стипе́ндия ма́ленькая.",
+    "en": "The grant is small."
+   }
+  ],
+  "note": ""
+ },
+ "d37w12": {
+  "ex": [
+   {
+    "ru": "В бу́дущем я хочу́ стать инжене́ром.",
+    "en": "In the future I want to become an engineer."
+   },
+   {
+    "ru": "Никто́ не зна́ет бу́дущее.",
+    "en": "Nobody knows the future."
+   }
+  ],
+  "note": ""
  }
 }

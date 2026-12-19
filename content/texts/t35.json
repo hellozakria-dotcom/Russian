@@ -1,0 +1,239 @@
+{
+ "id": 35,
+ "kind": "story",
+ "title": "Пусто́й дом",
+ "en": "An empty house",
+ "level": "A2",
+ "after": 35,
+ "pic": "House",
+ "sentences": [
+  {
+   "ru": "Вчера́ ве́чером я пришёл домо́й, но там никого́ не́ было.",
+   "en": "Last night I came home, but nobody was there.",
+   "photo": {
+    "id": "1783125126700-f7426cd71a40",
+    "by": "Point3D Commercial Imaging Ltd."
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я позвони́л бра́ту, но он ничего́ не отве́тил.",
+   "en": "I called my brother, but he didn't answer.",
+   "photo": {
+    "id": "1571079570759-8b8800f7c412",
+    "by": "Luke Southern"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я нигде́ не мог найти́ ключ от ко́мнаты.",
+   "en": "I couldn't find the key to my room anywhere.",
+   "photo": {
+    "id": "1584985429926-08867327d3a6",
+    "by": "Everyday basics"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Вдруг кто́-то постуча́л в дверь.",
+   "en": "Suddenly someone knocked at the door.",
+   "photo": {
+    "id": "1544641724-73f0d1bee38b",
+    "by": "Jon Tyson"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Э́то был мой сосе́д. Он что́-то держа́л в рука́х.",
+   "en": "It was my neighbour. He was holding something in his hands.",
+   "photo": {
+    "id": "1769028867649-ee192a26d43e",
+    "by": "Sasun Bughdaryan"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "«Ты ничего́ не потеря́л?» — спроси́л он.",
+   "en": "\"Haven't you lost something?\" he asked.",
+   "photo": {
+    "id": "1734094151911-803ee718a921",
+    "by": "Jason Gooljar"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Э́то был мой ключ! Я ника́к не мог поня́ть, где я его́ оста́вил.",
+   "en": "It was my key! I just couldn't understand where I'd left it.",
+   "photo": {
+    "id": "1735547876935-7be80eae1c88",
+    "by": "Jakub Żerdzicki"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я сказа́л: «Спаси́бо! Хо́чешь что́-нибудь вы́пить?»",
+   "en": "I said, \"Thank you! Would you like something to drink?\"",
+   "photo": {
+    "id": "1610137312679-8de3a836b455",
+    "by": "Lucas George Wendt"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Тепе́рь я никогда́ никуда́ не хожу́ без ключа́.",
+   "en": "Now I never go anywhere without my key.",
+   "photo": {
+    "id": "1785413872621-bfd6377f671c",
+    "by": "Iolandino Baiano"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "никого": {
+   "w": "никого́",
+   "lemma": "никто́",
+   "en": "nobody",
+   "info": "genitive"
+  },
+  "брату": {
+   "w": "бра́ту",
+   "lemma": "брат",
+   "en": "brother",
+   "info": "dative"
+  },
+  "ничего": {
+   "w": "ничего́",
+   "lemma": "ничего́",
+   "en": "nothing"
+  },
+  "ответил": {
+   "w": "отве́тил",
+   "lemma": "отве́тить",
+   "en": "answered"
+  },
+  "нигде": {
+   "w": "нигде́",
+   "lemma": "нигде́",
+   "en": "nowhere"
+  },
+  "мог": {
+   "w": "мог",
+   "lemma": "мочь",
+   "en": "could"
+  },
+  "найти": {
+   "w": "найти́",
+   "lemma": "найти́",
+   "en": "to find"
+  },
+  "ключ": {
+   "w": "ключ",
+   "lemma": "ключ",
+   "en": "key"
+  },
+  "комнаты": {
+   "w": "ко́мнаты",
+   "lemma": "ко́мната",
+   "en": "room",
+   "info": "от + genitive"
+  },
+  "вдруг": {
+   "w": "вдруг",
+   "lemma": "вдруг",
+   "en": "suddenly"
+  },
+  "кто-то": {
+   "w": "кто́-то",
+   "lemma": "кто́-то",
+   "en": "someone"
+  },
+  "постучал": {
+   "w": "постуча́л",
+   "lemma": "постуча́ть",
+   "en": "knocked"
+  },
+  "дверь": {
+   "w": "дверь",
+   "lemma": "дверь",
+   "en": "door",
+   "info": "в + accusative"
+  },
+  "сосед": {
+   "w": "сосе́д",
+   "lemma": "сосе́д",
+   "en": "neighbour"
+  },
+  "что-то": {
+   "w": "что́-то",
+   "lemma": "что́-то",
+   "en": "something"
+  },
+  "держал": {
+   "w": "держа́л",
+   "lemma": "держа́ть",
+   "en": "was holding"
+  },
+  "руках": {
+   "w": "рука́х",
+   "lemma": "рука́",
+   "en": "hand",
+   "info": "в рука́х = in (his) hands"
+  },
+  "потерял": {
+   "w": "потеря́л",
+   "lemma": "потеря́ть",
+   "en": "lost"
+  },
+  "спросил": {
+   "w": "спроси́л",
+   "lemma": "спроси́ть",
+   "en": "asked"
+  },
+  "никак": {
+   "w": "ника́к",
+   "lemma": "ника́к",
+   "en": "in no way"
+  },
+  "понять": {
+   "w": "поня́ть",
+   "lemma": "поня́ть",
+   "en": "to understand"
+  },
+  "оставил": {
+   "w": "оста́вил",
+   "lemma": "оста́вить",
+   "en": "left (it)"
+  },
+  "что-нибудь": {
+   "w": "что́-нибудь",
+   "lemma": "что́-нибудь",
+   "en": "anything"
+  },
+  "выпить": {
+   "w": "вы́пить",
+   "lemma": "вы́пить",
+   "en": "to drink"
+  },
+  "теперь": {
+   "w": "тепе́рь",
+   "lemma": "тепе́рь",
+   "en": "now"
+  },
+  "никуда": {
+   "w": "никуда́",
+   "lemma": "никуда́",
+   "en": "nowhere (to)"
+  },
+  "ключа": {
+   "w": "ключа́",
+   "lemma": "ключ",
+   "en": "key",
+   "info": "без + genitive"
+  }
+ },
+ "cover": {
+  "id": "1783125126700-f7426cd71a40",
+  "by": "Point3D Commercial Imaging Ltd."
+ }
+}

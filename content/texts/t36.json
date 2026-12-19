@@ -1,0 +1,219 @@
+{
+ "id": 36,
+ "kind": "story",
+ "title": "Фильм, кото́рый мне понра́вился",
+ "en": "A film I liked",
+ "level": "A2",
+ "after": 36,
+ "pic": "Film frames",
+ "sentences": [
+  {
+   "ru": "Вчера́ я посмотре́л фильм, кото́рый мне посове́товал друг.",
+   "en": "Yesterday I watched a film my friend recommended to me.",
+   "photo": {
+    "id": "1762541693135-fb989de961e1",
+    "by": "Rafi Mohammed"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Э́то фильм о челове́ке, кото́рый мечта́л стать писа́телем.",
+   "en": "It's a film about a man who dreamed of becoming a writer.",
+   "photo": {
+    "id": "1587135991058-8816b028691f",
+    "by": "Eugene Chystiakov"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Он жил в ма́леньком го́роде, в кото́ром не́ было библиоте́ки.",
+   "en": "He lived in a small town that had no library.",
+   "photo": {
+    "id": "1591474200742-8e512e6f98f8",
+    "by": "Naomi Ellsworth"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ка́ждый ве́чер он писа́л расска́зы, кото́рые никто́ не чита́л.",
+   "en": "Every evening he wrote stories that nobody read.",
+   "photo": {
+    "id": "1550592704-6c76defa9985",
+    "by": "lilartsy"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Одна́жды газе́та, в кото́рой рабо́тал его́ друг, напеча́тала его́ расска́з.",
+   "en": "One day the newspaper where his friend worked printed his story.",
+   "photo": {
+    "id": "1777988864563-42ce7fd253e5",
+    "by": "Natalie Brennan"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Лю́ди, кото́рые прочита́ли расска́з, писа́ли ему́ пи́сьма.",
+   "en": "The people who read the story wrote him letters.",
+   "photo": {
+    "id": "1691992979987-3c3288aa301e",
+    "by": "Tasha Kostyuk"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мне о́чень понра́вился э́тот фильм.",
+   "en": "I really liked this film.",
+   "photo": {
+    "id": "1536440136628-849c177e76a1",
+    "by": "Myke Simon"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Тепе́рь я сове́тую его́ всем друзья́м, кото́рые у́чат ру́сский.",
+   "en": "Now I recommend it to all my friends who are learning Russian.",
+   "photo": {
+    "id": "1761839258605-d1b118266ccc",
+    "by": "Land O'Lakes, Inc."
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "люди": {
+   "w": "лю́ди",
+   "lemma": "лю́ди",
+   "en": "people"
+  },
+  "фильм": {
+   "w": "фильм",
+   "lemma": "фильм",
+   "en": "film"
+  },
+  "посмотрел": {
+   "w": "посмотре́л",
+   "lemma": "посмотре́ть",
+   "en": "watched"
+  },
+  "который": {
+   "w": "кото́рый",
+   "lemma": "кото́рый",
+   "en": "which · who"
+  },
+  "посоветовал": {
+   "w": "посове́товал",
+   "lemma": "посове́товать",
+   "en": "recommended"
+  },
+  "человеке": {
+   "w": "челове́ке",
+   "lemma": "челове́к",
+   "en": "person · man",
+   "info": "о + prepositional"
+  },
+  "мечтал": {
+   "w": "мечта́л",
+   "lemma": "мечта́ть",
+   "en": "dreamed"
+  },
+  "писателем": {
+   "w": "писа́телем",
+   "lemma": "писа́тель",
+   "en": "writer",
+   "info": "стать + instrumental"
+  },
+  "маленьком": {
+   "w": "ма́леньком",
+   "lemma": "ма́ленький",
+   "en": "small",
+   "info": "prepositional"
+  },
+  "котором": {
+   "w": "кото́ром",
+   "lemma": "кото́рый",
+   "en": "which",
+   "info": "в кото́ром = where"
+  },
+  "библиотеки": {
+   "w": "библиоте́ки",
+   "lemma": "библиоте́ка",
+   "en": "library",
+   "info": "не́ было + genitive"
+  },
+  "рассказы": {
+   "w": "расска́зы",
+   "lemma": "расска́з",
+   "en": "stories"
+  },
+  "которые": {
+   "w": "кото́рые",
+   "lemma": "кото́рый",
+   "en": "which · who",
+   "info": "plural"
+  },
+  "никто": {
+   "w": "никто́",
+   "lemma": "никто́",
+   "en": "nobody"
+  },
+  "однажды": {
+   "w": "одна́жды",
+   "lemma": "одна́жды",
+   "en": "one day · once"
+  },
+  "газета": {
+   "w": "газе́та",
+   "lemma": "газе́та",
+   "en": "newspaper"
+  },
+  "которой": {
+   "w": "кото́рой",
+   "lemma": "кото́рый",
+   "en": "which",
+   "info": "в кото́рой — fem. prepositional"
+  },
+  "напечатала": {
+   "w": "напеча́тала",
+   "lemma": "напеча́тать",
+   "en": "printed"
+  },
+  "рассказ": {
+   "w": "расска́з",
+   "lemma": "расска́з",
+   "en": "story"
+  },
+  "прочитали": {
+   "w": "прочита́ли",
+   "lemma": "прочита́ть",
+   "en": "read (finished)"
+  },
+  "понравился": {
+   "w": "понра́вился",
+   "lemma": "понра́виться",
+   "en": "was liked",
+   "info": "мне понра́вился = I liked"
+  },
+  "советую": {
+   "w": "сове́тую",
+   "lemma": "сове́товать",
+   "en": "(I) recommend"
+  },
+  "всем": {
+   "w": "всем",
+   "lemma": "весь",
+   "en": "all",
+   "info": "dative plural"
+  },
+  "друзьям": {
+   "w": "друзья́м",
+   "lemma": "друг",
+   "en": "friends",
+   "info": "dative plural"
+  }
+ },
+ "cover": {
+  "id": "1762541693135-fb989de961e1",
+  "by": "Rafi Mohammed"
+ }
+}

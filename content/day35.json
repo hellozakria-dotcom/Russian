@@ -1,0 +1,1002 @@
+{
+ "id": 35,
+ "title": "Day 35",
+ "topic": "Nobody, nothing, nowhere: никто́, ничего́, нигде́ · and someone, something: кто́-то, что́-нибудь",
+ "words": [
+  {
+   "kind": "pron",
+   "g": "pron",
+   "ru": "никто́",
+   "en": "nobody · no one",
+   "pic": "ghost.png",
+   "note": "ALWAYS with не before the verb: Никто́ не звони́л = Nobody called. Forms: никого́, никому́, ни с кем.",
+   "id": "d35w1",
+   "pr": "nik-TO",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Никто́ не зна́ет.",
+     "en": "Nobody knows.",
+     "audio": null
+    },
+    {
+     "ru": "Я никого́ здесь не зна́ю.",
+     "en": "I don't know anyone here.",
+     "audio": null
+    }
+   ],
+   "tip": "Always add не: Никто́ не пришёл (not \"Никто́ пришёл\")."
+  },
+  {
+   "kind": "pron",
+   "g": "pron",
+   "ru": "ничего́",
+   "en": "nothing",
+   "pic": "empty_nest.png",
+   "note": "With не: Я ничего́ не зна́ю = I know nothing. Also 'it's OK / not bad': Как дела́? — Ничего́.",
+   "id": "d35w2",
+   "pr": "ni-chi-VO",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ничего́ стра́шного.",
+     "en": "It's nothing. / Never mind.",
+     "audio": null
+    },
+    {
+     "ru": "Я ничего́ не по́нял.",
+     "en": "I didn't understand anything.",
+     "audio": null
+    },
+    {
+     "ru": "Ничего́ себе́!",
+     "en": "Wow! / No way!",
+     "audio": null
+    }
+   ],
+   "tip": "Ничего́ себе́! is a very common reaction of surprise."
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "нигде́",
+   "en": "nowhere (where?)",
+   "pic": "magnifying_glass_tilted_left.png",
+   "note": "нигде́ = no place (location): Я нигде́ не был.",
+   "id": "d35w3",
+   "pr": "nig-DYE",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я нигде́ не был.",
+     "en": "I haven't been anywhere.",
+     "audio": null
+    },
+    {
+     "ru": "Его́ нигде́ нет.",
+     "en": "He's nowhere to be found.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "никуда́",
+   "en": "nowhere (where to?)",
+   "pic": "no_entry.png",
+   "note": "никуда́ = to no place (direction): Я никуда́ не иду́.",
+   "id": "d35w4",
+   "pr": "ni-ku-DA",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Никуда́ не уходи́!",
+     "en": "Don't go anywhere!",
+     "audio": null
+    },
+    {
+     "ru": "Я никуда́ не спешу́.",
+     "en": "I'm in no hurry.",
+     "audio": null
+    }
+   ],
+   "tip": "нигде́ = no place (где?), никуда́ = to no place (куда́?). Same logic as где / куда́."
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "ника́к",
+   "en": "in no way · can't at all",
+   "pic": "locked.png",
+   "note": "Я ника́к не могу́ запо́мнить = I just can't remember.",
+   "id": "d35w5",
+   "pr": "ni-KAK",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Я ника́к не могу́ усну́ть.",
+     "en": "I just can't fall asleep.",
+     "audio": null
+    },
+    {
+     "ru": "Ника́к!",
+     "en": "No way! / Not at all!",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "pron",
+   "g": "pron",
+   "ru": "ни оди́н",
+   "en": "not a single",
+   "pic": "num_0.png",
+   "note": "ни оди́н / ни одна́ / ни одно́ + не: Ни оди́н студе́нт не пришёл.",
+   "id": "d35w6",
+   "pr": "ni- a-DIN",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ни одного́ сло́ва!",
+     "en": "Not a single word!",
+     "audio": null
+    },
+    {
+     "ru": "Я не ви́дел ни одного́ фи́льма.",
+     "en": "I haven't seen a single film.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "pron",
+   "g": "pron",
+   "ru": "кто́-то",
+   "en": "someone (a certain person)",
+   "pic": "bust_in_silhouette.png",
+   "note": "-то = a real person, but I don't know who: Кто́-то звони́л.",
+   "id": "d35w7",
+   "pr": "kto-to",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Кто́-то пришёл.",
+     "en": "Someone has come.",
+     "audio": null
+    },
+    {
+     "ru": "Тебя́ кто́-то ждёт.",
+     "en": "Someone is waiting for you.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "pron",
+   "g": "pron",
+   "ru": "что́-то",
+   "en": "something (a certain thing)",
+   "pic": "wrapped_gift.png",
+   "note": "Он что́-то сказа́л = He said something (I didn't catch what).",
+   "id": "d35w8",
+   "pr": "chto-to",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Что́-то не так?",
+     "en": "Is something wrong?",
+     "audio": null
+    },
+    {
+     "ru": "Я что́-то забы́л.",
+     "en": "I've forgotten something.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "где́-то",
+   "en": "somewhere",
+   "pic": "round_pushpin.png",
+   "note": "Мой ключ где́-то здесь = My key is somewhere here.",
+   "id": "d35w9",
+   "pr": "gdye-to",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Где́-то здесь.",
+     "en": "Somewhere around here.",
+     "audio": null
+    },
+    {
+     "ru": "Он живёт где́-то в це́нтре.",
+     "en": "He lives somewhere in the centre.",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "kind": "pron",
+   "g": "pron",
+   "ru": "кто́-нибудь",
+   "en": "anyone · someone (any person)",
+   "pic": "busts_in_silhouette.png",
+   "note": "-нибудь = any, not a specific one — in questions, requests and the future: Кто́-нибудь зна́ет?",
+   "id": "d35w10",
+   "pr": "kto-ni-bud'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Кто́-нибудь до́ма?",
+     "en": "Is anybody home?",
+     "audio": null
+    },
+    {
+     "ru": "Спроси́ кого́-нибудь.",
+     "en": "Ask someone.",
+     "audio": null
+    }
+   ],
+   "tip": "-нибудь = \"any (it doesn't matter which)\": questions, requests, the future."
+  },
+  {
+   "kind": "pron",
+   "g": "pron",
+   "ru": "что́-нибудь",
+   "en": "anything · something (any)",
+   "pic": "red_question_mark.png",
+   "note": "Хо́чешь что́-нибудь вы́пить? = Do you want something to drink?",
+   "id": "d35w11",
+   "pr": "chto-ni-bud'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Что́-нибудь ещё?",
+     "en": "Anything else?",
+     "audio": null
+    },
+    {
+     "ru": "Скажи́ что́-нибудь по-ру́сски!",
+     "en": "Say something in Russian!",
+     "audio": null
+    }
+   ],
+   "tip": "Что́-нибудь ещё? is what shop assistants and waiters ask."
+  },
+  {
+   "kind": "adv",
+   "g": "adv",
+   "ru": "когда́-нибудь",
+   "en": "ever · someday",
+   "pic": "crystal_ball.png",
+   "note": "Ты когда́-нибудь был в Москве́? = Have you ever been to Moscow?",
+   "id": "d35w12",
+   "pr": "kag-DA-ni-bud'",
+   "audio": null,
+   "use": [
+    {
+     "ru": "Ты когда́-нибудь был в Росси́и?",
+     "en": "Have you ever been to Russia?",
+     "audio": null
+    },
+    {
+     "ru": "Когда́-нибудь я э́то сде́лаю.",
+     "en": "Someday I'll do it.",
+     "audio": null
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "h": "Russian loves double negatives",
+   "lines": [
+    "ни- words always come with не before the verb: Никто́ не пришёл. Я ничего́ не зна́ю. Я никогда́ не был в Москве́.",
+    "You can even stack them: Я никогда́ никому́ ничего́ не говорю́ = I never tell anyone anything.",
+    "With нет: Здесь никого́ нет. Ничего́ нет."
+   ]
+  },
+  {
+   "h": "никто́ changes like кто",
+   "lines": [
+    "никто́ — никого́ — никому́ — нике́м — ни о ко́м.",
+    "ничто́ — ничего́ (the form you'll use most) — ничему́ — ниче́м.",
+    "A preposition goes IN THE MIDDLE: ни с кем, ни о чём, ни у кого́."
+   ]
+  },
+  {
+   "h": "-то or -нибудь?",
+   "lines": [
+    "-то = a definite person/thing that exists, but I don't know or don't say which: Кто́-то звони́л (someone really did call).",
+    "-нибудь = any, it doesn't matter which; used in questions, requests and the future: Кто́-нибудь звони́л? Позвони́ кому́-нибудь.",
+    "Same with где́-то / где́-нибудь, когда́-то (once, long ago) / когда́-нибудь (ever, someday)."
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Question words → negative → indefinite",
+   "cols": [
+    "question",
+    "no- (+ не)",
+    "some- (definite)",
+    "any- (any)"
+   ],
+   "rows": [
+    [
+     "кто? who",
+     "никто́",
+     "кто́-то",
+     "кто́-нибудь"
+    ],
+    [
+     "что? what",
+     "ничего́ (ничто́)",
+     "что́-то",
+     "что́-нибудь"
+    ],
+    [
+     "где? where",
+     "нигде́",
+     "где́-то",
+     "где́-нибудь"
+    ],
+    [
+     "куда́? where to",
+     "никуда́",
+     "куда́-то",
+     "куда́-нибудь"
+    ],
+    [
+     "когда́? when",
+     "никогда́",
+     "когда́-то (once)",
+     "когда́-нибудь (ever)"
+    ],
+    [
+     "как? how",
+     "ника́к",
+     "ка́к-то",
+     "ка́к-нибудь"
+    ]
+   ]
+  },
+  {
+   "title": "никто́ and ничего́ in cases",
+   "cols": [
+    "case",
+    "никто́",
+    "ничто́"
+   ],
+   "rows": [
+    [
+     "nominative",
+     "никто́",
+     "ничто́"
+    ],
+    [
+     "genitive · accusative",
+     "никого́",
+     "ничего́"
+    ],
+    [
+     "dative",
+     "никому́",
+     "ничему́"
+    ],
+    [
+     "instrumental",
+     "ни с кем",
+     "ни с чем"
+    ],
+    [
+     "prepositional",
+     "ни о ко́м",
+     "ни о чём"
+    ]
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "word": "d35w1",
+   "ru": "Никто́ не знал отве́т.",
+   "en": "Nobody knew the answer.",
+   "pics": [
+    "ghost.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "никто́ + не + verb. Two negatives are normal in Russian."
+   ],
+   "id": "d35s1",
+   "pr": "nik-TO ni znal at-VYET",
+   "audio": null,
+   "photo": {
+    "id": "1541199249251-f713e6145474",
+    "by": "Christian Erfurt"
+   }
+  },
+  {
+   "word": "d35w1",
+   "ru": "Я никого́ не ви́дел.",
+   "en": "I didn't see anyone.",
+   "pics": [
+    "ghost.png",
+    "eyes.png"
+   ],
+   "why": [
+    "никого́ — accusative/genitive of никто́."
+   ],
+   "id": "d35s2",
+   "pr": "ya ni-ka-VO ni VI-dil",
+   "audio": null,
+   "photo": {
+    "id": "1630699144339-420f59b4747b",
+    "by": "Alicia Christin Gerald"
+   }
+  },
+  {
+   "word": "d35w1",
+   "ru": "Я ни с кем не говори́л.",
+   "en": "I didn't talk to anyone.",
+   "pics": [
+    "ghost.png",
+    "speech_balloon.png"
+   ],
+   "why": [
+    "With a preposition, it splits: ни с кем, ни о ко́м."
+   ],
+   "id": "d35s3",
+   "pr": "ya ni s kyem ni ga-va-RIL",
+   "audio": null,
+   "photo": {
+    "id": "1758598303702-acbab724cd9f",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d35w1",
+   "ru": "Здесь никого́ нет.",
+   "en": "There's nobody here.",
+   "pics": [
+    "ghost.png",
+    "chair.png"
+   ],
+   "why": [
+    "нет + никого́ (genitive)."
+   ],
+   "id": "d35s4",
+   "pr": "zdyes' ni-ka-VO nyet",
+   "audio": null,
+   "photo": {
+    "id": "1774021794159-25d6d1c77089",
+    "by": "Getty Images"
+   }
+  },
+  {
+   "word": "d35w2",
+   "ru": "Я ничего́ не понима́ю.",
+   "en": "I don't understand anything.",
+   "pics": [
+    "empty_nest.png",
+    "thinking_face.png"
+   ],
+   "why": [
+    "ничего́ + не + verb."
+   ],
+   "id": "d35s5",
+   "pr": "ya ni-chi-VO ni pa-ni-MA-yu",
+   "audio": "6b4dd1779d.mp3",
+   "photo": {
+    "id": "1758611971880-b870d2e34ed7",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d35w2",
+   "ru": "Он ничего́ не ел сего́дня.",
+   "en": "He hasn't eaten anything today.",
+   "pics": [
+    "empty_nest.png",
+    "fork_and_knife_with_plate.png"
+   ],
+   "why": [
+    "ничего́ не ел = ate nothing."
+   ],
+   "id": "d35s6",
+   "pr": "on ni-chi-VO ni yel si-VOD-nya",
+   "audio": null,
+   "photo": {
+    "id": "1645802734096-07f97fcd8bf2",
+    "by": "Jonathan Greenaway"
+   }
+  },
+  {
+   "word": "d35w2",
+   "ru": "Как дела́? — Ничего́, спаси́бо.",
+   "en": "How are you? — Not bad, thanks.",
+   "pics": [
+    "empty_nest.png",
+    "thumbs_up.png"
+   ],
+   "why": [
+    "ничего́ also means 'OK, not bad'."
+   ],
+   "id": "d35s7",
+   "pr": "kak di-LA ni-chi-VO spa-SI-ba",
+   "audio": null,
+   "photo": {
+    "id": "1758611969677-212ce2f6c9c4",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d35w2",
+   "ru": "Ничего́ стра́шного!",
+   "en": "It's nothing! / No problem!",
+   "pics": [
+    "empty_nest.png",
+    "smiling_face.png"
+   ],
+   "why": [
+    "A very common answer to 'sorry'."
+   ],
+   "id": "d35s8",
+   "pr": "ni-chi-VO STRASH-na-va",
+   "audio": null,
+   "photo": {
+    "id": "1758598303636-49c369ce939c",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d35w3",
+   "ru": "Я нигде́ не могу́ найти́ ключи́.",
+   "en": "I can't find my keys anywhere.",
+   "pics": [
+    "magnifying_glass_tilted_left.png",
+    "key.png"
+   ],
+   "why": [
+    "нигде́ — location (где?)."
+   ],
+   "id": "d35s9",
+   "pr": "ya nig-DYE ni ma-GU nai-TI klyu-CHI",
+   "audio": null,
+   "photo": {
+    "id": "1758351507272-aa6929fe997e",
+    "by": "Ari Sha"
+   }
+  },
+  {
+   "word": "d35w3",
+   "ru": "Тако́го хле́ба нигде́ нет.",
+   "en": "There's no bread like this anywhere.",
+   "pics": [
+    "magnifying_glass_tilted_left.png",
+    "bread.png"
+   ],
+   "why": [
+    "нигде́ нет = there is none anywhere."
+   ],
+   "id": "d35s10",
+   "pr": "ta-KO-va KHLYE-ba nig-DYE nyet",
+   "audio": null,
+   "photo": {
+    "id": "1509440159596-0249088772ff",
+    "by": "Wesual Click"
+   }
+  },
+  {
+   "word": "d35w4",
+   "ru": "Сего́дня я никуда́ не иду́.",
+   "en": "I'm not going anywhere today.",
+   "pics": [
+    "no_entry.png",
+    "house.png"
+   ],
+   "why": [
+    "никуда́ — direction (куда́?)."
+   ],
+   "id": "d35s11",
+   "pr": "si-VOD-nya ya ni-ku-DA ni i-DU",
+   "audio": null,
+   "photo": {
+    "id": "1761956325461-c3898c54f1e5",
+    "by": "Les Taylor"
+   }
+  },
+  {
+   "word": "d35w4",
+   "ru": "Он никуда́ не е́здил ле́том.",
+   "en": "He didn't go anywhere in summer.",
+   "pics": [
+    "no_entry.png",
+    "sun.png"
+   ],
+   "why": [
+    "никуда́ не е́здил."
+   ],
+   "id": "d35s12",
+   "pr": "on ni-ku-DA ni YEZ-dil LYE-tam",
+   "audio": null,
+   "photo": {
+    "id": "1793454612944-31c878b84d41",
+    "by": "Brooke Balentine"
+   }
+  },
+  {
+   "word": "d35w5",
+   "ru": "Я ника́к не могу́ запо́мнить э́то сло́во.",
+   "en": "I just can't remember this word.",
+   "pics": [
+    "locked.png",
+    "memo.png"
+   ],
+   "why": [
+    "ника́к не могу́ = I can't, whatever I do."
+   ],
+   "id": "d35s13",
+   "pr": "ya ni-KAK ni ma-GU za-POM-nit' E-ta SLO-va",
+   "audio": null,
+   "photo": {
+    "id": "1726690346854-d64272466a83",
+    "by": "Maiye Jeremiah"
+   }
+  },
+  {
+   "word": "d35w6",
+   "ru": "Ни оди́н студе́нт не опозда́л.",
+   "en": "Not a single student was late.",
+   "pics": [
+    "num_0.png",
+    "school.png"
+   ],
+   "why": [
+    "ни оди́н (masc.) + не."
+   ],
+   "id": "d35s14",
+   "pr": "ni a-DIN stu-DYENT ni a-paz-DAL",
+   "audio": null,
+   "photo": {
+    "id": "1694951558285-e6cc7397be01",
+    "by": "Yana Marudova"
+   }
+  },
+  {
+   "word": "d35w6",
+   "ru": "У меня́ нет ни одно́й ру́чки.",
+   "en": "I don't have a single pen.",
+   "pics": [
+    "num_0.png",
+    "pen.png"
+   ],
+   "why": [
+    "нет ни одно́й (genitive, fem.)."
+   ],
+   "id": "d35s15",
+   "pr": "u mi-NYA nyet ni ad-NOI RUCH-ki",
+   "audio": null,
+   "photo": {
+    "id": "1583485088034-697b5bc54ccd",
+    "by": "Kiran CK"
+   }
+  },
+  {
+   "word": "d35w7",
+   "ru": "Кто́-то стучи́т в дверь.",
+   "en": "Someone is knocking at the door.",
+   "pics": [
+    "bust_in_silhouette.png",
+    "door.png"
+   ],
+   "why": [
+    "кто́-то = a real person I don't know."
+   ],
+   "id": "d35s16",
+   "pr": "kto-to stu-CHIT v dvyer'",
+   "audio": null,
+   "photo": {
+    "id": "1583041398200-09b2205f6cf0",
+    "by": "Wolfgang Rottmann"
+   }
+  },
+  {
+   "word": "d35w7",
+   "ru": "Тебе́ кто́-то звони́л.",
+   "en": "Someone called you.",
+   "pics": [
+    "bust_in_silhouette.png",
+    "telephone_receiver.png"
+   ],
+   "why": [
+    "-то — someone definite but unknown."
+   ],
+   "id": "d35s17",
+   "pr": "ti-BYE kto-to zva-NIL",
+   "audio": null,
+   "photo": {
+    "id": "1499159058454-75067059248a",
+    "by": "Quino Al"
+   }
+  },
+  {
+   "word": "d35w8",
+   "ru": "Он что́-то сказа́л, но я не услы́шал.",
+   "en": "He said something, but I didn't hear.",
+   "pics": [
+    "wrapped_gift.png",
+    "ear.png"
+   ],
+   "why": [
+    "что́-то — something definite."
+   ],
+   "id": "d35s18",
+   "pr": "on chto-to ska-ZAL no ya ni us-LIH-shal",
+   "audio": null,
+   "photo": {
+    "id": "1758598497575-9d46f32dff1b",
+    "by": "Vitaly Gariev"
+   }
+  },
+  {
+   "word": "d35w8",
+   "ru": "Что́-то случи́лось?",
+   "en": "Has something happened?",
+   "pics": [
+    "wrapped_gift.png",
+    "red_question_mark.png"
+   ],
+   "why": [
+    "Very common question."
+   ],
+   "id": "d35s19",
+   "pr": "chto-to slu-CHI-las'",
+   "audio": null,
+   "photo": {
+    "id": "1618498390344-445c804f2ac5",
+    "by": "Sander Sammy"
+   }
+  },
+  {
+   "word": "d35w9",
+   "ru": "Мой телефо́н где́-то здесь.",
+   "en": "My phone is somewhere here.",
+   "pics": [
+    "round_pushpin.png",
+    "mobile_phone.png"
+   ],
+   "why": [
+    "где́-то = somewhere (a real place)."
+   ],
+   "id": "d35s20",
+   "pr": "moi ti-li-FON gdye-to zdyes'",
+   "audio": null,
+   "photo": {
+    "id": "1535312833541-9fb671a581b0",
+    "by": "Olga Nayda"
+   }
+  },
+  {
+   "word": "d35w9",
+   "ru": "Я где́-то его́ ви́дел.",
+   "en": "I've seen him somewhere.",
+   "pics": [
+    "round_pushpin.png",
+    "eyes.png"
+   ],
+   "why": [
+    "где́-то — I don't remember where."
+   ],
+   "id": "d35s21",
+   "pr": "ya gdye-to yi-VO VI-dil",
+   "audio": null,
+   "photo": {
+    "id": "1566753323558-f4e0952af115",
+    "by": "Samuel Raita"
+   }
+  },
+  {
+   "word": "d35w10",
+   "ru": "Кто́-нибудь говори́т по-ара́бски?",
+   "en": "Does anyone speak Arabic?",
+   "pics": [
+    "busts_in_silhouette.png",
+    "speech_balloon.png"
+   ],
+   "why": [
+    "-нибудь in a question: anyone at all."
+   ],
+   "id": "d35s22",
+   "pr": "kto-ni-bud' ga-va-RIT pa-a-RABS-ki",
+   "audio": null,
+   "photo": {
+    "id": "1770375762159-605ed7986fa9",
+    "by": "Mahdi Amiri"
+   }
+  },
+  {
+   "word": "d35w10",
+   "ru": "Позови́ кого́-нибудь!",
+   "en": "Call someone! (anyone)",
+   "pics": [
+    "busts_in_silhouette.png",
+    "telephone_receiver.png"
+   ],
+   "why": [
+    "кого́-нибудь — any person; only кто changes."
+   ],
+   "id": "d35s23",
+   "pr": "pa-za-VI ka-VO-ni-bud'",
+   "audio": null,
+   "photo": {
+    "id": "1520923642038-b4259acecbd7",
+    "by": "Annie Spratt"
+   }
+  },
+  {
+   "word": "d35w11",
+   "ru": "Хо́чешь что́-нибудь вы́пить?",
+   "en": "Do you want something to drink?",
+   "pics": [
+    "red_question_mark.png",
+    "teacup_without_handle.png"
+   ],
+   "why": [
+    "-нибудь in an offer."
+   ],
+   "id": "d35s24",
+   "pr": "KHO-chish' chto-ni-bud' VIH-pit'",
+   "audio": null,
+   "photo": {
+    "id": "1546641555-20676239fb5d",
+    "by": "Erfan Amiri"
+   }
+  },
+  {
+   "word": "d35w11",
+   "ru": "Купи́ что́-нибудь на у́жин.",
+   "en": "Buy something for dinner.",
+   "pics": [
+    "red_question_mark.png",
+    "shopping_cart.png"
+   ],
+   "why": [
+    "-нибудь in a request: anything will do."
+   ],
+   "id": "d35s25",
+   "pr": "ku-PI chto-ni-bud' na U-zhin",
+   "audio": null,
+   "photo": {
+    "id": "1768751947135-a841b07a820f",
+    "by": "T"
+   }
+  },
+  {
+   "word": "d35w12",
+   "ru": "Ты когда́-нибудь был в Москве́?",
+   "en": "Have you ever been to Moscow?",
+   "pics": [
+    "crystal_ball.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "когда́-нибудь = ever (in questions)."
+   ],
+   "id": "d35s26",
+   "pr": "tih kag-DA-ni-bud' bihl v mask-VYE",
+   "audio": null,
+   "photo": {
+    "id": "1547448415-e9f5b28e570d",
+    "by": "Michael Parulava"
+   }
+  },
+  {
+   "word": "d35w12",
+   "ru": "Когда́-нибудь я пое́ду в Ме́кку.",
+   "en": "Someday I'll go to Mecca.",
+   "pics": [
+    "crystal_ball.png",
+    "kaaba.png"
+   ],
+   "why": [
+    "когда́-нибудь = someday (future)."
+   ],
+   "id": "d35s27",
+   "pr": "kag-DA-ni-bud' ya pa-YE-du v MYE-ku",
+   "audio": null,
+   "photo": {
+    "id": "1627728734379-a5f8c099763e",
+    "by": "Untung Bekti Nugroho"
+   }
+  },
+  {
+   "mk": "{Ник|то́} не пришёл.",
+   "g": "x",
+   "case": "никто́ + не",
+   "en": "Nobody came.",
+   "pics": [
+    "ghost.png",
+    "door.png"
+   ],
+   "why": [
+    "Nobody → никто́ (+ не)."
+   ],
+   "id": "d35s28",
+   "ru": "Никто́ не пришёл.",
+   "pr": "nik-TO ni pri-SHOL",
+   "audio": null,
+   "photo": {
+    "id": "1630699375895-fe5996d163ee",
+    "by": "Nolan Issac"
+   }
+  },
+  {
+   "mk": "Я {нич|его́} не зна́ю.",
+   "g": "x",
+   "case": "double negative",
+   "en": "I don't know anything.",
+   "pics": [
+    "empty_nest.png",
+    "thinking_face.png"
+   ],
+   "why": [
+    "ничего́ AND не — both are needed."
+   ],
+   "id": "d35s29",
+   "ru": "Я ничего́ не зна́ю.",
+   "pr": "ya ni-chi-VO ni ZNA-yu",
+   "audio": null,
+   "photo": {
+    "id": "1456406644174-8ddd4cd52a06",
+    "by": "Tim Gouw"
+   }
+  },
+  {
+   "mk": "{Кто́|-то} звони́л тебе́.",
+   "g": "x",
+   "case": "-то vs -нибудь",
+   "en": "Someone called you.",
+   "pics": [
+    "bust_in_silhouette.png",
+    "telephone_receiver.png"
+   ],
+   "why": [
+    "A real call happened → -то."
+   ],
+   "id": "d35s30",
+   "ru": "Кто́-то звони́л тебе́.",
+   "pr": "kto-to zva-NIL ti-BYE",
+   "audio": null,
+   "photo": {
+    "id": "1760509811603-fd6602d72312",
+    "by": "serjan midili"
+   }
+  },
+  {
+   "mk": "Ты {когда́|-нибудь} был в Ри́ге?",
+   "g": "x",
+   "case": "-то vs -нибудь",
+   "en": "Have you ever been to Riga?",
+   "pics": [
+    "crystal_ball.png",
+    "cityscape.png"
+   ],
+   "why": [
+    "'Ever' in a question → -нибудь."
+   ],
+   "id": "d35s31",
+   "ru": "Ты когда́-нибудь был в Ри́ге?",
+   "pr": "tih kag-DA-ni-bud' bihl v RI-gye",
+   "audio": null,
+   "photo": {
+    "id": "1669904654513-4e37b66547a9",
+    "by": "Tom Podmore"
+   }
+  }
+ ]
+}

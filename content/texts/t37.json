@@ -1,0 +1,234 @@
+{
+ "id": 37,
+ "kind": "story",
+ "title": "Моя́ мечта́",
+ "en": "My dream",
+ "level": "A2",
+ "after": 37,
+ "pic": "Sparkles",
+ "sentences": [
+  {
+   "ru": "У меня́ есть мечта́ — рабо́тать в большо́й IT-компа́нии.",
+   "en": "I have a dream: to work at a big IT company.",
+   "photo": {
+    "id": "1629904853893-c2c8981a1dc5",
+    "by": "Compagnons"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Что́бы получи́ть хоро́шую рабо́ту, я мно́го учу́сь.",
+   "en": "To get a good job, I study a lot.",
+   "photo": {
+    "id": "1600181982553-ce7d36051c01",
+    "by": "Dana Ward"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я учу́ ру́сский, что́бы говори́ть с колле́гами и клие́нтами.",
+   "en": "I'm learning Russian so I can talk with colleagues and clients.",
+   "photo": {
+    "id": "1782905294133-3a9c24dd3363",
+    "by": "The Ridge Ohio"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Мои́ роди́тели хотя́т, что́бы я зако́нчил университе́т.",
+   "en": "My parents want me to finish university.",
+   "photo": {
+    "id": "1541339907198-e08756dedf3f",
+    "by": "Pang Yuhao"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Па́па разреши́л мне учи́ться за грани́цей.",
+   "en": "Dad allowed me to study abroad.",
+   "photo": {
+    "id": "1759979702262-71e15fa210d4",
+    "by": "Damian Kravchuk"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я получа́ю стипе́ндию, но она́ ма́ленькая.",
+   "en": "I get a grant, but it's small.",
+   "photo": {
+    "id": "1527788263495-3518a5c1c42d",
+    "by": "Christian Dubovan"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Поэ́тому я рабо́таю по выходны́м и коплю́ де́ньги.",
+   "en": "So I work at weekends and save money.",
+   "photo": {
+    "id": "1633158829875-e5316a358c6f",
+    "by": "Towfiqu barbhuiya"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Ма́ма всегда́ говори́т: «Жела́ю тебе́ уда́чи, сыно́к!»",
+   "en": "Mum always says, \"I wish you luck, son!\"",
+   "photo": {
+    "id": "1635239406406-d009e7885883",
+    "by": "KS KYUNG"
+   },
+   "fixed": true
+  },
+  {
+   "ru": "Я ве́рю, что в бу́дущем моя́ мечта́ сбу́дется.",
+   "en": "I believe my dream will come true in the future.",
+   "photo": {
+    "id": "1760773766915-9a656de8a037",
+    "by": "Kevin Schmid"
+   },
+   "fixed": true
+  }
+ ],
+ "gloss": {
+  "компании": {
+   "w": "компа́нии",
+   "lemma": "компа́ния",
+   "en": "company",
+   "info": "prepositional"
+  },
+  "хорошую": {
+   "w": "хоро́шую",
+   "lemma": "хоро́ший",
+   "en": "good",
+   "info": "accusative fem."
+  },
+  "мечта": {
+   "w": "мечта́",
+   "lemma": "мечта́",
+   "en": "dream"
+  },
+  "большой": {
+   "w": "большо́й",
+   "lemma": "большо́й",
+   "en": "big",
+   "info": "prepositional fem."
+  },
+  "it-компании": {
+   "w": "it-компа́нии",
+   "lemma": "компа́ния",
+   "en": "company",
+   "info": "IT-компа́ния, prepositional"
+  },
+  "чтобы": {
+   "w": "что́бы",
+   "lemma": "что́бы",
+   "en": "in order to"
+  },
+  "получить": {
+   "w": "получи́ть",
+   "lemma": "получи́ть",
+   "en": "to get"
+  },
+  "учусь": {
+   "w": "учу́сь",
+   "lemma": "учи́ться",
+   "en": "(I) study"
+  },
+  "коллегами": {
+   "w": "колле́гами",
+   "lemma": "колле́га",
+   "en": "colleagues",
+   "info": "с + instrumental"
+  },
+  "клиентами": {
+   "w": "клие́нтами",
+   "lemma": "клие́нт",
+   "en": "clients",
+   "info": "instrumental plural"
+  },
+  "хотят": {
+   "w": "хотя́т",
+   "lemma": "хоте́ть",
+   "en": "want"
+  },
+  "закончил": {
+   "w": "зако́нчил",
+   "lemma": "зако́нчить",
+   "en": "finished",
+   "info": "что́бы + past form"
+  },
+  "разрешил": {
+   "w": "разреши́л",
+   "lemma": "разреши́ть",
+   "en": "allowed"
+  },
+  "границей": {
+   "w": "грани́цей",
+   "lemma": "грани́ца",
+   "en": "border",
+   "info": "за грани́цей = abroad"
+  },
+  "получаю": {
+   "w": "получа́ю",
+   "lemma": "получа́ть",
+   "en": "(I) get"
+  },
+  "стипендию": {
+   "w": "стипе́ндию",
+   "lemma": "стипе́ндия",
+   "en": "grant · scholarship"
+  },
+  "поэтому": {
+   "w": "поэ́тому",
+   "lemma": "поэ́тому",
+   "en": "so · therefore"
+  },
+  "выходным": {
+   "w": "выходны́м",
+   "lemma": "выходны́е",
+   "en": "weekend",
+   "info": "по выходны́м = at weekends"
+  },
+  "коплю": {
+   "w": "коплю́",
+   "lemma": "копи́ть",
+   "en": "(I) save"
+  },
+  "желаю": {
+   "w": "жела́ю",
+   "lemma": "жела́ть",
+   "en": "(I) wish"
+  },
+  "удачи": {
+   "w": "уда́чи",
+   "lemma": "уда́ча",
+   "en": "luck",
+   "info": "жела́ть + genitive"
+  },
+  "сынок": {
+   "w": "сыно́к",
+   "lemma": "сын",
+   "en": "son (affectionate)"
+  },
+  "верю": {
+   "w": "ве́рю",
+   "lemma": "ве́рить",
+   "en": "(I) believe"
+  },
+  "будущем": {
+   "w": "бу́дущем",
+   "lemma": "бу́дущее",
+   "en": "future",
+   "info": "в бу́дущем"
+  },
+  "сбудется": {
+   "w": "сбу́дется",
+   "lemma": "сбы́ться",
+   "en": "will come true"
+  }
+ },
+ "cover": {
+  "id": "1629904853893-c2c8981a1dc5",
+  "by": "Compagnons"
+ }
+}
